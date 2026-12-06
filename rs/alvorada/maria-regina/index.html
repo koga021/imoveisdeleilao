@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro MARIA REGINA, ALVORADA/RS - Até 42,9% OFF</title>
   <meta name="description" content="Lista completa com 14 imóveis da Caixa no bairro MARIA REGINA em ALVORADA/RS. Preços a partir de R$ 54.353,48 e descontos de até 42,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio Grande do Sul (RS)", "item": "https://imoveisparaleilao.com.br/rs/"}, {"@type": "ListItem", "position": 3, "name": "ALVORADA", "item": "https://imoveisparaleilao.com.br/rs/alvorada/"}, {"@type": "ListItem", "position": 4, "name": "MARIA REGINA", "item": "https://imoveisparaleilao.com.br/rs/alvorada/maria-regina/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,9% OFF</span>
         </div>
+        
+        <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444429650656/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442965065621.jpg" alt="Apartamento em MARIA REGINA, ALVORADA/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ALVORADA / RS</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,7% OFF</span>
         </div>
+        
+        <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444430288337/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443028833721.jpg" alt="Apartamento em MARIA REGINA, ALVORADA/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ALVORADA / RS</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,2% OFF</span>
         </div>
+        
+        <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444435620011/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443562001121.jpg" alt="Apartamento em MARIA REGINA, ALVORADA/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ALVORADA / RS</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,1% OFF</span>
         </div>
+        
+        <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444431790753/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443179075321.jpg" alt="Apartamento em MARIA REGINA, ALVORADA/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ALVORADA / RS</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444438868880/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443886888021.jpg" alt="Apartamento em MARIA REGINA, ALVORADA/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ALVORADA / RS</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,4% OFF</span>
         </div>
+        
+        <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444405810009/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440581000921.jpg" alt="Apartamento em MARIA REGINA, ALVORADA/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ALVORADA / RS</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em MARIA REGINA (14)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em MARIA REGINA
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">14</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,55 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (14)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (14)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="60571.17" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="60571.17" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="60571.17" data-sort-financiamento="1">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444429650656/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VINTE E DOIS, N. 600, Apto 204,">RUA VINTE E DOIS, N. 600, Apto 204,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444429650656/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442965065621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444429650656/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VINTE E DOIS, N. 600, Apto 204,">RUA VINTE E DOIS, N. 600, Apto 204,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -453,11 +708,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="68787.97" data-sort-financiamento="0">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444430288337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 27, N. 18, Apto 103, LT 01 QD 58">RUA 27, N. 18, Apto 103, LT 01 QD 58</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444430288337/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443028833721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444430288337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 27, N. 18, Apto 103, LT 01 QD 58">RUA 27, N. 18, Apto 103, LT 01 QD 58</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -472,11 +737,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95333.65" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="95333.65" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="95333.65" data-sort-financiamento="1">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444435620011/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VINTE E SETE, N. 223, Apto 103, BL 03 QD 57 LT 03">RUA VINTE E SETE, N. 223, Apto 103, BL 03 QD 57 LT 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444435620011/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443562001121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444435620011/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VINTE E SETE, N. 223, Apto 103, BL 03 QD 57 LT 03">RUA VINTE E SETE, N. 223, Apto 103, BL 03 QD 57 LT 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -491,11 +766,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79980.24" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="79980.24" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="79980.24" data-sort-financiamento="1">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444431790753/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TUPI, N. 580, Apto 404, 4° ANDAR, LOTE 8, QUADRA 61">RUA TUPI, N. 580, Apto 404, 4° ANDAR, LOTE 8, QUADRA 61</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444431790753/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443179075321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444431790753/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TUPI, N. 580, Apto 404, 4° ANDAR, LOTE 8, QUADRA 61">RUA TUPI, N. 580, Apto 404, 4° ANDAR, LOTE 8, QUADRA 61</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -510,11 +795,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82199.01" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="82199.01" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="82199.01" data-sort-financiamento="1">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444438868880/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RODA DE FOGO, N. 97, Apto 402,">RUA RODA DE FOGO, N. 97, Apto 402,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444438868880/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443886888021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444438868880/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RODA DE FOGO, N. 97, Apto 402,">RUA RODA DE FOGO, N. 97, Apto 402,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -529,11 +824,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62625.77" data-desconto="40.36" data-tipo="Apartamento">
+        <tr data-preco="62625.77" data-desconto="40.36" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.36" data-sort-preco="62625.77" data-sort-financiamento="1">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444405810009/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RODA DE FOGO, N. 56, Apto 401,">RUA RODA DE FOGO, N. 56, Apto 401,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444405810009/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440581000921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444405810009/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RODA DE FOGO, N. 56, Apto 401,">RUA RODA DE FOGO, N. 56, Apto 401,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,4%</span></td>
           <td class="text-end">
@@ -548,11 +853,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54353.48" data-desconto="39.61" data-tipo="Apartamento">
+        <tr data-preco="54353.48" data-desconto="39.61" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.61" data-sort-preco="54353.48" data-sort-financiamento="0">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444408190931/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 27, N. 247, Apto 203,">RUA 27, N. 247, Apto 203,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444408190931/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440819093121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444408190931/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 27, N. 247, Apto 203,">RUA 27, N. 247, Apto 203,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -567,11 +882,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79593.73" data-desconto="39.58" data-tipo="Apartamento">
+        <tr data-preco="79593.73" data-desconto="39.58" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.58" data-sort-preco="79593.73" data-sort-financiamento="1">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444401748856/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ROQUE SANTEIRO, N. 136, Apto 104, LT 15, QD 62">RUA ROQUE SANTEIRO, N. 136, Apto 104, LT 15, QD 62</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444401748856/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440174885621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444401748856/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ROQUE SANTEIRO, N. 136, Apto 104, LT 15, QD 62">RUA ROQUE SANTEIRO, N. 136, Apto 104, LT 15, QD 62</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -586,11 +911,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77145.25" data-desconto="22.86" data-tipo="Apartamento">
+        <tr data-preco="77145.25" data-desconto="22.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="22.86" data-sort-preco="77145.25" data-sort-financiamento="0">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444438776314/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DEZESSEIS UNIDOS, N. 262, Apto 204, 204 ANTIGA RUA 27">RUA DEZESSEIS UNIDOS, N. 262, Apto 204, 204 ANTIGA RUA 27</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444438776314/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443877631421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444438776314/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DEZESSEIS UNIDOS, N. 262, Apto 204, 204 ANTIGA RUA 27">RUA DEZESSEIS UNIDOS, N. 262, Apto 204, 204 ANTIGA RUA 27</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-22,9%</span></td>
           <td class="text-end">
@@ -605,11 +940,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95527.65" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="95527.65" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="95527.65" data-sort-financiamento="0">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444407501470/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RODA DE FOGO ANT RUA 28, N. 33, Apto 401,">RUA RODA DE FOGO ANT RUA 28, N. 33, Apto 401,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444407501470/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440750147021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444407501470/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RODA DE FOGO ANT RUA 28, N. 33, Apto 401,">RUA RODA DE FOGO ANT RUA 28, N. 33, Apto 401,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -624,11 +969,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="107000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="107000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444426033508/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DEZESSEIS UNIDOS, N. 198, Apto 201, QD 27">RUA DEZESSEIS UNIDOS, N. 198, Apto 201, QD 27</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444426033508/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442603350821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444426033508/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DEZESSEIS UNIDOS, N. 198, Apto 201, QD 27">RUA DEZESSEIS UNIDOS, N. 198, Apto 201, QD 27</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -643,11 +998,21 @@
           </td>
         </tr>
         
-        <tr data-preco="142944.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="142944.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="142944.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444414479972/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DEZESSEIS UNIDOS, N. 63, Apto 204,">RUA DEZESSEIS UNIDOS, N. 63, Apto 204,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444414479972/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441447997221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-40m-8444414479972/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DEZESSEIS UNIDOS, N. 63, Apto 204,">RUA DEZESSEIS UNIDOS, N. 63, Apto 204,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -662,11 +1027,21 @@
           </td>
         </tr>
         
-        <tr data-preco="163558.39" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="163558.39" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="163558.39" data-sort-financiamento="0">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-1-quartos-area-27m-8444435844440/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 27 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANA AXELRUD, N. 11, Apto 302, LT 1 QD E">RUA ANA AXELRUD, N. 11, Apto 302, LT 1 QD E</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-1-quartos-area-27m-8444435844440/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443584444021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-1-quartos-area-27m-8444435844440/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 27 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANA AXELRUD, N. 11, Apto 302, LT 1 QD E">RUA ANA AXELRUD, N. 11, Apto 302, LT 1 QD E</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -681,11 +1056,21 @@
           </td>
         </tr>
         
-        <tr data-preco="207195.28" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="207195.28" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="207195.28" data-sort-financiamento="0">
           <td>
-            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-52m-8444429871113/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE LINS DO REGO, N. 1221, Apto 203, LATERAL RUA 06 LT 01 QD N">RUA JOSE LINS DO REGO, N. 1221, Apto 203, LATERAL RUA 06 LT 01 QD N</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-52m-8444429871113/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442987111321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/alvorada/maria-regina/apartamento-2-quartos-area-52m-8444429871113/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE LINS DO REGO, N. 1221, Apto 203, LATERAL RUA 06 LT 01 QD N">RUA JOSE LINS DO REGO, N. 1221, Apto 203, LATERAL RUA 06 LT 01 QD N</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -717,18 +1102,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -753,5 +1165,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

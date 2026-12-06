@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro VERTENTE, HORIZONTE/CE - Até 79,3% OFF</title>
   <meta name="description" content="Lista completa com 72 imóveis da Caixa no bairro VERTENTE em HORIZONTE/CE. Preços a partir de R$ 21.755,83 e descontos de até 79,3%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Ceará (CE)", "item": "https://imoveisparaleilao.com.br/ce/"}, {"@type": "ListItem", "position": 3, "name": "HORIZONTE", "item": "https://imoveisparaleilao.com.br/ce/horizonte/"}, {"@type": "ListItem", "position": 4, "name": "VERTENTE", "item": "https://imoveisparaleilao.com.br/ce/horizonte/vertente/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-success fs-6 px-2 py-1">-79,3% OFF</span>
         </div>
+        
+        <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444405197455/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440519745521.jpg" alt="Casa em VERTENTE, HORIZONTE/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">HORIZONTE / CE</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,5% OFF</span>
         </div>
+        
+        <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432220829/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443222082921.jpg" alt="Casa em VERTENTE, HORIZONTE/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">HORIZONTE / CE</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-success fs-6 px-2 py-1">-73,7% OFF</span>
         </div>
+        
+        <a href="/ce/horizonte/vertente/casa-2-quartos-area-61m-8444419253484/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441925348421.jpg" alt="Casa em VERTENTE, HORIZONTE/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">HORIZONTE / CE</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-success fs-6 px-2 py-1">-72,1% OFF</span>
         </div>
+        
+        <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428617671/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442861767121.jpg" alt="Casa em VERTENTE, HORIZONTE/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">HORIZONTE / CE</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-success fs-6 px-2 py-1">-71,7% OFF</span>
         </div>
+        
+        <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430079959/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443007995921.jpg" alt="Casa em VERTENTE, HORIZONTE/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">HORIZONTE / CE</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-success fs-6 px-2 py-1">-71,7% OFF</span>
         </div>
+        
+        <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429933348/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442993334821.jpg" alt="Casa em VERTENTE, HORIZONTE/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">HORIZONTE / CE</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em VERTENTE (72)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em VERTENTE
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">72</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,55 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (72)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (72)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="21755.83" data-desconto="79.29" data-tipo="Casa">
+        <tr data-preco="21755.83" data-desconto="79.29" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="79.29" data-sort-preco="21755.83" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444405197455/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SDO 01, N. 149, CS B">RUA SDO 01, N. 149, CS B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444405197455/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440519745521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444405197455/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SDO 01, N. 149, CS B">RUA SDO 01, N. 149, CS B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-79,3%</span></td>
           <td class="text-end">
@@ -453,11 +708,21 @@
           </td>
         </tr>
         
-        <tr data-preco="45326.95" data-desconto="74.54" data-tipo="Casa">
+        <tr data-preco="45326.95" data-desconto="74.54" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="74.54" data-sort-preco="45326.95" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432220829/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 76-D, Apto 0, 0">RUA TURQUIA, N. 76-D, Apto 0, 0</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432220829/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443222082921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432220829/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 76-D, Apto 0, 0">RUA TURQUIA, N. 76-D, Apto 0, 0</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-74,5%</span></td>
           <td class="text-end">
@@ -472,11 +737,21 @@
           </td>
         </tr>
         
-        <tr data-preco="33391.03" data-desconto="73.71" data-tipo="Casa">
+        <tr data-preco="33391.03" data-desconto="73.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="73.71" data-sort-preco="33391.03" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-61m-8444419253484/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SDO MEXICO, N. 31, CS A PARQUE DAS CACIMBAS">RUA SDO MEXICO, N. 31, CS A PARQUE DAS CACIMBAS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-61m-8444419253484/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441925348421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-61m-8444419253484/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SDO MEXICO, N. 31, CS A PARQUE DAS CACIMBAS">RUA SDO MEXICO, N. 31, CS A PARQUE DAS CACIMBAS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-73,7%</span></td>
           <td class="text-end">
@@ -491,11 +766,21 @@
           </td>
         </tr>
         
-        <tr data-preco="43023.59" data-desconto="72.07" data-tipo="Casa">
+        <tr data-preco="43023.59" data-desconto="72.07" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="72.07" data-sort-preco="43023.59" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428617671/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA J, N. 135, CS A">RUA J, N. 135, CS A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428617671/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442861767121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428617671/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA J, N. 135, CS A">RUA J, N. 135, CS A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-72,1%</span></td>
           <td class="text-end">
@@ -510,11 +795,21 @@
           </td>
         </tr>
         
-        <tr data-preco="45270.37" data-desconto="71.71" data-tipo="Casa">
+        <tr data-preco="45270.37" data-desconto="71.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="71.71" data-sort-preco="45270.37" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430079959/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 136-E, LT 02, QD 01">RUA L, N. 136-E, LT 02, QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430079959/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443007995921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430079959/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 136-E, LT 02, QD 01">RUA L, N. 136-E, LT 02, QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-71,7%</span></td>
           <td class="text-end">
@@ -529,11 +824,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49231.52" data-desconto="71.71" data-tipo="Casa">
+        <tr data-preco="49231.52" data-desconto="71.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="71.71" data-sort-preco="49231.52" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429933348/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 180 F, QD 01 LT 01">RUA L, N. 180 F, QD 01 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429933348/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442993334821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429933348/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 180 F, QD 01 LT 01">RUA L, N. 180 F, QD 01 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-71,7%</span></td>
           <td class="text-end">
@@ -548,11 +853,21 @@
           </td>
         </tr>
         
-        <tr data-preco="25603.83" data-desconto="69.52" data-tipo="Casa">
+        <tr data-preco="25603.83" data-desconto="69.52" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="69.52" data-sort-preco="25603.83" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-area-53m-8444404455035/" class="fw-bold text-decoration-none text-dark d-block">Casa (53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5297-A, CS A">AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5297-A, CS A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-area-53m-8444404455035/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440445503521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-area-53m-8444404455035/" class="fw-bold text-decoration-none text-dark d-block">Casa (53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5297-A, CS A">AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5297-A, CS A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-69,5%</span></td>
           <td class="text-end">
@@ -567,11 +882,21 @@
           </td>
         </tr>
         
-        <tr data-preco="44560.15" data-desconto="69.27" data-tipo="Casa">
+        <tr data-preco="44560.15" data-desconto="69.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="69.27" data-sort-preco="44560.15" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429507705/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 180-A,">RUA L, N. 180-A,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429507705/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442950770521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429507705/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 180-A,">RUA L, N. 180-A,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-69,3%</span></td>
           <td class="text-end">
@@ -586,11 +911,21 @@
           </td>
         </tr>
         
-        <tr data-preco="44560.15" data-desconto="69.27" data-tipo="Casa">
+        <tr data-preco="44560.15" data-desconto="69.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="69.27" data-sort-preco="44560.15" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429969237/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 136-A,">RUA L, N. 136-A,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429969237/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442996923721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429969237/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 136-A,">RUA L, N. 136-A,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-69,3%</span></td>
           <td class="text-end">
@@ -605,11 +940,21 @@
           </td>
         </tr>
         
-        <tr data-preco="45174.77" data-desconto="69.27" data-tipo="Casa">
+        <tr data-preco="45174.77" data-desconto="69.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="69.27" data-sort-preco="45174.77" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431314242/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 121F, CS F QD 02 LT 08">RUA L, N. 121F, CS F QD 02 LT 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431314242/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443131424221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431314242/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 121F, CS F QD 02 LT 08">RUA L, N. 121F, CS F QD 02 LT 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-69,3%</span></td>
           <td class="text-end">
@@ -624,11 +969,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46096.71" data-desconto="69.27" data-tipo="Casa">
+        <tr data-preco="46096.71" data-desconto="69.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="69.27" data-sort-preco="46096.71" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-1-quartos-area-106m-8444409727947/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 106 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MINISTRO JUAREZ TAVORA, N. 38,">RUA MINISTRO JUAREZ TAVORA, N. 38,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-1-quartos-area-106m-8444409727947/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440972794721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-1-quartos-area-106m-8444409727947/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 106 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MINISTRO JUAREZ TAVORA, N. 38,">RUA MINISTRO JUAREZ TAVORA, N. 38,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-69,3%</span></td>
           <td class="text-end">
@@ -643,11 +998,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49797.40" data-desconto="68.88" data-tipo="Casa">
+        <tr data-preco="49797.40" data-desconto="68.88" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="68.88" data-sort-preco="49797.40" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428659382/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA J, N. 135-G,">RUA J, N. 135-G,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428659382/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442865938221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428659382/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA J, N. 135-G,">RUA J, N. 135-G,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,9%</span></td>
           <td class="text-end">
@@ -662,11 +1027,21 @@
           </td>
         </tr>
         
-        <tr data-preco="37709.74" data-desconto="67.21" data-tipo="Casa">
+        <tr data-preco="37709.74" data-desconto="67.21" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="67.21" data-sort-preco="37709.74" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-area-53m-8555525204493/" class="fw-bold text-decoration-none text-dark d-block">Casa (53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SDO 01, N. 124,">RUA SDO 01, N. 124,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-area-53m-8555525204493/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552520449321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-area-53m-8555525204493/" class="fw-bold text-decoration-none text-dark d-block">Casa (53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SDO 01, N. 124,">RUA SDO 01, N. 124,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-67,2%</span></td>
           <td class="text-end">
@@ -681,11 +1056,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56293.86" data-desconto="63.69" data-tipo="Casa">
+        <tr data-preco="56293.86" data-desconto="63.69" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="63.69" data-sort-preco="56293.86" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-4-quartos-area-66m-8444432101889/" class="fw-bold text-decoration-none text-dark d-block">Casa (4 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 76, E">RUA TURQUIA, N. 76, E</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-4-quartos-area-66m-8444432101889/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443210188921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-4-quartos-area-66m-8444432101889/" class="fw-bold text-decoration-none text-dark d-block">Casa (4 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 76, E">RUA TURQUIA, N. 76, E</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-63,7%</span></td>
           <td class="text-end">
@@ -700,11 +1085,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70027.59" data-desconto="57.56" data-tipo="Casa">
+        <tr data-preco="70027.59" data-desconto="57.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="57.56" data-sort-preco="70027.59" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428699155/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA J, N. 185-D,">RUA J, N. 185-D,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428699155/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442869915521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444428699155/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA J, N. 185-D,">RUA J, N. 185-D,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,6%</span></td>
           <td class="text-end">
@@ -719,11 +1114,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71300.82" data-desconto="57.56" data-tipo="Casa">
+        <tr data-preco="71300.82" data-desconto="57.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="57.56" data-sort-preco="71300.82" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432873059/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 31-F, QD 01, LT 04">RUA TURQUIA, N. 31-F, QD 01, LT 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432873059/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443287305921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432873059/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 31-F, QD 01, LT 04">RUA TURQUIA, N. 31-F, QD 01, LT 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,6%</span></td>
           <td class="text-end">
@@ -738,11 +1143,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72574.05" data-desconto="57.56" data-tipo="Casa">
+        <tr data-preco="72574.05" data-desconto="57.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="57.56" data-sort-preco="72574.05" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432790676/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 75 A, QD 01 LT 03">RUA TURQUIA, N. 75 A, QD 01 LT 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432790676/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443279067621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432790676/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 75 A, QD 01 LT 03">RUA TURQUIA, N. 75 A, QD 01 LT 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,6%</span></td>
           <td class="text-end">
@@ -757,11 +1172,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74271.69" data-desconto="57.56" data-tipo="Casa">
+        <tr data-preco="74271.69" data-desconto="57.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="57.56" data-sort-preco="74271.69" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429494816/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ROMENIA, N. 32-B, QD 02, LT 06">RUA ROMENIA, N. 32-B, QD 02, LT 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429494816/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442949481621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429494816/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ROMENIA, N. 32-B, QD 02, LT 06">RUA ROMENIA, N. 32-B, QD 02, LT 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,6%</span></td>
           <td class="text-end">
@@ -776,11 +1201,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64814.76" data-desconto="55.31" data-tipo="Casa">
+        <tr data-preco="64814.76" data-desconto="55.31" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="55.31" data-sort-preco="64814.76" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431387223/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 165 E, QD 02 LT 07">RUA L, N. 165 E, QD 02 LT 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431387223/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443138722321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431387223/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 165 E, QD 02 LT 07">RUA L, N. 165 E, QD 02 LT 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -795,11 +1230,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71527.18" data-desconto="54.73" data-tipo="Casa">
+        <tr data-preco="71527.18" data-desconto="54.73" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="54.73" data-sort-preco="71527.18" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429890797/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 136B, QD 01 LT 02">RUA L, N. 136B, QD 01 LT 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429890797/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442989079721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429890797/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 136B, QD 01 LT 02">RUA L, N. 136B, QD 01 LT 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,7%</span></td>
           <td class="text-end">
@@ -814,11 +1259,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76959.62" data-desconto="54.73" data-tipo="Casa">
+        <tr data-preco="76959.62" data-desconto="54.73" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="54.73" data-sort-preco="76959.62" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-area-109m-8444409068820/" class="fw-bold text-decoration-none text-dark d-block">Casa (109 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA MIGUEL SKEFF, N. 1628,">AVENIDA MIGUEL SKEFF, N. 1628,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-area-109m-8444409068820/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440906882021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-area-109m-8444409068820/" class="fw-bold text-decoration-none text-dark d-block">Casa (109 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA MIGUEL SKEFF, N. 1628,">AVENIDA MIGUEL SKEFF, N. 1628,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,7%</span></td>
           <td class="text-end">
@@ -833,11 +1288,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81486.66" data-desconto="54.73" data-tipo="Casa">
+        <tr data-preco="81486.66" data-desconto="54.73" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="54.73" data-sort-preco="81486.66" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434341470/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 166-E, QD 01, LT 01">RUA M, N. 166-E, QD 01, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434341470/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443434147021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434341470/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 166-E, QD 01, LT 01">RUA M, N. 166-E, QD 01, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,7%</span></td>
           <td class="text-end">
@@ -852,11 +1317,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70723.92" data-desconto="53.17" data-tipo="Casa">
+        <tr data-preco="70723.92" data-desconto="53.17" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.17" data-sort-preco="70723.92" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433371022/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 122B, LT 02 QD 01">RUA M, N. 122B, LT 02 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433371022/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443337102221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433371022/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 122B, LT 02 QD 01">RUA M, N. 122B, LT 02 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,2%</span></td>
           <td class="text-end">
@@ -871,11 +1346,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70723.92" data-desconto="53.17" data-tipo="Casa">
+        <tr data-preco="70723.92" data-desconto="53.17" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.17" data-sort-preco="70723.92" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433816806/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 122-F, LT 02 QD 01">RUA M, N. 122-F, LT 02 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433816806/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443381680621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433816806/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 122-F, LT 02 QD 01">RUA M, N. 122-F, LT 02 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,2%</span></td>
           <td class="text-end">
@@ -890,11 +1375,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70723.92" data-desconto="53.17" data-tipo="Casa">
+        <tr data-preco="70723.92" data-desconto="53.17" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.17" data-sort-preco="70723.92" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434127001/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 166H, LT 01 QD 01">RUA M, N. 166H, LT 01 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434127001/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443412700121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434127001/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 166H, LT 01 QD 01">RUA M, N. 166H, LT 01 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,2%</span></td>
           <td class="text-end">
@@ -909,11 +1404,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59745.63" data-desconto="52.59" data-tipo="Casa">
+        <tr data-preco="59745.63" data-desconto="52.59" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.59" data-sort-preco="59745.63" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-area-61m-8444416386866/" class="fw-bold text-decoration-none text-dark d-block">Casa (61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="TRAVESSA EUROPA, N. 20A, LT 07">TRAVESSA EUROPA, N. 20A, LT 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-area-61m-8444416386866/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441638686621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-area-61m-8444416386866/" class="fw-bold text-decoration-none text-dark d-block">Casa (61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="TRAVESSA EUROPA, N. 20A, LT 07">TRAVESSA EUROPA, N. 20A, LT 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,6%</span></td>
           <td class="text-end">
@@ -928,11 +1433,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60219.80" data-desconto="52.59" data-tipo="Casa">
+        <tr data-preco="60219.80" data-desconto="52.59" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.59" data-sort-preco="60219.80" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444406435732/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ESPANHA, N. 173, CS B">RUA ESPANHA, N. 173, CS B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444406435732/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440643573221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444406435732/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ESPANHA, N. 173, CS B">RUA ESPANHA, N. 173, CS B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,6%</span></td>
           <td class="text-end">
@@ -947,11 +1462,21 @@
           </td>
         </tr>
         
-        <tr data-preco="51951.82" data-desconto="52.34" data-tipo="Casa">
+        <tr data-preco="51951.82" data-desconto="52.34" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.34" data-sort-preco="51951.82" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430156961/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 136-D, QD 01 LT 02">RUA L, N. 136-D, QD 01 LT 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430156961/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443015696121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430156961/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 136-D, QD 01 LT 02">RUA L, N. 136-D, QD 01 LT 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,3%</span></td>
           <td class="text-end">
@@ -966,11 +1491,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79223.14" data-desconto="50.49" data-tipo="Casa">
+        <tr data-preco="79223.14" data-desconto="50.49" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.49" data-sort-preco="79223.14" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429328320/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ROMENIA, N. 35-C, QD 01 LT 04">RUA ROMENIA, N. 35-C, QD 01 LT 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429328320/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442932832021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429328320/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ROMENIA, N. 35-C, QD 01 LT 04">RUA ROMENIA, N. 35-C, QD 01 LT 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -985,11 +1520,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81203.71" data-desconto="50.49" data-tipo="Casa">
+        <tr data-preco="81203.71" data-desconto="50.49" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.49" data-sort-preco="81203.71" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430050144/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ROMÊNIA, N. 81 H, QD 01 LT 03">RUA ROMÊNIA, N. 81 H, QD 01 LT 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430050144/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443005014421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430050144/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ROMÊNIA, N. 81 H, QD 01 LT 03">RUA ROMÊNIA, N. 81 H, QD 01 LT 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -1004,11 +1549,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69670.09" data-desconto="50.24" data-tipo="Casa">
+        <tr data-preco="69670.09" data-desconto="50.24" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.24" data-sort-preco="69670.09" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434425410/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 166F, LT 01 QD 01">RUA M, N. 166F, LT 01 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434425410/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443442541021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434425410/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 166F, LT 01 QD 01">RUA M, N. 166F, LT 01 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,2%</span></td>
           <td class="text-end">
@@ -1023,11 +1578,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69670.09" data-desconto="50.24" data-tipo="Casa">
+        <tr data-preco="69670.09" data-desconto="50.24" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.24" data-sort-preco="69670.09" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435771958/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. SN, 197A LT 01">RUA M, N. SN, 197A LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435771958/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443577195821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435771958/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. SN, 197A LT 01">RUA M, N. SN, 197A LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,2%</span></td>
           <td class="text-end">
@@ -1042,11 +1607,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72916.61" data-desconto="49.72" data-tipo="Casa">
+        <tr data-preco="72916.61" data-desconto="49.72" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.72" data-sort-preco="72916.61" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430082240/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 136 C, QD 02 LT 02">RUA L, N. 136 C, QD 02 LT 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430082240/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443008224021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430082240/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 136 C, QD 02 LT 02">RUA L, N. 136 C, QD 02 LT 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,7%</span></td>
           <td class="text-end">
@@ -1061,11 +1636,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58135.86" data-desconto="49.45" data-tipo="Casa">
+        <tr data-preco="58135.86" data-desconto="49.45" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.45" data-sort-preco="58135.86" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444408144026/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ESPANHA, N. 246, CASA A">RUA ESPANHA, N. 246, CASA A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444408144026/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440814402621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444408144026/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ESPANHA, N. 246, CASA A">RUA ESPANHA, N. 246, CASA A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -1080,11 +1665,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65385.45" data-desconto="49.32" data-tipo="Casa">
+        <tr data-preco="65385.45" data-desconto="49.32" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.32" data-sort-preco="65385.45" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430079150/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 136-F, LT 02 QD 01">RUA L, N. 136-F, LT 02 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430079150/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443007915021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430079150/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 136-F, LT 02 QD 01">RUA L, N. 136-F, LT 02 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,3%</span></td>
           <td class="text-end">
@@ -1099,11 +1694,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71206.94" data-desconto="48.78" data-tipo="Casa">
+        <tr data-preco="71206.94" data-desconto="48.78" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.78" data-sort-preco="71206.94" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-60m-8444421866692/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PROJETADA, N. 146, CS A">RUA PROJETADA, N. 146, CS A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-60m-8444421866692/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442186669221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-60m-8444421866692/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PROJETADA, N. 146, CS A">RUA PROJETADA, N. 146, CS A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -1118,11 +1723,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82963.24" data-desconto="48.15" data-tipo="Casa">
+        <tr data-preco="82963.24" data-desconto="48.15" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.15" data-sort-preco="82963.24" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435683722/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 185, LT 02 CS A">RUA M, N. 185, LT 02 CS A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435683722/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443568372221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435683722/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 185, LT 02 CS A">RUA M, N. 185, LT 02 CS A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -1137,11 +1752,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83750.18" data-desconto="47.66" data-tipo="Casa">
+        <tr data-preco="83750.18" data-desconto="47.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.66" data-sort-preco="83750.18" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431522538/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 30B, QD 02 LT 06">RUA TURQUIA, N. 30B, QD 02 LT 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431522538/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443152253821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431522538/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 30B, QD 02 LT 06">RUA TURQUIA, N. 30B, QD 02 LT 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -1156,11 +1781,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84460.33" data-desconto="47.66" data-tipo="Casa">
+        <tr data-preco="84460.33" data-desconto="47.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.66" data-sort-preco="84460.33" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444436169089/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MONTENEGRO, N. 29-A, LT 07">RUA MONTENEGRO, N. 29-A, LT 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444436169089/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443616908921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444436169089/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MONTENEGRO, N. 29-A, LT 07">RUA MONTENEGRO, N. 29-A, LT 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -1175,11 +1810,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86367.37" data-desconto="47.66" data-tipo="Casa">
+        <tr data-preco="86367.37" data-desconto="47.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.66" data-sort-preco="86367.37" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429120983/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ROMENIA, N. 32E, QUADRA 02 LOTE 06">RUA ROMENIA, N. 32E, QUADRA 02 LOTE 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429120983/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442912098321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429120983/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ROMENIA, N. 32E, QUADRA 02 LOTE 06">RUA ROMENIA, N. 32E, QUADRA 02 LOTE 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -1194,11 +1839,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86367.37" data-desconto="47.66" data-tipo="Casa">
+        <tr data-preco="86367.37" data-desconto="47.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.66" data-sort-preco="86367.37" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429323981/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ROMENIA, N. 32G, QUADRA 02 LOTE 06">RUA ROMENIA, N. 32G, QUADRA 02 LOTE 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429323981/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442932398121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429323981/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ROMENIA, N. 32G, QUADRA 02 LOTE 06">RUA ROMENIA, N. 32G, QUADRA 02 LOTE 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -1213,11 +1868,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86367.37" data-desconto="47.66" data-tipo="Casa">
+        <tr data-preco="86367.37" data-desconto="47.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.66" data-sort-preco="86367.37" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435915399/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MONTENEGRO, N. 17B, FI 0,47 DO TERRENO">RUA MONTENEGRO, N. 17B, FI 0,47 DO TERRENO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435915399/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443591539921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435915399/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MONTENEGRO, N. 17B, FI 0,47 DO TERRENO">RUA MONTENEGRO, N. 17B, FI 0,47 DO TERRENO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -1232,11 +1897,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88984.56" data-desconto="47.66" data-tipo="Casa">
+        <tr data-preco="88984.56" data-desconto="47.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.66" data-sort-preco="88984.56" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435655079/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CENI MENDES VALE (ANTIGA RUA M), N. 173 A, CS A PARTE LT 03 QD 03">RUA CENI MENDES VALE (ANTIGA RUA M), N. 173 A, CS A PARTE LT 03 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435655079/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443565507921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435655079/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CENI MENDES VALE (ANTIGA RUA M), N. 173 A, CS A PARTE LT 03 QD 03">RUA CENI MENDES VALE (ANTIGA RUA M), N. 173 A, CS A PARTE LT 03 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -1251,11 +1926,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69290.78" data-desconto="47.51" data-tipo="Casa">
+        <tr data-preco="69290.78" data-desconto="47.51" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.51" data-sort-preco="69290.78" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444404785299/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SDO 01, N. 221-B,">RUA SDO 01, N. 221-B,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444404785299/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440478529921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444404785299/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SDO 01, N. 221-B,">RUA SDO 01, N. 221-B,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -1270,11 +1955,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70865.57" data-desconto="47.51" data-tipo="Casa">
+        <tr data-preco="70865.57" data-desconto="47.51" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.51" data-sort-preco="70865.57" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444402960646/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5139, CS B">AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5139, CS B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444402960646/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440296064621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-53m-8444402960646/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5139, CS B">AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5139, CS B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -1289,11 +1984,21 @@
           </td>
         </tr>
         
-        <tr data-preco="97839.43" data-desconto="47.12" data-tipo="Casa">
+        <tr data-preco="97839.43" data-desconto="47.12" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.12" data-sort-preco="97839.43" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-74m-8444435793293/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 74 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 197, LT 01 CS B">RUA M, N. 197, LT 01 CS B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-74m-8444435793293/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443579329321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-74m-8444435793293/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 74 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 197, LT 01 CS B">RUA M, N. 197, LT 01 CS B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,1%</span></td>
           <td class="text-end">
@@ -1308,11 +2013,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96000.32" data-desconto="46.67" data-tipo="Casa">
+        <tr data-preco="96000.32" data-desconto="46.67" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.67" data-sort-preco="96000.32" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434444562/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 166-G, QD 01 LT 01">RUA M, N. 166-G, QD 01 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434444562/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443444456221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434444562/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 166-G, QD 01 LT 01">RUA M, N. 166-G, QD 01 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -1327,11 +2042,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71265.07" data-desconto="46.42" data-tipo="Casa">
+        <tr data-preco="71265.07" data-desconto="46.42" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.42" data-sort-preco="71265.07" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431035807/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. SN, CASA UNIFAMILIAR N. 165-F">RUA L, N. SN, CASA UNIFAMILIAR N. 165-F</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431035807/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443103580721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444431035807/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. SN, CASA UNIFAMILIAR N. 165-F">RUA L, N. SN, CASA UNIFAMILIAR N. 165-F</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,4%</span></td>
           <td class="text-end">
@@ -1346,11 +2071,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72336.72" data-desconto="46.42" data-tipo="Casa">
+        <tr data-preco="72336.72" data-desconto="46.42" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.42" data-sort-preco="72336.72" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430199334/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 136-G, LT 02 QD 01">RUA L, N. 136-G, LT 02 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430199334/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443019933421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430199334/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 136-G, LT 02 QD 01">RUA L, N. 136-G, LT 02 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,4%</span></td>
           <td class="text-end">
@@ -1365,11 +2100,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81232.99" data-desconto="45.85" data-tipo="Casa">
+        <tr data-preco="81232.99" data-desconto="45.85" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.85" data-sort-preco="81232.99" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432653580/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 75-D, LT 03 QD 01">RUA TURQUIA, N. 75-D, LT 03 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432653580/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443265358021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432653580/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 75-D, LT 03 QD 01">RUA TURQUIA, N. 75-D, LT 03 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -1384,11 +2129,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68071.43" data-desconto="45.55" data-tipo="Casa">
+        <tr data-preco="68071.43" data-desconto="45.55" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.55" data-sort-preco="68071.43" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430002450/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 180-G,">RUA L, N. 180-G,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430002450/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443000245021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430002450/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 180-G,">RUA L, N. 180-G,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1403,11 +2158,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74842.08" data-desconto="44.97" data-tipo="Casa">
+        <tr data-preco="74842.08" data-desconto="44.97" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.97" data-sort-preco="74842.08" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-60m-8444418016004/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA N, N. 37A, LT 22">RUA N, N. 37A, LT 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-60m-8444418016004/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441801600421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-60m-8444418016004/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA N, N. 37A, LT 22">RUA N, N. 37A, LT 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -1422,11 +2187,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79535.14" data-desconto="44.39" data-tipo="Casa">
+        <tr data-preco="79535.14" data-desconto="44.39" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.39" data-sort-preco="79535.14" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-58m-8444417062860/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA S.D.O. (TRAVESSA EUROPA), N. 32A, CS 32-A, LT 06">RUA S.D.O. (TRAVESSA EUROPA), N. 32A, CS 32-A, LT 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-58m-8444417062860/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441706286021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-58m-8444417062860/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA S.D.O. (TRAVESSA EUROPA), N. 32A, CS 32-A, LT 06">RUA S.D.O. (TRAVESSA EUROPA), N. 32A, CS 32-A, LT 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,4%</span></td>
           <td class="text-end">
@@ -1441,11 +2216,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90184.74" data-desconto="43.71" data-tipo="Casa">
+        <tr data-preco="90184.74" data-desconto="43.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.71" data-sort-preco="90184.74" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435801059/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 137, CASA 137-A">RUA M, N. 137, CASA 137-A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435801059/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443580105921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435801059/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 137, CASA 137-A">RUA M, N. 137, CASA 137-A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1460,11 +2245,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90637.34" data-desconto="43.71" data-tipo="Casa">
+        <tr data-preco="90637.34" data-desconto="43.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.71" data-sort-preco="90637.34" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433328933/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 76-H,">RUA TURQUIA, N. 76-H,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433328933/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443332893321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433328933/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 76-H,">RUA TURQUIA, N. 76-H,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1479,11 +2274,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82769.83" data-desconto="42.92" data-tipo="Casa">
+        <tr data-preco="82769.83" data-desconto="42.92" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.92" data-sort-preco="82769.83" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429306602/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ROMENIA, N. 35-D, QD 01 LT 04">RUA ROMENIA, N. 35-D, QD 01 LT 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429306602/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442930660221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444429306602/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ROMENIA, N. 35-D, QD 01 LT 04">RUA ROMENIA, N. 35-D, QD 01 LT 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1498,11 +2303,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69712.34" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="69712.34" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="69712.34" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430083573/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ROMÊNIA, N. 81-G,">RUA ROMÊNIA, N. 81-G,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430083573/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443008357321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430083573/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ROMÊNIA, N. 81-G,">RUA ROMÊNIA, N. 81-G,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1517,11 +2332,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92444.76" data-desconto="42.23" data-tipo="Casa">
+        <tr data-preco="92444.76" data-desconto="42.23" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.23" data-sort-preco="92444.76" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430544023/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. SN, CS 165D, QD 02, LT 07">RUA L, N. SN, CS 165D, QD 02, LT 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430544023/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443054402321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430544023/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. SN, CS 165D, QD 02, LT 07">RUA L, N. SN, CS 165D, QD 02, LT 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1536,11 +2361,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95911.43" data-desconto="42.23" data-tipo="Casa">
+        <tr data-preco="95911.43" data-desconto="42.23" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.23" data-sort-preco="95911.43" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435668227/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARGARIDA SABOIA DE CARVALHO, N. 137B, LT 06">RUA MARGARIDA SABOIA DE CARVALHO, N. 137B, LT 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435668227/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443566822721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444435668227/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARGARIDA SABOIA DE CARVALHO, N. 137B, LT 06">RUA MARGARIDA SABOIA DE CARVALHO, N. 137B, LT 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1555,11 +2390,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73278.05" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="73278.05" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="73278.05" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430289104/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA L, N. 165-A,">RUA L, N. 165-A,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430289104/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443028910421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444430289104/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA L, N. 165-A,">RUA L, N. 165-A,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1574,11 +2419,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="84306.67" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444437555586/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MONTENEGRO, N. 52 B,">RUA MONTENEGRO, N. 52 B,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444437555586/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443755558621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444437555586/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MONTENEGRO, N. 52 B,">RUA MONTENEGRO, N. 52 B,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1593,11 +2448,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432755200/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 31, D QD 1 LOTE 04">RUA TURQUIA, N. 31, D QD 1 LOTE 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432755200/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443275520021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444432755200/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 31, D QD 1 LOTE 04">RUA TURQUIA, N. 31, D QD 1 LOTE 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1612,11 +2477,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444436580870/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MONTENEGRO, N. 76-A,">RUA MONTENEGRO, N. 76-A,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444436580870/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443658087021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444436580870/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MONTENEGRO, N. 76-A,">RUA MONTENEGRO, N. 76-A,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1631,11 +2506,21 @@
           </td>
         </tr>
         
-        <tr data-preco="97185.51" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="97185.51" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="97185.51" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433617110/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUIA, N. 31-H, QUADRA 01 LOTE 04">RUA TURQUIA, N. 31-H, QUADRA 01 LOTE 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433617110/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443361711021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444433617110/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUIA, N. 31-H, QUADRA 01 LOTE 04">RUA TURQUIA, N. 31-H, QUADRA 01 LOTE 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1650,11 +2535,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106074.43" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="106074.43" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="106074.43" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-63m-8444435674138/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 63 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 113-A,">RUA M, N. 113-A,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-63m-8444435674138/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443567413821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-63m-8444435674138/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 63 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 113-A,">RUA M, N. 113-A,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1669,11 +2564,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="111816.50" data-sort-financiamento="1">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444437976590/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MINISTRO JUAREZ TAVORA, N. 101A,">RUA MINISTRO JUAREZ TAVORA, N. 101A,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444437976590/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443797659021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444437976590/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MINISTRO JUAREZ TAVORA, N. 101A,">RUA MINISTRO JUAREZ TAVORA, N. 101A,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1688,11 +2593,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107408.26" data-desconto="26.18" data-tipo="Casa">
+        <tr data-preco="107408.26" data-desconto="26.18" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="26.18" data-sort-preco="107408.26" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-64m-8444420058614/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 64 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA O, N. 27, CS 27A">RUA O, N. 27, CS 27A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-64m-8444420058614/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442005861421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-64m-8444420058614/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 64 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA O, N. 27, CS 27A">RUA O, N. 27, CS 27A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-26,2%</span></td>
           <td class="text-end">
@@ -1707,11 +2622,21 @@
           </td>
         </tr>
         
-        <tr data-preco="157274.62" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="157274.62" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="157274.62" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444439553696/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DANIEL DE SOUZA NETO, N. 80, CS 80 A LT 02">RUA DANIEL DE SOUZA NETO, N. 80, CS 80 A LT 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444439553696/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443955369621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444439553696/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DANIEL DE SOUZA NETO, N. 80, CS 80 A LT 02">RUA DANIEL DE SOUZA NETO, N. 80, CS 80 A LT 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1726,11 +2651,21 @@
           </td>
         </tr>
         
-        <tr data-preco="189669.63" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="189669.63" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="189669.63" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444438155581/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DANIEL DE SOUZA NETO, N. 172B,">RUA DANIEL DE SOUZA NETO, N. 172B,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444438155581/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443815558121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444438155581/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DANIEL DE SOUZA NETO, N. 172B,">RUA DANIEL DE SOUZA NETO, N. 172B,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1745,11 +2680,21 @@
           </td>
         </tr>
         
-        <tr data-preco="190055.87" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="190055.87" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="190055.87" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434152839/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA M, N. 166A, QD 01 LT 01">RUA M, N. 166A, QD 01 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434152839/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443415283921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444434152839/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA M, N. 166A, QD 01 LT 01">RUA M, N. 166A, QD 01 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1764,11 +2709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="194230.06" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="194230.06" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="194230.06" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-47m-8444440188580/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ESPANHA, N. 341B, LT 04">RUA ESPANHA, N. 341B, LT 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-47m-8444440188580/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844444018858021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-47m-8444440188580/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ESPANHA, N. 341B, LT 04">RUA ESPANHA, N. 341B, LT 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1783,11 +2738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="202723.22" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="202723.22" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="202723.22" data-sort-financiamento="0">
           <td>
-            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444438985436/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANTONIO CARLOS LEITAO, N. 60A">RUA ANTONIO CARLOS LEITAO, N. 60A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444438985436/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443898543621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/horizonte/vertente/casa-2-quartos-area-66m-8444438985436/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANTONIO CARLOS LEITAO, N. 60A">RUA ANTONIO CARLOS LEITAO, N. 60A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1819,18 +2784,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1855,5 +2847,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

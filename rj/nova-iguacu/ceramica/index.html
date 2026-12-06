@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro CERAMICA, NOVA IGUACU/RJ - Até 70,0% OFF</title>
   <meta name="description" content="Lista completa com 71 imóveis da Caixa no bairro CERAMICA em NOVA IGUACU/RJ. Preços a partir de R$ 50.482,88 e descontos de até 70,0%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "NOVA IGUACU", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/"}, {"@type": "ListItem", "position": 4, "name": "CERAMICA", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/ceramica/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-70,0% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708871481/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770887148121.jpg" alt="Apartamento em CERAMICA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-67,0% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707578950/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770757895021.jpg" alt="Apartamento em CERAMICA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-63,7% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707529445/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770752944521.jpg" alt="Apartamento em CERAMICA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-62,5% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787703983397/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770398339721.jpg" alt="Apartamento em CERAMICA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,1% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706326087/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770632608721.jpg" alt="Apartamento em CERAMICA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,1% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707296637/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770729663721.jpg" alt="Apartamento em CERAMICA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em CERAMICA (71)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em CERAMICA
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">71</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,55 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (71)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (71)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="62936.37" data-desconto="70.04" data-tipo="Apartamento">
+        <tr data-preco="62936.37" data-desconto="70.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="70.04" data-sort-preco="62936.37" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708871481/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 301, BL 23">RUA B, N. 200, Apto 301, BL 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708871481/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770887148121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708871481/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 301, BL 23">RUA B, N. 200, Apto 301, BL 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-70,0%</span></td>
           <td class="text-end">
@@ -453,11 +708,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67440.37" data-desconto="66.95" data-tipo="Apartamento">
+        <tr data-preco="67440.37" data-desconto="66.95" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="66.95" data-sort-preco="67440.37" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707578950/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 402, BL 23">RUA B, N. 200, Apto 402, BL 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707578950/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770757895021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707578950/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 402, BL 23">RUA B, N. 200, Apto 402, BL 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-67,0%</span></td>
           <td class="text-end">
@@ -472,11 +737,21 @@
           </td>
         </tr>
         
-        <tr data-preco="50482.88" data-desconto="63.69" data-tipo="Apartamento">
+        <tr data-preco="50482.88" data-desconto="63.69" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="63.69" data-sort-preco="50482.88" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707529445/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 402, BL 20">RUA B, N. 200, Apto 402, BL 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707529445/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770752944521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707529445/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 402, BL 20">RUA B, N. 200, Apto 402, BL 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-63,7%</span></td>
           <td class="text-end">
@@ -491,11 +766,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87867.94" data-desconto="62.45" data-tipo="Apartamento">
+        <tr data-preco="87867.94" data-desconto="62.45" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="62.45" data-sort-preco="87867.94" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787703983397/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 403, BL 26">RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 403, BL 26</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787703983397/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770398339721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787703983397/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 403, BL 26">RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 403, BL 26</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-62,5%</span></td>
           <td class="text-end">
@@ -510,11 +795,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55863.46" data-desconto="60.10" data-tipo="Apartamento">
+        <tr data-preco="55863.46" data-desconto="60.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.10" data-sort-preco="55863.46" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706326087/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 202, BL 09">RUA B, N. 200, Apto 202, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706326087/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770632608721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706326087/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 202, BL 09">RUA B, N. 200, Apto 202, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,1%</span></td>
           <td class="text-end">
@@ -529,11 +824,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59853.71" data-desconto="60.10" data-tipo="Apartamento">
+        <tr data-preco="59853.71" data-desconto="60.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.10" data-sort-preco="59853.71" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707296637/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 504, BL 02">RUA B, N. 200, Apto 504, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707296637/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770729663721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707296637/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 504, BL 02">RUA B, N. 200, Apto 504, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,1%</span></td>
           <td class="text-end">
@@ -548,11 +853,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59853.71" data-desconto="60.10" data-tipo="Apartamento">
+        <tr data-preco="59853.71" data-desconto="60.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.10" data-sort-preco="59853.71" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709160791/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 404, BL 15">RUA B, N. 200, Apto 404, BL 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709160791/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770916079121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709160791/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 404, BL 15">RUA B, N. 200, Apto 404, BL 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,1%</span></td>
           <td class="text-end">
@@ -567,11 +882,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81686.57" data-desconto="59.57" data-tipo="Apartamento">
+        <tr data-preco="81686.57" data-desconto="59.57" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="59.57" data-sort-preco="81686.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708920059/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 304, BL 14">RUA B, N. 200, Apto 304, BL 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708920059/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770892005921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708920059/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 304, BL 14">RUA B, N. 200, Apto 304, BL 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,6%</span></td>
           <td class="text-end">
@@ -586,11 +911,21 @@
           </td>
         </tr>
         
-        <tr data-preco="52423.95" data-desconto="58.56" data-tipo="Apartamento">
+        <tr data-preco="52423.95" data-desconto="58.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.56" data-sort-preco="52423.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707825168/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 401, BL 18">RUA B, N. 200, Apto 401, BL 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707825168/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770782516821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707825168/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 401, BL 18">RUA B, N. 200, Apto 401, BL 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -605,11 +940,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55946.50" data-desconto="58.56" data-tipo="Apartamento">
+        <tr data-preco="55946.50" data-desconto="58.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.56" data-sort-preco="55946.50" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707110533/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 502, BL 19">RUA B, N. 200, Apto 502, BL 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707110533/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770711053321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707110533/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 502, BL 19">RUA B, N. 200, Apto 502, BL 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -624,11 +969,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58668.54" data-desconto="58.10" data-tipo="Apartamento">
+        <tr data-preco="58668.54" data-desconto="58.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.10" data-sort-preco="58668.54" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707088902/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 504, BL 07">RUA B, N. 200, Apto 504, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707088902/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770708890221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707088902/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 504, BL 07">RUA B, N. 200, Apto 504, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,1%</span></td>
           <td class="text-end">
@@ -643,11 +998,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56791.05" data-desconto="57.94" data-tipo="Apartamento">
+        <tr data-preco="56791.05" data-desconto="57.94" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="57.94" data-sort-preco="56791.05" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705721187/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 401, BL 01">RUA B, N. 200, Apto 401, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705721187/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770572118721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705721187/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 401, BL 01">RUA B, N. 200, Apto 401, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,9%</span></td>
           <td class="text-end">
@@ -662,11 +1027,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56791.05" data-desconto="57.94" data-tipo="Apartamento">
+        <tr data-preco="56791.05" data-desconto="57.94" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="57.94" data-sort-preco="56791.05" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706421462/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 502, BL 08">RUA B, N. 200, Apto 502, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706421462/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770642146221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706421462/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 502, BL 08">RUA B, N. 200, Apto 502, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,9%</span></td>
           <td class="text-end">
@@ -681,11 +1056,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56139.90" data-desconto="55.80" data-tipo="Apartamento">
+        <tr data-preco="56139.90" data-desconto="55.80" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.80" data-sort-preco="56139.90" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708548354/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 202, BL 22">RUA B, N. 200, Apto 202, BL 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708548354/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770854835421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708548354/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 202, BL 22">RUA B, N. 200, Apto 202, BL 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -700,11 +1085,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63920.76" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="63920.76" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="63920.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707356044/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 503, BL 18">RUA B, N. 200, Apto 503, BL 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707356044/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770735604421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707356044/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 503, BL 18">RUA B, N. 200, Apto 503, BL 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -719,11 +1114,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63920.76" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="63920.76" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="63920.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709113831/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 302, BL 15">RUA B, N. 200, Apto 302, BL 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709113831/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770911383121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709113831/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 302, BL 15">RUA B, N. 200, Apto 302, BL 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -738,11 +1143,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66155.76" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="66155.76" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="66155.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708283245/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 104, BL 09">RUA B, N. 200, Apto 104, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708283245/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770828324521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708283245/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 104, BL 09">RUA B, N. 200, Apto 104, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -757,11 +1172,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66602.76" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="66602.76" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="66602.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707733816/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 303, BL 18">RUA B, N. 200, Apto 303, BL 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707733816/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770773381621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707733816/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 303, BL 18">RUA B, N. 200, Apto 303, BL 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -776,11 +1201,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66477.52" data-desconto="54.78" data-tipo="Apartamento">
+        <tr data-preco="66477.52" data-desconto="54.78" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="54.78" data-sort-preco="66477.52" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707299318/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 504, BL 18">RUA B, N. 200, Apto 504, BL 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707299318/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770729931821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707299318/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 504, BL 18">RUA B, N. 200, Apto 504, BL 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,8%</span></td>
           <td class="text-end">
@@ -795,11 +1230,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55488.98" data-desconto="54.52" data-tipo="Apartamento">
+        <tr data-preco="55488.98" data-desconto="54.52" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="54.52" data-sort-preco="55488.98" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706676940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 503, BL 06">RUA B, N. 200, Apto 503, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706676940/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770667694021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706676940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 503, BL 06">RUA B, N. 200, Apto 503, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,5%</span></td>
           <td class="text-end">
@@ -814,11 +1259,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58067.54" data-desconto="53.55" data-tipo="Apartamento">
+        <tr data-preco="58067.54" data-desconto="53.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.55" data-sort-preco="58067.54" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708756380/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 402, BL 10">RUA B, N. 200, Apto 402, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708756380/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770875638021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708756380/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 402, BL 10">RUA B, N. 200, Apto 402, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,5%</span></td>
           <td class="text-end">
@@ -833,11 +1288,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61057.66" data-desconto="53.04" data-tipo="Apartamento">
+        <tr data-preco="61057.66" data-desconto="53.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.04" data-sort-preco="61057.66" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707860028/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 304, BL 24">RUA B, N. 200, Apto 304, BL 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707860028/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770786002821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707860028/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 304, BL 24">RUA B, N. 200, Apto 304, BL 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -852,11 +1317,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66965.94" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="66965.94" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="66965.94" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706253594/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 203, BL 08">RUA B, N. 200, Apto 203, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706253594/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770625359421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706253594/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 203, BL 08">RUA B, N. 200, Apto 203, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -871,11 +1346,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68865.69" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="68865.69" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="68865.69" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 301, BL 12">RUA B, N. 200, Apto 301, BL 12</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446110/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770844611021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 301, BL 12">RUA B, N. 200, Apto 301, BL 12</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -890,11 +1375,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73140.11" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="73140.11" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="73140.11" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708958048/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 103, BL 13">RUA B, N. 200, Apto 103, BL 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708958048/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770895804821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708958048/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 103, BL 13">RUA B, N. 200, Apto 103, BL 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -909,11 +1404,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59297.21" data-desconto="52.18" data-tipo="Apartamento">
+        <tr data-preco="59297.21" data-desconto="52.18" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.18" data-sort-preco="59297.21" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446616/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 403, BL 10">RUA B, N. 200, Apto 403, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446616/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770844661621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446616/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 403, BL 10">RUA B, N. 200, Apto 403, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,2%</span></td>
           <td class="text-end">
@@ -928,11 +1433,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69604.82" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="69604.82" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="69604.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706079012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 102, BL 08">RUA B, N. 200, Apto 102, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706079012/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770607901221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706079012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 102, BL 08">RUA B, N. 200, Apto 102, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -947,11 +1462,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74313.48" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="74313.48" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="74313.48" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446497/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 503, BL 11">RUA B, N. 200, Apto 503, BL 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446497/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770844649721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708446497/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 503, BL 11">RUA B, N. 200, Apto 503, BL 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -966,11 +1491,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75780.19" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="75780.19" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="75780.19" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705722884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 303, BL 02">RUA B, N. 200, Apto 303, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705722884/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770572288421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705722884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 303, BL 02">RUA B, N. 200, Apto 303, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -985,11 +1520,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="59023.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707393381/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 203, BL 04">RUA B, N. 200, Apto 203, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707393381/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770739338121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707393381/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 203, BL 04">RUA B, N. 200, Apto 203, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -1004,11 +1549,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90116.32" data-desconto="50.49" data-tipo="Apartamento">
+        <tr data-preco="90116.32" data-desconto="50.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.49" data-sort-preco="90116.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707678440/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 402, BL 25">RUA B, N. 200, Apto 402, BL 25</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707678440/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770767844021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707678440/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 402, BL 25">RUA B, N. 200, Apto 402, BL 25</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -1023,11 +1578,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67135.80" data-desconto="50.27" data-tipo="Apartamento">
+        <tr data-preco="67135.80" data-desconto="50.27" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.27" data-sort-preco="67135.80" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708535643/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 403, BL 11">RUA B, N. 200, Apto 403, BL 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708535643/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770853564321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708535643/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 403, BL 11">RUA B, N. 200, Apto 403, BL 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,3%</span></td>
           <td class="text-end">
@@ -1042,11 +1607,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69172.45" data-desconto="50.24" data-tipo="Apartamento">
+        <tr data-preco="69172.45" data-desconto="50.24" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.24" data-sort-preco="69172.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707524087/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 102, BL 21">RUA B, N. 200, Apto 102, BL 21</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707524087/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770752408721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707524087/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 102, BL 21">RUA B, N. 200, Apto 102, BL 21</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,2%</span></td>
           <td class="text-end">
@@ -1061,11 +1636,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72158.31" data-desconto="50.24" data-tipo="Apartamento">
+        <tr data-preco="72158.31" data-desconto="50.24" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.24" data-sort-preco="72158.31" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707611567/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 501, BL 25">RUA B, N. 200, Apto 501, BL 25</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707611567/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770761156721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707611567/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 501, BL 25">RUA B, N. 200, Apto 501, BL 25</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,2%</span></td>
           <td class="text-end">
@@ -1080,11 +1665,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79575.88" data-desconto="49.08" data-tipo="Apartamento">
+        <tr data-preco="79575.88" data-desconto="49.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.08" data-sort-preco="79575.88" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-1-quartos-area-41m-8787705758650/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 104, BL 08">RUA B, N. 200, Apto 104, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-1-quartos-area-41m-8787705758650/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770575865021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-1-quartos-area-41m-8787705758650/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 104, BL 08">RUA B, N. 200, Apto 104, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,1%</span></td>
           <td class="text-end">
@@ -1099,11 +1694,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87088.86" data-desconto="49.08" data-tipo="Apartamento">
+        <tr data-preco="87088.86" data-desconto="49.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.08" data-sort-preco="87088.86" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708437315/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 301, BL 11">RUA B, N. 200, Apto 301, BL 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708437315/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770843731521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708437315/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 301, BL 11">RUA B, N. 200, Apto 301, BL 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,1%</span></td>
           <td class="text-end">
@@ -1118,11 +1723,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72932.79" data-desconto="48.78" data-tipo="Apartamento">
+        <tr data-preco="72932.79" data-desconto="48.78" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.78" data-sort-preco="72932.79" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709160520/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 301, BL 05">RUA B, N. 200, Apto 301, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709160520/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770916052021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787709160520/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 301, BL 05">RUA B, N. 200, Apto 301, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -1137,11 +1752,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98786.44" data-desconto="48.01" data-tipo="Apartamento">
+        <tr data-preco="98786.44" data-desconto="48.01" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.01" data-sort-preco="98786.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706254019/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 501, BL 02">RUA B, N. 200, Apto 501, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706254019/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770625401921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706254019/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 501, BL 02">RUA B, N. 200, Apto 501, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,0%</span></td>
           <td class="text-end">
@@ -1156,11 +1781,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67253.60" data-desconto="47.87" data-tipo="Apartamento">
+        <tr data-preco="67253.60" data-desconto="47.87" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.87" data-sort-preco="67253.60" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-area-41m-8787706284740/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 302, BL 01">RUA B, N. 200, Apto 302, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-area-41m-8787706284740/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770628474021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-area-41m-8787706284740/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 302, BL 01">RUA B, N. 200, Apto 302, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,9%</span></td>
           <td class="text-end">
@@ -1175,11 +1810,21 @@
           </td>
         </tr>
         
-        <tr data-preco="91078.32" data-desconto="47.66" data-tipo="Apartamento">
+        <tr data-preco="91078.32" data-desconto="47.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.66" data-sort-preco="91078.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707570070/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 103, BL 23">RUA B, N. 200, Apto 103, BL 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707570070/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770757007021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707570070/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 103, BL 23">RUA B, N. 200, Apto 103, BL 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -1194,11 +1839,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70865.57" data-desconto="47.51" data-tipo="Apartamento">
+        <tr data-preco="70865.57" data-desconto="47.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.51" data-sort-preco="70865.57" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705729056/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 302, BL 09">RUA B, N. 200, Apto 302, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705729056/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770572905621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705729056/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 302, BL 09">RUA B, N. 200, Apto 302, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -1213,11 +1868,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66280.07" data-desconto="46.98" data-tipo="Apartamento">
+        <tr data-preco="66280.07" data-desconto="46.98" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.98" data-sort-preco="66280.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707373836/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 201, BL 18">RUA B, N. 200, Apto 201, BL 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707373836/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770737383621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707373836/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 201, BL 18">RUA B, N. 200, Apto 201, BL 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,0%</span></td>
           <td class="text-end">
@@ -1232,11 +1897,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80948.61" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="80948.61" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="80948.61" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707555470/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 304, BL 19">RUA B, N. 200, Apto 304, BL 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707555470/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770755547021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707555470/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 304, BL 19">RUA B, N. 200, Apto 304, BL 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -1251,11 +1926,21 @@
           </td>
         </tr>
         
-        <tr data-preco="121729.74" data-desconto="46.57" data-tipo="Apartamento">
+        <tr data-preco="121729.74" data-desconto="46.57" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.57" data-sort-preco="121729.74" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707128912/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 501, BL 09">RUA B, N. 200, Apto 501, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707128912/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770712891221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707128912/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 501, BL 09">RUA B, N. 200, Apto 501, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,6%</span></td>
           <td class="text-end">
@@ -1270,11 +1955,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75724.32" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="75724.32" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="75724.32" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706489458/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 302, BL 08">RUA B, N. 200, Apto 302, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706489458/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770648945821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706489458/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 302, BL 08">RUA B, N. 200, Apto 302, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1289,11 +1984,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80627.33" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="80627.33" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="80627.33" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705719182/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 302, BL 02">RUA B, N. 200, Apto 302, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705719182/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770571918221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705719182/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 302, BL 02">RUA B, N. 200, Apto 302, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1308,11 +2013,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80627.33" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="80627.33" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="80627.33" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706052700/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 502, BL 09">RUA B, N. 200, Apto 502, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706052700/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770605270021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706052700/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 502, BL 09">RUA B, N. 200, Apto 502, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1327,11 +2042,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80627.33" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="80627.33" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="80627.33" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706197473/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 201, BL 09">RUA B, N. 200, Apto 201, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706197473/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770619747321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706197473/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 201, BL 09">RUA B, N. 200, Apto 201, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1346,11 +2071,21 @@
           </td>
         </tr>
         
-        <tr data-preco="105372.20" data-desconto="45.12" data-tipo="Apartamento">
+        <tr data-preco="105372.20" data-desconto="45.12" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.12" data-sort-preco="105372.20" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787701017922/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 403, BL 07">RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 403, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787701017922/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770101792221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787701017922/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 403, BL 07">RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 403, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,1%</span></td>
           <td class="text-end">
@@ -1365,11 +2100,21 @@
           </td>
         </tr>
         
-        <tr data-preco="109213.90" data-desconto="45.12" data-tipo="Apartamento">
+        <tr data-preco="109213.90" data-desconto="45.12" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.12" data-sort-preco="109213.90" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708451156/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 202, BL 15">RUA B, N. 200, Apto 202, BL 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708451156/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770845115621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708451156/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 202, BL 15">RUA B, N. 200, Apto 202, BL 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,1%</span></td>
           <td class="text-end">
@@ -1384,11 +2129,21 @@
           </td>
         </tr>
         
-        <tr data-preco="119932.99" data-desconto="45.12" data-tipo="Apartamento">
+        <tr data-preco="119932.99" data-desconto="45.12" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.12" data-sort-preco="119932.99" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787703935775/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 501, BL 27">RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 501, BL 27</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787703935775/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770393577521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787703935775/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 501, BL 27">RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 501, BL 27</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,1%</span></td>
           <td class="text-end">
@@ -1403,11 +2158,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71540.22" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="71540.22" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="71540.22" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708447337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 402, BL 12">RUA B, N. 200, Apto 402, BL 12</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708447337/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770844733721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708447337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 402, BL 12">RUA B, N. 200, Apto 402, BL 12</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -1422,11 +2187,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74291.77" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="74291.77" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="74291.77" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706298229/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 250, Apto 403, BL 01">RUA B, N. 250, Apto 403, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706298229/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770629822921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706298229/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 250, Apto 403, BL 01">RUA B, N. 250, Apto 403, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -1441,11 +2216,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72293.28" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="72293.28" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="72293.28" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708609027/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 101, BL 07">RUA B, N. 200, Apto 101, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708609027/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770860902721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708609027/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 101, BL 07">RUA B, N. 200, Apto 101, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -1460,11 +2245,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72858.07" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="72858.07" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="72858.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705753305/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 204, BL 02">RUA B, N. 200, Apto 204, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705753305/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770575330521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705753305/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 204, BL 02">RUA B, N. 200, Apto 204, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -1479,11 +2274,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76811.61" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="76811.61" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="76811.61" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708734700/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 502, BL 15">RUA B, N. 200, Apto 502, BL 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708734700/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770873470021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708734700/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 502, BL 15">RUA B, N. 200, Apto 502, BL 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -1498,11 +2303,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82769.83" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="82769.83" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="82769.83" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707117406/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 102, BL 18">RUA B, N. 200, Apto 102, BL 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707117406/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770711740621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707117406/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 102, BL 18">RUA B, N. 200, Apto 102, BL 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1517,11 +2332,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82769.83" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="82769.83" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="82769.83" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707160646/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 203, BL 17">RUA B, N. 200, Apto 203, BL 17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707160646/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770716064621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707160646/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 203, BL 17">RUA B, N. 200, Apto 203, BL 17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1536,11 +2361,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76406.12" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="76406.12" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="76406.12" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705900650/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 501, BL 01">RUA B, N. 200, Apto 501, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705900650/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770590065021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787705900650/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 501, BL 01">RUA B, N. 200, Apto 501, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1555,11 +2390,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77622.60" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="77622.60" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="77622.60" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706232643/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 403, BLOCO 08">RUA B, N. 200, Apto 403, BLOCO 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706232643/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770623264321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706232643/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 403, BLOCO 08">RUA B, N. 200, Apto 403, BLOCO 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1574,11 +2419,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83721.21" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="83721.21" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="83721.21" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707780989/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 403, BL 19">RUA B, N. 200, Apto 403, BL 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707780989/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770778098921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707780989/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 403, BL 19">RUA B, N. 200, Apto 403, BL 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1593,11 +2448,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84652.10" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84652.10" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84652.10" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707237410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 101, BL 06">RUA B, N. 200, Apto 101, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707237410/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770723741021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707237410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 101, BL 06">RUA B, N. 200, Apto 101, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1612,11 +2477,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90746.77" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707910416/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 203, BL 22">RUA B, N. 200, Apto 203, BL 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707910416/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770791041621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707910416/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 203, BL 22">RUA B, N. 200, Apto 203, BL 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1631,11 +2506,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114234.15" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="114234.15" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="114234.15" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787701634549/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 501, BL 16">RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 501, BL 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787701634549/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770163454921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787701634549/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 501, BL 16">RUA OLIVEIROS RODRIGUES ALVES, N. 1476, Apto 501, BL 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1650,11 +2535,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="114838.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707110754/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 504, BL 17">RUA B, N. 200, Apto 504, BL 17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707110754/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770711075421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707110754/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 504, BL 17">RUA B, N. 200, Apto 504, BL 17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1669,11 +2564,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="114838.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708489226/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. SN, Apto 203, BLOCO 14">RUA B, N. SN, Apto 203, BLOCO 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708489226/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770848922621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708489226/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. SN, Apto 203, BLOCO 14">RUA B, N. SN, Apto 203, BLOCO 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1688,11 +2593,21 @@
           </td>
         </tr>
         
-        <tr data-preco="125113.59" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="125113.59" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="125113.59" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787705536410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLIVEIRO RODRIGUES ALVES, N. 1476, Apto 201, BL 17">RUA OLIVEIRO RODRIGUES ALVES, N. 1476, Apto 201, BL 17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787705536410/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770553641021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-43m-8787705536410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLIVEIRO RODRIGUES ALVES, N. 1476, Apto 201, BL 17">RUA OLIVEIRO RODRIGUES ALVES, N. 1476, Apto 201, BL 17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1707,11 +2622,21 @@
           </td>
         </tr>
         
-        <tr data-preco="146984.38" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="146984.38" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="146984.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708447540/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 204, BL 11">RUA B, N. 200, Apto 204, BL 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708447540/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770844754021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708447540/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 204, BL 11">RUA B, N. 200, Apto 204, BL 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1726,11 +2651,21 @@
           </td>
         </tr>
         
-        <tr data-preco="152821.59" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="152821.59" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="152821.59" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706938163/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 304, BL 06">RUA B, N. 200, Apto 304, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706938163/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770693816321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787706938163/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 304, BL 06">RUA B, N. 200, Apto 304, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1745,11 +2680,21 @@
           </td>
         </tr>
         
-        <tr data-preco="201800.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="201800.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="201800.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707694810/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 503, BL 21">RUA B, N. 200, Apto 503, BL 21</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707694810/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770769481021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787707694810/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 503, BL 21">RUA B, N. 200, Apto 503, BL 21</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1764,11 +2709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="201800.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="201800.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="201800.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708644604/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA B, N. 200, Apto 503, BL 15">RUA B, N. 200, Apto 503, BL 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708644604/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770864460421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ceramica/apartamento-2-quartos-area-41m-8787708644604/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA B, N. 200, Apto 503, BL 15">RUA B, N. 200, Apto 503, BL 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1800,18 +2755,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1836,5 +2818,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

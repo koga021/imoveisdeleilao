@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em SAO GONCALO - RJ com até 90,0% de Desconto (1.716 imóveis)</title>
   <meta name="description" content="Veja 1.716 imóveis da Caixa em SAO GONCALO/RJ em 90 bairros. Preços a partir de R$ 11.300,00 e desconto médio de 49,1%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "SAO GONCALO", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/santa-luzia/casa-1-quartos-area-30m-8444413541780/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441354178021.jpg" alt="Casa em SANTA LUZIA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/marambaia/casa-2-quartos-area-38m-8444426718799/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442671879921.jpg" alt="Casa em MARAMBAIA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/ipiiba/casa-area-36m-8444418800899/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441880089921.jpg" alt="Casa em IPIIBA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/ipiiba/casa-1-quartos-area-36m-8444418166227/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441816622721.jpg" alt="Casa em IPIIBA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/jardim-catarina/casa-1-quartos-area-29m-8444411588355/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441158835521.jpg" alt="Casa em JARDIM CATARINA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/jardim-catarina/casa-2-quartos-area-54m-8444420397044/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442039704421.jpg" alt="Casa em JARDIM CATARINA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="JARDIM CATARINA" data-sort-total="289" data-sort-desconto="90.00" data-sort-preco="14200.00">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/jardim-catarina/" class="text-decoration-none text-dark">JARDIM CATARINA</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MONJOLOS" data-sort-total="113" data-sort-desconto="79.29" data-sort-preco="21963.03">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/monjolos/" class="text-decoration-none text-dark">MONJOLOS</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VISTA ALEGRE" data-sort-total="100" data-sort-desconto="77.37" data-sort-preco="37906.98">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/vista-alegre/" class="text-decoration-none text-dark">VISTA ALEGRE</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOM RETIRO" data-sort-total="96" data-sort-desconto="83.88" data-sort-preco="27501.75">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/bom-retiro/" class="text-decoration-none text-dark">BOM RETIRO</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA LUZIA" data-sort-total="86" data-sort-desconto="90.00" data-sort-preco="11300.00">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/santa-luzia/" class="text-decoration-none text-dark">SANTA LUZIA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TRIBOBO" data-sort-total="85" data-sort-desconto="68.88" data-sort-preco="51042.33">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/tribobo/" class="text-decoration-none text-dark">TRIBOBO</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARAMBAIA" data-sort-total="79" data-sort-desconto="90.00" data-sort-preco="12600.00">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/marambaia/" class="text-decoration-none text-dark">MARAMBAIA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LARANJAL" data-sort-total="74" data-sort-desconto="67.89" data-sort-preco="38511.07">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/laranjal/" class="text-decoration-none text-dark">LARANJAL</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COELHO" data-sort-total="70" data-sort-desconto="81.67" data-sort-preco="16315.82">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/coelho/" class="text-decoration-none text-dark">COELHO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AMENDOEIRA" data-sort-total="49" data-sort-desconto="80.04" data-sort-preco="20685.72">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/amendoeira/" class="text-decoration-none text-dark">AMENDOEIRA</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TRINDADE" data-sort-total="47" data-sort-desconto="73.41" data-sort-preco="33993.22">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/trindade/" class="text-decoration-none text-dark">TRINDADE</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PACHECO" data-sort-total="43" data-sort-desconto="60.00" data-sort-preco="47608.27">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/pacheco/" class="text-decoration-none text-dark">PACHECO</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COLUBANDE" data-sort-total="39" data-sort-desconto="85.03" data-sort-preco="19465.99">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/colubande/" class="text-decoration-none text-dark">COLUBANDE</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITAUNA" data-sort-total="30" data-sort-desconto="86.08" data-sort-preco="19496.49">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/itauna/" class="text-decoration-none text-dark">ITAUNA</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAGOINHA" data-sort-total="28" data-sort-desconto="67.73" data-sort-preco="55539.55">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/lagoinha/" class="text-decoration-none text-dark">LAGOINHA</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA LAGE" data-sort-total="28" data-sort-desconto="63.80" data-sort-preco="44039.80">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/vila-lage/" class="text-decoration-none text-dark">VILA LAGE</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GUAXINDIBA" data-sort-total="26" data-sort-desconto="73.73" data-sort-preco="25980.16">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/guaxindiba/" class="text-decoration-none text-dark">GUAXINDIBA</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARIA PAULA" data-sort-total="24" data-sort-desconto="47.31" data-sort-preco="81145.17">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/maria-paula/" class="text-decoration-none text-dark">MARIA PAULA</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTO DO ROSA" data-sort-total="24" data-sort-desconto="90.00" data-sort-preco="16000.00">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/porto-do-rosa/" class="text-decoration-none text-dark">PORTO DO ROSA</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="IPIIBA" data-sort-total="23" data-sort-desconto="90.00" data-sort-preco="13300.00">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/ipiiba/" class="text-decoration-none text-dark">IPIIBA</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOA VISTA" data-sort-total="22" data-sort-desconto="77.44" data-sort-preco="38363.86">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/boa-vista/" class="text-decoration-none text-dark">BOA VISTA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ARSENAL" data-sort-total="21" data-sort-desconto="59.71" data-sort-preco="59652.45">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/arsenal/" class="text-decoration-none text-dark">ARSENAL</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NEVES (NEVES)" data-sort-total="21" data-sort-desconto="49.08" data-sort-preco="76772.35">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/neves-neves/" class="text-decoration-none text-dark">NEVES (NEVES)</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PITA" data-sort-total="19" data-sort-desconto="81.19" data-sort-preco="39341.81">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/pita/" class="text-decoration-none text-dark">PITA</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA ISABEL" data-sort-total="13" data-sort-desconto="74.01" data-sort-preco="47792.85">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/santa-isabel/" class="text-decoration-none text-dark">SANTA ISABEL</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GALO BRANCO" data-sort-total="12" data-sort-desconto="60.51" data-sort-preco="53839.77">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/galo-branco/" class="text-decoration-none text-dark">GALO BRANCO</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ROCHA" data-sort-total="12" data-sort-desconto="73.49" data-sort-preco="40048.70">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/rocha/" class="text-decoration-none text-dark">ROCHA</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARRACAO" data-sort-total="11" data-sort-desconto="73.71" data-sort-preco="33254.61">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/barracao/" class="text-decoration-none text-dark">BARRACAO</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BRASILANDIA" data-sort-total="11" data-sort-desconto="53.80" data-sort-preco="62377.33">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/brasilandia/" class="text-decoration-none text-dark">BRASILANDIA</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARAISO" data-sort-total="11" data-sort-desconto="70.81" data-sort-preco="36489.99">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/paraiso/" class="text-decoration-none text-dark">PARAISO</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JD N SRA AUXILIADORA" data-sort-total="10" data-sort-desconto="54.43" data-sort-preco="50591.21">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/jd-n-sra-auxiliadora/" class="text-decoration-none text-dark">JD N SRA AUXILIADORA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JOQUEI CLUBE" data-sort-total="10" data-sort-desconto="76.77" data-sort-preco="35231.49">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/joquei-clube/" class="text-decoration-none text-dark">JOQUEI CLUBE</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MUTUAGUACU" data-sort-total="10" data-sort-desconto="71.80" data-sort-preco="45980.21">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/mutuaguacu/" class="text-decoration-none text-dark">MUTUAGUACU</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA CIDADE" data-sort-total="10" data-sort-desconto="62.26" data-sort-preco="41618.63">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/nova-cidade/" class="text-decoration-none text-dark">NOVA CIDADE</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOACU" data-sort-total="9" data-sort-desconto="68.98" data-sort-preco="45099.60">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/boacu/" class="text-decoration-none text-dark">BOACU</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTO NOVO" data-sort-total="9" data-sort-desconto="79.57" data-sort-preco="30918.81">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/porto-novo/" class="text-decoration-none text-dark">PORTO NOVO</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MUTONDO" data-sort-total="8" data-sort-desconto="78.91" data-sort-preco="41134.84">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/mutondo/" class="text-decoration-none text-dark">MUTONDO</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MUTUA" data-sort-total="8" data-sort-desconto="61.99" data-sort-preco="42571.66">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/mutua/" class="text-decoration-none text-dark">MUTUA</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM INDEPENDENCIA" data-sort-total="7" data-sort-desconto="62.26" data-sort-preco="59405.15">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/jardim-independencia/" class="text-decoration-none text-dark">JARDIM INDEPENDENCIA</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MIRIAMBI" data-sort-total="7" data-sort-desconto="75.82" data-sort-preco="41067.27">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/miriambi/" class="text-decoration-none text-dark">MIRIAMBI</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SACRAMENTO" data-sort-total="7" data-sort-desconto="69.37" data-sort-preco="42892.29">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/sacramento/" class="text-decoration-none text-dark">SACRAMENTO</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ALCANTARA" data-sort-total="6" data-sort-desconto="58.10" data-sort-preco="62859.15">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/alcantara/" class="text-decoration-none text-dark">ALCANTARA</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GRADIM" data-sort-total="6" data-sort-desconto="64.48" data-sort-preco="35590.89">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/gradim/" class="text-decoration-none text-dark">GRADIM</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LINDO PARQUE" data-sort-total="6" data-sort-desconto="67.05" data-sort-preco="54288.83">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/lindo-parque/" class="text-decoration-none text-dark">LINDO PARQUE</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MUTUAPIRA" data-sort-total="6" data-sort-desconto="78.21" data-sort-preco="25657.02">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/mutuapira/" class="text-decoration-none text-dark">MUTUAPIRA</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIO DO OURO" data-sort-total="6" data-sort-desconto="59.69" data-sort-preco="66614.18">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/rio-do-ouro/" class="text-decoration-none text-dark">RIO DO OURO</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA CATARINA" data-sort-total="6" data-sort-desconto="70.46" data-sort-preco="40660.77">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/santa-catarina/" class="text-decoration-none text-dark">SANTA CATARINA</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARRO VERMELHO" data-sort-total="5" data-sort-desconto="58.23" data-sort-preco="59199.72">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/barro-vermelho/" class="text-decoration-none text-dark">BARRO VERMELHO</a>
           </td>
@@ -1104,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENGENHO PEQUENO" data-sort-total="5" data-sort-desconto="49.62" data-sort-preco="48473.63">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/engenho-pequeno/" class="text-decoration-none text-dark">ENGENHO PEQUENO</a>
           </td>
@@ -1118,7 +1355,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA RESTAURADA" data-sort-total="4" data-sort-desconto="41.46" data-sort-preco="81379.36">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/fazenda-restaurada/" class="text-decoration-none text-dark">FAZENDA RESTAURADA</a>
           </td>
@@ -1132,7 +1369,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOVA REPUBLICA" data-sort-total="4" data-sort-desconto="68.33" data-sort-preco="60571.45">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/jardim-nova-republica/" class="text-decoration-none text-dark">JARDIM NOVA REPUBLICA</a>
           </td>
@@ -1146,7 +1383,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ALMERINDA" data-sort-total="3" data-sort-desconto="63.31" data-sort-preco="70828.67">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/almerinda/" class="text-decoration-none text-dark">ALMERINDA</a>
           </td>
@@ -1160,7 +1397,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANTONINA" data-sort-total="3" data-sort-desconto="62.86" data-sort-preco="44207.68">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/antonina/" class="text-decoration-none text-dark">ANTONINA</a>
           </td>
@@ -1174,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COVANCA" data-sort-total="3" data-sort-desconto="70.46" data-sort-preco="51584.64">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/covanca/" class="text-decoration-none text-dark">COVANCA</a>
           </td>
@@ -1188,7 +1425,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETE PONTES" data-sort-total="3" data-sort-desconto="37.87" data-sort-preco="119590.43">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/sete-pontes/" class="text-decoration-none text-dark">SETE PONTES</a>
           </td>
@@ -1202,7 +1439,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA CANDOZA" data-sort-total="3" data-sort-desconto="75.05" data-sort-preco="32692.89">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/vila-candoza/" class="text-decoration-none text-dark">VILA CANDOZA</a>
           </td>
@@ -1216,7 +1453,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANAIA PEQUENO" data-sort-total="2" data-sort-desconto="54.80" data-sort-preco="95399.31">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/anaia-pequeno/" class="text-decoration-none text-dark">ANAIA PEQUENO</a>
           </td>
@@ -1230,7 +1467,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="2" data-sort-desconto="40.75" data-sort-preco="88518.56">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -1244,7 +1481,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ESTRELA DO NORTE" data-sort-total="2" data-sort-desconto="44.37" data-sort-preco="117901.27">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/estrela-do-norte/" class="text-decoration-none text-dark">ESTRELA DO NORTE</a>
           </td>
@@ -1258,7 +1495,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITAOCA" data-sort-total="2" data-sort-desconto="63.62" data-sort-preco="42571.87">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/itaoca/" class="text-decoration-none text-dark">ITAOCA</a>
           </td>
@@ -1272,7 +1509,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ALCANTARA" data-sort-total="2" data-sort-desconto="38.24" data-sort-preco="99756.70">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/jardim-alcantara/" class="text-decoration-none text-dark">JARDIM ALCANTARA</a>
           </td>
@@ -1286,7 +1523,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT JD CATARINA" data-sort-total="2" data-sort-desconto="43.52" data-sort-preco="74146.96">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/lot-jd-catarina/" class="text-decoration-none text-dark">LOT JD CATARINA</a>
           </td>
@@ -1300,7 +1537,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NEVES" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="193406.00">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/neves/" class="text-decoration-none text-dark">NEVES</a>
           </td>
@@ -1314,7 +1551,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA GRECIA" data-sort-total="2" data-sort-desconto="61.99" data-sort-preco="39530.82">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/nova-grecia/" class="text-decoration-none text-dark">NOVA GRECIA</a>
           </td>
@@ -1328,7 +1565,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RAUL VEIGA" data-sort-total="2" data-sort-desconto="46.58" data-sort-preco="78781.14">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/raul-veiga/" class="text-decoration-none text-dark">RAUL VEIGA</a>
           </td>
@@ -1342,7 +1579,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO MIGUEL" data-sort-total="2" data-sort-desconto="49.62" data-sort-preco="59419.68">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/sao-miguel/" class="text-decoration-none text-dark">SAO MIGUEL</a>
           </td>
@@ -1356,7 +1593,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VENDA DA CRUZ" data-sort-total="2" data-sort-desconto="56.69" data-sort-preco="58478.75">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/venda-da-cruz/" class="text-decoration-none text-dark">VENDA DA CRUZ</a>
           </td>
@@ -1370,7 +1607,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ZE GAROTO" data-sort-total="2" data-sort-desconto="48.89" data-sort-preco="70022.92">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/ze-garoto/" class="text-decoration-none text-dark">ZE GAROTO</a>
           </td>
@@ -1384,7 +1621,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANAIA" data-sort-total="1" data-sort-desconto="61.44" data-sort-preco="73280.80">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/anaia/" class="text-decoration-none text-dark">ANAIA</a>
           </td>
@@ -1398,7 +1635,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOA VISTA DO LARANJA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="180000.00">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/boa-vista-do-laranja/" class="text-decoration-none text-dark">BOA VISTA DO LARANJA</a>
           </td>
@@ -1412,7 +1649,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMARAO" data-sort-total="1" data-sort-desconto="38.24" data-sort-preco="102522.33">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/camarao/" class="text-decoration-none text-dark">CAMARAO</a>
           </td>
@@ -1426,7 +1663,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ELIANE" data-sort-total="1" data-sort-desconto="46.89" data-sort-preco="63743.11">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/eliane/" class="text-decoration-none text-dark">ELIANE</a>
           </td>
@@ -1440,7 +1677,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="IEDA" data-sort-total="1" data-sort-desconto="62.45" data-sort-preco="73598.79">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/ieda/" class="text-decoration-none text-dark">IEDA</a>
           </td>
@@ -1454,7 +1691,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AMENDOEIRA" data-sort-total="1" data-sort-desconto="38.96" data-sort-preco="86076.66">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/jardim-amendoeira/" class="text-decoration-none text-dark">JARDIM AMENDOEIRA</a>
           </td>
@@ -1468,7 +1705,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JD NOVO HORIZONTE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="180000.00">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/jd-novo-horizonte/" class="text-decoration-none text-dark">JD NOVO HORIZONTE</a>
           </td>
@@ -1482,7 +1719,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT JARDIM MIRIAMBI" data-sort-total="1" data-sort-desconto="50.23" data-sort-preco="172221.87">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/lot-jardim-miriambi/" class="text-decoration-none text-dark">LOT JARDIM MIRIAMBI</a>
           </td>
@@ -1496,7 +1733,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LUIZ CACADOR" data-sort-total="1" data-sort-desconto="56.28" data-sort-preco="53340.16">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/luiz-cacador/" class="text-decoration-none text-dark">LUIZ CACADOR</a>
           </td>
@@ -1510,7 +1747,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANGUEIRA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="111212.08">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/mangueira/" class="text-decoration-none text-dark">MANGUEIRA</a>
           </td>
@@ -1524,7 +1761,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOSSA SENHORA DA PAZ" data-sort-total="1" data-sort-desconto="63.74" data-sort-preco="42794.88">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/nossa-senhora-da-paz/" class="text-decoration-none text-dark">NOSSA SENHORA DA PAZ</a>
           </td>
@@ -1538,7 +1775,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA YORQUE" data-sort-total="1" data-sort-desconto="48.13" data-sort-preco="72622.50">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/nova-yorque/" class="text-decoration-none text-dark">NOVA YORQUE</a>
           </td>
@@ -1552,7 +1789,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PACHECOS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="198597.59">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/pachecos/" class="text-decoration-none text-dark">PACHECOS</a>
           </td>
@@ -1566,7 +1803,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARADA 40" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="173778.48">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/parada-40/" class="text-decoration-none text-dark">PARADA 40</a>
           </td>
@@ -1580,7 +1817,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PATRONATO" data-sort-total="1" data-sort-desconto="46.92" data-sort-preco="82275.64">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/patronato/" class="text-decoration-none text-dark">PATRONATO</a>
           </td>
@@ -1594,7 +1831,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTO DA MADAMA" data-sort-total="1" data-sort-desconto="47.51" data-sort-preco="90818.72">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/porto-da-madama/" class="text-decoration-none text-dark">PORTO DA MADAMA</a>
           </td>
@@ -1608,7 +1845,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTO VELHO" data-sort-total="1" data-sort-desconto="68.33" data-sort-preco="61359.84">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/porto-velho/" class="text-decoration-none text-dark">PORTO VELHO</a>
           </td>
@@ -1622,7 +1859,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA ANITA" data-sort-total="1" data-sort-desconto="39.79" data-sort-preco="98152.78">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/santa-anita/" class="text-decoration-none text-dark">SANTA ANITA</a>
           </td>
@@ -1636,7 +1873,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOSE" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="104296.65">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/sao-jose/" class="text-decoration-none text-dark">SAO JOSE</a>
           </td>
@@ -1650,7 +1887,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TERCEIRO DISTRITO" data-sort-total="1" data-sort-desconto="51.93" data-sort-preco="56729.79">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/terceiro-distrito/" class="text-decoration-none text-dark">TERCEIRO DISTRITO</a>
           </td>
@@ -1664,7 +1901,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TIRADENTES" data-sort-total="1" data-sort-desconto="37.06" data-sort-preco="125551.70">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/tiradentes/" class="text-decoration-none text-dark">TIRADENTES</a>
           </td>
@@ -1678,7 +1915,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA IARA" data-sort-total="1" data-sort-desconto="52.33" data-sort-preco="57205.35">
           <td class="fw-bold">
             <a href="/rj/sao-goncalo/vila-iara/" class="text-decoration-none text-dark">VILA IARA</a>
           </td>
@@ -1726,5 +1963,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

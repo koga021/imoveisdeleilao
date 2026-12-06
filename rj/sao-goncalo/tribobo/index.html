@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro TRIBOBO, SAO GONCALO/RJ - Até 68,9% OFF</title>
   <meta name="description" content="Lista completa com 85 imóveis da Caixa no bairro TRIBOBO em SAO GONCALO/RJ. Preços a partir de R$ 51.042,33 e descontos de até 68,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "SAO GONCALO", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/"}, {"@type": "ListItem", "position": 4, "name": "TRIBOBO", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/tribobo/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-68,9% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/tribobo/apartamento-area-46m-8555507442493/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550744249321.jpg" alt="Apartamento em TRIBOBO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-65,3% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711479414/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771147941421.jpg" alt="Apartamento em TRIBOBO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-65,3% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712778334/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771277833421.jpg" alt="Apartamento em TRIBOBO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-59,6% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712577541/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771257754121.jpg" alt="Apartamento em TRIBOBO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-54,7% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707945082/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770794508221.jpg" alt="Apartamento em TRIBOBO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-52,5% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711626050/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771162605021.jpg" alt="Apartamento em TRIBOBO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em TRIBOBO (85)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em TRIBOBO
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">85</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,57 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (85)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (82)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (2)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Prédio">Prédio (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="51042.33" data-desconto="68.88" data-tipo="Apartamento">
+        <tr data-preco="51042.33" data-desconto="68.88" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="68.88" data-sort-preco="51042.33" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-area-46m-8555507442493/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 900, Apto 201, BL 03">RUA DALVA RAPOSO, N. 900, Apto 201, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-area-46m-8555507442493/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550744249321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-area-46m-8555507442493/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 900, Apto 201, BL 03">RUA DALVA RAPOSO, N. 900, Apto 201, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,9%</span></td>
           <td class="text-end">
@@ -453,11 +710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77642.67" data-desconto="65.34" data-tipo="Apartamento">
+        <tr data-preco="77642.67" data-desconto="65.34" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="65.34" data-sort-preco="77642.67" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711479414/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 305, BL 03">RUA DALVA RAPOSO, N. 260, Apto 305, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711479414/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771147941421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711479414/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 305, BL 03">RUA DALVA RAPOSO, N. 260, Apto 305, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-65,3%</span></td>
           <td class="text-end">
@@ -472,11 +739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78821.18" data-desconto="65.34" data-tipo="Apartamento">
+        <tr data-preco="78821.18" data-desconto="65.34" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="65.34" data-sort-preco="78821.18" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712778334/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 110, BL 09">RUA DALVA RAPOSO, N. 260, Apto 110, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712778334/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771277833421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712778334/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 110, BL 09">RUA DALVA RAPOSO, N. 260, Apto 110, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-65,3%</span></td>
           <td class="text-end">
@@ -491,11 +768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75620.73" data-desconto="59.57" data-tipo="Apartamento">
+        <tr data-preco="75620.73" data-desconto="59.57" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="59.57" data-sort-preco="75620.73" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712577541/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 209, BL 03">RUA DALVA RAPOSO, N. 260, Apto 209, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712577541/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771257754121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712577541/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 209, BL 03">RUA DALVA RAPOSO, N. 260, Apto 209, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,6%</span></td>
           <td class="text-end">
@@ -510,11 +797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70744.88" data-desconto="54.73" data-tipo="Apartamento">
+        <tr data-preco="70744.88" data-desconto="54.73" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="54.73" data-sort-preco="70744.88" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707945082/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 507, BL 05">RUA DALVA RAPOSO, N. 260, Apto 507, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707945082/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770794508221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707945082/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 507, BL 05">RUA DALVA RAPOSO, N. 260, Apto 507, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,7%</span></td>
           <td class="text-end">
@@ -529,11 +826,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73420.08" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="73420.08" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="73420.08" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711626050/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 304, BL 06">RUA DALVA RAPOSO, N. 260, Apto 304, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711626050/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771162605021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711626050/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 304, BL 06">RUA DALVA RAPOSO, N. 260, Apto 304, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -548,11 +855,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78402.61" data-desconto="51.91" data-tipo="Apartamento">
+        <tr data-preco="78402.61" data-desconto="51.91" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.91" data-sort-preco="78402.61" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787707795501/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 501, BL 09">RUA DALVA RAPOSO, N. 260, Apto 501, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787707795501/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770779550121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787707795501/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 501, BL 09">RUA DALVA RAPOSO, N. 260, Apto 501, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,9%</span></td>
           <td class="text-end">
@@ -567,11 +884,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84174.59" data-desconto="51.91" data-tipo="Apartamento">
+        <tr data-preco="84174.59" data-desconto="51.91" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.91" data-sort-preco="84174.59" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787710731381/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 401, BL 06">RUA DALVA RAPOSO, N. 260, Apto 401, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787710731381/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771073138121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787710731381/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 401, BL 06">RUA DALVA RAPOSO, N. 260, Apto 401, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,9%</span></td>
           <td class="text-end">
@@ -586,11 +913,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85617.58" data-desconto="51.91" data-tipo="Apartamento">
+        <tr data-preco="85617.58" data-desconto="51.91" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.91" data-sort-preco="85617.58" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709928584/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 504, BL 09">RUA DALVA RAPOSO, N. 260, Apto 504, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709928584/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770992858421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709928584/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 504, BL 09">RUA DALVA RAPOSO, N. 260, Apto 504, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,9%</span></td>
           <td class="text-end">
@@ -605,11 +942,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73335.67" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="73335.67" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="73335.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709713014/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 505, BL 10">RUA DALVA RAPOSO, N. 260, Apto 505, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709713014/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770971301421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709713014/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 505, BL 10">RUA DALVA RAPOSO, N. 260, Apto 505, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -624,11 +971,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92214.40" data-desconto="50.90" data-tipo="Apartamento">
+        <tr data-preco="92214.40" data-desconto="50.90" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.90" data-sort-preco="92214.40" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711802177/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 303, BL 02">RUA DALVA RAPOSO, N. 260, Apto 303, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711802177/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771180217721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711802177/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 303, BL 02">RUA DALVA RAPOSO, N. 260, Apto 303, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,9%</span></td>
           <td class="text-end">
@@ -643,11 +1000,21 @@
           </td>
         </tr>
         
-        <tr data-preco="97226.65" data-desconto="50.90" data-tipo="Apartamento">
+        <tr data-preco="97226.65" data-desconto="50.90" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.90" data-sort-preco="97226.65" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709882436/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 506, BL 10">RUA DALVA RAPOSO, N. 260, Apto 506, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709882436/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770988243621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709882436/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 506, BL 10">RUA DALVA RAPOSO, N. 260, Apto 506, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,9%</span></td>
           <td class="text-end">
@@ -662,11 +1029,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99681.88" data-desconto="50.90" data-tipo="Apartamento">
+        <tr data-preco="99681.88" data-desconto="50.90" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.90" data-sort-preco="99681.88" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713886106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 309, BL 08">RUA DALVA RAPOSO, N. 260, Apto 309, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713886106/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771388610621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713886106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 309, BL 08">RUA DALVA RAPOSO, N. 260, Apto 309, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,9%</span></td>
           <td class="text-end">
@@ -681,11 +1058,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80510.51" data-desconto="50.49" data-tipo="Apartamento">
+        <tr data-preco="80510.51" data-desconto="50.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.49" data-sort-preco="80510.51" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711008284/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 308, BL 08">RUA DALVA RAPOSO, N. 260, Apto 308, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711008284/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771100828421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711008284/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 308, BL 08">RUA DALVA RAPOSO, N. 260, Apto 308, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -700,11 +1087,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80708.57" data-desconto="50.49" data-tipo="Apartamento">
+        <tr data-preco="80708.57" data-desconto="50.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.49" data-sort-preco="80708.57" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707506127/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 303, BL 05">RUA DALVA RAPOSO, N. 260, Apto 303, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707506127/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770750612721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707506127/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 303, BL 05">RUA DALVA RAPOSO, N. 260, Apto 303, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -719,11 +1116,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81698.86" data-desconto="50.49" data-tipo="Apartamento">
+        <tr data-preco="81698.86" data-desconto="50.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.49" data-sort-preco="81698.86" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711285121/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 309, BL 04">RUA DALVA RAPOSO, N. 260, Apto 309, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711285121/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771128512121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711285121/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 309, BL 04">RUA DALVA RAPOSO, N. 260, Apto 309, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -738,11 +1145,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87640.60" data-desconto="50.49" data-tipo="Apartamento">
+        <tr data-preco="87640.60" data-desconto="50.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.49" data-sort-preco="87640.60" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707762298/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 112, BL 05">RUA DALVA RAPOSO, N. 260, Apto 112, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707762298/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770776229821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787707762298/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 112, BL 05">RUA DALVA RAPOSO, N. 260, Apto 112, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -757,11 +1174,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106329.02" data-desconto="49.46" data-tipo="Apartamento">
+        <tr data-preco="106329.02" data-desconto="49.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.46" data-sort-preco="106329.02" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711540164/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 306, BL 07">RUA DALVA RAPOSO, N. 260, Apto 306, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711540164/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771154016421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711540164/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 306, BL 07">RUA DALVA RAPOSO, N. 260, Apto 306, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -776,11 +1203,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107163.07" data-desconto="49.46" data-tipo="Apartamento">
+        <tr data-preco="107163.07" data-desconto="49.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.46" data-sort-preco="107163.07" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-area-58m-8787711481052/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 304, BL 02">RUA DALVA RAPOSO, N. 260, Apto 304, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-area-58m-8787711481052/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771148105221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-area-58m-8787711481052/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 304, BL 02">RUA DALVA RAPOSO, N. 260, Apto 304, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -795,11 +1232,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80468.08" data-desconto="49.08" data-tipo="Apartamento">
+        <tr data-preco="80468.08" data-desconto="49.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.08" data-sort-preco="80468.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8444434211789/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA QUINZE DE NOVEMBRO, N. 220, Apto 303, BL 03">RUA QUINZE DE NOVEMBRO, N. 220, Apto 303, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8444434211789/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443421178921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8444434211789/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA QUINZE DE NOVEMBRO, N. 220, Apto 303, BL 03">RUA QUINZE DE NOVEMBRO, N. 220, Apto 303, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,1%</span></td>
           <td class="text-end">
@@ -814,11 +1261,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132709.22" data-desconto="48.77" data-tipo="Apartamento">
+        <tr data-preco="132709.22" data-desconto="48.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.77" data-sort-preco="132709.22" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711823727/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 307, BL 09">RUA DALVA RAPOSO, N. 260, Apto 307, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711823727/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771182372721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711823727/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 307, BL 09">RUA DALVA RAPOSO, N. 260, Apto 307, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -833,11 +1290,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132347.39" data-desconto="48.10" data-tipo="Apartamento">
+        <tr data-preco="132347.39" data-desconto="48.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.10" data-sort-preco="132347.39" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-118m-1555533818677/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 118 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VISCONDE DE SANTAREM, N. 624, Apto 405, LT 2A">RUA VISCONDE DE SANTAREM, N. 624, Apto 405, LT 2A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-118m-1555533818677/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F155553381867721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-118m-1555533818677/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 118 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VISCONDE DE SANTAREM, N. 624, Apto 405, LT 2A">RUA VISCONDE DE SANTAREM, N. 624, Apto 405, LT 2A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -852,11 +1319,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76402.92" data-desconto="47.31" data-tipo="Apartamento">
+        <tr data-preco="76402.92" data-desconto="47.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.31" data-sort-preco="76402.92" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712365200/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 202, BL 03">RUA DALVA RAPOSO, N. 260, Apto 202, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712365200/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771236520021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712365200/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 202, BL 03">RUA DALVA RAPOSO, N. 260, Apto 202, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,3%</span></td>
           <td class="text-end">
@@ -871,11 +1348,21 @@
           </td>
         </tr>
         
-        <tr data-preco="128068.42" data-desconto="47.30" data-tipo="Apartamento">
+        <tr data-preco="128068.42" data-desconto="47.30" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.30" data-sort-preco="128068.42" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710592934/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 405, BL 01">RUA DALVA RAPOSO, N. 260, Apto 405, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710592934/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771059293421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710592934/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 405, BL 01">RUA DALVA RAPOSO, N. 260, Apto 405, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,3%</span></td>
           <td class="text-end">
@@ -890,11 +1377,21 @@
           </td>
         </tr>
         
-        <tr data-preco="128068.42" data-desconto="47.30" data-tipo="Apartamento">
+        <tr data-preco="128068.42" data-desconto="47.30" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.30" data-sort-preco="128068.42" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-1-quartos-area-40m-8787710651507/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 406, BL 09">RUA DALVA RAPOSO, N. 260, Apto 406, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-1-quartos-area-40m-8787710651507/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771065150721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-1-quartos-area-40m-8787710651507/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 406, BL 09">RUA DALVA RAPOSO, N. 260, Apto 406, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,3%</span></td>
           <td class="text-end">
@@ -909,11 +1406,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80217.10" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="80217.10" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="80217.10" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713673170/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 104, BL 06">RUA DALVA RAPOSO, N. 260, Apto 104, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713673170/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771367317021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713673170/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 104, BL 06">RUA DALVA RAPOSO, N. 260, Apto 104, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -928,11 +1435,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80683.21" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="80683.21" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="80683.21" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787710556156/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 410, BL 09">RUA DALVA RAPOSO, N. 260, Apto 410, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787710556156/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771055615621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787710556156/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 410, BL 09">RUA DALVA RAPOSO, N. 260, Apto 410, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -947,11 +1464,21 @@
           </td>
         </tr>
         
-        <tr data-preco="365443.68" data-desconto="46.58" data-tipo="Casa">
+        <tr data-preco="365443.68" data-desconto="46.58" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.58" data-sort-preco="365443.68" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/casa-4-quartos-area-326m-1444423480599/" class="fw-bold text-decoration-none text-dark d-block">Casa (4 qto(s) • 326 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 330, CS 16">RUA DALVA RAPOSO, N. 330, CS 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/casa-4-quartos-area-326m-1444423480599/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144442348059921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/casa-4-quartos-area-326m-1444423480599/" class="fw-bold text-decoration-none text-dark d-block">Casa (4 qto(s) • 326 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 330, CS 16">RUA DALVA RAPOSO, N. 330, CS 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,6%</span></td>
           <td class="text-end">
@@ -966,11 +1493,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98324.28" data-desconto="46.57" data-tipo="Apartamento">
+        <tr data-preco="98324.28" data-desconto="46.57" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.57" data-sort-preco="98324.28" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709897727/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 302, BL 08">RUA DALVA RAPOSO, N. 260, Apto 302, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709897727/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770989772721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709897727/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 302, BL 08">RUA DALVA RAPOSO, N. 260, Apto 302, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,6%</span></td>
           <td class="text-end">
@@ -985,11 +1522,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102784.26" data-desconto="46.57" data-tipo="Apartamento">
+        <tr data-preco="102784.26" data-desconto="46.57" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.57" data-sort-preco="102784.26" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711765557/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 307, BL 07">RUA DALVA RAPOSO, N. 260, Apto 307, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711765557/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771176555721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711765557/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 307, BL 07">RUA DALVA RAPOSO, N. 260, Apto 307, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,6%</span></td>
           <td class="text-end">
@@ -1004,11 +1551,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88701.62" data-desconto="46.25" data-tipo="Apartamento">
+        <tr data-preco="88701.62" data-desconto="46.25" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.25" data-sort-preco="88701.62" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787711227750/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 310, BL 03">RUA DALVA RAPOSO, N. 260, Apto 310, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787711227750/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771122775021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787711227750/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 310, BL 03">RUA DALVA RAPOSO, N. 260, Apto 310, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,2%</span></td>
           <td class="text-end">
@@ -1023,11 +1580,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92946.94" data-desconto="46.25" data-tipo="Apartamento">
+        <tr data-preco="92946.94" data-desconto="46.25" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.25" data-sort-preco="92946.94" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787708677189/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 508, BL 08">RUA DALVA RAPOSO, N. 260, Apto 508, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787708677189/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770867718921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787708677189/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 508, BL 08">RUA DALVA RAPOSO, N. 260, Apto 508, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,2%</span></td>
           <td class="text-end">
@@ -1042,11 +1609,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98378.17" data-desconto="46.25" data-tipo="Apartamento">
+        <tr data-preco="98378.17" data-desconto="46.25" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.25" data-sort-preco="98378.17" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-area-56m-8787706692091/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 301, Apto 402, BL 13">RUA DALVA RAPOSO, N. 301, Apto 402, BL 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-area-56m-8787706692091/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770669209121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-area-56m-8787706692091/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 301, Apto 402, BL 13">RUA DALVA RAPOSO, N. 301, Apto 402, BL 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,2%</span></td>
           <td class="text-end">
@@ -1061,11 +1638,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79770.79" data-desconto="45.85" data-tipo="Apartamento">
+        <tr data-preco="79770.79" data-desconto="45.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.85" data-sort-preco="79770.79" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710277419/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 509, BL 09">RUA DALVA RAPOSO, N. 260, Apto 509, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710277419/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771027741921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710277419/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 509, BL 09">RUA DALVA RAPOSO, N. 260, Apto 509, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -1080,11 +1667,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78992.99" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="78992.99" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="78992.99" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713121894/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 504, BL 03">RUA DALVA RAPOSO, N. 260, Apto 504, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713121894/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771312189421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713121894/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 504, BL 03">RUA DALVA RAPOSO, N. 260, Apto 504, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1099,11 +1696,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83351.22" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="83351.22" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="83351.22" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787714749536/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 101, BL 02">RUA DALVA RAPOSO, N. 260, Apto 101, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787714749536/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771474953621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787714749536/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 101, BL 02">RUA DALVA RAPOSO, N. 260, Apto 101, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1118,11 +1725,21 @@
           </td>
         </tr>
         
-        <tr data-preco="119835.40" data-desconto="45.29" data-tipo="Apartamento">
+        <tr data-preco="119835.40" data-desconto="45.29" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.29" data-sort-preco="119835.40" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-55m-1444407040881/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 900, Apto 307, BL 03">RUA DALVA RAPOSO, N. 900, Apto 307, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-55m-1444407040881/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440704088121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-55m-1444407040881/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 900, Apto 307, BL 03">RUA DALVA RAPOSO, N. 900, Apto 307, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,3%</span></td>
           <td class="text-end">
@@ -1137,11 +1754,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86607.70" data-desconto="45.19" data-tipo="Apartamento">
+        <tr data-preco="86607.70" data-desconto="45.19" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.19" data-sort-preco="86607.70" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-area-45m-8787713061409/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 415, Apto 502, BL 04">RUA DALVA RAPOSO, N. 415, Apto 502, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-area-45m-8787713061409/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771306140921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-area-45m-8787713061409/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 415, Apto 502, BL 04">RUA DALVA RAPOSO, N. 415, Apto 502, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,2%</span></td>
           <td class="text-end">
@@ -1156,11 +1783,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104274.58" data-desconto="45.12" data-tipo="Apartamento">
+        <tr data-preco="104274.58" data-desconto="45.12" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.12" data-sort-preco="104274.58" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712214996/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 203, BL 03">RUA DALVA RAPOSO, N. 260, Apto 203, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712214996/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771221499621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712214996/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 203, BL 03">RUA DALVA RAPOSO, N. 260, Apto 203, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,1%</span></td>
           <td class="text-end">
@@ -1175,11 +1812,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74842.08" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="74842.08" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="74842.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8444433129710/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA QUINZE DE NOVEMBRO, N. 220, Apto 501, BL 02">RUA QUINZE DE NOVEMBRO, N. 220, Apto 501, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8444433129710/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443312971021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8444433129710/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA QUINZE DE NOVEMBRO, N. 220, Apto 501, BL 02">RUA QUINZE DE NOVEMBRO, N. 220, Apto 501, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -1194,11 +1841,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69303.87" data-desconto="44.11" data-tipo="Apartamento">
+        <tr data-preco="69303.87" data-desconto="44.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.11" data-sort-preco="69303.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709475393/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 506, BL 09">RUA DALVA RAPOSO, N. 260, Apto 506, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709475393/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770947539321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787709475393/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 506, BL 09">RUA DALVA RAPOSO, N. 260, Apto 506, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -1213,11 +1870,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102591.63" data-desconto="44.10" data-tipo="Apartamento">
+        <tr data-preco="102591.63" data-desconto="44.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.10" data-sort-preco="102591.63" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-48m-8787706908795/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 301, Apto 503, BL 09">RUA DALVA RAPOSO, N. 301, Apto 503, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-48m-8787706908795/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770690879521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-48m-8787706908795/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 301, Apto 503, BL 09">RUA DALVA RAPOSO, N. 301, Apto 503, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -1232,11 +1899,21 @@
           </td>
         </tr>
         
-        <tr data-preco="117407.32" data-desconto="44.10" data-tipo="Apartamento">
+        <tr data-preco="117407.32" data-desconto="44.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.10" data-sort-preco="117407.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-48m-8787714363140/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 401, Apto 106, BL 06">RUA DALVA RAPOSO, N. 401, Apto 106, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-48m-8787714363140/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771436314021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-48m-8787714363140/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 401, Apto 106, BL 06">RUA DALVA RAPOSO, N. 401, Apto 106, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -1251,11 +1928,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87597.33" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="87597.33" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="87597.33" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710782792/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 402, BL 06">RUA DALVA RAPOSO, N. 260, Apto 402, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710782792/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771078279221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710782792/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 402, BL 06">RUA DALVA RAPOSO, N. 260, Apto 402, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1270,11 +1957,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94578.09" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="94578.09" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="94578.09" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787714557734/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 104, BL 07">RUA DALVA RAPOSO, N. 260, Apto 104, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787714557734/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771455773421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787714557734/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 104, BL 07">RUA DALVA RAPOSO, N. 260, Apto 104, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1289,11 +1986,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100207.74" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="100207.74" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="100207.74" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-1-quartos-area-58m-8787710485160/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 411, BL 05">RUA DALVA RAPOSO, N. 260, Apto 411, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-1-quartos-area-58m-8787710485160/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771048516021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-1-quartos-area-58m-8787710485160/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 411, BL 05">RUA DALVA RAPOSO, N. 260, Apto 411, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1308,11 +2015,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75459.24" data-desconto="43.69" data-tipo="Apartamento">
+        <tr data-preco="75459.24" data-desconto="43.69" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.69" data-sort-preco="75459.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8019870024820/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA QUINZE DE NOVEMBRO, N. 155, Apto 104, BL 07">RUA QUINZE DE NOVEMBRO, N. 155, Apto 104, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8019870024820/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F801987002482021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-47m-8019870024820/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA QUINZE DE NOVEMBRO, N. 155, Apto 104, BL 07">RUA QUINZE DE NOVEMBRO, N. 155, Apto 104, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1327,11 +2044,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104765.62" data-desconto="43.68" data-tipo="Apartamento">
+        <tr data-preco="104765.62" data-desconto="43.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.68" data-sort-preco="104765.62" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711491651/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 303, BL 01">RUA DALVA RAPOSO, N. 260, Apto 303, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711491651/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771149165121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711491651/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 303, BL 01">RUA DALVA RAPOSO, N. 260, Apto 303, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1346,11 +2073,21 @@
           </td>
         </tr>
         
-        <tr data-preco="142891.08" data-desconto="43.08" data-tipo="Casa">
+        <tr data-preco="142891.08" data-desconto="43.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.08" data-sort-preco="142891.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/casa-3-quartos-area-94m-1444419640129/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 94 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO BENONI FALCAO GOUVEIA, N. 338, LT 28, QD 08">RUA EXPEDICIONARIO BENONI FALCAO GOUVEIA, N. 338, LT 28, QD 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/casa-3-quartos-area-94m-1444419640129/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441964012921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/casa-3-quartos-area-94m-1444419640129/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 94 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO BENONI FALCAO GOUVEIA, N. 338, LT 28, QD 08">RUA EXPEDICIONARIO BENONI FALCAO GOUVEIA, N. 338, LT 28, QD 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,1%</span></td>
           <td class="text-end">
@@ -1365,11 +2102,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88478.10" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="88478.10" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="88478.10" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712363363/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 102, BL 03">RUA DALVA RAPOSO, N. 260, Apto 102, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712363363/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771236336321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712363363/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 102, BL 03">RUA DALVA RAPOSO, N. 260, Apto 102, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1384,11 +2131,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88478.10" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="88478.10" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="88478.10" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712676540/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 508, BL 04">RUA DALVA RAPOSO, N. 260, Apto 508, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712676540/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771267654021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712676540/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 508, BL 04">RUA DALVA RAPOSO, N. 260, Apto 508, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1403,11 +2160,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71080.90" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="71080.90" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="71080.90" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712008644/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 502, BL 03">RUA DALVA RAPOSO, N. 260, Apto 502, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712008644/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771200864421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712008644/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 502, BL 03">RUA DALVA RAPOSO, N. 260, Apto 502, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1422,11 +2189,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="71654.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711907564/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 506, BL 04">RUA DALVA RAPOSO, N. 260, Apto 506, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711907564/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771190756421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711907564/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 506, BL 04">RUA DALVA RAPOSO, N. 260, Apto 506, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1441,11 +2218,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="94755.87" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712824336/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 111, BL 08">RUA DALVA RAPOSO, N. 260, Apto 111, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712824336/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771282433621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712824336/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 111, BL 08">RUA DALVA RAPOSO, N. 260, Apto 111, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1460,11 +2247,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="94755.87" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713133701/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 112, BL 03">RUA DALVA RAPOSO, N. 260, Apto 112, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713133701/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771313370121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787713133701/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 112, BL 03">RUA DALVA RAPOSO, N. 260, Apto 112, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1479,11 +2276,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="94755.87" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787714318772/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 104, BL 01">RUA DALVA RAPOSO, N. 260, Apto 104, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787714318772/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771431877221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-43m-8787714318772/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 104, BL 01">RUA DALVA RAPOSO, N. 260, Apto 104, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1498,11 +2305,21 @@
           </td>
         </tr>
         
-        <tr data-preco="101689.23" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="101689.23" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="101689.23" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-61m-8787714301616/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 415, Apto 103, BL 04">RUA DALVA RAPOSO, N. 415, Apto 103, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-61m-8787714301616/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771430161621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-61m-8787714301616/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 415, Apto 103, BL 04">RUA DALVA RAPOSO, N. 415, Apto 103, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1517,11 +2334,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77043.32" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="77043.32" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="77043.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712796626/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 210, BL 05">RUA DALVA RAPOSO, N. 260, Apto 210, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712796626/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771279662621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712796626/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 210, BL 05">RUA DALVA RAPOSO, N. 260, Apto 210, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1536,11 +2363,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-area-41m-8787713593044/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 206, BL 08">RUA DALVA RAPOSO, N. 260, Apto 206, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-area-41m-8787713593044/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771359304421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-area-41m-8787713593044/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 206, BL 08">RUA DALVA RAPOSO, N. 260, Apto 206, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1555,11 +2392,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83135.75" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="83135.75" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="83135.75" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712151668/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 307, BL 02">RUA DALVA RAPOSO, N. 260, Apto 307, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712151668/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771215166821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712151668/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 307, BL 02">RUA DALVA RAPOSO, N. 260, Apto 307, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1574,11 +2421,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84306.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712662646/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 111, BL 04">RUA DALVA RAPOSO, N. 260, Apto 111, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712662646/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771266264621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712662646/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 111, BL 04">RUA DALVA RAPOSO, N. 260, Apto 111, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1593,11 +2450,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85032.34" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="85032.34" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="85032.34" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711104089/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 310, BL 04">RUA DALVA RAPOSO, N. 260, Apto 310, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711104089/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771110408921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787711104089/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 310, BL 04">RUA DALVA RAPOSO, N. 260, Apto 310, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1612,11 +2479,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85126.32" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="85126.32" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="85126.32" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711400028/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 409, BL 03">RUA DALVA RAPOSO, N. 260, Apto 409, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711400028/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771140002821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711400028/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 409, BL 03">RUA DALVA RAPOSO, N. 260, Apto 409, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1631,11 +2508,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85126.32" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="85126.32" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="85126.32" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712449039/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 204, BL 04">RUA DALVA RAPOSO, N. 260, Apto 204, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712449039/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771244903921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712449039/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 204, BL 04">RUA DALVA RAPOSO, N. 260, Apto 204, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1650,11 +2537,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-57m-8787713062952/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 415, Apto 503, BL 02">RUA DALVA RAPOSO, N. 415, Apto 503, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-57m-8787713062952/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771306295221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-57m-8787713062952/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 415, Apto 503, BL 02">RUA DALVA RAPOSO, N. 415, Apto 503, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1669,11 +2566,21 @@
           </td>
         </tr>
         
-        <tr data-preco="113146.20" data-desconto="41.07" data-tipo="Apartamento">
+        <tr data-preco="113146.20" data-desconto="41.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.07" data-sort-preco="113146.20" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-76m-8555532728141/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 76 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DOS IPES, N. 30, Apto 201, CS 07, LT 17-A">AVENIDA DOS IPES, N. 30, Apto 201, CS 07, LT 17-A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-76m-8555532728141/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553272814121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-76m-8555532728141/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 76 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DOS IPES, N. 30, Apto 201, CS 07, LT 17-A">AVENIDA DOS IPES, N. 30, Apto 201, CS 07, LT 17-A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -1688,11 +2595,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92491.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="92491.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="92491.03" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710936994/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 301, BL 08">RUA DALVA RAPOSO, N. 260, Apto 301, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710936994/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771093699421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787710936994/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 301, BL 08">RUA DALVA RAPOSO, N. 260, Apto 301, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1707,11 +2624,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94222.54" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94222.54" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94222.54" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711501681/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 302, BL 10">RUA DALVA RAPOSO, N. 260, Apto 302, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711501681/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771150168121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711501681/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 302, BL 10">RUA DALVA RAPOSO, N. 260, Apto 302, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1726,11 +2653,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94245.20" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94245.20" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94245.20" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712718412/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 508, BL 03">RUA DALVA RAPOSO, N. 260, Apto 508, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712718412/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771271841221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712718412/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 508, BL 03">RUA DALVA RAPOSO, N. 260, Apto 508, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1745,11 +2682,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94440.11" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94440.11" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94440.11" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711013490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 402, BL 07">RUA DALVA RAPOSO, N. 260, Apto 402, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711013490/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771101349021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711013490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 402, BL 07">RUA DALVA RAPOSO, N. 260, Apto 402, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1764,11 +2711,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96000.33" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="96000.33" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="96000.33" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713296783/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 103, BL 07">RUA DALVA RAPOSO, N. 260, Apto 103, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713296783/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771329678321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713296783/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 103, BL 07">RUA DALVA RAPOSO, N. 260, Apto 103, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1783,11 +2740,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98370.70" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="98370.70" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="98370.70" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712849525/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 307, BL 01">RUA DALVA RAPOSO, N. 260, Apto 307, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712849525/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771284952521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712849525/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 307, BL 01">RUA DALVA RAPOSO, N. 260, Apto 307, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1802,11 +2769,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98370.70" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="98370.70" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="98370.70" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712944323/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto AP 20, BL 6">RUA DALVA RAPOSO, N. 260, Apto AP 20, BL 6</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712944323/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771294432321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712944323/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto AP 20, BL 6">RUA DALVA RAPOSO, N. 260, Apto AP 20, BL 6</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1821,11 +2798,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98429.96" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="98429.96" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="98429.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787713097012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 415, Apto 201, BL 02">RUA DALVA RAPOSO, N. 415, Apto 201, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787713097012/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771309701221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787713097012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 415, Apto 201, BL 02">RUA DALVA RAPOSO, N. 415, Apto 201, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1840,11 +2827,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103704.06" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713925772/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 106, BL 07">RUA DALVA RAPOSO, N. 260, Apto 106, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713925772/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771392577221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-45m-8787713925772/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 106, BL 07">RUA DALVA RAPOSO, N. 260, Apto 106, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1859,11 +2856,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104889.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711594876/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 512, BL 04">RUA DALVA RAPOSO, N. 260, Apto 512, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711594876/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771159487621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711594876/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 512, BL 04">RUA DALVA RAPOSO, N. 260, Apto 512, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1878,11 +2885,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-60m-8787713089753/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 415, Apto 104, BL 01">RUA DALVA RAPOSO, N. 415, Apto 104, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-60m-8787713089753/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771308975321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-60m-8787713089753/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 415, Apto 104, BL 01">RUA DALVA RAPOSO, N. 415, Apto 104, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1897,11 +2914,21 @@
           </td>
         </tr>
         
-        <tr data-preco="113629.74" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="113629.74" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="113629.74" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712160110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 208, BL 07">RUA DALVA RAPOSO, N. 260, Apto 208, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712160110/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771216011021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787712160110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 208, BL 07">RUA DALVA RAPOSO, N. 260, Apto 208, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1916,11 +2943,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="114838.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787713426008/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 415, Apto 208, BL 04">RUA DALVA RAPOSO, N. 415, Apto 208, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787713426008/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771342600821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787713426008/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 415, Apto 208, BL 04">RUA DALVA RAPOSO, N. 415, Apto 208, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1935,11 +2972,21 @@
           </td>
         </tr>
         
-        <tr data-preco="175261.43" data-desconto="36.27" data-tipo="Prédio">
+        <tr data-preco="175261.43" data-desconto="36.27" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="36.27" data-sort-preco="175261.43" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/predio-area-73m-1444402467100/" class="fw-bold text-decoration-none text-dark d-block">Prédio (73 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA QUINTINO JOAQUIM DA SILVA, N. 96,">RUA QUINTINO JOAQUIM DA SILVA, N. 96,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/predio-area-73m-1444402467100/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440246710021.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/predio-area-73m-1444402467100/" class="fw-bold text-decoration-none text-dark d-block">Prédio (73 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA QUINTINO JOAQUIM DA SILVA, N. 96,">RUA QUINTINO JOAQUIM DA SILVA, N. 96,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-36,3%</span></td>
           <td class="text-end">
@@ -1954,11 +3001,21 @@
           </td>
         </tr>
         
-        <tr data-preco="145989.15" data-desconto="3.96" data-tipo="Apartamento">
+        <tr data-preco="145989.15" data-desconto="3.96" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="3.96" data-sort-preco="145989.15" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711048057/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 311, BL 03">RUA DALVA RAPOSO, N. 260, Apto 311, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711048057/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771104805721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711048057/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 311, BL 03">RUA DALVA RAPOSO, N. 260, Apto 311, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-4,0%</span></td>
           <td class="text-end">
@@ -1973,11 +3030,21 @@
           </td>
         </tr>
         
-        <tr data-preco="148000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="148000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="148000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712599251/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 508, BL 01">RUA DALVA RAPOSO, N. 260, Apto 508, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712599251/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771259925121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712599251/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 508, BL 01">RUA DALVA RAPOSO, N. 260, Apto 508, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1992,11 +3059,21 @@
           </td>
         </tr>
         
-        <tr data-preco="162986.95" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="162986.95" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="162986.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712645733/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 211, BL 05">RUA DALVA RAPOSO, N. 260, Apto 211, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712645733/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771264573321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8787712645733/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 211, BL 05">RUA DALVA RAPOSO, N. 260, Apto 211, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -2011,11 +3088,21 @@
           </td>
         </tr>
         
-        <tr data-preco="165000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="165000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="165000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711406417/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DALVA RAPOSO, N. 260, Apto 410, BL 03">RUA DALVA RAPOSO, N. 260, Apto 410, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711406417/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771140641721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-58m-8787711406417/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DALVA RAPOSO, N. 260, Apto 410, BL 03">RUA DALVA RAPOSO, N. 260, Apto 410, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -2030,11 +3117,21 @@
           </td>
         </tr>
         
-        <tr data-preco="165219.23" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="165219.23" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="165219.23" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8444434834654/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA QUINZE DE NOVEMBRO, N. 155, Apto 201, BL 07">RUA QUINZE DE NOVEMBRO, N. 155, Apto 201, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8444434834654/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443483465421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/tribobo/apartamento-2-quartos-area-41m-8444434834654/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA QUINZE DE NOVEMBRO, N. 155, Apto 201, BL 07">RUA QUINZE DE NOVEMBRO, N. 155, Apto 201, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -2066,18 +3163,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -2102,5 +3226,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

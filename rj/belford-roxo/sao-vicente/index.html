@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro SAO VICENTE, BELFORD ROXO/RJ - Até 60,4% OFF</title>
   <meta name="description" content="Lista completa com 63 imóveis da Caixa no bairro SAO VICENTE em BELFORD ROXO/RJ. Preços a partir de R$ 48.171,35 e descontos de até 60,4%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "BELFORD ROXO", "item": "https://imoveisparaleilao.com.br/rj/belford-roxo/"}, {"@type": "ListItem", "position": 4, "name": "SAO VICENTE", "item": "https://imoveisparaleilao.com.br/rj/belford-roxo/sao-vicente/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,4% OFF</span>
         </div>
+        
+        <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711916563/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771191656321.jpg" alt="Apartamento em SAO VICENTE, BELFORD ROXO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BELFORD ROXO / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,8% OFF</span>
         </div>
+        
+        <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712298073/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771229807321.jpg" alt="Apartamento em SAO VICENTE, BELFORD ROXO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BELFORD ROXO / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,3% OFF</span>
         </div>
+        
+        <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710663483/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771066348321.jpg" alt="Apartamento em SAO VICENTE, BELFORD ROXO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BELFORD ROXO / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,9% OFF</span>
         </div>
+        
+        <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787712927160/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771292716021.jpg" alt="Apartamento em SAO VICENTE, BELFORD ROXO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BELFORD ROXO / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,1% OFF</span>
         </div>
+        
+        <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712842660/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771284266021.jpg" alt="Apartamento em SAO VICENTE, BELFORD ROXO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BELFORD ROXO / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,9% OFF</span>
         </div>
+        
+        <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-55m-8444428217088/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442821708821.jpg" alt="Casa em SAO VICENTE, BELFORD ROXO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BELFORD ROXO / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em SAO VICENTE (63)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em SAO VICENTE
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">63</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,57 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (63)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (35)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (24)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Prédio">Prédio (4)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="72136.63" data-desconto="60.39" data-tipo="Apartamento">
+        <tr data-preco="72136.63" data-desconto="60.39" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.39" data-sort-preco="72136.63" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711916563/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 405, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 405, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711916563/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771191656321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711916563/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 405, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 405, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,4%</span></td>
           <td class="text-end">
@@ -453,11 +710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="48171.35" data-desconto="55.81" data-tipo="Apartamento">
+        <tr data-preco="48171.35" data-desconto="55.81" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.81" data-sort-preco="48171.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712298073/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 504, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 504, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712298073/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771229807321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712298073/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 504, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 504, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -472,11 +739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67049.76" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="67049.76" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="67049.76" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710663483/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710663483/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771066348321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710663483/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -491,11 +768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76574.82" data-desconto="51.91" data-tipo="Apartamento">
+        <tr data-preco="76574.82" data-desconto="51.91" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.91" data-sort-preco="76574.82" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787712927160/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 312, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 312, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787712927160/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771292716021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787712927160/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 312, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 312, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,9%</span></td>
           <td class="text-end">
@@ -510,11 +797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68446.63" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="68446.63" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="68446.63" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712842660/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 111, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 111, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712842660/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771284266021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712842660/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 111, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 111, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -529,11 +826,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107906.36" data-desconto="50.90" data-tipo="Casa">
+        <tr data-preco="107906.36" data-desconto="50.90" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.90" data-sort-preco="107906.36" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-55m-8444428217088/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARNALDO DA CONCEIÇAO FERNANDES, N. 133, CS 03, LT 13, QD 131">RUA ARNALDO DA CONCEIÇAO FERNANDES, N. 133, CS 03, LT 13, QD 131</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-55m-8444428217088/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442821708821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-55m-8444428217088/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARNALDO DA CONCEIÇAO FERNANDES, N. 133, CS 03, LT 13, QD 131">RUA ARNALDO DA CONCEIÇAO FERNANDES, N. 133, CS 03, LT 13, QD 131</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,9%</span></td>
           <td class="text-end">
@@ -548,11 +855,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99075.29" data-desconto="49.46" data-tipo="Casa">
+        <tr data-preco="99075.29" data-desconto="49.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.46" data-sort-preco="99075.29" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787704533271/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 84, CS 70 LT 1 QDD 122">RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 84, CS 70 LT 1 QDD 122</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787704533271/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770453327121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787704533271/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 84, CS 70 LT 1 QDD 122">RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 84, CS 70 LT 1 QDD 122</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -567,11 +884,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68234.02" data-desconto="48.89" data-tipo="Apartamento">
+        <tr data-preco="68234.02" data-desconto="48.89" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.89" data-sort-preco="68234.02" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712362596/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 506, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 506, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712362596/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771236259621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712362596/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 506, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 506, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,9%</span></td>
           <td class="text-end">
@@ -586,11 +913,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71206.94" data-desconto="48.78" data-tipo="Apartamento">
+        <tr data-preco="71206.94" data-desconto="48.78" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.78" data-sort-preco="71206.94" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713662763/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 03">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713662763/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771366276321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713662763/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 03">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -605,11 +942,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71206.94" data-desconto="48.78" data-tipo="Apartamento">
+        <tr data-preco="71206.94" data-desconto="48.78" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.78" data-sort-preco="71206.94" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713712655/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 208, BL 04">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 208, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713712655/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771371265521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713712655/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 208, BL 04">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 208, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -624,11 +971,21 @@
           </td>
         </tr>
         
-        <tr data-preco="124554.47" data-desconto="48.77" data-tipo="Prédio">
+        <tr data-preco="124554.47" data-desconto="48.77" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="48.77" data-sort-preco="124554.47" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/predio-3-quartos-area-80m-8444433575175/" class="fw-bold text-decoration-none text-dark d-block">Prédio (3 qto(s) • 80 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE RAIMUNDO FEITOSA DA SILVA, N. 830, LT 04, QD 135">RUA TENENTE RAIMUNDO FEITOSA DA SILVA, N. 830, LT 04, QD 135</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/predio-3-quartos-area-80m-8444433575175/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443357517521.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/predio-3-quartos-area-80m-8444433575175/" class="fw-bold text-decoration-none text-dark d-block">Prédio (3 qto(s) • 80 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE RAIMUNDO FEITOSA DA SILVA, N. 830, LT 04, QD 135">RUA TENENTE RAIMUNDO FEITOSA DA SILVA, N. 830, LT 04, QD 135</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -643,11 +1000,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72357.86" data-desconto="48.32" data-tipo="Apartamento">
+        <tr data-preco="72357.86" data-desconto="48.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.32" data-sort-preco="72357.86" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787709308020/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787709308020/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770930802021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787709308020/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -662,11 +1029,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73908.38" data-desconto="48.32" data-tipo="Apartamento">
+        <tr data-preco="73908.38" data-desconto="48.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.32" data-sort-preco="73908.38" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713472638/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 04">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713472638/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771347263821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713472638/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 04">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -681,11 +1058,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74942.07" data-desconto="48.32" data-tipo="Apartamento">
+        <tr data-preco="74942.07" data-desconto="48.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.32" data-sort-preco="74942.07" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713304662/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 306, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 306, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713304662/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771330466221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713304662/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 306, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 306, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -700,11 +1087,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75820.70" data-desconto="48.32" data-tipo="Apartamento">
+        <tr data-preco="75820.70" data-desconto="48.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.32" data-sort-preco="75820.70" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787707585485/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 301, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 301, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787707585485/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770758548521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787707585485/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 301, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 301, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -719,11 +1116,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78043.12" data-desconto="48.32" data-tipo="Casa">
+        <tr data-preco="78043.12" data-desconto="48.32" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.32" data-sort-preco="78043.12" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787701089818/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO JOSE LARA GUIMARAES, N. 40, CASA 26">RUA SARGENTO JOSE LARA GUIMARAES, N. 40, CASA 26</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787701089818/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770108981821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787701089818/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO JOSE LARA GUIMARAES, N. 40, CASA 26">RUA SARGENTO JOSE LARA GUIMARAES, N. 40, CASA 26</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -738,11 +1145,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78043.12" data-desconto="48.32" data-tipo="Apartamento">
+        <tr data-preco="78043.12" data-desconto="48.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.32" data-sort-preco="78043.12" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712666420/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 403, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 403, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712666420/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771266642021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712666420/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 403, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 403, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -757,11 +1174,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78835.11" data-desconto="48.32" data-tipo="Apartamento">
+        <tr data-preco="78835.11" data-desconto="48.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.32" data-sort-preco="78835.11" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712479078/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 303, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 303, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712479078/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771247907821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712479078/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 303, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 303, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -776,11 +1203,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85555.84" data-desconto="48.15" data-tipo="Apartamento">
+        <tr data-preco="85555.84" data-desconto="48.15" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.15" data-sort-preco="85555.84" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-1-quartos-area-41m-8787712871148/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 112, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 112, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-1-quartos-area-41m-8787712871148/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771287114821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-1-quartos-area-41m-8787712871148/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 112, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 112, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -795,11 +1232,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111784.66" data-desconto="48.01" data-tipo="Casa">
+        <tr data-preco="111784.66" data-desconto="48.01" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.01" data-sort-preco="111784.66" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-area-72m-8444430683171/" class="fw-bold text-decoration-none text-dark d-block">Casa (72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 255, PARTE LT 14, QD 139">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 255, PARTE LT 14, QD 139</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-area-72m-8444430683171/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443068317121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-area-72m-8444430683171/" class="fw-bold text-decoration-none text-dark d-block">Casa (72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 255, PARTE LT 14, QD 139">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 255, PARTE LT 14, QD 139</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,0%</span></td>
           <td class="text-end">
@@ -814,11 +1261,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69838.86" data-desconto="47.87" data-tipo="Apartamento">
+        <tr data-preco="69838.86" data-desconto="47.87" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.87" data-sort-preco="69838.86" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710656169/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 102, BL 04">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 102, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710656169/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771065616921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710656169/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 102, BL 04">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 102, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,9%</span></td>
           <td class="text-end">
@@ -833,11 +1290,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81656.42" data-desconto="47.66" data-tipo="Apartamento">
+        <tr data-preco="81656.42" data-desconto="47.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.66" data-sort-preco="81656.42" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-46m-8787713832901/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 107, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 107, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-46m-8787713832901/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771383290121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-46m-8787713832901/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 107, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 107, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -852,11 +1319,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94742.39" data-desconto="47.66" data-tipo="Casa">
+        <tr data-preco="94742.39" data-desconto="47.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.66" data-sort-preco="94742.39" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444408094835/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MAJOR RAIMUNDO NONATO RIBEIRO, N. 52, LT 01 QD 116 CS 10">RUA MAJOR RAIMUNDO NONATO RIBEIRO, N. 52, LT 01 QD 116 CS 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444408094835/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440809483521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444408094835/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MAJOR RAIMUNDO NONATO RIBEIRO, N. 52, LT 01 QD 116 CS 10">RUA MAJOR RAIMUNDO NONATO RIBEIRO, N. 52, LT 01 QD 116 CS 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -871,11 +1348,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87263.78" data-desconto="47.44" data-tipo="Casa">
+        <tr data-preco="87263.78" data-desconto="47.44" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.44" data-sort-preco="87263.78" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787703562448/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE RAIMUNDO FEITOSA DA SILVA, N. 84, CS 22 LT 01 QD 122">RUA TENENTE RAIMUNDO FEITOSA DA SILVA, N. 84, CS 22 LT 01 QD 122</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787703562448/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770356244821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8787703562448/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE RAIMUNDO FEITOSA DA SILVA, N. 84, CS 22 LT 01 QD 122">RUA TENENTE RAIMUNDO FEITOSA DA SILVA, N. 84, CS 22 LT 01 QD 122</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,4%</span></td>
           <td class="text-end">
@@ -890,11 +1377,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74313.48" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="74313.48" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="74313.48" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713410586/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713410586/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771341058621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713410586/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 308, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -909,11 +1406,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75905.91" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="75905.91" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="75905.91" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712987618/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 507, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 507, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712987618/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771298761821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712987618/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 507, BL 02">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 507, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -928,11 +1435,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79621.59" data-desconto="46.92" data-tipo="Casa">
+        <tr data-preco="79621.59" data-desconto="46.92" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.92" data-sort-preco="79621.59" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-area-71m-8444419568876/" class="fw-bold text-decoration-none text-dark d-block">Casa (71 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 84, CS 77 PARTE LT 01 QD 122">RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 84, CS 77 PARTE LT 01 QD 122</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-area-71m-8444419568876/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441956887621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-area-71m-8444419568876/" class="fw-bold text-decoration-none text-dark d-block">Casa (71 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 84, CS 77 PARTE LT 01 QD 122">RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 84, CS 77 PARTE LT 01 QD 122</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -947,11 +1464,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81214.01" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="81214.01" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="81214.01" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712273380/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 404, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 404, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712273380/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771227338021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712273380/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 404, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 404, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -966,11 +1493,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81863.78" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="81863.78" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="81863.78" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787709499420/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 502, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 502, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787709499420/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770949942021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787709499420/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 502, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 502, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -985,11 +1522,21 @@
           </td>
         </tr>
         
-        <tr data-preco="123558.05" data-desconto="46.28" data-tipo="Casa">
+        <tr data-preco="123558.05" data-desconto="46.28" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.28" data-sort-preco="123558.05" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-70m-8444426830262/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 380, LT 01, QD 144">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 380, LT 01, QD 144</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-70m-8444426830262/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442683026221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-70m-8444426830262/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 380, LT 01, QD 144">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 380, LT 01, QD 144</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,3%</span></td>
           <td class="text-end">
@@ -1004,11 +1551,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67881.76" data-desconto="46.13" data-tipo="Casa">
+        <tr data-preco="67881.76" data-desconto="46.13" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.13" data-sort-preco="67881.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-area-45m-8787705353595/" class="fw-bold text-decoration-none text-dark d-block">Casa (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE MANOEL LEONCIO DOS SANTOS, N. 62, CASA45,">RUA TENENTE MANOEL LEONCIO DOS SANTOS, N. 62, CASA45,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-area-45m-8787705353595/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770535359521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-area-45m-8787705353595/" class="fw-bold text-decoration-none text-dark d-block">Casa (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE MANOEL LEONCIO DOS SANTOS, N. 62, CASA45,">RUA TENENTE MANOEL LEONCIO DOS SANTOS, N. 62, CASA45,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,1%</span></td>
           <td class="text-end">
@@ -1023,11 +1580,21 @@
           </td>
         </tr>
         
-        <tr data-preco="136115.28" data-desconto="44.90" data-tipo="Prédio">
+        <tr data-preco="136115.28" data-desconto="44.90" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="44.90" data-sort-preco="136115.28" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/predio-area-67m-8444427846901/" class="fw-bold text-decoration-none text-dark d-block">Prédio (67 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 420, LT 01, QD 144">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 420, LT 01, QD 144</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/predio-area-67m-8444427846901/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442784690121.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/predio-area-67m-8444427846901/" class="fw-bold text-decoration-none text-dark d-block">Prédio (67 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 420, LT 01, QD 144">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 420, LT 01, QD 144</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,9%</span></td>
           <td class="text-end">
@@ -1042,11 +1609,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104202.36" data-desconto="43.68" data-tipo="Casa">
+        <tr data-preco="104202.36" data-desconto="43.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.68" data-sort-preco="104202.36" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-42m-8444422581039/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE RAYMUNDO FEITOSA DA SILVA, N. 128, CS 39">RUA TENENTE RAYMUNDO FEITOSA DA SILVA, N. 128, CS 39</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-42m-8444422581039/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442258103921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-42m-8444422581039/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE RAYMUNDO FEITOSA DA SILVA, N. 128, CS 39">RUA TENENTE RAYMUNDO FEITOSA DA SILVA, N. 128, CS 39</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1061,11 +1638,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73422.86" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="73422.86" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="73422.86" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787708064748/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 508, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 508, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787708064748/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770806474821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787708064748/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 508, BL 05">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 508, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -1080,11 +1667,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79344.87" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="79344.87" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="79344.87" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713896560/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 204, BL 03">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 204, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713896560/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771389656021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713896560/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 204, BL 03">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 204, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1099,11 +1696,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81057.35" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="81057.35" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="81057.35" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713618470/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 306, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 306, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713618470/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771361847021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713618470/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 306, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 306, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1118,11 +1725,21 @@
           </td>
         </tr>
         
-        <tr data-preco="139954.22" data-desconto="42.65" data-tipo="Casa">
+        <tr data-preco="139954.22" data-desconto="42.65" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.65" data-sort-preco="139954.22" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-66m-1444415638987/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 780, QD 140, LT 16">RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 780, QD 140, LT 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-66m-1444415638987/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441563898721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-66m-1444415638987/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 780, QD 140, LT 16">RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 780, QD 140, LT 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -1137,11 +1754,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90133.64" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="90133.64" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="90133.64" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711560394/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 510, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 510, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711560394/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771156039421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711560394/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 510, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 510, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1156,11 +1783,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77043.32" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="77043.32" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="77043.32" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711507531/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711507531/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771150753121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711507531/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1175,11 +1812,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="78201.87" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712449780/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 507, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 507, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712449780/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771244978021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712449780/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 507, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 507, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1194,11 +1841,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79909.53" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="79909.53" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="79909.53" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787710710732/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 101, BL 03">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 101, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787710710732/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771071073221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787710710732/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 101, BL 03">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 101, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1213,11 +1870,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79939.69" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="79939.69" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="79939.69" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712513500/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 212, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 212, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712513500/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771251350021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712513500/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 212, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 212, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1232,11 +1899,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84306.67" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787709296553/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787709296553/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770929655321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-area-41m-8787709296553/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 401, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1251,11 +1928,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84306.67" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713405973/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 310, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 310, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713405973/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771340597321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787713405973/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 310, BL 06">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 310, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1270,11 +1957,21 @@
           </td>
         </tr>
         
-        <tr data-preco="135157.33" data-desconto="41.24" data-tipo="Casa">
+        <tr data-preco="135157.33" data-desconto="41.24" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.24" data-sort-preco="135157.33" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-84m-1444416380398/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 84 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 700, LT 01, QD 145">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 700, LT 01, QD 145</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-84m-1444416380398/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441638039821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-84m-1444416380398/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 84 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 700, LT 01, QD 145">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 700, LT 01, QD 145</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,2%</span></td>
           <td class="text-end">
@@ -1289,11 +1986,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111378.29" data-desconto="41.07" data-tipo="Casa">
+        <tr data-preco="111378.29" data-desconto="41.07" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.07" data-sort-preco="111378.29" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-70m-8444422013324/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO WALMOR GARCIA SOARES, N. 80,">RUA SARGENTO WALMOR GARCIA SOARES, N. 80,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-70m-8444422013324/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442201332421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-70m-8444422013324/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO WALMOR GARCIA SOARES, N. 80,">RUA SARGENTO WALMOR GARCIA SOARES, N. 80,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -1308,11 +2015,21 @@
           </td>
         </tr>
         
-        <tr data-preco="124342.96" data-desconto="41.07" data-tipo="Casa">
+        <tr data-preco="124342.96" data-desconto="41.07" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.07" data-sort-preco="124342.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-67m-8444426641478/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 67 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 400, LT 01, QD 144">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 400, LT 01, QD 144</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-67m-8444426641478/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442664147821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-67m-8444426641478/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 67 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 400, LT 01, QD 144">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 400, LT 01, QD 144</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -1327,11 +2044,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711690263/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 109, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 109, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711690263/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771169026321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787711690263/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 109, BL 01">RUA SARGENTO GERALDO PEDRO DE SOUZA, N. 80, Apto 109, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1346,11 +2073,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98272.44" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="98272.44" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="98272.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-45m-8444430531002/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO DELMAR HOLEMBACH, N. 20, QD 107 LT 01">RUA SARGENTO DELMAR HOLEMBACH, N. 20, QD 107 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-45m-8444430531002/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443053100221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-45m-8444430531002/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO DELMAR HOLEMBACH, N. 20, QD 107 LT 01">RUA SARGENTO DELMAR HOLEMBACH, N. 20, QD 107 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1365,11 +2102,21 @@
           </td>
         </tr>
         
-        <tr data-preco="105618.53" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="105618.53" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="105618.53" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444407921274/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE MANOEL LEONCIO DOS SANTOS, N. 60, CASA 91">RUA TENENTE MANOEL LEONCIO DOS SANTOS, N. 60, CASA 91</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444407921274/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440792127421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444407921274/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE MANOEL LEONCIO DOS SANTOS, N. 60, CASA 91">RUA TENENTE MANOEL LEONCIO DOS SANTOS, N. 60, CASA 91</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1384,11 +2131,21 @@
           </td>
         </tr>
         
-        <tr data-preco="120457.86" data-desconto="40.21" data-tipo="Prédio">
+        <tr data-preco="120457.86" data-desconto="40.21" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="40.21" data-sort-preco="120457.86" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/predio-2-quartos-area-69m-1444414437368/" class="fw-bold text-decoration-none text-dark d-block">Prédio (2 qto(s) • 69 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 570, QD 140, LT 16">RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 570, QD 140, LT 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/predio-2-quartos-area-69m-1444414437368/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441443736821.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/predio-2-quartos-area-69m-1444414437368/" class="fw-bold text-decoration-none text-dark d-block">Prédio (2 qto(s) • 69 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 570, QD 140, LT 16">RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 570, QD 140, LT 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,2%</span></td>
           <td class="text-end">
@@ -1403,11 +2160,21 @@
           </td>
         </tr>
         
-        <tr data-preco="113188.52" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="113188.52" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="113188.52" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710665150/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA SUBTENENTE M. H. DA C. RABELLO, N. 80, Apto 511, BL 04">AVENIDA SUBTENENTE M. H. DA C. RABELLO, N. 80, Apto 511, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710665150/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771066515021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787710665150/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA SUBTENENTE M. H. DA C. RABELLO, N. 80, Apto 511, BL 04">AVENIDA SUBTENENTE M. H. DA C. RABELLO, N. 80, Apto 511, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1422,11 +2189,21 @@
           </td>
         </tr>
         
-        <tr data-preco="125301.19" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="125301.19" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="125301.19" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444410841227/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 82, CS 13">RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 82, CS 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444410841227/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441084122721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-71m-8444410841227/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 71 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 82, CS 13">RUA CAPITAO ALENCAR BATISTA DE CARVALHO, N. 82, CS 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1441,11 +2218,21 @@
           </td>
         </tr>
         
-        <tr data-preco="157385.65" data-desconto="39.46" data-tipo="Prédio">
+        <tr data-preco="157385.65" data-desconto="39.46" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="39.46" data-sort-preco="157385.65" data-sort-financiamento="1">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/predio-2-quartos-area-76m-1444418784062/" class="fw-bold text-decoration-none text-dark d-block">Prédio (2 qto(s) • 76 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 960, QD 130, LT 07">RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 960, QD 130, LT 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/predio-2-quartos-area-76m-1444418784062/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441878406221.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/predio-2-quartos-area-76m-1444418784062/" class="fw-bold text-decoration-none text-dark d-block">Prédio (2 qto(s) • 76 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 960, QD 130, LT 07">RUA TENENTE ZILTON NASCIMENTO DE OLIVEIRA, N. 960, QD 130, LT 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,5%</span></td>
           <td class="text-end">
@@ -1460,11 +2247,21 @@
           </td>
         </tr>
         
-        <tr data-preco="145544.78" data-desconto="38.77" data-tipo="Casa">
+        <tr data-preco="145544.78" data-desconto="38.77" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="38.77" data-sort-preco="145544.78" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-73m-8444426601581/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 73 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARNALDO DA CONCEICAO FERNANDO, N. 130, CS 22, QD 130, LT 20">RUA ARNALDO DA CONCEICAO FERNANDO, N. 130, CS 22, QD 130, LT 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-73m-8444426601581/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442660158121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-73m-8444426601581/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 73 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARNALDO DA CONCEICAO FERNANDO, N. 130, CS 22, QD 130, LT 20">RUA ARNALDO DA CONCEICAO FERNANDO, N. 130, CS 22, QD 130, LT 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1479,11 +2276,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150898.04" data-desconto="38.77" data-tipo="Casa">
+        <tr data-preco="150898.04" data-desconto="38.77" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="38.77" data-sort-preco="150898.04" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-72m-8444430577614/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 225, CASA, 13914">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 225, CASA, 13914</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-72m-8444430577614/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443057761421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-72m-8444430577614/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 225, CASA, 13914">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 225, CASA, 13914</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1498,11 +2305,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132178.89" data-desconto="37.06" data-tipo="Casa">
+        <tr data-preco="132178.89" data-desconto="37.06" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="37.06" data-sort-preco="132178.89" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-80m-1444419526598/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 80 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SARGENTO ARNALDO DA CONCEICAO FERNANDO, N. 700, 13111">RUA SARGENTO ARNALDO DA CONCEICAO FERNANDO, N. 700, 13111</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-80m-1444419526598/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441952659821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-80m-1444419526598/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 80 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SARGENTO ARNALDO DA CONCEICAO FERNANDO, N. 700, 13111">RUA SARGENTO ARNALDO DA CONCEICAO FERNANDO, N. 700, 13111</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1517,11 +2334,21 @@
           </td>
         </tr>
         
-        <tr data-preco="146026.21" data-desconto="37.06" data-tipo="Casa">
+        <tr data-preco="146026.21" data-desconto="37.06" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="37.06" data-sort-preco="146026.21" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-area-79m-1444418864252/" class="fw-bold text-decoration-none text-dark d-block">Casa (79 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARNALDO DA CONCEICAO FERNANDO, N. 130, CS 24, LT 20, QD 130">RUA ARNALDO DA CONCEICAO FERNANDO, N. 130, CS 24, LT 20, QD 130</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-area-79m-1444418864252/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441886425221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-area-79m-1444418864252/" class="fw-bold text-decoration-none text-dark d-block">Casa (79 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARNALDO DA CONCEICAO FERNANDO, N. 130, CS 24, LT 20, QD 130">RUA ARNALDO DA CONCEICAO FERNANDO, N. 130, CS 24, LT 20, QD 130</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1536,11 +2363,21 @@
           </td>
         </tr>
         
-        <tr data-preco="141717.55" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="141717.55" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="141717.55" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712428430/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA SUBTENENTE MANOEL HENRIQUE DA CUNHA RABEL, N. 80, Apto 506, 506 1230501">AVENIDA SUBTENENTE MANOEL HENRIQUE DA CUNHA RABEL, N. 80, Apto 506, 506 1230501</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712428430/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771242843021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712428430/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA SUBTENENTE MANOEL HENRIQUE DA CUNHA RABEL, N. 80, Apto 506, 506 1230501">AVENIDA SUBTENENTE MANOEL HENRIQUE DA CUNHA RABEL, N. 80, Apto 506, 506 1230501</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1555,11 +2392,21 @@
           </td>
         </tr>
         
-        <tr data-preco="178717.32" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="178717.32" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="178717.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712161868/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA GERALDO PEDRO DE SOUZA, N. 80, Apto 212, BL 04">RUA GERALDO PEDRO DE SOUZA, N. 80, Apto 212, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712161868/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771216186821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/apartamento-2-quartos-area-41m-8787712161868/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA GERALDO PEDRO DE SOUZA, N. 80, Apto 212, BL 04">RUA GERALDO PEDRO DE SOUZA, N. 80, Apto 212, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1574,11 +2421,21 @@
           </td>
         </tr>
         
-        <tr data-preco="246110.71" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="246110.71" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="246110.71" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-area-67m-8444426914474/" class="fw-bold text-decoration-none text-dark d-block">Casa (67 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 430, LT 01 QD 144">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 430, LT 01 QD 144</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-area-67m-8444426914474/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442691447421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-area-67m-8444426914474/" class="fw-bold text-decoration-none text-dark d-block">Casa (67 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TENENTE HERMETO FIRMINO DA SILVA, N. 430, LT 01 QD 144">RUA TENENTE HERMETO FIRMINO DA SILVA, N. 430, LT 01 QD 144</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1593,11 +2450,21 @@
           </td>
         </tr>
         
-        <tr data-preco="263500.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="263500.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="263500.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-area-365m-1555521349170/" class="fw-bold text-decoration-none text-dark d-block">Casa (365 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MAJOR ENIO CAVALCANTE CALDAS, N. 18, LT08 QD155">RUA MAJOR ENIO CAVALCANTE CALDAS, N. 18, LT08 QD155</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-area-365m-1555521349170/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F155552134917021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-area-365m-1555521349170/" class="fw-bold text-decoration-none text-dark d-block">Casa (365 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MAJOR ENIO CAVALCANTE CALDAS, N. 18, LT08 QD155">RUA MAJOR ENIO CAVALCANTE CALDAS, N. 18, LT08 QD155</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1612,11 +2479,21 @@
           </td>
         </tr>
         
-        <tr data-preco="306578.84" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="306578.84" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="306578.84" data-sort-financiamento="0">
           <td>
-            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-72m-8444438176880/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA SUBTENENTE DILTON BARRADAS FRANCA, N. 810, LT01 QD135">AVENIDA SUBTENENTE DILTON BARRADAS FRANCA, N. 810, LT01 QD135</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-72m-8444438176880/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443817688021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/belford-roxo/sao-vicente/casa-2-quartos-area-72m-8444438176880/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA SUBTENENTE DILTON BARRADAS FRANCA, N. 810, LT01 QD135">AVENIDA SUBTENENTE DILTON BARRADAS FRANCA, N. 810, LT01 QD135</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1648,18 +2525,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1684,5 +2588,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

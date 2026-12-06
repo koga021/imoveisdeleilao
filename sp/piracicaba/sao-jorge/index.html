@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro SAO JORGE, PIRACICABA/SP - Até 50,5% OFF</title>
   <meta name="description" content="Lista completa com 42 imóveis da Caixa no bairro SAO JORGE em PIRACICABA/SP. Preços a partir de R$ 77.391,10 e descontos de até 50,5%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "PIRACICABA", "item": "https://imoveisparaleilao.com.br/sp/piracicaba/"}, {"@type": "ListItem", "position": 4, "name": "SAO JORGE", "item": "https://imoveisparaleilao.com.br/sp/piracicaba/sao-jorge/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • SP</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,5% OFF</span>
         </div>
+        
+        <a href="/sp/piracicaba/sao-jorge/terreno-area-261m-8444426291310/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442629131021.jpg" alt="Terreno em SAO JORGE, PIRACICABA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PIRACICABA / SP</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787710597227/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771059722721.jpg" alt="Apartamento em SAO JORGE, PIRACICABA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PIRACICABA / SP</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787714759019/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771475901921.jpg" alt="Casa em SAO JORGE, PIRACICABA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PIRACICABA / SP</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787715599813/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771559981321.jpg" alt="Casa em SAO JORGE, PIRACICABA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PIRACICABA / SP</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717987390/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771798739021.jpg" alt="Casa em SAO JORGE, PIRACICABA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PIRACICABA / SP</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717896092/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771789609221.jpg" alt="Casa em SAO JORGE, PIRACICABA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PIRACICABA / SP</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em SAO JORGE (42)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em SAO JORGE
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">42</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,57 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (42)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (24)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (17)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Terreno">Terreno (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="77391.10" data-desconto="50.49" data-tipo="Terreno">
+        <tr data-preco="77391.10" data-desconto="50.49" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="50.49" data-sort-preco="77391.10" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/terreno-area-261m-8444426291310/" class="fw-bold text-decoration-none text-dark d-block">Terreno (261 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA A, N. SN, LT 26 QD B">RUA A, N. SN, LT 26 QD B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/terreno-area-261m-8444426291310/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442629131021.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/terreno-area-261m-8444426291310/" class="fw-bold text-decoration-none text-dark d-block">Terreno (261 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA A, N. SN, LT 26 QD B">RUA A, N. SN, LT 26 QD B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -453,11 +710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787710597227/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 501, Apto 56, CJ N VG 56">RUA PRINCIPAL 01, N. 501, Apto 56, CJ N VG 56</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787710597227/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771059722721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787710597227/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 501, Apto 56, CJ N VG 56">RUA PRINCIPAL 01, N. 501, Apto 56, CJ N VG 56</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -472,11 +739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="1">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787714759019/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 800, CS 75">RUA PRINCIPAL 01, N. 800, CS 75</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787714759019/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771475901921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787714759019/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 800, CS 75">RUA PRINCIPAL 01, N. 800, CS 75</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -491,11 +768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="1">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787715599813/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 800, CS 60 CJ O VAGA 60">RUA ANDRES JOSE TUMANG, N. 800, CS 60 CJ O VAGA 60</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787715599813/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771559981321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787715599813/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 800, CS 60 CJ O VAGA 60">RUA ANDRES JOSE TUMANG, N. 800, CS 60 CJ O VAGA 60</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -510,11 +797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717987390/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 1001, CS 15 CJ D LOT AQUARIUS RUA PRINCIPAL">RUA ANDRES JOSE TUMANG, N. 1001, CS 15 CJ D LOT AQUARIUS RUA PRINCIPAL</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717987390/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771798739021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717987390/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 1001, CS 15 CJ D LOT AQUARIUS RUA PRINCIPAL">RUA ANDRES JOSE TUMANG, N. 1001, CS 15 CJ D LOT AQUARIUS RUA PRINCIPAL</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -529,11 +826,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96000.33" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="96000.33" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="96000.33" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717896092/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 1001, UND 111 PAV SUPERIOR CJ AB">RUA ANDRES JOSE TUMANG, N. 1001, UND 111 PAV SUPERIOR CJ AB</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717896092/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771789609221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717896092/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 1001, UND 111 PAV SUPERIOR CJ AB">RUA ANDRES JOSE TUMANG, N. 1001, UND 111 PAV SUPERIOR CJ AB</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -548,11 +855,21 @@
           </td>
         </tr>
         
-        <tr data-preco="97778.11" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="97778.11" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="97778.11" data-sort-financiamento="1">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-area-45m-8787711491066/" class="fw-bold text-decoration-none text-dark d-block">Casa (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 501, CS 99">RUA PRINCIPAL 01, N. 501, CS 99</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-area-45m-8787711491066/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771149106621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-area-45m-8787711491066/" class="fw-bold text-decoration-none text-dark d-block">Casa (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 501, CS 99">RUA PRINCIPAL 01, N. 501, CS 99</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -567,11 +884,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100400.77" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100400.77" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100400.77" data-sort-financiamento="1">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718837464/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 1001, Apto 154,">RUA ANDRES JOSE TUMANG, N. 1001, Apto 154,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718837464/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771883746421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718837464/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 1001, Apto 154,">RUA ANDRES JOSE TUMANG, N. 1001, Apto 154,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -586,11 +913,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717912438/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 1001, CS 16 CJ D">RUA ANDRES JOSE TUMANG, N. 1001, CS 16 CJ D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717912438/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771791243821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717912438/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 1001, CS 16 CJ D">RUA ANDRES JOSE TUMANG, N. 1001, CS 16 CJ D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -605,11 +942,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718594189/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL I, N. 1001, Apto 02, CJ A VG 02">RUA PRINCIPAL I, N. 1001, Apto 02, CJ A VG 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718594189/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771859418921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718594189/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL I, N. 1001, Apto 02, CJ A VG 02">RUA PRINCIPAL I, N. 1001, Apto 02, CJ A VG 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -624,11 +971,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102518.87" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="102518.87" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="102518.87" data-sort-financiamento="1">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717623878/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 1001, CS 03 PAV SUP CJTO A RUA PRINC 01 VG 0">RUA ANDRES JOSE TUMANG, N. 1001, CS 03 PAV SUP CJTO A RUA PRINC 01 VG 0</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717623878/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771762387821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717623878/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 1001, CS 03 PAV SUP CJTO A RUA PRINC 01 VG 0">RUA ANDRES JOSE TUMANG, N. 1001, CS 03 PAV SUP CJTO A RUA PRINC 01 VG 0</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -643,11 +1000,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104889.24" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718084121/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL I, N. 1001, Apto 85, CJ V VG 85">RUA PRINCIPAL I, N. 1001, Apto 85, CJ V VG 85</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718084121/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771808412121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718084121/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL I, N. 1001, Apto 85, CJ V VG 85">RUA PRINCIPAL I, N. 1001, Apto 85, CJ V VG 85</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -662,11 +1029,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104889.24" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718443385/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL I, N. 1001, Apto 90, CJ W VG 90">RUA PRINCIPAL I, N. 1001, Apto 90, CJ W VG 90</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718443385/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771844338521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718443385/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL I, N. 1001, Apto 90, CJ W VG 90">RUA PRINCIPAL I, N. 1001, Apto 90, CJ W VG 90</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -681,11 +1058,21 @@
           </td>
         </tr>
         
-        <tr data-preco="138000.00" data-desconto="40.00" data-tipo="Casa">
+        <tr data-preco="138000.00" data-desconto="40.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.00" data-sort-preco="138000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711992910/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 02, N. 130, CS 112 CONJ AB VG 112">RUA 02, N. 130, CS 112 CONJ AB VG 112</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711992910/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771199291021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711992910/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 02, N. 130, CS 112 CONJ AB VG 112">RUA 02, N. 130, CS 112 CONJ AB VG 112</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,0%</span></td>
           <td class="text-end">
@@ -700,11 +1087,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111816.50" data-sort-financiamento="1">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718467900/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 1, N. 1001, Apto 175, LOTEAMENTO AQUARIUS">RUA PRINCIPAL 1, N. 1001, Apto 175, LOTEAMENTO AQUARIUS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718467900/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771846790021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718467900/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 1, N. 1001, Apto 175, LOTEAMENTO AQUARIUS">RUA PRINCIPAL 1, N. 1001, Apto 175, LOTEAMENTO AQUARIUS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -719,11 +1116,21 @@
           </td>
         </tr>
         
-        <tr data-preco="117256.22" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="117256.22" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="117256.22" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787717741935/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL I, N. 1001, Apto 162, CJ A0 VG 162">RUA PRINCIPAL I, N. 1001, Apto 162, CJ A0 VG 162</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787717741935/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771774193521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787717741935/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL I, N. 1001, Apto 162, CJ A0 VG 162">RUA PRINCIPAL I, N. 1001, Apto 162, CJ A0 VG 162</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -738,11 +1145,21 @@
           </td>
         </tr>
         
-        <tr data-preco="154882.26" data-desconto="28.30" data-tipo="Apartamento">
+        <tr data-preco="154882.26" data-desconto="28.30" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="28.30" data-sort-preco="154882.26" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-64m-8787719420842/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 64 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1103, Apto 105, PAV TERREO VG 105">RUA PRINCIPAL 01, N. 1103, Apto 105, PAV TERREO VG 105</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-64m-8787719420842/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771942084221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-64m-8787719420842/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 64 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1103, Apto 105, PAV TERREO VG 105">RUA PRINCIPAL 01, N. 1103, Apto 105, PAV TERREO VG 105</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-28,3%</span></td>
           <td class="text-end">
@@ -757,11 +1174,21 @@
           </td>
         </tr>
         
-        <tr data-preco="118796.82" data-desconto="25.34" data-tipo="Apartamento">
+        <tr data-preco="118796.82" data-desconto="25.34" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="25.34" data-sort-preco="118796.82" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787711037381/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PAULO POMPERMAYER, N. 80, Apto 48, CJ L">RUA PAULO POMPERMAYER, N. 80, Apto 48, CJ L</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787711037381/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771103738121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787711037381/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PAULO POMPERMAYER, N. 80, Apto 48, CJ L">RUA PAULO POMPERMAYER, N. 80, Apto 48, CJ L</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-25,3%</span></td>
           <td class="text-end">
@@ -776,11 +1203,21 @@
           </td>
         </tr>
         
-        <tr data-preco="122961.22" data-desconto="25.04" data-tipo="Apartamento">
+        <tr data-preco="122961.22" data-desconto="25.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="25.04" data-sort-preco="122961.22" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787714912097/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 800, Apto 119, CJ AD">RUA PRINCIPAL 01, N. 800, Apto 119, CJ AD</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787714912097/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771491209721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787714912097/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 800, Apto 119, CJ AD">RUA PRINCIPAL 01, N. 800, Apto 119, CJ AD</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-25,0%</span></td>
           <td class="text-end">
@@ -795,11 +1232,21 @@
           </td>
         </tr>
         
-        <tr data-preco="127495.50" data-desconto="21.79" data-tipo="Casa">
+        <tr data-preco="127495.50" data-desconto="21.79" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="21.79" data-sort-preco="127495.50" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711004149/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 02, N. 80, CS 03 CJ A">RUA 02, N. 80, CS 03 CJ A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711004149/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771100414921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711004149/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 02, N. 80, CS 03 CJ A">RUA 02, N. 80, CS 03 CJ A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-21,8%</span></td>
           <td class="text-end">
@@ -814,11 +1261,21 @@
           </td>
         </tr>
         
-        <tr data-preco="184736.53" data-desconto="14.48" data-tipo="Apartamento">
+        <tr data-preco="184736.53" data-desconto="14.48" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="14.48" data-sort-preco="184736.53" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719801692/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1103, Apto 06, CJ B">RUA PRINCIPAL 01, N. 1103, Apto 06, CJ B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719801692/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771980169221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719801692/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1103, Apto 06, CJ B">RUA PRINCIPAL 01, N. 1103, Apto 06, CJ B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-14,5%</span></td>
           <td class="text-end">
@@ -833,11 +1290,21 @@
           </td>
         </tr>
         
-        <tr data-preco="141992.11" data-desconto="7.20" data-tipo="Casa">
+        <tr data-preco="141992.11" data-desconto="7.20" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="7.20" data-sort-preco="141992.11" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717624394/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 1001, CONJ AI VG 140">RUA ANDRES JOSE TUMANG, N. 1001, CONJ AI VG 140</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717624394/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771762439421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717624394/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 1001, CONJ AI VG 140">RUA ANDRES JOSE TUMANG, N. 1001, CONJ AI VG 140</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-7,2%</span></td>
           <td class="text-end">
@@ -852,11 +1319,21 @@
           </td>
         </tr>
         
-        <tr data-preco="142000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="142000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="142000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787710063869/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRICIPAL 01, N. 603, Apto 121, CONJ EE VG 121">RUA PRICIPAL 01, N. 603, Apto 121, CONJ EE VG 121</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787710063869/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771006386921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787710063869/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRICIPAL 01, N. 603, Apto 121, CONJ EE VG 121">RUA PRICIPAL 01, N. 603, Apto 121, CONJ EE VG 121</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -871,11 +1348,21 @@
           </td>
         </tr>
         
-        <tr data-preco="149448.69" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="149448.69" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="149448.69" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718197198/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1001, Apto 152, CJ AL">RUA PRINCIPAL 01, N. 1001, Apto 152, CJ AL</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718197198/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771819719821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787718197198/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1001, Apto 152, CJ AL">RUA PRINCIPAL 01, N. 1001, Apto 152, CJ AL</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -890,11 +1377,21 @@
           </td>
         </tr>
         
-        <tr data-preco="156543.58" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="156543.58" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="156543.58" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787716606155/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 900, Apto 19, CJ E VG 19">RUA ANDRES JOSE TUMANG, N. 900, Apto 19, CJ E VG 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787716606155/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771660615521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787716606155/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 900, Apto 19, CJ E VG 19">RUA ANDRES JOSE TUMANG, N. 900, Apto 19, CJ E VG 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -909,11 +1406,21 @@
           </td>
         </tr>
         
-        <tr data-preco="183000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="183000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="183000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787712538236/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PAULO POMPERMAYER, N. 80, Apto 11, CONJ C VG 11">RUA PAULO POMPERMAYER, N. 80, Apto 11, CONJ C VG 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787712538236/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771253823621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787712538236/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PAULO POMPERMAYER, N. 80, Apto 11, CONJ C VG 11">RUA PAULO POMPERMAYER, N. 80, Apto 11, CONJ C VG 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -928,11 +1435,21 @@
           </td>
         </tr>
         
-        <tr data-preco="189824.89" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="189824.89" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="189824.89" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711105956/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 603, UN 105 CJ AA VG GARAGEM 105">RUA ANDRES JOSE TUMANG, N. 603, UN 105 CJ AA VG GARAGEM 105</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711105956/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771110595621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787711105956/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 603, UN 105 CJ AA VG GARAGEM 105">RUA ANDRES JOSE TUMANG, N. 603, UN 105 CJ AA VG GARAGEM 105</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -947,11 +1464,21 @@
           </td>
         </tr>
         
-        <tr data-preco="190115.55" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="190115.55" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="190115.55" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787709865612/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 603, Apto 109, CONJ BB VG 109">RUA PRINCIPAL 01, N. 603, Apto 109, CONJ BB VG 109</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787709865612/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770986561221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787709865612/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 603, Apto 109, CONJ BB VG 109">RUA PRINCIPAL 01, N. 603, Apto 109, CONJ BB VG 109</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -966,11 +1493,21 @@
           </td>
         </tr>
         
-        <tr data-preco="191488.58" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="191488.58" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="191488.58" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787714602780/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RODOVIA SAMUEL DE C NEVES ANTIGA RUA PRINCIPAL 1, N. 800, Apto 12, CONJ C">RODOVIA SAMUEL DE C NEVES ANTIGA RUA PRINCIPAL 1, N. 800, Apto 12, CONJ C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787714602780/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771460278021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787714602780/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RODOVIA SAMUEL DE C NEVES ANTIGA RUA PRINCIPAL 1, N. 800, Apto 12, CONJ C">RODOVIA SAMUEL DE C NEVES ANTIGA RUA PRINCIPAL 1, N. 800, Apto 12, CONJ C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -985,11 +1522,21 @@
           </td>
         </tr>
         
-        <tr data-preco="193458.05" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="193458.05" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="193458.05" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717346408/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 900, CS 116 PAV SUPERIOR CONJ AC VG 116">RUA PRINCIPAL 01, N. 900, CS 116 PAV SUPERIOR CONJ AC VG 116</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717346408/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771734640821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787717346408/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 900, CS 116 PAV SUPERIOR CONJ AC VG 116">RUA PRINCIPAL 01, N. 900, CS 116 PAV SUPERIOR CONJ AC VG 116</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1004,11 +1551,21 @@
           </td>
         </tr>
         
-        <tr data-preco="197235.12" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="197235.12" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="197235.12" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787716603717/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RODOVIA SAMUEL DE CASTRO NEVES, N. 900, Apto 99, CJ Y">RODOVIA SAMUEL DE CASTRO NEVES, N. 900, Apto 99, CJ Y</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787716603717/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771660371721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787716603717/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RODOVIA SAMUEL DE CASTRO NEVES, N. 900, Apto 99, CJ Y">RODOVIA SAMUEL DE CASTRO NEVES, N. 900, Apto 99, CJ Y</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1023,11 +1580,21 @@
           </td>
         </tr>
         
-        <tr data-preco="204965.73" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="204965.73" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="204965.73" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719658300/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RODOVIA SAMUEL DE CASTRO NEVES, N. 1103, Apto 88, CJ V">RODOVIA SAMUEL DE CASTRO NEVES, N. 1103, Apto 88, CJ V</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719658300/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771965830021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719658300/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RODOVIA SAMUEL DE CASTRO NEVES, N. 1103, Apto 88, CJ V">RODOVIA SAMUEL DE CASTRO NEVES, N. 1103, Apto 88, CJ V</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1042,11 +1609,21 @@
           </td>
         </tr>
         
-        <tr data-preco="206628.68" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="206628.68" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="206628.68" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787719541666/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1103, CS 52 CJ M">RUA PRINCIPAL 01, N. 1103, CS 52 CJ M</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787719541666/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771954166621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787719541666/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1103, CS 52 CJ M">RUA PRINCIPAL 01, N. 1103, CS 52 CJ M</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1061,11 +1638,21 @@
           </td>
         </tr>
         
-        <tr data-preco="206628.69" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="206628.69" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="206628.69" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719495990/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RODOVIA SAMUEL DE CASTRO NEVES, N. 1103, Apto 124, CJ AE">RODOVIA SAMUEL DE CASTRO NEVES, N. 1103, Apto 124, CJ AE</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719495990/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771949599021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719495990/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RODOVIA SAMUEL DE CASTRO NEVES, N. 1103, Apto 124, CJ AE">RODOVIA SAMUEL DE CASTRO NEVES, N. 1103, Apto 124, CJ AE</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1080,11 +1667,21 @@
           </td>
         </tr>
         
-        <tr data-preco="210059.83" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="210059.83" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="210059.83" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787718098122/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1001, CS 68 PAV SUPERIOR CONJ Q VG 68">RUA PRINCIPAL 01, N. 1001, CS 68 PAV SUPERIOR CONJ Q VG 68</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787718098122/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771809812221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787718098122/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1001, CS 68 PAV SUPERIOR CONJ Q VG 68">RUA PRINCIPAL 01, N. 1001, CS 68 PAV SUPERIOR CONJ Q VG 68</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1099,11 +1696,21 @@
           </td>
         </tr>
         
-        <tr data-preco="211844.10" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="211844.10" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="211844.10" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787710805776/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 501, CS 30 TERREO CONJ H VG 30">RUA PRINCIPAL 01, N. 501, CS 30 TERREO CONJ H VG 30</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787710805776/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771080577621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-45m-8787710805776/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 501, CS 30 TERREO CONJ H VG 30">RUA PRINCIPAL 01, N. 501, CS 30 TERREO CONJ H VG 30</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1118,11 +1725,21 @@
           </td>
         </tr>
         
-        <tr data-preco="211873.65" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="211873.65" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="211873.65" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787720277055/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1103, Apto 87, VG87">RUA PRINCIPAL 01, N. 1103, Apto 87, VG87</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787720277055/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772027705521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787720277055/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1103, Apto 87, VG87">RUA PRINCIPAL 01, N. 1103, Apto 87, VG87</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1137,11 +1754,21 @@
           </td>
         </tr>
         
-        <tr data-preco="212623.82" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="212623.82" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="212623.82" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787712819774/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 501, Apto 58, CJ O">RUA ANDRES JOSE TUMANG, N. 501, Apto 58, CJ O</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787712819774/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771281977421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787712819774/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 501, Apto 58, CJ O">RUA ANDRES JOSE TUMANG, N. 501, Apto 58, CJ O</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1156,11 +1783,21 @@
           </td>
         </tr>
         
-        <tr data-preco="212655.11" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="212655.11" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="212655.11" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787720012809/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1103, Apto 24, CONJ F PAV SUPERIOR">RUA PRINCIPAL 01, N. 1103, Apto 24, CONJ F PAV SUPERIOR</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787720012809/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772001280921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787720012809/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1103, Apto 24, CONJ F PAV SUPERIOR">RUA PRINCIPAL 01, N. 1103, Apto 24, CONJ F PAV SUPERIOR</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1175,11 +1812,21 @@
           </td>
         </tr>
         
-        <tr data-preco="219931.78" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="219931.78" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="219931.78" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-area-61m-8787718228328/" class="fw-bold text-decoration-none text-dark d-block">Casa (61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRES JOSE TUMANG, N. 1001, VG 62">RUA ANDRES JOSE TUMANG, N. 1001, VG 62</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-area-61m-8787718228328/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771822832821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-area-61m-8787718228328/" class="fw-bold text-decoration-none text-dark d-block">Casa (61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRES JOSE TUMANG, N. 1001, VG 62">RUA ANDRES JOSE TUMANG, N. 1001, VG 62</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1194,11 +1841,21 @@
           </td>
         </tr>
         
-        <tr data-preco="241060.61" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="241060.61" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="241060.61" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-86m-8787719013066/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 86 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1001, CS 25 CONJ G LOT AQUARIUS">RUA PRINCIPAL 01, N. 1001, CS 25 CONJ G LOT AQUARIUS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-86m-8787719013066/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771901306621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/casa-2-quartos-area-86m-8787719013066/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 86 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1001, CS 25 CONJ G LOT AQUARIUS">RUA PRINCIPAL 01, N. 1001, CS 25 CONJ G LOT AQUARIUS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1213,11 +1870,21 @@
           </td>
         </tr>
         
-        <tr data-preco="244668.65" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="244668.65" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="244668.65" data-sort-financiamento="0">
           <td>
-            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719558054/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRINCIPAL 01, N. 1103, Apto 42, VG42">RUA PRINCIPAL 01, N. 1103, Apto 42, VG42</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719558054/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771955805421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/piracicaba/sao-jorge/apartamento-2-quartos-area-45m-8787719558054/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRINCIPAL 01, N. 1103, Apto 42, VG42">RUA PRINCIPAL 01, N. 1103, Apto 42, VG42</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1249,18 +1916,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1285,5 +1979,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

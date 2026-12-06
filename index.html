@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em Leilão e Venda Direta com até 90,0% de Desconto | Imóveis para Leilão</title>
   <meta name="description" content="Explore 23.788 imóveis da Caixa disponíveis hoje no Brasil com descontos de até 90,0%. Compare preços, avaliação, histórico de quedas e financiamento por estado, cidade e bairro.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Imóveis para Leilão", "url": "https://imoveisparaleilao.com.br/", "description": "Explore 23.788 imóveis da Caixa disponíveis hoje no Brasil com descontos de até 90,0%. Compare preços, avaliação, histórico de quedas e financiamento por estado, cidade e bairro."}</script>
@@ -186,6 +341,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-joao-de-meriti/parque-sao-nicolau/casa-3-quartos-area-402m-1444400631558/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440063155821.jpg" alt="Casa em PARQUE SAO NICOLAU, SAO JOAO DE MERITI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO JOAO DE MERITI / RJ</div>
@@ -223,6 +389,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • RO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/ro/porto-velho/cidade-jardim/terreno-area-5650m-10012278/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001001227821.jpg" alt="Terreno em CIDADE JARDIM, PORTO VELHO/RO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PORTO VELHO / RO</div>
@@ -260,6 +437,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/santa-luzia/casa-1-quartos-area-30m-8444413541780/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441354178021.jpg" alt="Casa em SANTA LUZIA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -297,6 +485,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/marambaia/casa-2-quartos-area-38m-8444426718799/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442671879921.jpg" alt="Casa em MARAMBAIA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -334,6 +533,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/ipiiba/casa-area-36m-8444418800899/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441880089921.jpg" alt="Casa em IPIIBA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -371,6 +581,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/ipiiba/casa-1-quartos-area-36m-8444418166227/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441816622721.jpg" alt="Casa em IPIIBA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -408,6 +629,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/jardim-catarina/casa-1-quartos-area-29m-8444411588355/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441158835521.jpg" alt="Casa em JARDIM CATARINA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -445,6 +677,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/jardim-catarina/casa-2-quartos-area-54m-8444420397044/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442039704421.jpg" alt="Casa em JARDIM CATARINA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -482,6 +725,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/porto-do-rosa/apartamento-2-quartos-area-79m-8444419163450/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441916345021.jpg" alt="Apartamento em PORTO DO ROSA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -519,6 +773,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/belford-roxo/piam/casa-2-quartos-area-116m-8444401357466/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440135746621.jpg" alt="Casa em PIAM, BELFORD ROXO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BELFORD ROXO / RJ</div>
@@ -556,6 +821,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/porto-do-rosa/casa-2-quartos-area-103m-8555514112347/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551411234721.jpg" alt="Casa em PORTO DO ROSA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -593,6 +869,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cavalcanti/apartamento-2-quartos-area-51m-8283470003560/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F828347000356021.jpg" alt="Apartamento em CAVALCANTI, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -641,20 +928,40 @@
             <p class="text-muted small mb-0">Selecione um estado para visualizar todas as cidades, bairros e imóveis disponíveis.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Estado (UF)</th>
-                  <th class="text-center">Imóveis Ativos</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
-                  <th class="text-center d-none d-md-table-cell">Com Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Estado">
+                      <span>Estado (UF)</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Imóveis Ativos">
+                      <span>Imóveis Ativos</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Com Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="Rio de Janeiro" data-sort-total="8559" data-sort-desconto="90.01" data-sort-preco="11300.00" data-sort-financiamento="1877">
           <td class="fw-bold">
             <a href="/rj/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">RJ</span>
@@ -672,7 +979,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="São Paulo" data-sort-total="3727" data-sort-desconto="71.12" data-sort-preco="25396.01" data-sort-financiamento="703">
           <td class="fw-bold">
             <a href="/sp/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">SP</span>
@@ -690,7 +997,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Goiás" data-sort-total="3252" data-sort-desconto="84.85" data-sort-preco="10908.29" data-sort-financiamento="521">
           <td class="fw-bold">
             <a href="/go/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">GO</span>
@@ -708,7 +1015,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Rio Grande do Sul" data-sort-total="1295" data-sort-desconto="89.93" data-sort-preco="17450.50" data-sort-financiamento="182">
           <td class="fw-bold">
             <a href="/rs/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">RS</span>
@@ -726,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Minas Gerais" data-sort-total="1012" data-sort-desconto="64.55" data-sort-preco="25560.07" data-sort-financiamento="146">
           <td class="fw-bold">
             <a href="/mg/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">MG</span>
@@ -744,7 +1051,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Pernambuco" data-sort-total="797" data-sort-desconto="83.44" data-sort-preco="16185.06" data-sort-financiamento="354">
           <td class="fw-bold">
             <a href="/pe/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">PE</span>
@@ -762,7 +1069,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Bahia" data-sort-total="794" data-sort-desconto="78.84" data-sort-preco="16555.95" data-sort-financiamento="172">
           <td class="fw-bold">
             <a href="/ba/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">BA</span>
@@ -780,7 +1087,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Paraíba" data-sort-total="547" data-sort-desconto="78.95" data-sort-preco="17016.70" data-sort-financiamento="205">
           <td class="fw-bold">
             <a href="/pb/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">PB</span>
@@ -798,7 +1105,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Piauí" data-sort-total="500" data-sort-desconto="83.38" data-sort-preco="13454.64" data-sort-financiamento="215">
           <td class="fw-bold">
             <a href="/pi/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">PI</span>
@@ -816,7 +1123,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Ceará" data-sort-total="482" data-sort-desconto="81.54" data-sort-preco="7753.96" data-sort-financiamento="184">
           <td class="fw-bold">
             <a href="/ce/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">CE</span>
@@ -834,7 +1141,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Paraná" data-sort-total="472" data-sort-desconto="66.42" data-sort-preco="37567.06" data-sort-financiamento="118">
           <td class="fw-bold">
             <a href="/pr/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">PR</span>
@@ -852,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Rio Grande do Norte" data-sort-total="437" data-sort-desconto="88.15" data-sort-preco="6646.25" data-sort-financiamento="148">
           <td class="fw-bold">
             <a href="/rn/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">RN</span>
@@ -870,7 +1177,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Sergipe" data-sort-total="308" data-sort-desconto="78.14" data-sort-preco="9313.14" data-sort-financiamento="83">
           <td class="fw-bold">
             <a href="/se/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">SE</span>
@@ -888,7 +1195,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Pará" data-sort-total="270" data-sort-desconto="74.82" data-sort-preco="31045.40" data-sort-financiamento="44">
           <td class="fw-bold">
             <a href="/pa/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">PA</span>
@@ -906,7 +1213,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Mato Grosso do Sul" data-sort-total="248" data-sort-desconto="60.83" data-sort-preco="47776.82" data-sort-financiamento="61">
           <td class="fw-bold">
             <a href="/ms/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">MS</span>
@@ -924,7 +1231,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Amazonas" data-sort-total="199" data-sort-desconto="72.15" data-sort-preco="19389.45" data-sort-financiamento="88">
           <td class="fw-bold">
             <a href="/am/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">AM</span>
@@ -942,7 +1249,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Santa Catarina" data-sort-total="187" data-sort-desconto="79.79" data-sort-preco="47111.31" data-sort-financiamento="27">
           <td class="fw-bold">
             <a href="/sc/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">SC</span>
@@ -960,7 +1267,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Mato Grosso" data-sort-total="185" data-sort-desconto="81.19" data-sort-preco="18814.10" data-sort-financiamento="65">
           <td class="fw-bold">
             <a href="/mt/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">MT</span>
@@ -978,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Maranhão" data-sort-total="182" data-sort-desconto="82.49" data-sort-preco="24926.87" data-sort-financiamento="64">
           <td class="fw-bold">
             <a href="/ma/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">MA</span>
@@ -996,7 +1303,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Alagoas" data-sort-total="103" data-sort-desconto="65.66" data-sort-preco="23207.38" data-sort-financiamento="17">
           <td class="fw-bold">
             <a href="/al/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">AL</span>
@@ -1014,7 +1321,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Distrito Federal" data-sort-total="102" data-sort-desconto="57.26" data-sort-preco="75884.78" data-sort-financiamento="29">
           <td class="fw-bold">
             <a href="/df/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">DF</span>
@@ -1032,7 +1339,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Espírito Santo" data-sort-total="46" data-sort-desconto="66.42" data-sort-preco="34132.20" data-sort-financiamento="6">
           <td class="fw-bold">
             <a href="/es/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">ES</span>
@@ -1050,7 +1357,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Rondônia" data-sort-total="36" data-sort-desconto="90.01" data-sort-preco="76618.21" data-sort-financiamento="9">
           <td class="fw-bold">
             <a href="/ro/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">RO</span>
@@ -1068,7 +1375,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Tocantins" data-sort-total="23" data-sort-desconto="63.37" data-sort-preco="35749.30" data-sort-financiamento="8">
           <td class="fw-bold">
             <a href="/to/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">TO</span>
@@ -1086,7 +1393,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Acre" data-sort-total="17" data-sort-desconto="73.78" data-sort-preco="39344.06" data-sort-financiamento="4">
           <td class="fw-bold">
             <a href="/ac/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">AC</span>
@@ -1104,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Amapá" data-sort-total="4" data-sort-desconto="45.35" data-sort-preco="98383.08" data-sort-financiamento="2">
           <td class="fw-bold">
             <a href="/ap/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">AP</span>
@@ -1122,7 +1429,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="Roraima" data-sort-total="4" data-sort-desconto="44.11" data-sort-preco="67068.27" data-sort-financiamento="1">
           <td class="fw-bold">
             <a href="/rr/" class="text-decoration-none text-dark d-flex align-items-center gap-2">
               <span class="badge bg-primary rounded-2">RR</span>
@@ -1371,5 +1678,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

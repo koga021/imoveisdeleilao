@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro BELA VISTA, ITABORAI/RJ - Até 60,4% OFF</title>
   <meta name="description" content="Lista completa com 72 imóveis da Caixa no bairro BELA VISTA em ITABORAI/RJ. Preços a partir de R$ 60.728,44 e descontos de até 60,4%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "ITABORAI", "item": "https://imoveisparaleilao.com.br/rj/itaborai/"}, {"@type": "ListItem", "position": 4, "name": "BELA VISTA", "item": "https://imoveisparaleilao.com.br/rj/itaborai/bela-vista/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,4% OFF</span>
         </div>
+        
+        <a href="/rj/itaborai/bela-vista/apartamento-area-63m-8444411983220/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441198322021.jpg" alt="Apartamento em BELA VISTA, ITABORAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITABORAI / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-52,5% OFF</span>
         </div>
+        
+        <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705501675/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770550167521.jpg" alt="Apartamento em BELA VISTA, ITABORAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITABORAI / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,9% OFF</span>
         </div>
+        
+        <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787712420189/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771242018921.jpg" alt="Apartamento em BELA VISTA, ITABORAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITABORAI / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,1% OFF</span>
         </div>
+        
+        <a href="/rj/itaborai/bela-vista/apartamento-1-quartos-area-41m-8787707134246/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770713424621.jpg" alt="Apartamento em BELA VISTA, ITABORAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITABORAI / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,1% OFF</span>
         </div>
+        
+        <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711559647/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771155964721.jpg" alt="Apartamento em BELA VISTA, ITABORAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITABORAI / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,1% OFF</span>
         </div>
+        
+        <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711319433/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771131943321.jpg" alt="Apartamento em BELA VISTA, ITABORAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITABORAI / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em BELA VISTA (72)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em BELA VISTA
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">72</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,57 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (72)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (68)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (3)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Terreno">Terreno (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="65161.03" data-desconto="60.39" data-tipo="Apartamento">
+        <tr data-preco="65161.03" data-desconto="60.39" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.39" data-sort-preco="65161.03" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-area-63m-8444411983220/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (63 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VI, N. SN, Apto 402, LT 28, QD 7">RUA VI, N. SN, Apto 402, LT 28, QD 7</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-area-63m-8444411983220/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441198322021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-area-63m-8444411983220/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (63 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VI, N. SN, Apto 402, LT 28, QD 7">RUA VI, N. SN, Apto 402, LT 28, QD 7</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,4%</span></td>
           <td class="text-end">
@@ -453,11 +710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66491.01" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="66491.01" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="66491.01" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705501675/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 103, BL 07, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 103, BL 07, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705501675/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770550167521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705501675/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 103, BL 07, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 103, BL 07, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -472,11 +739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87060.57" data-desconto="51.91" data-tipo="Apartamento">
+        <tr data-preco="87060.57" data-desconto="51.91" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.91" data-sort-preco="87060.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787712420189/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 106, BL 02, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 106, BL 02, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787712420189/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771242018921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787712420189/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 106, BL 02, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 106, BL 02, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,9%</span></td>
           <td class="text-end">
@@ -491,11 +768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69424.44" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="69424.44" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="69424.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-1-quartos-area-41m-8787707134246/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 104, BL 03, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 104, BL 03, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-1-quartos-area-41m-8787707134246/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770713424621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-1-quartos-area-41m-8787707134246/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 104, BL 03, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 104, BL 03, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -510,11 +797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74313.48" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="74313.48" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="74313.48" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711559647/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 203, BL 06, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 203, BL 06, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711559647/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771155964721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711559647/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 203, BL 06, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 203, BL 06, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -529,11 +826,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74802.38" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="74802.38" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="74802.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711319433/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 408, BL 05, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 408, BL 05, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711319433/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771131943321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711319433/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 408, BL 05, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 408, BL 05, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -548,11 +855,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60728.44" data-desconto="50.82" data-tipo="Terreno">
+        <tr data-preco="60728.44" data-desconto="50.82" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="50.82" data-sort-preco="60728.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/terreno-2-quartos-area-41m-8787711133330/" class="fw-bold text-decoration-none text-dark d-block">Terreno (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QD A, N. SN, CS 36">QD A, N. SN, CS 36</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/terreno-2-quartos-area-41m-8787711133330/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771113333021.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/terreno-2-quartos-area-41m-8787711133330/" class="fw-bold text-decoration-none text-dark d-block">Terreno (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QD A, N. SN, CS 36">QD A, N. SN, CS 36</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -567,11 +884,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74425.23" data-desconto="49.72" data-tipo="Apartamento">
+        <tr data-preco="74425.23" data-desconto="49.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.72" data-sort-preco="74425.23" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705194454/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 207, BL 06, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 207, BL 06, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705194454/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770519445421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705194454/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 207, BL 06, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 207, BL 06, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,7%</span></td>
           <td class="text-end">
@@ -586,11 +913,21 @@
           </td>
         </tr>
         
-        <tr data-preco="118789.25" data-desconto="49.46" data-tipo="Casa">
+        <tr data-preco="118789.25" data-desconto="49.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.46" data-sort-preco="118789.25" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-52m-8787714935577/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. 1515, FRAÇÃO 17 QD L">RUA DONA BELA, N. 1515, FRAÇÃO 17 QD L</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-52m-8787714935577/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771493557721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-52m-8787714935577/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. 1515, FRAÇÃO 17 QD L">RUA DONA BELA, N. 1515, FRAÇÃO 17 QD L</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -605,11 +942,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76772.35" data-desconto="48.13" data-tipo="Apartamento">
+        <tr data-preco="76772.35" data-desconto="48.13" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.13" data-sort-preco="76772.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-54m-8444410944107/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VI, N. SN, Apto 201, LT 28 QD 7">RUA VI, N. SN, Apto 201, LT 28 QD 7</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-54m-8444410944107/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441094410721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-54m-8444410944107/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VI, N. SN, Apto 201, LT 28 QD 7">RUA VI, N. SN, Apto 201, LT 28 QD 7</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -624,11 +971,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100857.22" data-desconto="47.12" data-tipo="Apartamento">
+        <tr data-preco="100857.22" data-desconto="47.12" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.12" data-sort-preco="100857.22" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708610432/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 102, BL 08, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 08, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708610432/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770861043221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708610432/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 102, BL 08, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 08, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,1%</span></td>
           <td class="text-end">
@@ -643,11 +1000,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79621.59" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="79621.59" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="79621.59" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710995664/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 303, BL 07, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 303, BL 07, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710995664/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771099566421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710995664/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 303, BL 07, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 303, BL 07, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -662,11 +1029,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85333.62" data-desconto="46.67" data-tipo="Apartamento">
+        <tr data-preco="85333.62" data-desconto="46.67" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.67" data-sort-preco="85333.62" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709178631/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 304, BL 08, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 304, BL 08, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709178631/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770917863121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709178631/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 304, BL 08, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 304, BL 08, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -681,11 +1058,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81232.99" data-desconto="45.85" data-tipo="Apartamento">
+        <tr data-preco="81232.99" data-desconto="45.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.85" data-sort-preco="81232.99" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703037190/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 404, BL 05, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 404, BL 05, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703037190/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770303719021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703037190/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 404, BL 05, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 404, BL 05, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -700,11 +1087,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82261.67" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="82261.67" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="82261.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787718143390/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 403, BL 11, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 403, BL 11, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787718143390/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771814339021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787718143390/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 403, BL 11, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 403, BL 11, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -719,11 +1116,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92882.92" data-desconto="45.19" data-tipo="Apartamento">
+        <tr data-preco="92882.92" data-desconto="45.19" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.19" data-sort-preco="92882.92" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708596561/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 306, BL 02, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 306, BL 02, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708596561/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770859656121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708596561/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 306, BL 02, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 306, BL 02, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,2%</span></td>
           <td class="text-end">
@@ -738,11 +1145,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86070.28" data-desconto="44.83" data-tipo="Apartamento">
+        <tr data-preco="86070.28" data-desconto="44.83" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.83" data-sort-preco="86070.28" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713225894/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 403, BL 02, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 403, BL 02, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713225894/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771322589421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713225894/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 403, BL 02, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 403, BL 02, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -757,11 +1174,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83428.47" data-desconto="44.39" data-tipo="Apartamento">
+        <tr data-preco="83428.47" data-desconto="44.39" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.39" data-sort-preco="83428.47" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711345221/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 203, BL 04, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 203, BL 04, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711345221/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771134522121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711345221/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 203, BL 04, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 203, BL 04, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,4%</span></td>
           <td class="text-end">
@@ -776,11 +1203,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95393.27" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="95393.27" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="95393.27" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703096510/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 401, BL 01, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 401, BL 01, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703096510/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770309651021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703096510/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 401, BL 01, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 401, BL 01, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -795,11 +1232,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75117.23" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="75117.23" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="75117.23" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708721200/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 405, BL 01, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 405, BL 01, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708721200/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770872120021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708721200/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 405, BL 01, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 405, BL 01, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -814,11 +1261,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76246.82" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="76246.82" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="76246.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711807217/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 302, BL 09, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 302, BL 09, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711807217/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771180721721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711807217/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 302, BL 09, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 302, BL 09, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -833,11 +1290,21 @@
           </td>
         </tr>
         
-        <tr data-preco="140256.35" data-desconto="43.52" data-tipo="Casa">
+        <tr data-preco="140256.35" data-desconto="43.52" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.52" data-sort-preco="140256.35" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-69m-1555520778701/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 69 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. S/N, CS08, QD04">RUA DONA BELA, N. S/N, CS08, QD04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-69m-1555520778701/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F155552077870121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-69m-1555520778701/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 69 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. S/N, CS08, QD04">RUA DONA BELA, N. S/N, CS08, QD04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -852,11 +1319,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84596.47" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="84596.47" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="84596.47" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709681074/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 308, BL 05, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 308, BL 05, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709681074/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770968107421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709681074/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 308, BL 05, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 308, BL 05, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -871,11 +1348,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63448.38" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="63448.38" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="63448.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705113381/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 102, BL 01, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 01, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705113381/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770511338121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787705113381/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 102, BL 01, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 01, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -890,11 +1377,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71292.20" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="71292.20" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="71292.20" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710304106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 402, BL 10, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 402, BL 10, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710304106/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771030410621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710304106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 402, BL 10, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 402, BL 10, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -909,11 +1406,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98402.33" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="98402.33" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="98402.33" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710783586/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 102, BL 07, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 07, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710783586/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771078358621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710783586/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 102, BL 07, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 07, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -928,11 +1435,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73567.68" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="73567.68" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="73567.68" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710553700/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 401, BL 10, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 401, BL 10, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710553700/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771055370021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710553700/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 401, BL 10, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 401, BL 10, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -947,11 +1464,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74146.96" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="74146.96" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="74146.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787704193446/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 201, BL 07, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 201, BL 07, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787704193446/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770419344621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787704193446/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 201, BL 07, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 201, BL 07, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -966,11 +1493,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74146.96" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="74146.96" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="74146.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708084129/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 403, BL 03, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 403, BL 03, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708084129/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770808412921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708084129/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 403, BL 03, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 403, BL 03, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -985,11 +1522,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74146.96" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="74146.96" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="74146.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709748730/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 403, BL 01, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 403, BL 01, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709748730/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770974873021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709748730/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 403, BL 01, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 403, BL 01, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1004,11 +1551,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75305.50" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="75305.50" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="75305.50" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703103907/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 408, BL 04, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 408, BL 04, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703103907/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770310390721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703103907/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 408, BL 04, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 408, BL 04, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1023,11 +1580,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77622.60" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="77622.60" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="77622.60" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703676575/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 102, BL 02, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 02, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703676575/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770367657521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703676575/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 102, BL 02, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 02, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1042,11 +1609,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="78201.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707572685/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 405, BL 02, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 405, BL 02, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707572685/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770757268521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707572685/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 405, BL 02, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 405, BL 02, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1061,11 +1638,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84644.88" data-desconto="41.63" data-tipo="Apartamento">
+        <tr data-preco="84644.88" data-desconto="41.63" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.63" data-sort-preco="84644.88" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-1787700775485/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 107, BL 04, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 107, BL 04, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-1787700775485/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770077548521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-1787700775485/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 107, BL 04, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 107, BL 04, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,6%</span></td>
           <td class="text-end">
@@ -1080,11 +1667,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707022103/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. 1274, Apto 406, BLOCO 3">RUA DONA BELA, N. 1274, Apto 406, BLOCO 3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707022103/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770702210321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707022103/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. 1274, Apto 406, BLOCO 3">RUA DONA BELA, N. 1274, Apto 406, BLOCO 3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1099,11 +1696,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710629773/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 401, BL 05, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 401, BL 05, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710629773/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771062977321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710629773/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 401, BL 05, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 401, BL 05, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1118,11 +1725,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711263128/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 307, BL 10, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 307, BL 10, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711263128/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771126312821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787711263128/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 307, BL 10, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 307, BL 10, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1137,11 +1754,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84306.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703871823/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. 800, Apto 404, BL 03 GLB 5A1">RUA DONA BELA, N. 800, Apto 404, BL 03 GLB 5A1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703871823/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770387182321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703871823/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. 800, Apto 404, BL 03 GLB 5A1">RUA DONA BELA, N. 800, Apto 404, BL 03 GLB 5A1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1156,11 +1783,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85184.87" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="85184.87" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="85184.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707691536/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 305, BLOCO 07">RUA DONA BELA, N. SN, Apto 305, BLOCO 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707691536/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770769153621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707691536/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 305, BLOCO 07">RUA DONA BELA, N. SN, Apto 305, BLOCO 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1175,11 +1812,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787702919008/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 107, BL 02, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 107, BL 02, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787702919008/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770291900821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787702919008/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 107, BL 02, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 107, BL 02, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1194,11 +1841,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-area-41m-8787711733809/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 206, BLOCO 09">RUA DONA BELA, N. SN, Apto 206, BLOCO 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-area-41m-8787711733809/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771173380921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-area-41m-8787711733809/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 206, BLOCO 09">RUA DONA BELA, N. SN, Apto 206, BLOCO 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1213,11 +1870,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713180866/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. 1274, Apto 407, BLOCO 3">RUA DONA BELA, N. 1274, Apto 407, BLOCO 3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713180866/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771318086621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713180866/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. 1274, Apto 407, BLOCO 3">RUA DONA BELA, N. 1274, Apto 407, BLOCO 3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1232,11 +1899,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787717671481/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 208, BL 04, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 208, BL 04, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787717671481/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771767148121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787717671481/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 208, BL 04, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 208, BL 04, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1251,11 +1928,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="88404.91" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713199087/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 401, BL 2">RUA DONA BELA, N. SN, Apto 401, BL 2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713199087/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771319908721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713199087/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 401, BL 2">RUA DONA BELA, N. SN, Apto 401, BL 2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1270,11 +1957,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="88404.91" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713203548/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 104, BL 03, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 104, BL 03, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713203548/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771320354821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713203548/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 104, BL 03, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 104, BL 03, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1289,11 +1986,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="88404.91" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719331505/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 106, BL 06">RUA DONA BELA, N. SN, Apto 106, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719331505/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771933150521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719331505/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 106, BL 06">RUA DONA BELA, N. SN, Apto 106, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1308,11 +2015,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111494.98" data-desconto="41.07" data-tipo="Apartamento">
+        <tr data-preco="111494.98" data-desconto="41.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.07" data-sort-preco="111494.98" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719460690/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 204, BL 07, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 204, BL 07, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719460690/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771946069021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719460690/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 204, BL 07, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 204, BL 07, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -1327,11 +2044,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709674337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 302, BL 04, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 302, BL 04, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709674337/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770967433721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787709674337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 302, BL 04, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 302, BL 04, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1346,11 +2073,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96296.62" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="96296.62" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="96296.62" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787712791519/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 202, BL 05, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 202, BL 05, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787712791519/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771279151921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787712791519/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 202, BL 05, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 202, BL 05, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1365,11 +2102,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98370.70" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="98370.70" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="98370.70" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719551890/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 306, BL 06, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 306, BL 06, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719551890/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771955189021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787719551890/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 306, BL 06, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 306, BL 06, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1384,11 +2131,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99823.75" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="99823.75" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="99823.75" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708112726/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 308, BL 01, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 308, BL 01, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708112726/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770811272621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708112726/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 308, BL 01, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 308, BL 01, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1403,11 +2160,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99823.75" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="99823.75" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="99823.75" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710321256/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 304, BL 09, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 304, BL 09, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710321256/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771032125621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710321256/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 304, BL 09, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 304, BL 09, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1422,11 +2189,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100413.97" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100413.97" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100413.97" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703250721/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 201, BL 03, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 201, BL 03, GLEBA 5-A1, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703250721/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770325072121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787703250721/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 201, BL 03, GLEBA 5-A1, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 201, BL 03, GLEBA 5-A1, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1441,11 +2218,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707075452/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 404, BL 02, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 404, BL 02, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707075452/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770707545221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787707075452/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 404, BL 02, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 404, BL 02, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1460,11 +2247,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710379483/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 102, BL 10, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 10, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710379483/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771037948321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710379483/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 102, BL 10, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 10, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1479,11 +2276,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787716981223/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. 0, Apto 204, BL 05, PAV 2">RUA DONA BELA, N. 0, Apto 204, BL 05, PAV 2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787716981223/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771698122321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787716981223/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. 0, Apto 204, BL 05, PAV 2">RUA DONA BELA, N. 0, Apto 204, BL 05, PAV 2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1498,11 +2305,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104889.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713190357/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 305, BL01">RUA DONA BELA, N. SN, Apto 305, BL01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713190357/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771319035721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713190357/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 305, BL01">RUA DONA BELA, N. SN, Apto 305, BL01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1517,11 +2334,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107555.92" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="107555.92" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="107555.92" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787702927884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 105, BLOCO 03">RUA DONA BELA, N. SN, Apto 105, BLOCO 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787702927884/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770292788421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787702927884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 105, BLOCO 03">RUA DONA BELA, N. SN, Apto 105, BLOCO 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1536,11 +2363,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107555.92" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="107555.92" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="107555.92" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710546665/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 408, BL 05, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 408, BL 05, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710546665/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771054666521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787710546665/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 408, BL 05, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 408, BL 05, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1555,11 +2392,21 @@
           </td>
         </tr>
         
-        <tr data-preco="242598.72" data-desconto="40.47" data-tipo="Casa">
+        <tr data-preco="242598.72" data-desconto="40.47" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.47" data-sort-preco="242598.72" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-179m-1081100000691/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 179 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. 1950, CS 16, QD 01, RUA B">RUA DONA BELA, N. 1950, CS 16, QD 01, RUA B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-179m-1081100000691/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F108110000069121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/casa-2-quartos-area-179m-1081100000691/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 179 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. 1950, CS 16, QD 01, RUA B">RUA DONA BELA, N. 1950, CS 16, QD 01, RUA B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,5%</span></td>
           <td class="text-end">
@@ -1574,11 +2421,21 @@
           </td>
         </tr>
         
-        <tr data-preco="146264.23" data-desconto="40.31" data-tipo="Apartamento">
+        <tr data-preco="146264.23" data-desconto="40.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.31" data-sort-preco="146264.23" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708439997/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 206, BL 03, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 206, BL 03, GLEBA 5-A4, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708439997/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770843999721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787708439997/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 206, BL 03, GLEBA 5-A4, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 206, BL 03, GLEBA 5-A4, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,3%</span></td>
           <td class="text-end">
@@ -1593,11 +2450,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111816.50" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715298775/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 203, BL 02, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 203, BL 02, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715298775/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771529877521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715298775/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 203, BL 02, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 203, BL 02, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1612,11 +2479,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112602.24" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="112602.24" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="112602.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713861618/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 401, BL 03, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 401, BL 03, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713861618/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771386161821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713861618/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 401, BL 03, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 401, BL 03, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1631,11 +2508,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112602.24" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="112602.24" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="112602.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715178940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 206, BL 02">RUA DONA BELA, N. SN, Apto 206, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715178940/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771517894021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715178940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 206, BL 02">RUA DONA BELA, N. SN, Apto 206, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1650,11 +2537,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112602.24" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="112602.24" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="112602.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787721093292/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 101, BL 04">RUA DONA BELA, N. SN, Apto 101, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787721093292/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772109329221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787721093292/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 101, BL 04">RUA DONA BELA, N. SN, Apto 101, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1669,11 +2566,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="114838.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713247405/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 106, BL 02 PAV TERREO">RUA DONA BELA, N. SN, Apto 106, BL 02 PAV TERREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713247405/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771324740521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713247405/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 106, BL 02 PAV TERREO">RUA DONA BELA, N. SN, Apto 106, BL 02 PAV TERREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1688,11 +2595,21 @@
           </td>
         </tr>
         
-        <tr data-preco="116651.81" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="116651.81" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="116651.81" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787716737837/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 202, BL 05, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 202, BL 05, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787716737837/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771673783721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787716737837/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 202, BL 05, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 202, BL 05, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1707,11 +2624,21 @@
           </td>
         </tr>
         
-        <tr data-preco="126926.84" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="126926.84" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="126926.84" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787720820336/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 102, BL 05, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 05, GLEBA 5-A3, ALDEIA VELHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787720820336/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772082033621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787720820336/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 102, BL 05, GLEBA 5-A3, ALDEIA VELHA">RUA DONA BELA, N. SN, Apto 102, BL 05, GLEBA 5-A3, ALDEIA VELHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1726,11 +2653,21 @@
           </td>
         </tr>
         
-        <tr data-preco="187444.55" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="187444.55" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="187444.55" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-1-quartos-area-41m-8787713542083/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 103, BL 02">RUA DONA BELA, N. SN, Apto 103, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-1-quartos-area-41m-8787713542083/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771354208321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-1-quartos-area-41m-8787713542083/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 103, BL 02">RUA DONA BELA, N. SN, Apto 103, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1745,11 +2682,21 @@
           </td>
         </tr>
         
-        <tr data-preco="187770.27" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="187770.27" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="187770.27" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713257230/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 103, BL 03 GLEBA 5A3">RUA DONA BELA, N. SN, Apto 103, BL 03 GLEBA 5A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713257230/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771325723021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787713257230/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 103, BL 03 GLEBA 5A3">RUA DONA BELA, N. SN, Apto 103, BL 03 GLEBA 5A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1764,11 +2711,21 @@
           </td>
         </tr>
         
-        <tr data-preco="200051.56" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="200051.56" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="200051.56" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787718856124/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 101, BL 03 GLEBA 5A3">RUA DONA BELA, N. SN, Apto 101, BL 03 GLEBA 5A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787718856124/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771885612421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787718856124/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 101, BL 03 GLEBA 5A3">RUA DONA BELA, N. SN, Apto 101, BL 03 GLEBA 5A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1783,11 +2740,21 @@
           </td>
         </tr>
         
-        <tr data-preco="204627.34" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="204627.34" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="204627.34" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715789892/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA BELA, N. SN, Apto 403, BL 04">RUA DONA BELA, N. SN, Apto 403, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715789892/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771578989221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaborai/bela-vista/apartamento-2-quartos-area-41m-8787715789892/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA BELA, N. SN, Apto 403, BL 04">RUA DONA BELA, N. SN, Apto 403, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1819,18 +2786,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1855,5 +2849,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

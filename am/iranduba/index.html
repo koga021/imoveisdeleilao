@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em IRANDUBA - AM com até 48,1% de Desconto (38 imóveis)</title>
   <meta name="description" content="Veja 38 imóveis da Caixa em IRANDUBA/AM em 13 bairros. Preços a partir de R$ 19.389,45 e desconto médio de 37,1%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Amazonas (AM)", "item": "https://imoveisparaleilao.com.br/am/"}, {"@type": "ListItem", "position": 3, "name": "IRANDUBA", "item": "https://imoveisparaleilao.com.br/am/iranduba/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • AM</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-48,1% OFF</span>
         </div>
+        
+        <a href="/am/iranduba/km-08/casa-2-quartos-area-54m-8787714509934/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771450993421.jpg" alt="Casa em KM 08, IRANDUBA/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">IRANDUBA / AM</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • AM</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,6% OFF</span>
         </div>
+        
+        <a href="/am/iranduba/lot-nova-amazonas-i/casa-2-quartos-area-54m-8787714315161/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771431516121.jpg" alt="Casa em LOT NOVA AMAZONAS I, IRANDUBA/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">IRANDUBA / AM</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • AM</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,6% OFF</span>
         </div>
+        
+        <a href="/am/iranduba/est-carlos-braga/casa-2-quartos-area-54m-8787714661736/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771466173621.jpg" alt="Casa em EST CARLOS BRAGA, IRANDUBA/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">IRANDUBA / AM</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • AM</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,6% OFF</span>
         </div>
+        
+        <a href="/am/iranduba/lot-nova-amazonas-i/casa-2-quartos-area-52m-8787711334327/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771133432721.jpg" alt="Casa em LOT NOVA AMAZONAS I, IRANDUBA/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">IRANDUBA / AM</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • AM</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,2% OFF</span>
         </div>
+        
+        <a href="/am/iranduba/lot-nova-amazonas-i/casa-2-quartos-area-52m-8787711213570/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771121357021.jpg" alt="Casa em LOT NOVA AMAZONAS I, IRANDUBA/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">IRANDUBA / AM</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • AM</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,5% OFF</span>
         </div>
+        
+        <a href="/am/iranduba/km-11/terreno-area-200m-1444415385477/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441538547721.jpg" alt="Terreno em KM 11, IRANDUBA/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">IRANDUBA / AM</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="LOT NOVA AMAZONAS I" data-sort-total="20" data-sort-desconto="46.57" data-sort-preco="80647.53">
           <td class="fw-bold">
             <a href="/am/iranduba/lot-nova-amazonas-i/" class="text-decoration-none text-dark">LOT NOVA AMAZONAS I</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA AMAZONAS I" data-sort-total="4" data-sort-desconto="42.23" data-sort-preco="103682.57">
           <td class="fw-bold">
             <a href="/am/iranduba/nova-amazonas-i/" class="text-decoration-none text-dark">NOVA AMAZONAS I</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="EST CARLOS BRAGA" data-sort-total="3" data-sort-desconto="46.57" data-sort-preco="101530.51">
           <td class="fw-bold">
             <a href="/am/iranduba/est-carlos-braga/" class="text-decoration-none text-dark">EST CARLOS BRAGA</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ZONA RURAL" data-sort-total="2" data-sort-desconto="44.10" data-sort-preco="103634.02">
           <td class="fw-bold">
             <a href="/am/iranduba/zona-rural/" class="text-decoration-none text-dark">ZONA RURAL</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CACAU PIRERA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="224532.55">
           <td class="fw-bold">
             <a href="/am/iranduba/cacau-pirera/" class="text-decoration-none text-dark">CACAU PIRERA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAREIRO" data-sort-total="1" data-sort-desconto="37.06" data-sort-preco="117702.16">
           <td class="fw-bold">
             <a href="/am/iranduba/careiro/" class="text-decoration-none text-dark">CAREIRO</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="88404.91">
           <td class="fw-bold">
             <a href="/am/iranduba/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GLEBA CACAU PIREIRA" data-sort-total="1" data-sort-desconto="43.96" data-sort-preco="31386.67">
           <td class="fw-bold">
             <a href="/am/iranduba/gleba-cacau-pireira/" class="text-decoration-none text-dark">GLEBA CACAU PIREIRA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="KM 08" data-sort-total="1" data-sort-desconto="48.15" data-sort-preco="93333.65">
           <td class="fw-bold">
             <a href="/am/iranduba/km-08/" class="text-decoration-none text-dark">KM 08</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="KM 11" data-sort-total="1" data-sort-desconto="45.47" data-sort-preco="36318.87">
           <td class="fw-bold">
             <a href="/am/iranduba/km-11/" class="text-decoration-none text-dark">KM 11</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PIRACATUBA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="113146.21">
           <td class="fw-bold">
             <a href="/am/iranduba/piracatuba/" class="text-decoration-none text-dark">PIRACATUBA</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECANTO DA SERRA" data-sort-total="1" data-sort-desconto="39.41" data-sort-preco="19389.45">
           <td class="fw-bold">
             <a href="/am/iranduba/recanto-da-serra/" class="text-decoration-none text-dark">RECANTO DA SERRA</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RES AMAZONAS" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="412342.35">
           <td class="fw-bold">
             <a href="/am/iranduba/res-amazonas/" class="text-decoration-none text-dark">RES AMAZONAS</a>
           </td>
@@ -648,5 +885,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

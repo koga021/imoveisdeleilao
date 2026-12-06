@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em PRAIA GRANDE - SP com até 45,8% de Desconto (78 imóveis)</title>
   <meta name="description" content="Veja 78 imóveis da Caixa em PRAIA GRANDE/SP em 28 bairros. Preços a partir de R$ 100.741,08 e desconto médio de 21,3%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "PRAIA GRANDE", "item": "https://imoveisparaleilao.com.br/sp/praia-grande/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Prédio • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,8% OFF</span>
         </div>
+        
+        <a href="/sp/praia-grande/nova-mirim/predio-2-quartos-area-68m-1444415381102/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441538110221.jpg" alt="Prédio em NOVA MIRIM, PRAIA GRANDE/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PRAIA GRANDE / SP</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-43,4% OFF</span>
         </div>
+        
+        <a href="/sp/praia-grande/ribeiropolis/casa-2-quartos-area-42m-8444422847063/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442284706321.jpg" alt="Casa em RIBEIROPOLIS, PRAIA GRANDE/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PRAIA GRANDE / SP</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,8% OFF</span>
         </div>
+        
+        <a href="/sp/praia-grande/ribeiropolis/casa-2-quartos-area-46m-8444430060107/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443006010721.jpg" alt="Casa em RIBEIROPOLIS, PRAIA GRANDE/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PRAIA GRANDE / SP</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,1% OFF</span>
         </div>
+        
+        <a href="/sp/praia-grande/princesa/casa-2-quartos-area-42m-8444415581037/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441558103721.jpg" alt="Casa em PRINCESA, PRAIA GRANDE/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PRAIA GRANDE / SP</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/sp/praia-grande/princesa/casa-area-29m-8444419776177/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441977617721.jpg" alt="Casa em PRINCESA, PRAIA GRANDE/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PRAIA GRANDE / SP</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,3% OFF</span>
         </div>
+        
+        <a href="/sp/praia-grande/esmeralda/casa-area-46m-8444413798748/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441379874821.jpg" alt="Casa em ESMERALDA, PRAIA GRANDE/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PRAIA GRANDE / SP</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="SAMAMBAIA" data-sort-total="10" data-sort-desconto="40.31" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/sp/praia-grande/samambaia/" class="text-decoration-none text-dark">SAMAMBAIA</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA SONIA" data-sort-total="7" data-sort-desconto="40.00" data-sort-preco="177568.31">
           <td class="fw-bold">
             <a href="/sp/praia-grande/vila-sonia/" class="text-decoration-none text-dark">VILA SONIA</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIBEIROPOLIS" data-sort-total="6" data-sort-desconto="43.37" data-sort-preco="153076.13">
           <td class="fw-bold">
             <a href="/sp/praia-grande/ribeiropolis/" class="text-decoration-none text-dark">RIBEIROPOLIS</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MELVI" data-sort-total="5" data-sort-desconto="38.77" data-sort-preco="162260.69">
           <td class="fw-bold">
             <a href="/sp/praia-grande/melvi/" class="text-decoration-none text-dark">MELVI</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAICARA" data-sort-total="4" data-sort-desconto="36.27" data-sort-preco="111995.60">
           <td class="fw-bold">
             <a href="/sp/praia-grande/caicara/" class="text-decoration-none text-dark">CAICARA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARACANA" data-sort-total="4" data-sort-desconto="36.27" data-sort-preco="195018.18">
           <td class="fw-bold">
             <a href="/sp/praia-grande/maracana/" class="text-decoration-none text-dark">MARACANA</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRINCESA" data-sort-total="4" data-sort-desconto="41.07" data-sort-preco="100741.08">
           <td class="fw-bold">
             <a href="/sp/praia-grande/princesa/" class="text-decoration-none text-dark">PRINCESA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANTARTICA" data-sort-total="3" data-sort-desconto="38.77" data-sort-preco="223491.14">
           <td class="fw-bold">
             <a href="/sp/praia-grande/antartica/" class="text-decoration-none text-dark">ANTARTICA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AVIACAO" data-sort-total="3" data-sort-desconto="38.77" data-sort-preco="226552.67">
           <td class="fw-bold">
             <a href="/sp/praia-grande/aviacao/" class="text-decoration-none text-dark">AVIACAO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BALNEARIO ABC" data-sort-total="3" data-sort-desconto="38.77" data-sort-preco="159199.17">
           <td class="fw-bold">
             <a href="/sp/praia-grande/balneario-abc/" class="text-decoration-none text-dark">BALNEARIO ABC</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOQUEIRAO" data-sort-total="3" data-sort-desconto="0.00" data-sort-preco="297000.00">
           <td class="fw-bold">
             <a href="/sp/praia-grande/boqueirao/" class="text-decoration-none text-dark">BOQUEIRAO</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ESMERALDA" data-sort-total="3" data-sort-desconto="40.31" data-sort-preco="143279.25">
           <td class="fw-bold">
             <a href="/sp/praia-grande/esmeralda/" class="text-decoration-none text-dark">ESMERALDA</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS AMERICAS" data-sort-total="3" data-sort-desconto="38.77" data-sort-preco="167159.13">
           <td class="fw-bold">
             <a href="/sp/praia-grande/parque-das-americas/" class="text-decoration-none text-dark">PARQUE DAS AMERICAS</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BALNEARIO JOIA" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="152756.06">
           <td class="fw-bold">
             <a href="/sp/praia-grande/balneario-joia/" class="text-decoration-none text-dark">BALNEARIO JOIA</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ACLIMACAO" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="205122.01">
           <td class="fw-bold">
             <a href="/sp/praia-grande/jardim-aclimacao/" class="text-decoration-none text-dark">JARDIM ACLIMACAO</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MIRIM" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="195325.14">
           <td class="fw-bold">
             <a href="/sp/praia-grande/mirim/" class="text-decoration-none text-dark">MIRIM</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TUPI" data-sort-total="2" data-sort-desconto="37.06" data-sort-preco="132178.89">
           <td class="fw-bold">
             <a href="/sp/praia-grande/tupi/" class="text-decoration-none text-dark">TUPI</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TUPIRY" data-sort-total="2" data-sort-desconto="36.27" data-sort-preco="210313.72">
           <td class="fw-bold">
             <a href="/sp/praia-grande/tupiry/" class="text-decoration-none text-dark">TUPIRY</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANHANGUERA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="214497.00">
           <td class="fw-bold">
             <a href="/sp/praia-grande/anhanguera/" class="text-decoration-none text-dark">ANHANGUERA</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CANTO DO FORTE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="219400.00">
           <td class="fw-bold">
             <a href="/sp/praia-grande/canto-do-forte/" class="text-decoration-none text-dark">CANTO DO FORTE</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GUILHERMINA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="360692.19">
           <td class="fw-bold">
             <a href="/sp/praia-grande/guilhermina/" class="text-decoration-none text-dark">GUILHERMINA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SILMARA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="208795.83">
           <td class="fw-bold">
             <a href="/sp/praia-grande/jardim-silmara/" class="text-decoration-none text-dark">JARDIM SILMARA</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM TREVO" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="151851.52">
           <td class="fw-bold">
             <a href="/sp/praia-grande/jardim-trevo/" class="text-decoration-none text-dark">JARDIM TREVO</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA MIRIM" data-sort-total="1" data-sort-desconto="45.83" data-sort-preco="206752.96">
           <td class="fw-bold">
             <a href="/sp/praia-grande/nova-mirim/" class="text-decoration-none text-dark">NOVA MIRIM</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OCIAN" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="286000.00">
           <td class="fw-bold">
             <a href="/sp/praia-grande/ocian/" class="text-decoration-none text-dark">OCIAN</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA BANDEIRANTES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="360000.00">
           <td class="fw-bold">
             <a href="/sp/praia-grande/vila-bandeirantes/" class="text-decoration-none text-dark">VILA BANDEIRANTES</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA OCEANIC" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="972000.00">
           <td class="fw-bold">
             <a href="/sp/praia-grande/vila-oceanic/" class="text-decoration-none text-dark">VILA OCEANIC</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA RIBEIROPOLIS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="341684.22">
           <td class="fw-bold">
             <a href="/sp/praia-grande/vila-ribeiropolis/" class="text-decoration-none text-dark">VILA RIBEIROPOLIS</a>
           </td>
@@ -858,5 +1095,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

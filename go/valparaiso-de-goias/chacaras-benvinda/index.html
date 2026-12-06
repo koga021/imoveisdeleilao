@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro CHACARAS BENVINDA, VALPARAISO DE GOIAS/GO - Até 52,3% OFF</title>
   <meta name="description" content="Lista completa com 41 imóveis da Caixa no bairro CHACARAS BENVINDA em VALPARAISO DE GOIAS/GO. Preços a partir de R$ 52.428,44 e descontos de até 52,3%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "VALPARAISO DE GOIAS", "item": "https://imoveisparaleilao.com.br/go/valparaiso-de-goias/"}, {"@type": "ListItem", "position": 4, "name": "CHACARAS BENVINDA", "item": "https://imoveisparaleilao.com.br/go/valparaiso-de-goias/chacaras-benvinda/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-52,3% OFF</span>
         </div>
+        
+        <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787701878464/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770187846421.jpg" alt="Apartamento em CHACARAS BENVINDA, VALPARAISO DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">VALPARAISO DE GOIAS / GO</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,8% OFF</span>
         </div>
+        
+        <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787704751953/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770475195321.jpg" alt="Apartamento em CHACARAS BENVINDA, VALPARAISO DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">VALPARAISO DE GOIAS / GO</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,8% OFF</span>
         </div>
+        
+        <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787700926805/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770092680521.jpg" alt="Apartamento em CHACARAS BENVINDA, VALPARAISO DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">VALPARAISO DE GOIAS / GO</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,8% OFF</span>
         </div>
+        
+        <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711342877/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771134287721.jpg" alt="Apartamento em CHACARAS BENVINDA, VALPARAISO DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">VALPARAISO DE GOIAS / GO</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,1% OFF</span>
         </div>
+        
+        <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709715939/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770971593921.jpg" alt="Apartamento em CHACARAS BENVINDA, VALPARAISO DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">VALPARAISO DE GOIAS / GO</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-47,9% OFF</span>
         </div>
+        
+        <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711234691/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771123469121.jpg" alt="Apartamento em CHACARAS BENVINDA, VALPARAISO DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">VALPARAISO DE GOIAS / GO</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em CHACARAS BENVINDA (41)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em CHACARAS BENVINDA
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">41</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (41)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (37)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (4)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="52428.44" data-desconto="52.34" data-tipo="Apartamento">
+        <tr data-preco="52428.44" data-desconto="52.34" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.34" data-sort-preco="52428.44" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787701878464/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SENADOR PIMENTEL, N. SN, Apto 105, LT 09, QD 02, BL B">RUA SENADOR PIMENTEL, N. SN, Apto 105, LT 09, QD 02, BL B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787701878464/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770187846421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787701878464/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SENADOR PIMENTEL, N. SN, Apto 105, LT 09, QD 02, BL B">RUA SENADOR PIMENTEL, N. SN, Apto 105, LT 09, QD 02, BL B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,3%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60991.41" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="60991.41" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="60991.41" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787704751953/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SENADOR PLINEO POMPEU, N. SN, Apto 205, BL C, LT 01, QD 02">RUA SENADOR PLINEO POMPEU, N. SN, Apto 205, BL C, LT 01, QD 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787704751953/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770475195321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787704751953/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SENADOR PLINEO POMPEU, N. SN, Apto 205, BL C, LT 01, QD 02">RUA SENADOR PLINEO POMPEU, N. SN, Apto 205, BL C, LT 01, QD 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61483.28" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="61483.28" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="61483.28" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787700926805/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SENADOR PIMENTEL, N. SN, Apto 108, LT 09, QD 02, BL A">RUA SENADOR PIMENTEL, N. SN, Apto 108, LT 09, QD 02, BL A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787700926805/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770092680521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787700926805/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SENADOR PIMENTEL, N. SN, Apto 108, LT 09, QD 02, BL A">RUA SENADOR PIMENTEL, N. SN, Apto 108, LT 09, QD 02, BL A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55606.88" data-desconto="50.80" data-tipo="Apartamento">
+        <tr data-preco="55606.88" data-desconto="50.80" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.80" data-sort-preco="55606.88" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711342877/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. SN, Apto 206, BL B, LT 06, QD 03">RUA PRESIDENTE JK, N. SN, Apto 206, BL B, LT 06, QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711342877/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771134287721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711342877/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. SN, Apto 206, BL B, LT 06, QD 03">RUA PRESIDENTE JK, N. SN, Apto 206, BL B, LT 06, QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64259.43" data-desconto="50.08" data-tipo="Apartamento">
+        <tr data-preco="64259.43" data-desconto="50.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.08" data-sort-preco="64259.43" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709715939/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. S/N, Apto 211, BL B QD 03 LT 26">RUA POTENGY, N. S/N, Apto 211, BL B QD 03 LT 26</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709715939/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770971593921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709715939/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. S/N, Apto 211, BL B QD 03 LT 26">RUA POTENGY, N. S/N, Apto 211, BL B QD 03 LT 26</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,1%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70381.68" data-desconto="47.87" data-tipo="Apartamento">
+        <tr data-preco="70381.68" data-desconto="47.87" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.87" data-sort-preco="70381.68" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711234691/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. SN, Apto 105, BL A, LT 06, QD 03">RUA PRESIDENTE JK, N. SN, Apto 105, BL A, LT 06, QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711234691/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771123469121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711234691/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. SN, Apto 105, BL A, LT 06, QD 03">RUA PRESIDENTE JK, N. SN, Apto 105, BL A, LT 06, QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,9%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68071.43" data-desconto="47.11" data-tipo="Apartamento">
+        <tr data-preco="68071.43" data-desconto="47.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.11" data-sort-preco="68071.43" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709605718/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. S/N, Apto 210, BL A LT 26 QD 03">RUA POTENGY, N. S/N, Apto 210, BL A LT 26 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709605718/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770960571821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709605718/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. S/N, Apto 210, BL A LT 26 QD 03">RUA POTENGY, N. S/N, Apto 210, BL A LT 26 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,1%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68071.43" data-desconto="47.11" data-tipo="Apartamento">
+        <tr data-preco="68071.43" data-desconto="47.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.11" data-sort-preco="68071.43" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710308357/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. S/N, Apto 206, BL B LT 26 QD 03">RUA POTENGY, N. S/N, Apto 206, BL B LT 26 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710308357/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771030835721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710308357/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. S/N, Apto 206, BL B LT 26 QD 03">RUA POTENGY, N. S/N, Apto 206, BL B LT 26 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,1%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81774.54" data-desconto="45.85" data-tipo="Apartamento">
+        <tr data-preco="81774.54" data-desconto="45.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.85" data-sort-preco="81774.54" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710249229/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. SN, Apto 105, BL A LT26 QD03">RUA POTENGY, N. SN, Apto 105, BL A LT26 QD03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710249229/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771024922921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710249229/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. SN, Apto 105, BL A LT26 QD03">RUA POTENGY, N. SN, Apto 105, BL A LT26 QD03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65348.57" data-desconto="45.55" data-tipo="Apartamento">
+        <tr data-preco="65348.57" data-desconto="45.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.55" data-sort-preco="65348.57" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709342717/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. SN, Apto 111, QD 03 LT 05">RUA PRESIDENTE JK, N. SN, Apto 111, QD 03 LT 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709342717/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770934271721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709342717/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. SN, Apto 111, QD 03 LT 05">RUA PRESIDENTE JK, N. SN, Apto 111, QD 03 LT 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71540.22" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="71540.22" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="71540.22" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710284075/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 3, N. SN, Apto 115, QD 03 BL A RUA PRESIDENTE JK">QUADRA QUADRA 3, N. SN, Apto 115, QD 03 BL A RUA PRESIDENTE JK</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710284075/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771028407521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710284075/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 3, N. SN, Apto 115, QD 03 BL A RUA PRESIDENTE JK">QUADRA QUADRA 3, N. SN, Apto 115, QD 03 BL A RUA PRESIDENTE JK</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72090.54" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="72090.54" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="72090.54" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787701142670/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SENADOR PIMENTEL, N. SN, Apto 111, LT 09 QD 02">RUA SENADOR PIMENTEL, N. SN, Apto 111, LT 09 QD 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787701142670/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770114267021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787701142670/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SENADOR PIMENTEL, N. SN, Apto 111, LT 09 QD 02">RUA SENADOR PIMENTEL, N. SN, Apto 111, LT 09 QD 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74291.77" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="74291.77" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="74291.77" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709887543/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 3, N. SN, Apto 213, BL B LT 05 RUA PRESIDENTE JK">QUADRA QUADRA 3, N. SN, Apto 213, BL B LT 05 RUA PRESIDENTE JK</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709887543/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770988754321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709887543/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 3, N. SN, Apto 213, BL B LT 05 RUA PRESIDENTE JK">QUADRA QUADRA 3, N. SN, Apto 213, BL B LT 05 RUA PRESIDENTE JK</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82872.29" data-desconto="44.39" data-tipo="Apartamento">
+        <tr data-preco="82872.29" data-desconto="44.39" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.39" data-sort-preco="82872.29" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710371482/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. SN, Apto 111, BL B">RUA POTENGY, N. SN, Apto 111, BL B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710371482/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771037148221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710371482/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. SN, Apto 111, BL B">RUA POTENGY, N. SN, Apto 111, BL B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,4%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72858.07" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="72858.07" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="72858.07" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709155810/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. S/N, Apto 116, BL A LT05 QD 03">RUA PRESIDENTE JK, N. S/N, Apto 116, BL A LT05 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709155810/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770915581021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709155810/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. S/N, Apto 116, BL A LT05 QD 03">RUA PRESIDENTE JK, N. S/N, Apto 116, BL A LT05 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73422.86" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="73422.86" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="73422.86" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709891745/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 03, N. SN, Apto 112, BL A LT 05 RUA PRESIDENTE JK">QUADRA 03, N. SN, Apto 112, BL A LT 05 RUA PRESIDENTE JK</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709891745/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770989174521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709891745/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 03, N. SN, Apto 112, BL A LT 05 RUA PRESIDENTE JK">QUADRA 03, N. SN, Apto 112, BL A LT 05 RUA PRESIDENTE JK</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74552.44" data-desconto="42.88" data-tipo="Apartamento">
+        <tr data-preco="74552.44" data-desconto="42.88" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.88" data-sort-preco="74552.44" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710166048/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. SN, Apto 101, BL B, LT 26 QD 03">RUA POTENGY, N. SN, Apto 101, BL B, LT 26 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710166048/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771016604821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710166048/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. SN, Apto 101, BL B, LT 26 QD 03">RUA POTENGY, N. SN, Apto 101, BL B, LT 26 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58856.89" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="58856.89" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="58856.89" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710131201/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 3, N. SN, Apto 109, BL B LT 05 RUA PRESIDENTE JK">QUADRA 3, N. SN, Apto 109, BL B LT 05 RUA PRESIDENTE JK</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710131201/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771013120121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710131201/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 3, N. SN, Apto 109, BL B LT 05 RUA PRESIDENTE JK">QUADRA 3, N. SN, Apto 109, BL B LT 05 RUA PRESIDENTE JK</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59428.31" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="59428.31" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="59428.31" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-47m-8444430399376/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SENADOR PLÍNIO POMPEU, N. SN, Apto 112, PAVIMENTO TÉRREO DO BLOCO C">RUA SENADOR PLÍNIO POMPEU, N. SN, Apto 112, PAVIMENTO TÉRREO DO BLOCO C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-47m-8444430399376/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443039937621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-47m-8444430399376/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SENADOR PLÍNIO POMPEU, N. SN, Apto 112, PAVIMENTO TÉRREO DO BLOCO C">RUA SENADOR PLÍNIO POMPEU, N. SN, Apto 112, PAVIMENTO TÉRREO DO BLOCO C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65921.81" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="65921.81" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="65921.81" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-50m-8787701280798/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 3, N. SN, CS 22 RUA D CH 08 QD 03 RUA PRES JK">QUADRA 3, N. SN, CS 22 RUA D CH 08 QD 03 RUA PRES JK</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-50m-8787701280798/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770128079821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-50m-8787701280798/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 3, N. SN, CS 22 RUA D CH 08 QD 03 RUA PRES JK">QUADRA 3, N. SN, CS 22 RUA D CH 08 QD 03 RUA PRES JK</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67641.51" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="67641.51" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="67641.51" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709592527/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. SN, Apto 205, LT 26 QD 03">RUA POTENGY, N. SN, Apto 205, LT 26 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709592527/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770959252721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709592527/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. SN, Apto 205, LT 26 QD 03">RUA POTENGY, N. SN, Apto 205, LT 26 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="68787.97" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710129614/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 03, N. SN, Apto 114, BL B LT 26 RUA POTENGY">QUADRA 03, N. SN, Apto 114, BL B LT 26 RUA POTENGY</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710129614/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771012961421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710129614/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 03, N. SN, Apto 114, BL B LT 26 RUA POTENGY">QUADRA 03, N. SN, Apto 114, BL B LT 26 RUA POTENGY</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69934.44" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="69934.44" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="69934.44" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708884729/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 3, N. SN, Apto 107, BLOCO B LOTE 5">QUADRA 3, N. SN, Apto 107, BLOCO B LOTE 5</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708884729/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770888472921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708884729/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 3, N. SN, Apto 107, BLOCO B LOTE 5">QUADRA 3, N. SN, Apto 107, BLOCO B LOTE 5</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69934.44" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="69934.44" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="69934.44" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709041482/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. SN, Apto 201, BL B LT 05 QD 03">RUA PRESIDENTE JK, N. SN, Apto 201, BL B LT 05 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709041482/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770904148221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709041482/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. SN, Apto 201, BL B LT 05 QD 03">RUA PRESIDENTE JK, N. SN, Apto 201, BL B LT 05 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70507.67" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="70507.67" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="70507.67" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787706441374/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SENADOR PLINIO POMPEU, N. SN, Apto 115, BL A, CH 04, QD 02">RUA SENADOR PLINIO POMPEU, N. SN, Apto 115, BL A, CH 04, QD 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787706441374/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770644137421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-43m-8787706441374/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SENADOR PLINIO POMPEU, N. SN, Apto 115, BL A, CH 04, QD 02">RUA SENADOR PLINIO POMPEU, N. SN, Apto 115, BL A, CH 04, QD 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71080.90" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="71080.90" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="71080.90" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709564582/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 3, N. SN, Apto 208, BLOCO A">QUADRA 3, N. SN, Apto 208, BLOCO A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709564582/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770956458221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709564582/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 3, N. SN, Apto 208, BLOCO A">QUADRA 3, N. SN, Apto 208, BLOCO A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="71654.14" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-50m-8787701205710/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA D, N. SN, CS 07 CH 08 QD 03">RUA D, N. SN, CS 07 CH 08 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-50m-8787701205710/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770120571021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-50m-8787701205710/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA D, N. SN, CS 07 CH 08 QD 03">RUA D, N. SN, CS 07 CH 08 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104000.35" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="104000.35" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="104000.35" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710436584/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. SN, Apto 110, BL B LT05 QD 03">RUA PRESIDENTE JK, N. SN, Apto 110, BL B LT05 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710436584/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771043658421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710436584/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. SN, Apto 110, BL B LT05 QD 03">RUA PRESIDENTE JK, N. SN, Apto 110, BL B LT05 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76464.05" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="76464.05" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="76464.05" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708883595/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 3, N. SN, Apto AP 21, BL B">QUADRA QUADRA 3, N. SN, Apto AP 21, BL B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708883595/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770888359521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708883595/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 3, N. SN, Apto AP 21, BL B">QUADRA QUADRA 3, N. SN, Apto AP 21, BL B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="78201.87" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709129827/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. S/N, Apto 106, BL A, LT 05, QD 03">RUA PRESIDENTE JK, N. S/N, Apto 106, BL A, LT 05, QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709129827/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770912982721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709129827/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. S/N, Apto 106, BL A, LT 05, QD 03">RUA PRESIDENTE JK, N. S/N, Apto 106, BL A, LT 05, QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81379.36" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81379.36" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81379.36" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711161767/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. SN, Apto 211, LT 06 QD 03 2 PAV BL A">RUA PRESIDENTE JK, N. SN, Apto 211, LT 06 QD 03 2 PAV BL A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711161767/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771116176721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711161767/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. SN, Apto 211, LT 06 QD 03 2 PAV BL A">RUA PRESIDENTE JK, N. SN, Apto 211, LT 06 QD 03 2 PAV BL A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="93037.35" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-61m-8444427270902/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 1, N. SN, CS 37 QD 1 CHAC 1">QUADRA QUADRA 1, N. SN, CS 37 QD 1 CHAC 1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-61m-8444427270902/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442727090221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-61m-8444427270902/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 1, N. SN, CS 37 QD 1 CHAC 1">QUADRA QUADRA 1, N. SN, CS 37 QD 1 CHAC 1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709145172/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 3, N. SN, Apto 201, BL A LT 26 RUA POTENGY">QUADRA 3, N. SN, Apto 201, BL A LT 26 RUA POTENGY</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709145172/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770914517221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709145172/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 3, N. SN, Apto 201, BL A LT 26 RUA POTENGY">QUADRA 3, N. SN, Apto 201, BL A LT 26 RUA POTENGY</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="1">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709551839/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. SN, Apto 105, BL A LT05 QD 03">RUA PRESIDENTE JK, N. SN, Apto 105, BL A LT05 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709551839/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770955183921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709551839/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. SN, Apto 105, BL A LT05 QD 03">RUA PRESIDENTE JK, N. SN, Apto 105, BL A LT05 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82769.83" data-desconto="35.69" data-tipo="Apartamento">
+        <tr data-preco="82769.83" data-desconto="35.69" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="35.69" data-sort-preco="82769.83" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709860084/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. SN, Apto 210, BL B PAV 02 LT 26 QD 03">RUA POTENGY, N. SN, Apto 210, BL B PAV 02 LT 26 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709860084/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770986008421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709860084/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. SN, Apto 210, BL B PAV 02 LT 26 QD 03">RUA POTENGY, N. SN, Apto 210, BL B PAV 02 LT 26 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-35,7%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104000.35" data-desconto="20.31" data-tipo="Apartamento">
+        <tr data-preco="104000.35" data-desconto="20.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="20.31" data-sort-preco="104000.35" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710394954/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA POTENGY, N. SN, Apto 105, QD 03 LT 26 BL B">RUA POTENGY, N. SN, Apto 105, QD 03 LT 26 BL B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710394954/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771039495421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787710394954/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA POTENGY, N. SN, Apto 105, QD 03 LT 26 BL B">RUA POTENGY, N. SN, Apto 105, QD 03 LT 26 BL B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-20,3%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="128000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="128000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="128000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708892250/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 03 RUA PRESIDENTE JK, N. SN, Apto 103, BL A PAV TERREO LT 05">QUADRA 03 RUA PRESIDENTE JK, N. SN, Apto 103, BL A PAV TERREO LT 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708892250/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770889225021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787708892250/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 03 RUA PRESIDENTE JK, N. SN, Apto 103, BL A PAV TERREO LT 05">QUADRA 03 RUA PRESIDENTE JK, N. SN, Apto 103, BL A PAV TERREO LT 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="132000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="132000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711005129/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 3, N. SN, Apto 206, BL A LT 06 RUA PRESIDENTE JK">QUADRA 3, N. SN, Apto 206, BL A LT 06 RUA PRESIDENTE JK</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711005129/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771100512921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787711005129/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 3, N. SN, Apto 206, BL A LT 06 RUA PRESIDENTE JK">QUADRA 3, N. SN, Apto 206, BL A LT 06 RUA PRESIDENTE JK</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="133000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="133000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="133000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-62m-8444403946035/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="CHACARA 06, N. SN, CS 28 MOD B QD 01">CHACARA 06, N. SN, CS 28 MOD B QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-62m-8444403946035/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440394603521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/casa-2-quartos-area-62m-8444403946035/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="CHACARA 06, N. SN, CS 28 MOD B QD 01">CHACARA 06, N. SN, CS 28 MOD B QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="136000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="136000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="136000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709940495/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PROTENGY, N. SN, Apto 213, 2º PAV BL B">RUA PROTENGY, N. SN, Apto 213, 2º PAV BL B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709940495/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770994049521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709940495/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PROTENGY, N. SN, Apto 213, 2º PAV BL B">RUA PROTENGY, N. SN, Apto 213, 2º PAV BL B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="144000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="144000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="144000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709735670/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PRESIDENTE JK, N. SN, Apto 104, BL B LT5 QD3">RUA PRESIDENTE JK, N. SN, Apto 104, BL B LT5 QD3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709735670/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770973567021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/valparaiso-de-goias/chacaras-benvinda/apartamento-2-quartos-area-48m-8787709735670/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PRESIDENTE JK, N. SN, Apto 104, BL B LT5 QD3">RUA PRESIDENTE JK, N. SN, Apto 104, BL B LT5 QD3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1230,18 +1886,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1266,5 +1949,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

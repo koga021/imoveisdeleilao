@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em GOVERNADOR VALADARES - MG com até 40,0% de Desconto (11 imóveis)</title>
   <meta name="description" content="Veja 11 imóveis da Caixa em GOVERNADOR VALADARES/MG em 9 bairros. Preços a partir de R$ 138.600,00 e desconto médio de 3,6%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Minas Gerais (MG)", "item": "https://imoveisparaleilao.com.br/mg/"}, {"@type": "ListItem", "position": 3, "name": "GOVERNADOR VALADARES", "item": "https://imoveisparaleilao.com.br/mg/governador-valadares/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,0% OFF</span>
         </div>
+        
+        <a href="/mg/governador-valadares/castanheiras/apartamento-2-quartos-area-49m-8787710922535/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771092253521.jpg" alt="Apartamento em CASTANHEIRAS, GOVERNADOR VALADARES/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOVERNADOR VALADARES / MG</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-info text-dark fs-6 px-2 py-1">-0,0% OFF</span>
         </div>
+        
+        <a href="/mg/governador-valadares/sao-raimundo/apartamento-2-quartos-area-43m-8787709859426/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770985942621.jpg" alt="Apartamento em SAO RAIMUNDO, GOVERNADOR VALADARES/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOVERNADOR VALADARES / MG</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-info text-dark fs-6 px-2 py-1">-0,0% OFF</span>
         </div>
+        
+        <a href="/mg/governador-valadares/castanheiras/apartamento-area-38m-8787709149844/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770914984421.jpg" alt="Apartamento em CASTANHEIRAS, GOVERNADOR VALADARES/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOVERNADOR VALADARES / MG</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-info text-dark fs-6 px-2 py-1">-0,0% OFF</span>
         </div>
+        
+        <a href="/mg/governador-valadares/jardim-atalaia/apartamento-area-59m-8444429979186/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442997918621.jpg" alt="Apartamento em JARDIM ATALAIA, GOVERNADOR VALADARES/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOVERNADOR VALADARES / MG</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MG</span>
           <span class="badge bg-info text-dark fs-6 px-2 py-1">-0,0% OFF</span>
         </div>
+        
+        <a href="/mg/governador-valadares/tiradentes/casa-area-63m-8444420481134/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442048113421.jpg" alt="Casa em TIRADENTES, GOVERNADOR VALADARES/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOVERNADOR VALADARES / MG</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-info text-dark fs-6 px-2 py-1">-0,0% OFF</span>
         </div>
+        
+        <a href="/mg/governador-valadares/santos-dumont/apartamento-3-quartos-area-60m-8555518439219/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551843921921.jpg" alt="Apartamento em SANTOS DUMONT, GOVERNADOR VALADARES/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOVERNADOR VALADARES / MG</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="CASTANHEIRAS" data-sort-total="2" data-sort-desconto="40.00" data-sort-preco="138600.00">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/castanheiras/" class="text-decoration-none text-dark">CASTANHEIRAS</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TIRADENTES" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="198000.00">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/tiradentes/" class="text-decoration-none text-dark">TIRADENTES</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CASTANHEIRAS II" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="629866.69">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/castanheiras-ii/" class="text-decoration-none text-dark">CASTANHEIRAS II</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE JARDIM" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="250000.00">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/cidade-jardim/" class="text-decoration-none text-dark">CIDADE JARDIM</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GRA-DUQUESA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="1194000.00">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/gra-duquesa/" class="text-decoration-none text-dark">GRA-DUQUESA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ALVORADA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="220000.00">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/jardim-alvorada/" class="text-decoration-none text-dark">JARDIM ALVORADA</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ATALAIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="192000.00">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/jardim-atalaia/" class="text-decoration-none text-dark">JARDIM ATALAIA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTOS DUMONT" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="200000.00">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/santos-dumont/" class="text-decoration-none text-dark">SANTOS DUMONT</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO RAIMUNDO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="163000.00">
           <td class="fw-bold">
             <a href="/mg/governador-valadares/sao-raimundo/" class="text-decoration-none text-dark">SAO RAIMUNDO</a>
           </td>
@@ -592,5 +829,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

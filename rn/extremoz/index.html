@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em EXTREMOZ - RN com até 51,4% de Desconto (83 imóveis)</title>
   <meta name="description" content="Veja 83 imóveis da Caixa em EXTREMOZ/RN em 42 bairros. Preços a partir de R$ 55.381,05 e desconto médio de 31,4%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio Grande do Norte (RN)", "item": "https://imoveisparaleilao.com.br/rn/"}, {"@type": "ListItem", "position": 3, "name": "EXTREMOZ", "item": "https://imoveisparaleilao.com.br/rn/extremoz/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RN</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,4% OFF</span>
         </div>
+        
+        <a href="/rn/extremoz/maanaim/casa-2-quartos-area-57m-8444407476254/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440747625421.jpg" alt="Casa em MAANAIM, EXTREMOZ/RN" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">EXTREMOZ / RN</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RN</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,7% OFF</span>
         </div>
+        
+        <a href="/rn/extremoz/carao/casa-2-quartos-area-60m-8444410483894/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441048389421.jpg" alt="Casa em CARAO, EXTREMOZ/RN" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">EXTREMOZ / RN</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RN</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,2% OFF</span>
         </div>
+        
+        <a href="/rn/extremoz/lot-portal-do-sol/casa-2-quartos-area-57m-8787721188420/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772118842021.jpg" alt="Casa em LOT PORTAL DO SOL, EXTREMOZ/RN" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">EXTREMOZ / RN</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RN</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,2% OFF</span>
         </div>
+        
+        <a href="/rn/extremoz/lot-village-de-extre/casa-2-quartos-area-58m-8787705870069/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770587006921.jpg" alt="Casa em LOT VILLAGE DE EXTRE, EXTREMOZ/RN" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">EXTREMOZ / RN</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RN</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,2% OFF</span>
         </div>
+        
+        <a href="/rn/extremoz/moinho/casa-2-quartos-area-61m-8444422268403/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442226840321.jpg" alt="Casa em MOINHO, EXTREMOZ/RN" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">EXTREMOZ / RN</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RN</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,0% OFF</span>
         </div>
+        
+        <a href="/rn/extremoz/carao/casa-2-quartos-area-66m-8444427418578/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442741857821.jpg" alt="Casa em CARAO, EXTREMOZ/RN" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">EXTREMOZ / RN</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="14" data-sort-desconto="46.98" data-sort-preco="65219.59">
           <td class="fw-bold">
             <a href="/rn/extremoz/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MOINHO" data-sort-total="6" data-sort-desconto="50.24" data-sort-preco="73768.33">
           <td class="fw-bold">
             <a href="/rn/extremoz/moinho/" class="text-decoration-none text-dark">MOINHO</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOCA DA ILHA" data-sort-total="4" data-sort-desconto="43.71" data-sort-preco="87233.99">
           <td class="fw-bold">
             <a href="/rn/extremoz/boca-da-ilha/" class="text-decoration-none text-dark">BOCA DA ILHA</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT SANTO AMARO" data-sort-total="4" data-sort-desconto="42.86" data-sort-preco="63852.18">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-santo-amaro/" class="text-decoration-none text-dark">LOT SANTO AMARO</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CARAO" data-sort-total="3" data-sort-desconto="50.70" data-sort-preco="56499.75">
           <td class="fw-bold">
             <a href="/rn/extremoz/carao/" class="text-decoration-none text-dark">CARAO</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ESTIVAS" data-sort-total="3" data-sort-desconto="49.63" data-sort-preco="79585.45">
           <td class="fw-bold">
             <a href="/rn/extremoz/estivas/" class="text-decoration-none text-dark">ESTIVAS</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="EXTREMOZ" data-sort-total="3" data-sort-desconto="49.32" data-sort-preco="64804.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/extremoz/" class="text-decoration-none text-dark">EXTREMOZ</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MAANAIM" data-sort-total="3" data-sort-desconto="51.43" data-sort-preco="55381.05">
           <td class="fw-bold">
             <a href="/rn/extremoz/maanaim/" class="text-decoration-none text-dark">MAANAIM</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="KAMATAU" data-sort-total="2" data-sort-desconto="49.45" data-sort-preco="58135.86">
           <td class="fw-bold">
             <a href="/rn/extremoz/kamatau/" class="text-decoration-none text-dark">KAMATAU</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT JD BOTANICO EXTR" data-sort-total="2" data-sort-desconto="42.68" data-sort-preco="71080.90">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-jd-botanico-extr/" class="text-decoration-none text-dark">LOT JD BOTANICO EXTR</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PORTAL DO SOL" data-sort-total="2" data-sort-desconto="50.24" data-sort-preco="71809.96">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-portal-do-sol/" class="text-decoration-none text-dark">LOT PORTAL DO SOL</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT SANTOS DUMONT" data-sort-total="2" data-sort-desconto="29.28" data-sort-preco="86991.55">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-santos-dumont/" class="text-decoration-none text-dark">LOT SANTOS DUMONT</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT SÃO MIGUEL ARCAN" data-sort-total="2" data-sort-desconto="42.68" data-sort-preco="68272.06">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-sao-miguel-arcan/" class="text-decoration-none text-dark">LOT SÃO MIGUEL ARCAN</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO RIVIERA" data-sort-total="2" data-sort-desconto="47.87" data-sort-preco="66210.91">
           <td class="fw-bold">
             <a href="/rn/extremoz/loteamento-riviera/" class="text-decoration-none text-dark">LOTEAMENTO RIVIERA</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MURICI" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="88990.38">
           <td class="fw-bold">
             <a href="/rn/extremoz/murici/" class="text-decoration-none text-dark">MURICI</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTO AMARO" data-sort-total="2" data-sort-desconto="48.41" data-sort-preco="61909.17">
           <td class="fw-bold">
             <a href="/rn/extremoz/santo-amaro/" class="text-decoration-none text-dark">SANTO AMARO</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTOS DUMONT" data-sort-total="2" data-sort-desconto="47.87" data-sort-preco="67253.60">
           <td class="fw-bold">
             <a href="/rn/extremoz/santos-dumont/" class="text-decoration-none text-dark">SANTOS DUMONT</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMINHO DO MAR" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="81964.82">
           <td class="fw-bold">
             <a href="/rn/extremoz/caminho-do-mar/" class="text-decoration-none text-dark">CAMINHO DO MAR</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRAL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="92701.28">
           <td class="fw-bold">
             <a href="/rn/extremoz/central/" class="text-decoration-none text-dark">CENTRAL</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHÁCARAS DE EXTREMOZ" data-sort-total="1" data-sort-desconto="47.31" data-sort-preco="74558.70">
           <td class="fw-bold">
             <a href="/rn/extremoz/chacaras-de-extremoz/" class="text-decoration-none text-dark">CHÁCARAS DE EXTREMOZ</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GENIPABU" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="140000.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/genipabu/" class="text-decoration-none text-dark">GENIPABU</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT FAZENDA BUMBURRI" data-sort-total="1" data-sort-desconto="42.68" data-sort-preco="69991.76">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-fazenda-bumburri/" class="text-decoration-none text-dark">LOT FAZENDA BUMBURRI</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT KAMATAU" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="74000.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-kamatau/" class="text-decoration-none text-dark">LOT KAMATAU</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT MAANAIM" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="110000.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-maanaim/" class="text-decoration-none text-dark">LOT MAANAIM</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PASSAGEM DA VILA" data-sort-total="1" data-sort-desconto="49.63" data-sort-preco="89155.85">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-passagem-da-vila/" class="text-decoration-none text-dark">LOT PASSAGEM DA VILA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT POTIGUAR" data-sort-total="1" data-sort-desconto="49.32" data-sort-preco="67311.53">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-potiguar/" class="text-decoration-none text-dark">LOT POTIGUAR</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PQ DAS JAQUEIRAS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="106000.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-pq-das-jaqueiras/" class="text-decoration-none text-dark">LOT PQ DAS JAQUEIRAS</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PQ KAMATAU" data-sort-total="1" data-sort-desconto="42.68" data-sort-preco="67412.21">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-pq-kamatau/" class="text-decoration-none text-dark">LOT PQ KAMATAU</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT SANTA CELIA" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="89575.84">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-santa-celia/" class="text-decoration-none text-dark">LOT SANTA CELIA</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT SPOR CLUBE IV" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="112420.91">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-spor-clube-iv/" class="text-decoration-none text-dark">LOT SPOR CLUBE IV</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT VILA NOVA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="106074.43">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-vila-nova/" class="text-decoration-none text-dark">LOT VILA NOVA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT VILLA REAL I" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="74726.23">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-villa-real-i/" class="text-decoration-none text-dark">LOT VILLA REAL I</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT VILLAGE DE EXTRE" data-sort-total="1" data-sort-desconto="50.24" data-sort-preco="72655.96">
           <td class="fw-bold">
             <a href="/rn/extremoz/lot-village-de-extre/" class="text-decoration-none text-dark">LOT VILLAGE DE EXTRE</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO PARQUE KA" data-sort-total="1" data-sort-desconto="46.42" data-sort-preco="73783.46">
           <td class="fw-bold">
             <a href="/rn/extremoz/loteamento-parque-ka/" class="text-decoration-none text-dark">LOTEAMENTO PARQUE KA</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LT KAMATAU" data-sort-total="1" data-sort-desconto="44.67" data-sort-preco="63084.71">
           <td class="fw-bold">
             <a href="/rn/extremoz/lt-kamatau/" class="text-decoration-none text-dark">LT KAMATAU</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTA DO SOL" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="83721.21">
           <td class="fw-bold">
             <a href="/rn/extremoz/porta-do-sol/" class="text-decoration-none text-dark">PORTA DO SOL</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SOLLARES EXTREMOZ" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="87585.26">
           <td class="fw-bold">
             <a href="/rn/extremoz/sollares-extremoz/" class="text-decoration-none text-dark">SOLLARES EXTREMOZ</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SPORT CLUBE II" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="123000.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/sport-clube-ii/" class="text-decoration-none text-dark">SPORT CLUBE II</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SPORT CLUBE NATAL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="149361.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/sport-clube-natal/" class="text-decoration-none text-dark">SPORT CLUBE NATAL</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SÃO MIGUEL ARCANJO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="114000.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/sao-miguel-arcanjo/" class="text-decoration-none text-dark">SÃO MIGUEL ARCANJO</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MARIA II" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="99555.89">
           <td class="fw-bold">
             <a href="/rn/extremoz/vila-maria-ii/" class="text-decoration-none text-dark">VILA MARIA II</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILLAGE DOS COQUEIRO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="161000.00">
           <td class="fw-bold">
             <a href="/rn/extremoz/village-dos-coqueiro/" class="text-decoration-none text-dark">VILLAGE DOS COQUEIRO</a>
           </td>
@@ -1054,5 +1291,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

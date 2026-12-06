@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em SANTA RITA - PB com até 70,0% de Desconto (159 imóveis)</title>
   <meta name="description" content="Veja 159 imóveis da Caixa em SANTA RITA/PB em 57 bairros. Preços a partir de R$ 32.355,84 e desconto médio de 35,1%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Paraíba (PB)", "item": "https://imoveisparaleilao.com.br/pb/"}, {"@type": "ListItem", "position": 3, "name": "SANTA RITA", "item": "https://imoveisparaleilao.com.br/pb/santa-rita/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • PB</span>
           <span class="badge bg-success fs-6 px-2 py-1">-70,0% OFF</span>
         </div>
+        
+        <a href="/pb/santa-rita/lot-boa-vista/apartamento-2-quartos-area-48m-8555514811105/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551481110521.jpg" alt="Apartamento em Lot Boa Vista, SANTA RITA/PB" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SANTA RITA / PB</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PB</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,9% OFF</span>
         </div>
+        
+        <a href="/pb/santa-rita/santa-rita/casa-2-quartos-area-62m-8444407867148/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440786714821.jpg" alt="Casa em SANTA RITA, SANTA RITA/PB" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SANTA RITA / PB</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PB</span>
           <span class="badge bg-success fs-6 px-2 py-1">-58,1% OFF</span>
         </div>
+        
+        <a href="/pb/santa-rita/lot-solar-do-tibiri/casa-2-quartos-area-76m-8444406789879/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440678987921.jpg" alt="Casa em LOT SOLAR DO TIBIRI, SANTA RITA/PB" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SANTA RITA / PB</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PB</span>
           <span class="badge bg-success fs-6 px-2 py-1">-56,6% OFF</span>
         </div>
+        
+        <a href="/pb/santa-rita/lot-sol-nascente/casa-2-quartos-area-42m-8444427379262/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442737926221.jpg" alt="Casa em LOT SOL NASCENTE, SANTA RITA/PB" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SANTA RITA / PB</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PB</span>
           <span class="badge bg-success fs-6 px-2 py-1">-53,7% OFF</span>
         </div>
+        
+        <a href="/pb/santa-rita/plano-de-vida/casa-2-quartos-area-45m-8444405659815/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440565981521.jpg" alt="Casa em PLANO DE VIDA, SANTA RITA/PB" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SANTA RITA / PB</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • PB</span>
           <span class="badge bg-success fs-6 px-2 py-1">-53,5% OFF</span>
         </div>
+        
+        <a href="/pb/santa-rita/popular/apartamento-2-quartos-area-48m-8555514871930/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551487193021.jpg" alt="Apartamento em POPULAR, SANTA RITA/PB" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SANTA RITA / PB</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="TIBIRI" data-sort-total="18" data-sort-desconto="46.42" data-sort-preco="50365.85">
           <td class="fw-bold">
             <a href="/pb/santa-rita/tibiri/" class="text-decoration-none text-dark">TIBIRI</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTAL DE TIBIRI" data-sort-total="13" data-sort-desconto="46.98" data-sort-preco="60447.42">
           <td class="fw-bold">
             <a href="/pb/santa-rita/portal-de-tibiri/" class="text-decoration-none text-dark">PORTAL DE TIBIRI</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRIVE AEROPORTO" data-sort-total="12" data-sort-desconto="51.28" data-sort-preco="52102.60">
           <td class="fw-bold">
             <a href="/pb/santa-rita/prive-aeroporto/" class="text-decoration-none text-dark">PRIVE AEROPORTO</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM EUROPA" data-sort-total="7" data-sort-desconto="47.51" data-sort-preco="65348.57">
           <td class="fw-bold">
             <a href="/pb/santa-rita/jardim-europa/" class="text-decoration-none text-dark">JARDIM EUROPA</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PLANALTO TIBIRI II" data-sort-total="7" data-sort-desconto="50.24" data-sort-preco="72158.31">
           <td class="fw-bold">
             <a href="/pb/santa-rita/planalto-tibiri-ii/" class="text-decoration-none text-dark">PLANALTO TIBIRI II</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VALE DE SANTA RITA" data-sort-total="7" data-sort-desconto="45.19" data-sort-preco="62856.87">
           <td class="fw-bold">
             <a href="/pb/santa-rita/vale-de-santa-rita/" class="text-decoration-none text-dark">VALE DE SANTA RITA</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DISTRITO DE VARZEA NOVA" data-sort-total="5" data-sort-desconto="47.31" data-sort-preco="73768.33">
           <td class="fw-bold">
             <a href="/pb/santa-rita/distrito-de-varzea-nova/" class="text-decoration-none text-dark">DISTRITO DE VARZEA NOVA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA RITA" data-sort-total="5" data-sort-desconto="60.89" data-sort-preco="58668.54">
           <td class="fw-bold">
             <a href="/pb/santa-rita/santa-rita/" class="text-decoration-none text-dark">SANTA RITA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="4" data-sort-desconto="42.68" data-sort-preco="70507.67">
           <td class="fw-bold">
             <a href="/pb/santa-rita/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="HEITEL SANTIAGO" data-sort-total="4" data-sort-desconto="48.09" data-sort-preco="61842.59">
           <td class="fw-bold">
             <a href="/pb/santa-rita/heitel-santiago/" class="text-decoration-none text-dark">HEITEL SANTIAGO</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PLANO DE VIDA" data-sort-total="4" data-sort-desconto="53.66" data-sort-preco="63488.32">
           <td class="fw-bold">
             <a href="/pb/santa-rita/plano-de-vida/" class="text-decoration-none text-dark">PLANO DE VIDA</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VALE DE SANTA RITA I" data-sort-total="4" data-sort-desconto="50.50" data-sort-preco="61886.51">
           <td class="fw-bold">
             <a href="/pb/santa-rita/vale-de-santa-rita-i/" class="text-decoration-none text-dark">VALE DE SANTA RITA I</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOA VISTA" data-sort-total="3" data-sort-desconto="47.87" data-sort-preco="69683.56">
           <td class="fw-bold">
             <a href="/pb/santa-rita/boa-vista/" class="text-decoration-none text-dark">BOA VISTA</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="EITEL SANTIAGO" data-sort-total="3" data-sort-desconto="42.08" data-sort-preco="79360.41">
           <td class="fw-bold">
             <a href="/pb/santa-rita/eitel-santiago/" class="text-decoration-none text-dark">EITEL SANTIAGO</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT SOL NASCENTE" data-sort-total="3" data-sort-desconto="56.64" data-sort-preco="41626.72">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-sol-nascente/" class="text-decoration-none text-dark">LOT SOL NASCENTE</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT SOLAR DO TIBIRI" data-sort-total="3" data-sort-desconto="58.10" data-sort-preco="61182.90">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-solar-do-tibiri/" class="text-decoration-none text-dark">LOT SOLAR DO TIBIRI</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="POPULAR" data-sort-total="3" data-sort-desconto="53.55" data-sort-preco="54351.22">
           <td class="fw-bold">
             <a href="/pb/santa-rita/popular/" class="text-decoration-none text-dark">POPULAR</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ACUDE" data-sort-total="2" data-sort-desconto="51.91" data-sort-preco="76959.62">
           <td class="fw-bold">
             <a href="/pb/santa-rita/acude/" class="text-decoration-none text-dark">ACUDE</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COND HAB MULTIFAMILI" data-sort-total="2" data-sort-desconto="46.42" data-sort-preco="71800.90">
           <td class="fw-bold">
             <a href="/pb/santa-rita/cond-hab-multifamili/" class="text-decoration-none text-dark">COND HAB MULTIFAMILI</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="EYTEL SANTIAGO" data-sort-total="2" data-sort-desconto="41.63" data-sort-preco="82309.85">
           <td class="fw-bold">
             <a href="/pb/santa-rita/eytel-santiago/" class="text-decoration-none text-dark">EYTEL SANTIAGO</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT EYTEL SANTIAGO" data-sort-total="2" data-sort-desconto="49.32" data-sort-preco="63714.85">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-eytel-santiago/" class="text-decoration-none text-dark">LOT EYTEL SANTIAGO</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT JARDIM MIRITANIA" data-sort-total="2" data-sort-desconto="42.68" data-sort-preco="65635.19">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-jardim-miritania/" class="text-decoration-none text-dark">LOT JARDIM MIRITANIA</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PLANO DE VIDA" data-sort-total="2" data-sort-desconto="46.92" data-sort-preco="74313.48">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-plano-de-vida/" class="text-decoration-none text-dark">LOT PLANO DE VIDA</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PLANO DE VIDA II" data-sort-total="2" data-sort-desconto="48.78" data-sort-preco="79403.42">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-plano-de-vida-ii/" class="text-decoration-none text-dark">LOT PLANO DE VIDA II</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARCOS MOURA" data-sort-total="2" data-sort-desconto="47.51" data-sort-preco="71390.50">
           <td class="fw-bold">
             <a href="/pb/santa-rita/marcos-moura/" class="text-decoration-none text-dark">MARCOS MOURA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NAELSON PANTA JUNIOR" data-sort-total="2" data-sort-desconto="42.86" data-sort-preco="62856.87">
           <td class="fw-bold">
             <a href="/pb/santa-rita/naelson-panta-junior/" class="text-decoration-none text-dark">NAELSON PANTA JUNIOR</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PLANO DE VIDA -2ºETA" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="87819.45">
           <td class="fw-bold">
             <a href="/pb/santa-rita/plano-de-vida-2oeta/" class="text-decoration-none text-dark">PLANO DE VIDA -2ºETA</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTAL DE SANTA RITA" data-sort-total="2" data-sort-desconto="49.32" data-sort-preco="68426.63">
           <td class="fw-bold">
             <a href="/pb/santa-rita/portal-de-santa-rita/" class="text-decoration-none text-dark">PORTAL DE SANTA RITA</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRIVE AEROPORT" data-sort-total="2" data-sort-desconto="48.26" data-sort-preco="58474.73">
           <td class="fw-bold">
             <a href="/pb/santa-rita/prive-aeroport/" class="text-decoration-none text-dark">PRIVE AEROPORT</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TIBIRI II" data-sort-total="2" data-sort-desconto="39.46" data-sort-preco="150000.00">
           <td class="fw-bold">
             <a href="/pb/santa-rita/tibiri-ii/" class="text-decoration-none text-dark">TIBIRI II</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VÁRZEA NOVA" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="81964.82">
           <td class="fw-bold">
             <a href="/pb/santa-rita/varzea-nova/" class="text-decoration-none text-dark">VÁRZEA NOVA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AGUIARLANDIA" data-sort-total="1" data-sort-desconto="51.66" data-sort-preco="64787.44">
           <td class="fw-bold">
             <a href="/pb/santa-rita/aguiarlandia/" class="text-decoration-none text-dark">AGUIARLANDIA</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BQ BELO HORIZONTE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="148000.00">
           <td class="fw-bold">
             <a href="/pb/santa-rita/bq-belo-horizonte/" class="text-decoration-none text-dark">BQ BELO HORIZONTE</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE PLANO DE VIDA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="149000.00">
           <td class="fw-bold">
             <a href="/pb/santa-rita/cidade-plano-de-vida/" class="text-decoration-none text-dark">CIDADE PLANO DE VIDA</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM EUROPA II" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/pb/santa-rita/jardim-europa-ii/" class="text-decoration-none text-dark">JARDIM EUROPA II</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDINS" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="82260.10">
           <td class="fw-bold">
             <a href="/pb/santa-rita/jardins/" class="text-decoration-none text-dark">JARDINS</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT BOA VISTA" data-sort-total="1" data-sort-desconto="70.05" data-sort-preco="32355.84">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-boa-vista/" class="text-decoration-none text-dark">LOT BOA VISTA</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT CIDADE VIVA" data-sort-total="1" data-sort-desconto="49.85" data-sort-preco="60189.47">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-cidade-viva/" class="text-decoration-none text-dark">LOT CIDADE VIVA</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT FERNANDO SANTIAG" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="478269.82">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-fernando-santiag/" class="text-decoration-none text-dark">LOT FERNANDO SANTIAG</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT JARDIM EUROPA I" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="142444.74">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-jardim-europa-i/" class="text-decoration-none text-dark">LOT JARDIM EUROPA I</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PLAN TIBIRI II" data-sort-total="1" data-sort-desconto="44.11" data-sort-preco="76018.78">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-plan-tibiri-ii/" class="text-decoration-none text-dark">LOT PLAN TIBIRI II</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PLANALTO S RITA" data-sort-total="1" data-sort-desconto="45.19" data-sort-preco="86059.54">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-planalto-s-rita/" class="text-decoration-none text-dark">LOT PLANALTO S RITA</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PLANO DE VIDA I" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="92000.00">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-plano-de-vida-i/" class="text-decoration-none text-dark">LOT PLANO DE VIDA I</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PORTAL DO TIBIRI" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="156772.86">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-portal-do-tibiri/" class="text-decoration-none text-dark">LOT PORTAL DO TIBIRI</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PORTAL TIBIRI II" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="136089.15">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-portal-tibiri-ii/" class="text-decoration-none text-dark">LOT PORTAL TIBIRI II</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PRIVE AERO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="131593.59">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-prive-aero/" class="text-decoration-none text-dark">LOT PRIVE AERO</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT VALE STA RITA I" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="86648.52">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lot-vale-sta-rita-i/" class="text-decoration-none text-dark">LOT VALE STA RITA I</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LT PLANALTO TIBIRI I" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="74146.96">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lt-planalto-tibiri-i/" class="text-decoration-none text-dark">LT PLANALTO TIBIRI I</a>
           </td>
@@ -1104,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LT VALE STA RITA I" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="84905.34">
           <td class="fw-bold">
             <a href="/pb/santa-rita/lt-vale-sta-rita-i/" class="text-decoration-none text-dark">LT VALE STA RITA I</a>
           </td>
@@ -1118,7 +1355,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PLANALTO TIBIIR II" data-sort-total="1" data-sort-desconto="47.31" data-sort-preco="76402.92">
           <td class="fw-bold">
             <a href="/pb/santa-rita/planalto-tibiir-ii/" class="text-decoration-none text-dark">PLANALTO TIBIIR II</a>
           </td>
@@ -1132,7 +1369,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PLANO DE VIDA III" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="94815.14">
           <td class="fw-bold">
             <a href="/pb/santa-rita/plano-de-vida-iii/" class="text-decoration-none text-dark">PLANO DE VIDA III</a>
           </td>
@@ -1146,7 +1383,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTAL DO TIBIR II" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="82550.28">
           <td class="fw-bold">
             <a href="/pb/santa-rita/portal-do-tibir-ii/" class="text-decoration-none text-dark">PORTAL DO TIBIR II</a>
           </td>
@@ -1160,7 +1397,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTAL DO TIBIRI II" data-sort-total="1" data-sort-desconto="50.77" data-sort-preco="62986.04">
           <td class="fw-bold">
             <a href="/pb/santa-rita/portal-do-tibiri-ii/" class="text-decoration-none text-dark">PORTAL DO TIBIRI II</a>
           </td>
@@ -1174,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SOLAR DO TIRIBI" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="72988.41">
           <td class="fw-bold">
             <a href="/pb/santa-rita/solar-do-tiribi/" class="text-decoration-none text-dark">SOLAR DO TIRIBI</a>
           </td>
@@ -1188,7 +1425,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SOLAR TIBIRI" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="79360.41">
           <td class="fw-bold">
             <a href="/pb/santa-rita/solar-tibiri/" class="text-decoration-none text-dark">SOLAR TIBIRI</a>
           </td>
@@ -1202,7 +1439,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VALE DAS AGUAS" data-sort-total="1" data-sort-desconto="46.42" data-sort-preco="67514.27">
           <td class="fw-bold">
             <a href="/pb/santa-rita/vale-das-aguas/" class="text-decoration-none text-dark">VALE DAS AGUAS</a>
           </td>
@@ -1216,7 +1453,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ZONA URBANA" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="79939.69">
           <td class="fw-bold">
             <a href="/pb/santa-rita/zona-urbana/" class="text-decoration-none text-dark">ZONA URBANA</a>
           </td>
@@ -1264,5 +1501,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

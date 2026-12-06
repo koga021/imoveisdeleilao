@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em CAMPOS DOS GOYTACAZES - RJ com até 65,2% de Desconto (223 imóveis)</title>
   <meta name="description" content="Veja 223 imóveis da Caixa em CAMPOS DOS GOYTACAZES/RJ em 43 bairros. Preços a partir de R$ 44.725,57 e desconto médio de 30,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "CAMPOS DOS GOYTACAZES", "item": "https://imoveisparaleilao.com.br/rj/campos-dos-goytacazes/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-65,2% OFF</span>
         </div>
+        
+        <a href="/rj/campos-dos-goytacazes/vivendas-do-coqueiro-iv/terreno-area-168m-8444426320582/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442632058221.jpg" alt="Terreno em VIVENDAS DO COQUEIRO IV, CAMPOS DOS GOYTACAZES/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPOS DOS GOYTACAZES / RJ</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,1% OFF</span>
         </div>
+        
+        <a href="/rj/campos-dos-goytacazes/parque-jardim-carioca/apartamento-2-quartos-area-43m-8444407261908/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440726190821.jpg" alt="Apartamento em PARQUE JARDIM CARIOCA, CAMPOS DOS GOYTACAZES/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPOS DOS GOYTACAZES / RJ</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-52,5% OFF</span>
         </div>
+        
+        <a href="/rj/campos-dos-goytacazes/goytacazes/apartamento-2-quartos-area-42m-8787702246666/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770224666621.jpg" alt="Apartamento em GOYTACAZES, CAMPOS DOS GOYTACAZES/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPOS DOS GOYTACAZES / RJ</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-52,5% OFF</span>
         </div>
+        
+        <a href="/rj/campos-dos-goytacazes/campos-dos-goytacaze/casa-2-quartos-area-58m-8444422181111/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442218111121.jpg" alt="Casa em CAMPOS DOS GOYTACAZE, CAMPOS DOS GOYTACAZES/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPOS DOS GOYTACAZES / RJ</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,9% OFF</span>
         </div>
+        
+        <a href="/rj/campos-dos-goytacazes/parque-aurora/casa-area-51m-8787704696847/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770469684721.jpg" alt="Casa em PARQUE AURORA, CAMPOS DOS GOYTACAZES/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPOS DOS GOYTACAZES / RJ</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,1% OFF</span>
         </div>
+        
+        <a href="/rj/campos-dos-goytacazes/loteamento-sonho-dourado/apartamento-2-quartos-area-48m-8787707494102/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770749410221.jpg" alt="Apartamento em LOTEAMENTO SONHO DOURADO, CAMPOS DOS GOYTACAZES/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPOS DOS GOYTACAZES / RJ</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="PARQUE NOVO JOCKEY" data-sort-total="53" data-sort-desconto="48.89" data-sort-preco="65259.83">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-novo-jockey/" class="text-decoration-none text-dark">PARQUE NOVO JOCKEY</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE PECUARIA" data-sort-total="26" data-sort-desconto="48.15" data-sort-preco="83741.02">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-pecuaria/" class="text-decoration-none text-dark">PARQUE PECUARIA</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDINS DE CAMPOS" data-sort-total="23" data-sort-desconto="48.32" data-sort-preco="52102.60">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/jardins-de-campos/" class="text-decoration-none text-dark">JARDINS DE CAMPOS</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE AURORA" data-sort-total="19" data-sort-desconto="51.91" data-sort-preco="71654.14">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-aurora/" class="text-decoration-none text-dark">PARQUE AURORA</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE JOQUEI CLUB" data-sort-total="16" data-sort-desconto="47.51" data-sort-preco="65921.81">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-joquei-club/" class="text-decoration-none text-dark">PARQUE JOQUEI CLUB</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO SONHO DOURADO" data-sort-total="12" data-sort-desconto="49.08" data-sort-preco="73241.42">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/loteamento-sonho-dourado/" class="text-decoration-none text-dark">LOTEAMENTO SONHO DOURADO</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DONANA" data-sort-total="9" data-sort-desconto="46.25" data-sort-preco="71654.14">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/donana/" class="text-decoration-none text-dark">DONANA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SANTA CLARA" data-sort-total="6" data-sort-desconto="39.56" data-sort-preco="123904.77">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-santa-clara/" class="text-decoration-none text-dark">PARQUE SANTA CLARA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE CALIFORNIA" data-sort-total="5" data-sort-desconto="48.30" data-sort-preco="93065.07">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-california/" class="text-decoration-none text-dark">PARQUE CALIFORNIA</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="HORTO" data-sort-total="4" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/horto/" class="text-decoration-none text-dark">HORTO</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="3" data-sort-desconto="42.00" data-sort-preco="197148.70">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GOITACAZES" data-sort-total="3" data-sort-desconto="46.92" data-sort-preco="79621.59">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/goitacazes/" class="text-decoration-none text-dark">GOITACAZES</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DAS ACACIAS" data-sort-total="3" data-sort-desconto="46.92" data-sort-preco="73408.37">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/jardim-das-acacias/" class="text-decoration-none text-dark">JARDIM DAS ACACIAS</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE TURF CLUB" data-sort-total="3" data-sort-desconto="40.75" data-sort-preco="94815.14">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-turf-club/" class="text-decoration-none text-dark">PARQUE TURF CLUB</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL VENEZA 2" data-sort-total="3" data-sort-desconto="0.00" data-sort-preco="240000.00">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/residencial-veneza-2/" class="text-decoration-none text-dark">RESIDENCIAL VENEZA 2</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="1° SUBDISTRITO" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="224896.66">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/1-subdistrito/" class="text-decoration-none text-dark">1° SUBDISTRITO</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPOS DOS GOYTACAZE" data-sort-total="2" data-sort-desconto="52.51" data-sort-preco="73615.04">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/campos-dos-goytacaze/" class="text-decoration-none text-dark">CAMPOS DOS GOYTACAZE</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT RES VENEZA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="240000.00">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/lot-res-veneza/" class="text-decoration-none text-dark">LOT RES VENEZA</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE LEOPOLDINA" data-sort-total="2" data-sort-desconto="42.01" data-sort-preco="82352.78">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-leopoldina/" class="text-decoration-none text-dark">PARQUE LEOPOLDINA</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ROSARIO" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="123300.35">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-rosario/" class="text-decoration-none text-dark">PARQUE ROSARIO</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PECUÁRIA" data-sort-total="2" data-sort-desconto="38.24" data-sort-preco="97581.50">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/pecuaria/" class="text-decoration-none text-dark">PECUÁRIA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VIVENDAS DO COQUEIRO II" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="162260.69">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/vivendas-do-coqueiro-ii/" class="text-decoration-none text-dark">VIVENDAS DO COQUEIRO II</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="2 SUBDISTRITO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="230000.00">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/2-subdistrito/" class="text-decoration-none text-dark">2 SUBDISTRITO</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPOS GOYTACAZES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="230000.00">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/campos-goytacazes/" class="text-decoration-none text-dark">CAMPOS GOYTACAZES</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CASAS FLORENÇA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="226000.00">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/casas-florenca/" class="text-decoration-none text-dark">CASAS FLORENÇA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CODIM" data-sort-total="1" data-sort-desconto="47.30" data-sort-preco="173656.56">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/codim/" class="text-decoration-none text-dark">CODIM</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FLAMBOYANT II" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="240000.00">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/flamboyant-ii/" class="text-decoration-none text-dark">FLAMBOYANT II</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GOYTACAZES" data-sort-total="1" data-sort-desconto="52.51" data-sort-preco="71240.37">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/goytacazes/" class="text-decoration-none text-dark">GOYTACAZES</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARD BOTANICO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="139015.11">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/jard-botanico/" class="text-decoration-none text-dark">JARD BOTANICO</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JOCKEY" data-sort-total="1" data-sort-desconto="48.32" data-sort-preco="77526.28">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/jockey/" class="text-decoration-none text-dark">JOCKEY</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENT ALPHAVILLE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="400000.00">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/loteament-alphaville/" class="text-decoration-none text-dark">LOTEAMENT ALPHAVILLE</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVO HORIZONTE" data-sort-total="1" data-sort-desconto="45.01" data-sort-preco="49497.47">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/novo-horizonte/" class="text-decoration-none text-dark">NOVO HORIZONTE</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVO JOQUEI" data-sort-total="1" data-sort-desconto="42.23" data-sort-preco="92444.76">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/novo-joquei/" class="text-decoration-none text-dark">NOVO JOQUEI</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE BARONESA" data-sort-total="1" data-sort-desconto="40.00" data-sort-preco="134400.00">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-baronesa/" class="text-decoration-none text-dark">PARQUE BARONESA</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE GUARUS" data-sort-total="1" data-sort-desconto="45.05" data-sort-preco="236247.58">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-guarus/" class="text-decoration-none text-dark">PARQUE GUARUS</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE JARDIM CARIOCA" data-sort-total="1" data-sort-desconto="55.08" data-sort-preco="58847.20">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-jardim-carioca/" class="text-decoration-none text-dark">PARQUE JARDIM CARIOCA</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE JULIAO NOGUEIRA" data-sort-total="1" data-sort-desconto="42.23" data-sort-preco="91289.20">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-juliao-nogueira/" class="text-decoration-none text-dark">PARQUE JULIAO NOGUEIRA</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE MACIEL" data-sort-total="1" data-sort-desconto="39.58" data-sort-preco="79161.06">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-maciel/" class="text-decoration-none text-dark">PARQUE MACIEL</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE PENHA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-penha/" class="text-decoration-none text-dark">PARQUE PENHA</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SANTO AMARO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="181634.58">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-santo-amaro/" class="text-decoration-none text-dark">PARQUE SANTO AMARO</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SAO CAETANO" data-sort-total="1" data-sort-desconto="39.46" data-sort-preco="254288.40">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-sao-caetano/" class="text-decoration-none text-dark">PARQUE SAO CAETANO</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SAO SILVESTRE" data-sort-total="1" data-sort-desconto="40.18" data-sort-preco="71789.15">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/parque-sao-silvestre/" class="text-decoration-none text-dark">PARQUE SAO SILVESTRE</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VIVENDAS DO COQUEIRO IV" data-sort-total="1" data-sort-desconto="65.25" data-sort-preco="44725.57">
           <td class="fw-bold">
             <a href="/rj/campos-dos-goytacazes/vivendas-do-coqueiro-iv/" class="text-decoration-none text-dark">VIVENDAS DO COQUEIRO IV</a>
           </td>
@@ -1068,5 +1305,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

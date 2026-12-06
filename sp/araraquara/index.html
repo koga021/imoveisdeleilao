@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em ARARAQUARA - SP com até 51,1% de Desconto (103 imóveis)</title>
   <meta name="description" content="Veja 103 imóveis da Caixa em ARARAQUARA/SP em 41 bairros. Preços a partir de R$ 66.437,71 e desconto médio de 21,2%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "ARARAQUARA", "item": "https://imoveisparaleilao.com.br/sp/araraquara/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,1% OFF</span>
         </div>
+        
+        <a href="/sp/araraquara/vila-cidade-industrial-vila-xavier/apartamento-2-quartos-area-46m-8444425204287/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442520428721.jpg" alt="Apartamento em VILA CIDADE INDUSTRIAL (VILA XAVIER), ARARAQUARA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ARARAQUARA / SP</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-47,6% OFF</span>
         </div>
+        
+        <a href="/sp/araraquara/jardim-jacaranda/casa-2-quartos-area-54m-8444418774537/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441877453721.jpg" alt="Casa em JARDIM JACARANDA, ARARAQUARA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ARARAQUARA / SP</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-47,3% OFF</span>
         </div>
+        
+        <a href="/sp/araraquara/jardim-quitandinha-ii/apartamento-2-quartos-area-39m-8787708145853/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770814585321.jpg" alt="Apartamento em JARDIM QUITANDINHA II, ARARAQUARA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ARARAQUARA / SP</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,9% OFF</span>
         </div>
+        
+        <a href="/sp/araraquara/jardim-santa-clara-vila-xavier/apartamento-2-quartos-area-44m-8787719408494/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771940849421.jpg" alt="Apartamento em JARDIM SANTA CLARA (VILA XAVIER), ARARAQUARA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ARARAQUARA / SP</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,9% OFF</span>
         </div>
+        
+        <a href="/sp/araraquara/parque-residencial-iguatemi/apartamento-2-quartos-area-39m-8555537886950/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553788695021.jpg" alt="Apartamento em PARQUE RESIDENCIAL IGUATEMI, ARARAQUARA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ARARAQUARA / SP</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,5% OFF</span>
         </div>
+        
+        <a href="/sp/araraquara/jardim-residencial-paraiso/apartamento-2-quartos-area-41m-8444436178665/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443617866521.jpg" alt="Apartamento em JARDIM RESIDENCIAL PARAISO, ARARAQUARA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ARARAQUARA / SP</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="JARDIM RESIDENCIAL PARAISO" data-sort-total="15" data-sort-desconto="45.55" data-sort-preco="66437.71">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-residencial-paraiso/" class="text-decoration-none text-dark">JARDIM RESIDENCIAL PARAISO</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ALTOS DO JARAGUA" data-sort-total="12" data-sort-desconto="40.75" data-sort-preco="99451.96">
           <td class="fw-bold">
             <a href="/sp/araraquara/altos-do-jaragua/" class="text-decoration-none text-dark">ALTOS DO JARAGUA</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DAS GAIVOTAS" data-sort-total="8" data-sort-desconto="0.00" data-sort-preco="212932.80">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-das-gaivotas/" class="text-decoration-none text-dark">JARDIM DAS GAIVOTAS</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL IGUATEMI" data-sort-total="7" data-sort-desconto="45.85" data-sort-preco="80420.16">
           <td class="fw-bold">
             <a href="/sp/araraquara/parque-residencial-iguatemi/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL IGUATEMI</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM BOTANICO" data-sort-total="6" data-sort-desconto="40.75" data-sort-preco="96498.48">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-botanico/" class="text-decoration-none text-dark">JARDIM BOTANICO</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAO RAFAEL I" data-sort-total="6" data-sort-desconto="39.56" data-sort-preco="125113.59">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-sao-rafael-i/" class="text-decoration-none text-dark">JARDIM SAO RAFAEL I</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPOS VILLE" data-sort-total="5" data-sort-desconto="40.75" data-sort-preco="93037.35">
           <td class="fw-bold">
             <a href="/sp/araraquara/campos-ville/" class="text-decoration-none text-dark">CAMPOS VILLE</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DAS FLORES" data-sort-total="3" data-sort-desconto="40.75" data-sort-preco="101926.27">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-das-flores/" class="text-decoration-none text-dark">JARDIM DAS FLORES</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SANTA CLARA (VILA XAVIER)" data-sort-total="3" data-sort-desconto="45.85" data-sort-preco="79066.78">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-santa-clara-vila-xavier/" class="text-decoration-none text-dark">JARDIM SANTA CLARA (VILA XAVIER)</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ARARAQUARA" data-sort-total="2" data-sort-desconto="26.97" data-sort-preco="102488.21">
           <td class="fw-bold">
             <a href="/sp/araraquara/araraquara/" class="text-decoration-none text-dark">ARARAQUARA</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SOLIDARIEDADE" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="90746.77">
           <td class="fw-bold">
             <a href="/sp/araraquara/solidariedade/" class="text-decoration-none text-dark">SOLIDARIEDADE</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MELHADO" data-sort-total="2" data-sort-desconto="41.62" data-sort-preco="145971.08">
           <td class="fw-bold">
             <a href="/sp/araraquara/vila-melhado/" class="text-decoration-none text-dark">VILA MELHADO</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA RENATA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="169688.30">
           <td class="fw-bold">
             <a href="/sp/araraquara/vila-renata/" class="text-decoration-none text-dark">VILA RENATA</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA RENATA (VILA XAVIER)" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="126926.84">
           <td class="fw-bold">
             <a href="/sp/araraquara/vila-renata-vila-xavier/" class="text-decoration-none text-dark">VILA RENATA (VILA XAVIER)</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA XAVIER" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="190000.00">
           <td class="fw-bold">
             <a href="/sp/araraquara/vila-xavier/" class="text-decoration-none text-dark">VILA XAVIER</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="209626.71">
           <td class="fw-bold">
             <a href="/sp/araraquara/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ACLIMACAO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="219633.41">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-aclimacao/" class="text-decoration-none text-dark">JARDIM ACLIMACAO</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AMERICA (VILA XAVIER)" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="84599.40">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-america-vila-xavier/" class="text-decoration-none text-dark">JARDIM AMERICA (VILA XAVIER)</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DEL REI" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="195000.00">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-del-rei/" class="text-decoration-none text-dark">JARDIM DEL REI</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DO BOSQUE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="257975.80">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-do-bosque/" class="text-decoration-none text-dark">JARDIM DO BOSQUE</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DOS OITIS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="120563.19">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-dos-oitis/" class="text-decoration-none text-dark">JARDIM DOS OITIS</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JACARANDA" data-sort-total="1" data-sort-desconto="47.58" data-sort-preco="102232.36">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-jacaranda/" class="text-decoration-none text-dark">JARDIM JACARANDA</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM MARIALICE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="145000.00">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-marialice/" class="text-decoration-none text-dark">JARDIM MARIALICE</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM MARIVAN" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="400000.00">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-marivan/" class="text-decoration-none text-dark">JARDIM MARIVAN</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PANORAMA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="113025.32">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-panorama/" class="text-decoration-none text-dark">JARDIM PANORAMA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM QUITANDINHA II" data-sort-total="1" data-sort-desconto="47.31" data-sort-preco="73241.42">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-quitandinha-ii/" class="text-decoration-none text-dark">JARDIM QUITANDINHA II</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM RESIDENCIAL ELVIO LUPO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="177000.00">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-residencial-elvio-lupo/" class="text-decoration-none text-dark">JARDIM RESIDENCIAL ELVIO LUPO</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM RESIDENCIAL LUPO II" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="89575.84">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-residencial-lupo-ii/" class="text-decoration-none text-dark">JARDIM RESIDENCIAL LUPO II</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ROBERTO SELMI DEI" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="223000.00">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-roberto-selmi-dei/" class="text-decoration-none text-dark">JARDIM ROBERTO SELMI DEI</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAO RAFAEL II" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="105060.65">
           <td class="fw-bold">
             <a href="/sp/araraquara/jardim-sao-rafael-ii/" class="text-decoration-none text-dark">JARDIM SAO RAFAEL II</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAURA MOLINA" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="86648.52">
           <td class="fw-bold">
             <a href="/sp/araraquara/laura-molina/" class="text-decoration-none text-dark">LAURA MOLINA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ATACAMA" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="88990.38">
           <td class="fw-bold">
             <a href="/sp/araraquara/parque-atacama/" class="text-decoration-none text-dark">PARQUE ATACAMA</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ATLANTA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="163219.27">
           <td class="fw-bold">
             <a href="/sp/araraquara/parque-atlanta/" class="text-decoration-none text-dark">PARQUE ATLANTA</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL JARDIM IPANEMA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="102518.87">
           <td class="fw-bold">
             <a href="/sp/araraquara/parque-residencial-jardim-ipanema/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL JARDIM IPANEMA</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL LAURA MOLINA" data-sort-total="1" data-sort-desconto="43.71" data-sort-preco="101333.67">
           <td class="fw-bold">
             <a href="/sp/araraquara/parque-residencial-laura-molina/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL LAURA MOLINA</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL SAO LUCAS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="226093.19">
           <td class="fw-bold">
             <a href="/sp/araraquara/parque-residencial-sao-lucas/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL SAO LUCAS</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL VALLE VERDE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="214364.16">
           <td class="fw-bold">
             <a href="/sp/araraquara/parque-residencial-valle-verde/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL VALLE VERDE</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA CIDADE INDUSTRIAL (VILA XAVIER)" data-sort-total="1" data-sort-desconto="51.11" data-sort-preco="68446.63">
           <td class="fw-bold">
             <a href="/sp/araraquara/vila-cidade-industrial-vila-xavier/" class="text-decoration-none text-dark">VILA CIDADE INDUSTRIAL (VILA XAVIER)</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA HARMONIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="261000.00">
           <td class="fw-bold">
             <a href="/sp/araraquara/vila-harmonia/" class="text-decoration-none text-dark">VILA HARMONIA</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA SANTANA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="183586.00">
           <td class="fw-bold">
             <a href="/sp/araraquara/vila-santana/" class="text-decoration-none text-dark">VILA SANTANA</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA VIEIRA (VILA XAVIER)" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="94815.14">
           <td class="fw-bold">
             <a href="/sp/araraquara/vila-vieira-vila-xavier/" class="text-decoration-none text-dark">VILA VIEIRA (VILA XAVIER)</a>
           </td>
@@ -1040,5 +1277,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

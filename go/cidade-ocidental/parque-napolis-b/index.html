@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro PARQUE NAPOLIS B, CIDADE OCIDENTAL/GO - Até 74,1% OFF</title>
   <meta name="description" content="Lista completa com 45 imóveis da Caixa no bairro PARQUE NAPOLIS B em CIDADE OCIDENTAL/GO. Preços a partir de R$ 26.676,80 e descontos de até 74,1%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "CIDADE OCIDENTAL", "item": "https://imoveisparaleilao.com.br/go/cidade-ocidental/"}, {"@type": "ListItem", "position": 4, "name": "PARQUE NAPOLIS B", "item": "https://imoveisparaleilao.com.br/go/cidade-ocidental/parque-napolis-b/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,1% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701828866/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770182886621.jpg" alt="Apartamento em PARQUE NAPOLIS B, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,0% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701921637/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770192163721.jpg" alt="Apartamento em PARQUE NAPOLIS B, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-73,7% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-50m-8444402642040/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440264204021.jpg" alt="Casa em PARQUE NAPOLIS B, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-71,1% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8787702223267/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770222326721.jpg" alt="Apartamento em PARQUE NAPOLIS B, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-62,6% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444429898682/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442989868221.jpg" alt="Apartamento em PARQUE NAPOLIS B, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-59,1% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444432558625/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443255862521.jpg" alt="Apartamento em PARQUE NAPOLIS B, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em PARQUE NAPOLIS B (45)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em PARQUE NAPOLIS B
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">45</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (45)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (41)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (4)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="26676.80" data-desconto="74.11" data-tipo="Apartamento">
+        <tr data-preco="26676.80" data-desconto="74.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="74.11" data-sort-preco="26676.80" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701828866/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 53, N. 0, Apto 209, BL 09">QUADRA 53, N. 0, Apto 209, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701828866/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770182886621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701828866/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 53, N. 0, Apto 209, BL 09">QUADRA 53, N. 0, Apto 209, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-74,1%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="31188.18" data-desconto="74.01" data-tipo="Apartamento">
+        <tr data-preco="31188.18" data-desconto="74.01" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="74.01" data-sort-preco="31188.18" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701921637/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 53, N. SN, Apto 201, LT 09">QUADRA 53, N. SN, Apto 201, LT 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701921637/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770192163721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701921637/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 53, N. SN, Apto 201, LT 09">QUADRA 53, N. SN, Apto 201, LT 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-74,0%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="34179.80" data-desconto="73.71" data-tipo="Casa">
+        <tr data-preco="34179.80" data-desconto="73.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="73.71" data-sort-preco="34179.80" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-50m-8444402642040/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 77, N. SN, CASA 03, LT 07, QD 77">QUADRA 77, N. SN, CASA 03, LT 07, QD 77</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-50m-8444402642040/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440264204021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-50m-8444402642040/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 77, N. SN, CASA 03, LT 07, QD 77">QUADRA 77, N. SN, CASA 03, LT 07, QD 77</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-73,7%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="26878.70" data-desconto="71.10" data-tipo="Apartamento">
+        <tr data-preco="26878.70" data-desconto="71.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="71.10" data-sort-preco="26878.70" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8787702223267/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="LOTEAMENTO PARQUE NAPOLES GLEBA B, N. 0, Apto 111, LT 09, QD 53">LOTEAMENTO PARQUE NAPOLES GLEBA B, N. 0, Apto 111, LT 09, QD 53</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8787702223267/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770222326721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8787702223267/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="LOTEAMENTO PARQUE NAPOLES GLEBA B, N. 0, Apto 111, LT 09, QD 53">LOTEAMENTO PARQUE NAPOLES GLEBA B, N. 0, Apto 111, LT 09, QD 53</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-71,1%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="48611.07" data-desconto="62.61" data-tipo="Apartamento">
+        <tr data-preco="48611.07" data-desconto="62.61" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="62.61" data-sort-preco="48611.07" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444429898682/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 34, N. SN, Apto 201, QD 80 LT 32 PAV 01 VG GARAGEM 201">RUA 34, N. SN, Apto 201, QD 80 LT 32 PAV 01 VG GARAGEM 201</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444429898682/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442989868221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444429898682/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 34, N. SN, Apto 201, QD 80 LT 32 PAV 01 VG GARAGEM 201">RUA 34, N. SN, Apto 201, QD 80 LT 32 PAV 01 VG GARAGEM 201</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-62,6%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46164.26" data-desconto="59.15" data-tipo="Apartamento">
+        <tr data-preco="46164.26" data-desconto="59.15" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="59.15" data-sort-preco="46164.26" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444432558625/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 53, N. SN, Apto 202, LT 09">QUADRA 53, N. SN, Apto 202, LT 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444432558625/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443255862521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444432558625/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 53, N. SN, Apto 202, LT 09">QUADRA 53, N. SN, Apto 202, LT 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,1%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="42682.88" data-desconto="58.57" data-tipo="Apartamento">
+        <tr data-preco="42682.88" data-desconto="58.57" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.57" data-sort-preco="42682.88" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701772038/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 53, N. SN, Apto 214, LT 09">QUADRA 53, N. SN, Apto 214, LT 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701772038/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770177203821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787701772038/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 53, N. SN, Apto 214, LT 09">QUADRA 53, N. SN, Apto 214, LT 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61057.66" data-desconto="53.04" data-tipo="Apartamento">
+        <tr data-preco="61057.66" data-desconto="53.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.04" data-sort-preco="61057.66" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8444425930131/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 79, N. ., Apto 101, LT. 03">QUADRA 79, N. ., Apto 101, LT. 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8444425930131/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442593013121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8444425930131/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 79, N. ., Apto 101, LT. 03">QUADRA 79, N. ., Apto 101, LT. 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61997.01" data-desconto="53.04" data-tipo="Apartamento">
+        <tr data-preco="61997.01" data-desconto="53.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.04" data-sort-preco="61997.01" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444413274676/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="LOTE 30 QUADRA71 RUA 35, N. 30, Apto 203, PAVIMENTO SUPERIOR">LOTE 30 QUADRA71 RUA 35, N. 30, Apto 203, PAVIMENTO SUPERIOR</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444413274676/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441327467621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444413274676/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="LOTE 30 QUADRA71 RUA 35, N. 30, Apto 203, PAVIMENTO SUPERIOR">LOTE 30 QUADRA71 RUA 35, N. 30, Apto 203, PAVIMENTO SUPERIOR</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61168.14" data-desconto="52.59" data-tipo="Apartamento">
+        <tr data-preco="61168.14" data-desconto="52.59" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.59" data-sort-preco="61168.14" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-3-quartos-area-51m-8444422707377/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RUA 30, N. SN, Apto 202, QD 67 LT 17">RUA RUA 30, N. SN, Apto 202, QD 67 LT 17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-3-quartos-area-51m-8444422707377/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442270737721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-3-quartos-area-51m-8444422707377/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RUA 30, N. SN, Apto 202, QD 67 LT 17">RUA RUA 30, N. SN, Apto 202, QD 67 LT 17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,6%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="52428.44" data-desconto="52.34" data-tipo="Casa">
+        <tr data-preco="52428.44" data-desconto="52.34" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.34" data-sort-preco="52428.44" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-50m-8444427267502/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="CASA 01 LOTE 01 QUADRA 77, N. SN, CASA01, 1">CASA 01 LOTE 01 QUADRA 77, N. SN, CASA01, 1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-50m-8444427267502/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442726750221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-50m-8444427267502/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="CASA 01 LOTE 01 QUADRA 77, N. SN, CASA01, 1">CASA 01 LOTE 01 QUADRA 77, N. SN, CASA01, 1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,3%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56564.62" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="56564.62" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="56564.62" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444427523436/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 79 LOTE 06 RUA 33, N. SN, Apto 201,">QUADRA 79 LOTE 06 RUA 33, N. SN, Apto 201,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444427523436/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442752343621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444427523436/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 79 LOTE 06 RUA 33, N. SN, Apto 201,">QUADRA 79 LOTE 06 RUA 33, N. SN, Apto 201,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="59023.95" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444421605821/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 68, N. SN, Apto 001, LT 07 QD 68 AVENIDA 02">QUADRA 68, N. SN, Apto 001, LT 07 QD 68 AVENIDA 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444421605821/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442160582121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444421605821/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 68, N. SN, Apto 001, LT 07 QD 68 AVENIDA 02">QUADRA 68, N. SN, Apto 001, LT 07 QD 68 AVENIDA 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72058.78" data-desconto="50.24" data-tipo="Casa">
+        <tr data-preco="72058.78" data-desconto="50.24" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.24" data-sort-preco="72058.78" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-53m-8444428373438/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 71, N. SN, LT 18 QD 71 VG 102">QUADRA 71, N. SN, LT 18 QD 71 VG 102</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-53m-8444428373438/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442837343821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-53m-8444428373438/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 71, N. SN, LT 18 QD 71 VG 102">QUADRA 71, N. SN, LT 18 QD 71 VG 102</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,2%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63442.96" data-desconto="50.05" data-tipo="Apartamento">
+        <tr data-preco="63442.96" data-desconto="50.05" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.05" data-sort-preco="63442.96" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-53m-8444422428605/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 37, N. SN, Apto 102, LT 14 QD 59">RUA 37, N. SN, Apto 102, LT 14 QD 59</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-53m-8444422428605/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442242860521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-53m-8444422428605/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 37, N. SN, Apto 102, LT 14 QD 59">RUA 37, N. SN, Apto 102, LT 14 QD 59</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,0%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70402.24" data-desconto="49.72" data-tipo="Apartamento">
+        <tr data-preco="70402.24" data-desconto="49.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.72" data-sort-preco="70402.24" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-60m-8444427550239/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 78 LOTE 07 RUA 32, N. SN, Apto 101,">QUADRA 78 LOTE 07 RUA 32, N. SN, Apto 101,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-60m-8444427550239/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442755023921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-60m-8444427550239/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 78 LOTE 07 RUA 32, N. SN, Apto 101,">QUADRA 78 LOTE 07 RUA 32, N. SN, Apto 101,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,7%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74425.23" data-desconto="49.72" data-tipo="Apartamento">
+        <tr data-preco="74425.23" data-desconto="49.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.72" data-sort-preco="74425.23" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-53m-8444417108657/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 57, N. SN, Apto 103, LT18, RUA 27, VG 103">QUADRA 57, N. SN, Apto 103, LT18, RUA 27, VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-53m-8444417108657/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441710865721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-53m-8444417108657/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 57, N. SN, Apto 103, LT18, RUA 27, VG 103">QUADRA 57, N. SN, Apto 103, LT18, RUA 27, VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,7%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71755.16" data-desconto="49.47" data-tipo="Apartamento">
+        <tr data-preco="71755.16" data-desconto="49.47" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.47" data-sort-preco="71755.16" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-54m-8444421258633/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="LOTE 34 QUADRA 75 RUA 32, N. SN, Apto 101, PAVIMENTO TERREO">LOTE 34 QUADRA 75 RUA 32, N. SN, Apto 101, PAVIMENTO TERREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-54m-8444421258633/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442125863321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-54m-8444421258633/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="LOTE 34 QUADRA 75 RUA 32, N. SN, Apto 101, PAVIMENTO TERREO">LOTE 34 QUADRA 75 RUA 32, N. SN, Apto 101, PAVIMENTO TERREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65385.45" data-desconto="49.32" data-tipo="Apartamento">
+        <tr data-preco="65385.45" data-desconto="49.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.32" data-sort-preco="65385.45" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444428519246/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 31, N. SN, Apto 202, LT 18 QD 71">RUA 31, N. SN, Apto 202, LT 18 QD 71</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444428519246/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442851924621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444428519246/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 31, N. SN, Apto 202, LT 18 QD 71">RUA 31, N. SN, Apto 202, LT 18 QD 71</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,3%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56922.30" data-desconto="48.26" data-tipo="Apartamento">
+        <tr data-preco="56922.30" data-desconto="48.26" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.26" data-sort-preco="56922.30" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444411900227/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 58, N. SN, Apto 202, VG 202 LT 05 RUA 27">QUADRA 58, N. SN, Apto 202, VG 202 LT 05 RUA 27</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444411900227/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441190022721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444411900227/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 58, N. SN, Apto 202, VG 202 LT 05 RUA 27">QUADRA 58, N. SN, Apto 202, VG 202 LT 05 RUA 27</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64899.02" data-desconto="48.09" data-tipo="Apartamento">
+        <tr data-preco="64899.02" data-desconto="48.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.09" data-sort-preco="64899.02" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444425924140/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 33, N. SN, Apto 202, LT 04 QD 79">RUA 33, N. SN, Apto 202, LT 04 QD 79</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444425924140/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442592414021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444425924140/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 33, N. SN, Apto 202, LT 04 QD 79">RUA 33, N. SN, Apto 202, LT 04 QD 79</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71915.43" data-desconto="47.51" data-tipo="Apartamento">
+        <tr data-preco="71915.43" data-desconto="47.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.51" data-sort-preco="71915.43" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444407555162/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="PARQUE NAPOLIS GLEBA B, N. SN, Apto 104, BL B VG 104 LT 10 QD 57">PARQUE NAPOLIS GLEBA B, N. SN, Apto 104, BL B VG 104 LT 10 QD 57</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444407555162/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440755516221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444407555162/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="PARQUE NAPOLIS GLEBA B, N. SN, Apto 104, BL B VG 104 LT 10 QD 57">PARQUE NAPOLIS GLEBA B, N. SN, Apto 104, BL B VG 104 LT 10 QD 57</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64804.00" data-desconto="45.55" data-tipo="Apartamento">
+        <tr data-preco="64804.00" data-desconto="45.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.55" data-sort-preco="64804.00" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444424898978/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 79, N. SN, Apto 203, LT 03, RUA 33, RUA 34, VG 203">QUADRA 79, N. SN, Apto 203, LT 03, RUA 33, RUA 34, VG 203</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444424898978/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442489897821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444424898978/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 79, N. SN, Apto 203, LT 03, RUA 33, RUA 34, VG 203">QUADRA 79, N. SN, Apto 203, LT 03, RUA 33, RUA 34, VG 203</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70439.61" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="70439.61" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="70439.61" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444424550874/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 80, N. SN, Apto 204, LT 31 RUA 34 VG 204">QUADRA 80, N. SN, Apto 204, LT 31 RUA 34 VG 204</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444424550874/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442455087421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8444424550874/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 80, N. SN, Apto 204, LT 31 RUA 34 VG 204">QUADRA 80, N. SN, Apto 204, LT 31 RUA 34 VG 204</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60571.17" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="60571.17" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="60571.17" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8787702976842/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 31, N. SN, Apto 201, LT 06 QD 75 PAV SUPERIOR">RUA 31, N. SN, Apto 201, LT 06 QD 75 PAV SUPERIOR</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8787702976842/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770297684221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8787702976842/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 31, N. SN, Apto 201, LT 06 QD 75 PAV SUPERIOR">RUA 31, N. SN, Apto 201, LT 06 QD 75 PAV SUPERIOR</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62285.44" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="62285.44" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="62285.44" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444412593590/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 58, N. SN, Apto 102, LT 05, RUA 27">QUADRA 58, N. SN, Apto 102, LT 05, RUA 27</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444412593590/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441259359021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444412593590/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 58, N. SN, Apto 102, LT 05, RUA 27">QUADRA 58, N. SN, Apto 102, LT 05, RUA 27</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63446.86" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="63446.86" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="63446.86" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-58m-8444404484434/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 71, N. SN, Apto 03A, BL A, LT 15, RESIDENCIAL NAPOLIS II">QUADRA 71, N. SN, Apto 03A, BL A, LT 15, RESIDENCIAL NAPOLIS II</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-58m-8444404484434/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440448443421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-58m-8444404484434/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 71, N. SN, Apto 03A, BL A, LT 15, RESIDENCIAL NAPOLIS II">QUADRA 71, N. SN, Apto 03A, BL A, LT 15, RESIDENCIAL NAPOLIS II</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65749.84" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="65749.84" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="65749.84" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-54m-8444418887471/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 69, N. SN, Apto 202, LT 01 AV 02">QUADRA 69, N. SN, Apto 202, LT 01 AV 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-54m-8444418887471/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441888747121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-54m-8444418887471/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 69, N. SN, Apto 202, LT 01 AV 02">QUADRA 69, N. SN, Apto 202, LT 01 AV 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66495.04" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="66495.04" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="66495.04" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787702260839/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 53, N. SN, Apto 215, PAV SUPERIOR LT 09">QUADRA 53, N. SN, Apto 215, PAV SUPERIOR LT 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787702260839/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770226083921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-49m-8787702260839/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 53, N. SN, Apto 215, PAV SUPERIOR LT 09">QUADRA 53, N. SN, Apto 215, PAV SUPERIOR LT 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="68787.97" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444426049188/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 33, N. SN, Apto 102, QD 79 LT 05 PV TERREO VG 102">RUA 33, N. SN, Apto 102, QD 79 LT 05 PV TERREO VG 102</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444426049188/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442604918821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444426049188/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 33, N. SN, Apto 102, QD 79 LT 05 PV TERREO VG 102">RUA 33, N. SN, Apto 102, QD 79 LT 05 PV TERREO VG 102</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="68787.97" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8444429062436/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 65, N. SN, Apto 101, LT 20 TERREO VG 101 AVENIDA 02">QUADRA 65, N. SN, Apto 101, LT 20 TERREO VG 101 AVENIDA 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8444429062436/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442906243621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8444429062436/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 65, N. SN, Apto 101, LT 20 TERREO VG 101 AVENIDA 02">QUADRA 65, N. SN, Apto 101, LT 20 TERREO VG 101 AVENIDA 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71195.55" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="71195.55" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="71195.55" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-59m-8444424388163/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 59, N. SN, Apto 202, LT 26 VG 202 RUA 36">QUADRA 59, N. SN, Apto 202, LT 26 VG 202 RUA 36</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-59m-8444424388163/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442438816321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-59m-8444424388163/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 59, N. SN, Apto 202, LT 26 VG 202 RUA 36">QUADRA 59, N. SN, Apto 202, LT 26 VG 202 RUA 36</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49208.01" data-desconto="42.11" data-tipo="Apartamento">
+        <tr data-preco="49208.01" data-desconto="42.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.11" data-sort-preco="49208.01" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8787702378252/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA 02, N. SN, Apto 201, LT 20 QD 65 VG 201 PAV SUPERIOR">AVENIDA 02, N. SN, Apto 201, LT 20 QD 65 VG 201 PAV SUPERIOR</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8787702378252/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770237825221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-47m-8787702378252/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA 02, N. SN, Apto 201, LT 20 QD 65 VG 201 PAV SUPERIOR">AVENIDA 02, N. SN, Apto 201, LT 20 QD 65 VG 201 PAV SUPERIOR</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74726.23" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="74726.23" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="74726.23" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8444413109640/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 37 QUADRA 80, N. SN, Apto 103, PAV TERREO LT 22">RUA 37 QUADRA 80, N. SN, Apto 103, PAV TERREO LT 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8444413109640/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441310964021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8444413109640/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 37 QUADRA 80, N. SN, Apto 103, PAV TERREO LT 22">RUA 37 QUADRA 80, N. SN, Apto 103, PAV TERREO LT 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75305.50" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="75305.50" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="75305.50" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444431092134/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 57, N. SN, Apto 102, TERREO BL A LT 10">QUADRA 57, N. SN, Apto 102, TERREO BL A LT 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444431092134/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443109213421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444431092134/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 57, N. SN, Apto 102, TERREO BL A LT 10">QUADRA 57, N. SN, Apto 102, TERREO BL A LT 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75884.78" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="75884.78" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="75884.78" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-3-quartos-area-52m-8444422916154/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 67, N. SN, Apto 101, PAV TERREO LT 18 RUA 30 VG 101">QUADRA 67, N. SN, Apto 101, PAV TERREO LT 18 RUA 30 VG 101</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-3-quartos-area-52m-8444422916154/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442291615421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-3-quartos-area-52m-8444422916154/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 67, N. SN, Apto 101, PAV TERREO LT 18 RUA 30 VG 101">QUADRA 67, N. SN, Apto 101, PAV TERREO LT 18 RUA 30 VG 101</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-60m-8444402652445/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 32 QUADRA 78, N. SN, CS 01 LT 01 GLB B">RUA 32 QUADRA 78, N. SN, CS 01 LT 01 GLB B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-60m-8444402652445/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440265244522.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/casa-2-quartos-area-60m-8444402652445/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 32 QUADRA 78, N. SN, CS 01 LT 01 GLB B">RUA 32 QUADRA 78, N. SN, CS 01 LT 01 GLB B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83721.21" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="83721.21" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="83721.21" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444426979290/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 79, N. SN, Apto 101, RUA 33 LT 07 QD 79">QUADRA QUADRA 79, N. SN, Apto 101, RUA 33 LT 07 QD 79</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444426979290/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442697929021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-48m-8444426979290/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 79, N. SN, Apto 101, RUA 33 LT 07 QD 79">QUADRA QUADRA 79, N. SN, Apto 101, RUA 33 LT 07 QD 79</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8444416486852/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 72, N. SN, Apto 103, LT 33, RUA 36">QUADRA 72, N. SN, Apto 103, LT 33, RUA 36</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8444416486852/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441648685221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-50m-8444416486852/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 72, N. SN, Apto 103, LT 33, RUA 36">QUADRA 72, N. SN, Apto 103, LT 33, RUA 36</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90161.30" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90161.30" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90161.30" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444437041426/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 68, N. SN, Apto 302, TERCEIRO PAVIMENTO">QUADRA 68, N. SN, Apto 302, TERCEIRO PAVIMENTO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444437041426/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443704142621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444437041426/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 68, N. SN, Apto 302, TERCEIRO PAVIMENTO">QUADRA 68, N. SN, Apto 302, TERCEIRO PAVIMENTO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92444.76" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="92444.76" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="92444.76" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-83m-8444425229620/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 83 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 30, N. SN, Apto 103, LOTE 11 QUADRA 72 TERREO">RUA 30, N. SN, Apto 103, LOTE 11 QUADRA 72 TERREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-83m-8444425229620/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442522962021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-83m-8444425229620/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 83 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 30, N. SN, Apto 103, LOTE 11 QUADRA 72 TERREO">RUA 30, N. SN, Apto 103, LOTE 11 QUADRA 72 TERREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107028.95" data-desconto="14.38" data-tipo="Apartamento">
+        <tr data-preco="107028.95" data-desconto="14.38" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="14.38" data-sort-preco="107028.95" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444422109402/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 68, N. SN, Apto 102, LT 07 AVENIDA 02">QUADRA 68, N. SN, Apto 102, LT 07 AVENIDA 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444422109402/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442210940221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-51m-8444422109402/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 68, N. SN, Apto 102, LT 07 AVENIDA 02">QUADRA 68, N. SN, Apto 102, LT 07 AVENIDA 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-14,4%</span></td>
           <td class="text-end">
@@ -1232,11 +1898,21 @@
           </td>
         </tr>
         
-        <tr data-preco="145660.34" data-desconto="1.05" data-tipo="Apartamento">
+        <tr data-preco="145660.34" data-desconto="1.05" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="1.05" data-sort-preco="145660.34" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-56m-8444437791549/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 75, N. SN, Apto 102, RUA 32 LT 33">QUADRA 75, N. SN, Apto 102, RUA 32 LT 33</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-56m-8444437791549/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443779154921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-56m-8444437791549/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 75, N. SN, Apto 102, RUA 32 LT 33">QUADRA 75, N. SN, Apto 102, RUA 32 LT 33</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-1,1%</span></td>
           <td class="text-end">
@@ -1251,11 +1927,21 @@
           </td>
         </tr>
         
-        <tr data-preco="140000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="140000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="140000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444424605040/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 74, N. SN, Apto 101, TERREO VG 101 LT 09 RUA 31">QUADRA 74, N. SN, Apto 101, TERREO VG 101 LT 09 RUA 31</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444424605040/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442460504021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444424605040/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 74, N. SN, Apto 101, TERREO VG 101 LT 09 RUA 31">QUADRA 74, N. SN, Apto 101, TERREO VG 101 LT 09 RUA 31</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1270,11 +1956,21 @@
           </td>
         </tr>
         
-        <tr data-preco="170742.30" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="170742.30" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="170742.30" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444438473990/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 77, N. SN, Apto 202, LT 05 PAVIMENTO 1 VG202">QUADRA 77, N. SN, Apto 202, LT 05 PAVIMENTO 1 VG202</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444438473990/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443847399021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-napolis-b/apartamento-2-quartos-area-52m-8444438473990/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 77, N. SN, Apto 202, LT 05 PAVIMENTO 1 VG202">QUADRA 77, N. SN, Apto 202, LT 05 PAVIMENTO 1 VG202</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1306,18 +2002,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1342,5 +2065,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

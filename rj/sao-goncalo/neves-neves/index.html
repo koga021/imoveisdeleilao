@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro NEVES (NEVES), SAO GONCALO/RJ - Até 49,1% OFF</title>
   <meta name="description" content="Lista completa com 21 imóveis da Caixa no bairro NEVES (NEVES) em SAO GONCALO/RJ. Preços a partir de R$ 76.772,35 e descontos de até 49,1%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "SAO GONCALO", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/"}, {"@type": "ListItem", "position": 4, "name": "NEVES (NEVES)", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/neves-neves/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,1% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/neves-neves/apartamento-1-quartos-area-54m-8444414164394/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441416439421.jpg" alt="Apartamento em NEVES (NEVES), SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-48,1% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8444430318481/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443031848121.jpg" alt="Apartamento em NEVES (NEVES), SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,3% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708635761/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770863576121.jpg" alt="Apartamento em NEVES (NEVES), SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,2% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-1787701191975/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770119197521.jpg" alt="Apartamento em NEVES (NEVES), SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,1% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-36m-8444430127201/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443012720121.jpg" alt="Casa em NEVES (NEVES), SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787712187557/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771218755721.jpg" alt="Apartamento em NEVES (NEVES), SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em NEVES (NEVES) (21)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em NEVES (NEVES)
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">21</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (21)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (18)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (3)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="92283.64" data-desconto="49.08" data-tipo="Apartamento">
+        <tr data-preco="92283.64" data-desconto="49.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.08" data-sort-preco="92283.64" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-1-quartos-area-54m-8444414164394/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SILVA JARDIM, N. 334, Apto 101, CS 01">RUA SILVA JARDIM, N. 334, Apto 101, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-1-quartos-area-54m-8444414164394/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441416439421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-1-quartos-area-54m-8444414164394/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SILVA JARDIM, N. 334, Apto 101, CS 01">RUA SILVA JARDIM, N. 334, Apto 101, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,1%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76772.35" data-desconto="48.13" data-tipo="Apartamento">
+        <tr data-preco="76772.35" data-desconto="48.13" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.13" data-sort-preco="76772.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8444430318481/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA GOUVEIA, N. 25, Apto 502, QD 04, LT 19">AVENIDA GOUVEIA, N. 25, Apto 502, QD 04, LT 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8444430318481/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443031848121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8444430318481/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA GOUVEIA, N. 25, Apto 502, QD 04, LT 19">AVENIDA GOUVEIA, N. 25, Apto 502, QD 04, LT 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112813.87" data-desconto="46.28" data-tipo="Apartamento">
+        <tr data-preco="112813.87" data-desconto="46.28" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.28" data-sort-preco="112813.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708635761/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 504, BL 08B">RUA BARAO DE SAO GONCALO, N. 220, Apto 504, BL 08B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708635761/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770863576121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708635761/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 504, BL 08B">RUA BARAO DE SAO GONCALO, N. 220, Apto 504, BL 08B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,3%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102580.95" data-desconto="44.25" data-tipo="Apartamento">
+        <tr data-preco="102580.95" data-desconto="44.25" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.25" data-sort-preco="102580.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-1787701191975/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 514, BL 04">RUA BARAO DE SAO GONCALO, N. 300, Apto 514, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-1787701191975/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770119197521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-1787701191975/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 514, BL 04">RUA BARAO DE SAO GONCALO, N. 300, Apto 514, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,2%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="78201.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-36m-8444430127201/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CORONEL ERNESTO RIBEIRO, N. 672, CS 2">RUA CORONEL ERNESTO RIBEIRO, N. 672, CS 2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-36m-8444430127201/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443012720121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-36m-8444430127201/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CORONEL ERNESTO RIBEIRO, N. 672, CS 2">RUA CORONEL ERNESTO RIBEIRO, N. 672, CS 2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787712187557/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 513, BL 02">RUA BARAO DE SAO GONCALO, N. 300, Apto 513, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787712187557/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771218755721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787712187557/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 513, BL 02">RUA BARAO DE SAO GONCALO, N. 300, Apto 513, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106873.54" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106873.54" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106873.54" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-area-43m-8787713607088/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 406, BL 01">RUA BARAO DE SAO GONCALO, N. 300, Apto 406, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-area-43m-8787713607088/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771360708821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-area-43m-8787713607088/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 406, BL 01">RUA BARAO DE SAO GONCALO, N. 300, Apto 406, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111212.08" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111212.08" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111212.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787712677872/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 504, BL 05">RUA BARAO DE SAO GONCALO, N. 300, Apto 504, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787712677872/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771267787221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787712677872/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 504, BL 05">RUA BARAO DE SAO GONCALO, N. 300, Apto 504, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="116047.39" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="116047.39" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="116047.39" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708636270/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 503, BL 02B">RUA BARAO DE SAO GONCALO, N. 220, Apto 503, BL 02B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708636270/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770863627021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708636270/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 503, BL 02B">RUA BARAO DE SAO GONCALO, N. 220, Apto 503, BL 02B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="116047.39" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="116047.39" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="116047.39" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787715076012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 401, BL 05">RUA BARAO DE SAO GONCALO, N. 300, Apto 401, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787715076012/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771507601221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787715076012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 401, BL 05">RUA BARAO DE SAO GONCALO, N. 300, Apto 401, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="117860.63" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="117860.63" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="117860.63" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708738080/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto AP 50, BL 6C">RUA BARAO DE SAO GONCALO, N. 220, Apto AP 50, BL 6C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708738080/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770873808021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787708738080/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto AP 50, BL 6C">RUA BARAO DE SAO GONCALO, N. 220, Apto AP 50, BL 6C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="119069.46" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="119069.46" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="119069.46" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787711449957/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 505, BL 02">RUA BARAO DE SAO GONCALO, N. 300, Apto 505, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787711449957/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771144995721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787711449957/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 505, BL 02">RUA BARAO DE SAO GONCALO, N. 300, Apto 505, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="120882.70" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="120882.70" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="120882.70" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787713402818/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 314, BL 05">RUA BARAO DE SAO GONCALO, N. 300, Apto 314, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787713402818/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771340281821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-8787713402818/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 314, BL 05">RUA BARAO DE SAO GONCALO, N. 300, Apto 314, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="120882.70" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="120882.70" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="120882.70" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787721921110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 103, BL 02B">RUA BARAO DE SAO GONCALO, N. 220, Apto 103, BL 02B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787721921110/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772192111021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787721921110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 103, BL 02B">RUA BARAO DE SAO GONCALO, N. 220, Apto 103, BL 02B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="128135.66" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="128135.66" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="128135.66" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787710784280/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 210, BL.02B">RUA BARAO DE SAO GONCALO, N. 220, Apto 210, BL.02B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787710784280/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771078428021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787710784280/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 210, BL.02B">RUA BARAO DE SAO GONCALO, N. 220, Apto 210, BL.02B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="132970.97" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-45m-8787704619168/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALBERTO TORRES, N. 555, Apto 403, BL 01-B">RUA ALBERTO TORRES, N. 555, Apto 403, BL 01-B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-45m-8787704619168/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770461916821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-45m-8787704619168/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALBERTO TORRES, N. 555, Apto 403, BL 01-B">RUA ALBERTO TORRES, N. 555, Apto 403, BL 01-B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="149790.50" data-desconto="38.77" data-tipo="Casa">
+        <tr data-preco="149790.50" data-desconto="38.77" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="38.77" data-sort-preco="149790.50" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-51m-8444436346800/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA JOAQUIM DE OLIVEIRA, N. 1416, CS 03">AVENIDA JOAQUIM DE OLIVEIRA, N. 1416, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-51m-8444436346800/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443634680021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-51m-8444436346800/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA JOAQUIM DE OLIVEIRA, N. 1416, CS 03">AVENIDA JOAQUIM DE OLIVEIRA, N. 1416, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="108698.37" data-desconto="38.24" data-tipo="Apartamento">
+        <tr data-preco="108698.37" data-desconto="38.24" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.24" data-sort-preco="108698.37" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-1787701611770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 309, BL 06">RUA BARAO DE SAO GONCALO, N. 300, Apto 309, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-1787701611770/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770161177021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-41m-1787701611770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 300, Apto 309, BL 06">RUA BARAO DE SAO GONCALO, N. 300, Apto 309, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,2%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111168.79" data-desconto="38.24" data-tipo="Casa">
+        <tr data-preco="111168.79" data-desconto="38.24" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="38.24" data-sort-preco="111168.79" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-30m-8444410043100/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="TRAVESSA AMBROSIO, N. 115, CS 01">TRAVESSA AMBROSIO, N. 115, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-30m-8444410043100/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441004310021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/casa-1-quartos-area-30m-8444410043100/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="TRAVESSA AMBROSIO, N. 115, CS 01">TRAVESSA AMBROSIO, N. 115, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,2%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="119590.43" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="119590.43" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="119590.43" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-45m-1787701114296/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 100, Apto 502, BL 02 A">RUA BARAO DE SAO GONCALO, N. 100, Apto 502, BL 02 A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-45m-1787701114296/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770111429621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-45m-1787701114296/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 100, Apto 502, BL 02 A">RUA BARAO DE SAO GONCALO, N. 100, Apto 502, BL 02 A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="115790.79" data-desconto="26.72" data-tipo="Apartamento">
+        <tr data-preco="115790.79" data-desconto="26.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="26.72" data-sort-preco="115790.79" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787709499357/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 403, BL 05A">RUA BARAO DE SAO GONCALO, N. 220, Apto 403, BL 05A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787709499357/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770949935721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/neves-neves/apartamento-2-quartos-area-44m-8787709499357/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BARAO DE SAO GONCALO, N. 220, Apto 403, BL 05A">RUA BARAO DE SAO GONCALO, N. 220, Apto 403, BL 05A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-26,7%</span></td>
           <td class="text-end">
@@ -850,18 +1306,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -886,5 +1369,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

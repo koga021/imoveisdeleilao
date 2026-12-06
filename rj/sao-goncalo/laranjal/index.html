@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro LARANJAL, SAO GONCALO/RJ - Até 67,9% OFF</title>
   <meta name="description" content="Lista completa com 74 imóveis da Caixa no bairro LARANJAL em SAO GONCALO/RJ. Preços a partir de R$ 38.511,07 e descontos de até 67,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "SAO GONCALO", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/"}, {"@type": "ListItem", "position": 4, "name": "LARANJAL", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/laranjal/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-67,9% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-128m-1444417846137/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441784613721.jpg" alt="Casa em LARANJAL, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-66,5% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444430801310/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443080131021.jpg" alt="Casa em LARANJAL, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-66,5% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/laranjal/casa-8444426235160/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442623516021.jpg" alt="Casa em LARANJAL, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-66,0% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444431195189/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443119518921.jpg" alt="Casa em LARANJAL, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-61,9% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-8444429397071/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442939707121.jpg" alt="Casa em LARANJAL, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,9% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/laranjal/casa-area-30m-8444427826188/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442782618821.jpg" alt="Casa em LARANJAL, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em LARANJAL (74)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em LARANJAL
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">74</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (74)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (62)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (12)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="109186.36" data-desconto="67.89" data-tipo="Casa">
+        <tr data-preco="109186.36" data-desconto="67.89" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="67.89" data-sort-preco="109186.36" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-128m-1444417846137/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 128 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA URUASSU, N. 65, LT 14, QD 14">RUA URUASSU, N. 65, LT 14, QD 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-128m-1444417846137/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441784613721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-128m-1444417846137/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 128 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA URUASSU, N. 65, LT 14, QD 14">RUA URUASSU, N. 65, LT 14, QD 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-67,9%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46934.83" data-desconto="66.48" data-tipo="Casa">
+        <tr data-preco="46934.83" data-desconto="66.48" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="66.48" data-sort-preco="46934.83" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444430801310/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RENATO BASIN, N. 181, CS 02">RUA RENATO BASIN, N. 181, CS 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444430801310/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443080131021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444430801310/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RENATO BASIN, N. 181, CS 02">RUA RENATO BASIN, N. 181, CS 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-66,5%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49616.82" data-desconto="66.48" data-tipo="Casa">
+        <tr data-preco="49616.82" data-desconto="66.48" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="66.48" data-sort-preco="49616.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-8444426235160/" class="fw-bold text-decoration-none text-dark d-block">Casa (0 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA REVERENDO LUIS FELICIANO, N. 353, CS 10">RUA REVERENDO LUIS FELICIANO, N. 353, CS 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-8444426235160/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442623516021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-8444426235160/" class="fw-bold text-decoration-none text-dark d-block">Casa (0 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA REVERENDO LUIS FELICIANO, N. 353, CS 10">RUA REVERENDO LUIS FELICIANO, N. 353, CS 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-66,5%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54663.97" data-desconto="66.05" data-tipo="Casa">
+        <tr data-preco="54663.97" data-desconto="66.05" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="66.05" data-sort-preco="54663.97" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444431195189/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE ADALBERTO SEIXAS, N. 895, CS 07">RUA PADRE ADALBERTO SEIXAS, N. 895, CS 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444431195189/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443119518921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444431195189/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE ADALBERTO SEIXAS, N. 895, CS 07">RUA PADRE ADALBERTO SEIXAS, N. 895, CS 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-66,0%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="38511.07" data-desconto="61.88" data-tipo="Casa">
+        <tr data-preco="38511.07" data-desconto="61.88" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="61.88" data-sort-preco="38511.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-8444429397071/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 0 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO ALMIRO BERNARDO, N. 335, CS 05">RUA EXPEDICIONARIO ALMIRO BERNARDO, N. 335, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-8444429397071/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442939707121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-8444429397071/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 0 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO ALMIRO BERNARDO, N. 335, CS 05">RUA EXPEDICIONARIO ALMIRO BERNARDO, N. 335, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,9%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59059.66" data-desconto="60.89" data-tipo="Casa">
+        <tr data-preco="59059.66" data-desconto="60.89" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="60.89" data-sort-preco="59059.66" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-area-30m-8444427826188/" class="fw-bold text-decoration-none text-dark d-block">Casa (30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE ADALBERTO SEIXAS, N. 885, CS 03">RUA PADRE ADALBERTO SEIXAS, N. 885, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-area-30m-8444427826188/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442782618821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-area-30m-8444427826188/" class="fw-bold text-decoration-none text-dark d-block">Casa (30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE ADALBERTO SEIXAS, N. 885, CS 03">RUA PADRE ADALBERTO SEIXAS, N. 885, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,9%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80271.20" data-desconto="59.57" data-tipo="Casa">
+        <tr data-preco="80271.20" data-desconto="59.57" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.57" data-sort-preco="80271.20" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-42m-8444432153200/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RENATO BASIN, N. 181, CS 06">RUA RENATO BASIN, N. 181, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-42m-8444432153200/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443215320021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-42m-8444432153200/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RENATO BASIN, N. 181, CS 06">RUA RENATO BASIN, N. 181, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,6%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="47547.07" data-desconto="59.02" data-tipo="Casa">
+        <tr data-preco="47547.07" data-desconto="59.02" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.02" data-sort-preco="47547.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429059877/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA REVERENDO LUIS FELICIANO, N. 365, CS 01">RUA REVERENDO LUIS FELICIANO, N. 365, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429059877/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442905987721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429059877/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA REVERENDO LUIS FELICIANO, N. 365, CS 01">RUA REVERENDO LUIS FELICIANO, N. 365, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,0%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49186.62" data-desconto="59.02" data-tipo="Casa">
+        <tr data-preco="49186.62" data-desconto="59.02" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.02" data-sort-preco="49186.62" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420022903/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 04">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420022903/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442002290321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420022903/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 04">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,0%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="45755.73" data-desconto="56.43" data-tipo="Casa">
+        <tr data-preco="45755.73" data-desconto="56.43" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="56.43" data-sort-preco="45755.73" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-27m-8444422595773/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 27 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VISCONDE NELSON, N. 289, CS 03">RUA VISCONDE NELSON, N. 289, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-27m-8444422595773/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442259577321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-27m-8444422595773/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 27 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VISCONDE NELSON, N. 289, CS 03">RUA VISCONDE NELSON, N. 289, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,4%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68865.69" data-desconto="52.51" data-tipo="Casa">
+        <tr data-preco="68865.69" data-desconto="52.51" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.51" data-sort-preco="68865.69" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444431334456/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RENATO BASIN, N. 181, CS 05">RUA RENATO BASIN, N. 181, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444431334456/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443133445621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444431334456/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RENATO BASIN, N. 181, CS 05">RUA RENATO BASIN, N. 181, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="57384.39" data-desconto="52.18" data-tipo="Casa">
+        <tr data-preco="57384.39" data-desconto="52.18" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.18" data-sort-preco="57384.39" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420261606/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 06">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420261606/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442026160621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420261606/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 06">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,2%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="57384.39" data-desconto="52.18" data-tipo="Casa">
+        <tr data-preco="57384.39" data-desconto="52.18" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.18" data-sort-preco="57384.39" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-26m-8444428439650/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 26 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 175, CS 11">RUA PADRE MANOEL DA NOBREGA, N. 175, CS 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-26m-8444428439650/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442843965021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-26m-8444428439650/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 26 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 175, CS 11">RUA PADRE MANOEL DA NOBREGA, N. 175, CS 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,2%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58340.80" data-desconto="52.18" data-tipo="Apartamento">
+        <tr data-preco="58340.80" data-desconto="52.18" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.18" data-sort-preco="58340.80" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-40m-8444423192451/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JARAGUA, N. 730, Apto 203, CS02">RUA JARAGUA, N. 730, Apto 203, CS02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-40m-8444423192451/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442319245121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-40m-8444423192451/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JARAGUA, N. 730, Apto 203, CS02">RUA JARAGUA, N. 730, Apto 203, CS02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,2%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62369.99" data-desconto="51.66" data-tipo="Casa">
+        <tr data-preco="62369.99" data-desconto="51.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.66" data-sort-preco="62369.99" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-32m-8444415974047/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ITALVA, N. 68, CASA 02">RUA ITALVA, N. 68, CASA 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-32m-8444415974047/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441597404721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-32m-8444415974047/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ITALVA, N. 68, CASA 02">RUA ITALVA, N. 68, CASA 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,7%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Casa">
+        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.82" data-sort-preco="59023.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444425563961/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 29 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA REVERENDO LUIS FELICIANO, N. 327, CS 06">RUA REVERENDO LUIS FELICIANO, N. 327, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444425563961/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442556396121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444425563961/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 29 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA REVERENDO LUIS FELICIANO, N. 327, CS 06">RUA REVERENDO LUIS FELICIANO, N. 327, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67456.34" data-desconto="50.77" data-tipo="Casa">
+        <tr data-preco="67456.34" data-desconto="50.77" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.77" data-sort-preco="67456.34" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429283807/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONÁRIO ALMIRO BERNARDO, N. 335, CS 07 PARTE LT 24 QD 16">RUA EXPEDICIONÁRIO ALMIRO BERNARDO, N. 335, CS 07 PARTE LT 24 QD 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429283807/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442928380721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429283807/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONÁRIO ALMIRO BERNARDO, N. 335, CS 07 PARTE LT 24 QD 16">RUA EXPEDICIONÁRIO ALMIRO BERNARDO, N. 335, CS 07 PARTE LT 24 QD 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61240.87" data-desconto="50.62" data-tipo="Casa">
+        <tr data-preco="61240.87" data-desconto="50.62" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.62" data-sort-preco="61240.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444420096737/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RIO VERDE, N. 61, CS 09">RUA RIO VERDE, N. 61, CS 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444420096737/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442009673721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444420096737/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RIO VERDE, N. 61, CS 09">RUA RIO VERDE, N. 61, CS 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,6%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="117469.25" data-desconto="50.23" data-tipo="Casa">
+        <tr data-preco="117469.25" data-desconto="50.23" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.23" data-sort-preco="117469.25" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-112m-8444433025140/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 112 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RIALMA, N. 331, CASA BASE, QD 05 LT 11">RUA RIALMA, N. 331, CASA BASE, QD 05 LT 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-112m-8444433025140/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443302514021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-112m-8444433025140/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 112 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RIALMA, N. 331, CASA BASE, QD 05 LT 11">RUA RIALMA, N. 331, CASA BASE, QD 05 LT 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,2%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61192.63" data-desconto="49.85" data-tipo="Casa">
+        <tr data-preco="61192.63" data-desconto="49.85" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.85" data-sort-preco="61192.63" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429152788/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA REVERENDO LUIS FELICIANO, N. 365, CS 09, LT 19-A-2">RUA REVERENDO LUIS FELICIANO, N. 365, CS 09, LT 19-A-2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429152788/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442915278821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429152788/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA REVERENDO LUIS FELICIANO, N. 365, CS 09, LT 19-A-2">RUA REVERENDO LUIS FELICIANO, N. 365, CS 09, LT 19-A-2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,9%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70905.12" data-desconto="49.72" data-tipo="Casa">
+        <tr data-preco="70905.12" data-desconto="49.72" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.72" data-sort-preco="70905.12" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420015451/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 03">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420015451/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442001545121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420015451/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 03">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,7%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63351.00" data-desconto="49.32" data-tipo="Casa">
+        <tr data-preco="63351.00" data-desconto="49.32" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.32" data-sort-preco="63351.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444421853698/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 29 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIO DE ALENCAR, N. 173, CS 03">RUA MARIO DE ALENCAR, N. 173, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444421853698/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442185369821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444421853698/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 29 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIO DE ALENCAR, N. 173, CS 03">RUA MARIO DE ALENCAR, N. 173, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,3%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="129815.42" data-desconto="48.29" data-tipo="Casa">
+        <tr data-preco="129815.42" data-desconto="48.29" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.29" data-sort-preco="129815.42" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-3-quartos-area-115m-1444408154236/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 115 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JARAGUA, N. 53, CS 10">RUA JARAGUA, N. 53, CS 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-3-quartos-area-115m-1444408154236/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440815423621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-3-quartos-area-115m-1444408154236/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 115 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JARAGUA, N. 53, CS 10">RUA JARAGUA, N. 53, CS 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62303.06" data-desconto="48.09" data-tipo="Casa">
+        <tr data-preco="62303.06" data-desconto="48.09" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.09" data-sort-preco="62303.06" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444425604897/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 29 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA REVERENDO LUIS FELICIANO, N. 327, CS 03">RUA REVERENDO LUIS FELICIANO, N. 327, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444425604897/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442560489721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444425604897/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 29 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA REVERENDO LUIS FELICIANO, N. 327, CS 03">RUA REVERENDO LUIS FELICIANO, N. 327, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83750.18" data-desconto="47.66" data-tipo="Casa">
+        <tr data-preco="83750.18" data-desconto="47.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.66" data-sort-preco="83750.18" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-36m-8444434690946/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 789, CS 05">RUA PADRE MANOEL DA NOBREGA, N. 789, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-36m-8444434690946/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443469094621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-36m-8444434690946/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 789, CS 05">RUA PADRE MANOEL DA NOBREGA, N. 789, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94218.95" data-desconto="47.66" data-tipo="Apartamento">
+        <tr data-preco="94218.95" data-desconto="47.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.66" data-sort-preco="94218.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-43m-8444429421533/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARDEAL ARCO VERDE, N. 1340, Apto 201, CS 03, LT 15, QD 45">RUA CARDEAL ARCO VERDE, N. 1340, Apto 201, CS 03, LT 15, QD 45</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-43m-8444429421533/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442942153321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-43m-8444429421533/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARDEAL ARCO VERDE, N. 1340, Apto 201, CS 03, LT 15, QD 45">RUA CARDEAL ARCO VERDE, N. 1340, Apto 201, CS 03, LT 15, QD 45</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76967.53" data-desconto="46.92" data-tipo="Casa">
+        <tr data-preco="76967.53" data-desconto="46.92" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.92" data-sort-preco="76967.53" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420277383/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 05">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420277383/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442027738321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444420277383/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 05">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78007.73" data-desconto="46.92" data-tipo="Casa">
+        <tr data-preco="78007.73" data-desconto="46.92" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.92" data-sort-preco="78007.73" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-33m-8444429140119/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 33 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA REVERENDO LUIS FELICIANO, N. 365, CS 07">RUA REVERENDO LUIS FELICIANO, N. 365, CS 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-33m-8444429140119/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442914011921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-33m-8444429140119/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 33 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA REVERENDO LUIS FELICIANO, N. 365, CS 07">RUA REVERENDO LUIS FELICIANO, N. 365, CS 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93539.89" data-desconto="46.25" data-tipo="Casa">
+        <tr data-preco="93539.89" data-desconto="46.25" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.25" data-sort-preco="93539.89" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-33m-8444433163730/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 33 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIO DE ALENCAR, N. 622, CS 01">RUA MARIO DE ALENCAR, N. 622, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-33m-8444433163730/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443316373021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-33m-8444433163730/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 33 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIO DE ALENCAR, N. 622, CS 01">RUA MARIO DE ALENCAR, N. 622, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,2%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68370.47" data-desconto="46.13" data-tipo="Casa">
+        <tr data-preco="68370.47" data-desconto="46.13" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.13" data-sort-preco="68370.47" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-area-45m-8444423809483/" class="fw-bold text-decoration-none text-dark d-block">Casa (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIO DE ALENCAR, N. 104, CS 03, LT 08, QD 50A">RUA MARIO DE ALENCAR, N. 104, CS 03, LT 08, QD 50A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-area-45m-8444423809483/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442380948321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-area-45m-8444423809483/" class="fw-bold text-decoration-none text-dark d-block">Casa (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIO DE ALENCAR, N. 104, CS 03, LT 08, QD 50A">RUA MARIO DE ALENCAR, N. 104, CS 03, LT 08, QD 50A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,1%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98353.50" data-desconto="45.96" data-tipo="Casa">
+        <tr data-preco="98353.50" data-desconto="45.96" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.96" data-sort-preco="98353.50" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-86m-8444415343624/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 86 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PLANALTO, N. 92, CS BASE">RUA PLANALTO, N. 92, CS BASE</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-86m-8444415343624/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441534362421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-86m-8444415343624/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 86 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PLANALTO, N. 92, CS BASE">RUA PLANALTO, N. 92, CS BASE</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,0%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58628.31" data-desconto="45.72" data-tipo="Casa">
+        <tr data-preco="58628.31" data-desconto="45.72" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.72" data-sort-preco="58628.31" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-49m-8444427611815/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 175, CS 04">RUA PADRE MANOEL DA NOBREGA, N. 175, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-49m-8444427611815/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442761181521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-49m-8444427611815/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 175, CS 04">RUA PADRE MANOEL DA NOBREGA, N. 175, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,7%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62081.14" data-desconto="45.55" data-tipo="Casa">
+        <tr data-preco="62081.14" data-desconto="45.55" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.55" data-sort-preco="62081.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8787722106142/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MONSENHOR LAMEGO, N. 215, CS 07, LT26-A2A, QD 65">RUA MONSENHOR LAMEGO, N. 215, CS 07, LT26-A2A, QD 65</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8787722106142/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772210614221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8787722106142/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MONSENHOR LAMEGO, N. 215, CS 07, LT26-A2A, QD 65">RUA MONSENHOR LAMEGO, N. 215, CS 07, LT26-A2A, QD 65</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76813.88" data-desconto="45.53" data-tipo="Casa">
+        <tr data-preco="76813.88" data-desconto="45.53" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.53" data-sort-preco="76813.88" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-area-29m-8444428992987/" class="fw-bold text-decoration-none text-dark d-block">Casa (29 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO JOSE DA SILVA, N. 335, CS BASE">RUA EXPEDICIONARIO JOSE DA SILVA, N. 335, CS BASE</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-area-29m-8444428992987/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442899298721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-area-29m-8444428992987/" class="fw-bold text-decoration-none text-dark d-block">Casa (29 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO JOSE DA SILVA, N. 335, CS BASE">RUA EXPEDICIONARIO JOSE DA SILVA, N. 335, CS BASE</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83428.47" data-desconto="44.39" data-tipo="Casa">
+        <tr data-preco="83428.47" data-desconto="44.39" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.39" data-sort-preco="83428.47" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-area-36m-8444434172651/" class="fw-bold text-decoration-none text-dark d-block">Casa (36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURIASSU, N. 205, CS 06">RUA TURIASSU, N. 205, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-area-36m-8444434172651/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443417265121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-area-36m-8444434172651/" class="fw-bold text-decoration-none text-dark d-block">Casa (36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURIASSU, N. 205, CS 06">RUA TURIASSU, N. 205, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,4%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83428.47" data-desconto="44.39" data-tipo="Casa">
+        <tr data-preco="83428.47" data-desconto="44.39" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.39" data-sort-preco="83428.47" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444434442977/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURIASSU, N. 205, CS 10">RUA TURIASSU, N. 205, CS 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444434442977/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443444297721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444434442977/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURIASSU, N. 205, CS 10">RUA TURIASSU, N. 205, CS 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,4%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56028.09" data-desconto="44.29" data-tipo="Casa">
+        <tr data-preco="56028.09" data-desconto="44.29" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.29" data-sort-preco="56028.09" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-26m-8444428541276/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 26 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 175, CS 06">RUA PADRE MANOEL DA NOBREGA, N. 175, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-26m-8444428541276/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442854127621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-26m-8444428541276/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 26 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 175, CS 06">RUA PADRE MANOEL DA NOBREGA, N. 175, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,3%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63255.12" data-desconto="44.11" data-tipo="Casa">
+        <tr data-preco="63255.12" data-desconto="44.11" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.11" data-sort-preco="63255.12" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-50m-8444422676943/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PAULO BARRETO, N. 419, CS 06">RUA PAULO BARRETO, N. 419, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-50m-8444422676943/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442267694321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-50m-8444422676943/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PAULO BARRETO, N. 419, CS 06">RUA PAULO BARRETO, N. 419, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88948.45" data-desconto="43.71" data-tipo="Casa">
+        <tr data-preco="88948.45" data-desconto="43.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.71" data-sort-preco="88948.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444436631360/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MONSENHOR LAMEGO, N. 215, CS 12, LT26-A2A, QD 65">RUA MONSENHOR LAMEGO, N. 215, CS 12, LT26-A2A, QD 65</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444436631360/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443663136021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444436631360/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MONSENHOR LAMEGO, N. 215, CS 12, LT26-A2A, QD 65">RUA MONSENHOR LAMEGO, N. 215, CS 12, LT26-A2A, QD 65</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="101333.67" data-desconto="43.71" data-tipo="Casa">
+        <tr data-preco="101333.67" data-desconto="43.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.71" data-sort-preco="101333.67" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-44m-8444435571002/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE LEITE FURTADO, N. 56, CS 4">RUA JOSE LEITE FURTADO, N. 56, CS 4</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-44m-8444435571002/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443557100221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-44m-8444435571002/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE LEITE FURTADO, N. 56, CS 4">RUA JOSE LEITE FURTADO, N. 56, CS 4</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71163.69" data-desconto="43.53" data-tipo="Casa">
+        <tr data-preco="71163.69" data-desconto="43.53" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.53" data-sort-preco="71163.69" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444421667185/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 07">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444421667185/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442166718521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444421667185/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE MANOEL DA NOBREGA, N. 588, CS 07">RUA PADRE MANOEL DA NOBREGA, N. 588, CS 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75749.96" data-desconto="43.53" data-tipo="Casa">
+        <tr data-preco="75749.96" data-desconto="43.53" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.53" data-sort-preco="75749.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8444428622322/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA CARDEAL SEBASTIAO LEME, N. 1197, CS 05">AVENIDA CARDEAL SEBASTIAO LEME, N. 1197, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8444428622322/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442862232221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8444428622322/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA CARDEAL SEBASTIAO LEME, N. 1197, CS 05">AVENIDA CARDEAL SEBASTIAO LEME, N. 1197, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -1232,11 +1898,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79915.69" data-desconto="42.92" data-tipo="Casa">
+        <tr data-preco="79915.69" data-desconto="42.92" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.92" data-sort-preco="79915.69" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429073900/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA LUIS FELICIANO, N. 365, CS 10">RUA LUIS FELICIANO, N. 365, CS 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429073900/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442907390021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444429073900/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA LUIS FELICIANO, N. 365, CS 10">RUA LUIS FELICIANO, N. 365, CS 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1251,11 +1927,21 @@
           </td>
         </tr>
         
-        <tr data-preco="57714.04" data-desconto="42.86" data-tipo="Casa">
+        <tr data-preco="57714.04" data-desconto="42.86" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.86" data-sort-preco="57714.04" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-area-29m-8444433312174/" class="fw-bold text-decoration-none text-dark d-block">Casa (29 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIO DE ALENCAR, N. 183, CS 5">RUA MARIO DE ALENCAR, N. 183, CS 5</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-area-29m-8444433312174/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443331217421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-area-29m-8444433312174/" class="fw-bold text-decoration-none text-dark d-block">Casa (29 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIO DE ALENCAR, N. 183, CS 5">RUA MARIO DE ALENCAR, N. 183, CS 5</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1270,11 +1956,21 @@
           </td>
         </tr>
         
-        <tr data-preco="115025.17" data-desconto="42.59" data-tipo="Casa">
+        <tr data-preco="115025.17" data-desconto="42.59" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.59" data-sort-preco="115025.17" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-area-51m-8444415373574/" class="fw-bold text-decoration-none text-dark d-block">Casa (51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ITALVA, N. 68,">RUA ITALVA, N. 68,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-area-51m-8444415373574/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441537357421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-area-51m-8444415373574/" class="fw-bold text-decoration-none text-dark d-block">Casa (51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ITALVA, N. 68,">RUA ITALVA, N. 68,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -1289,11 +1985,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73567.68" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="73567.68" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="73567.68" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8787723840230/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MONSENHOR JACARANDA, N. 72, CS 4">RUA MONSENHOR JACARANDA, N. 72, CS 4</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8787723840230/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772384023021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8787723840230/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MONSENHOR JACARANDA, N. 72, CS 4">RUA MONSENHOR JACARANDA, N. 72, CS 4</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1308,11 +2014,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76464.05" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="76464.05" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="76464.05" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-area-37m-8444424915899/" class="fw-bold text-decoration-none text-dark d-block">Casa (37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PAULO BARRETO, N. 419, CASA09,">RUA PAULO BARRETO, N. 419, CASA09,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-area-37m-8444424915899/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442491589921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-area-37m-8444424915899/" class="fw-bold text-decoration-none text-dark d-block">Casa (37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PAULO BARRETO, N. 419, CASA09,">RUA PAULO BARRETO, N. 419, CASA09,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1327,11 +2043,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77043.32" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="77043.32" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="77043.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444426205406/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 29 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA REVERENDO LUIS FELICIANO, N. 353, CASA 11">RUA REVERENDO LUIS FELICIANO, N. 353, CASA 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444426205406/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442620540621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-29m-8444426205406/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 29 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA REVERENDO LUIS FELICIANO, N. 353, CASA 11">RUA REVERENDO LUIS FELICIANO, N. 353, CASA 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1346,11 +2072,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79106.16" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="79106.16" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="79106.16" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444434080404/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURIASSU, N. 205, CS 04">RUA TURIASSU, N. 205, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444434080404/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443408040421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444434080404/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURIASSU, N. 205, CS 04">RUA TURIASSU, N. 205, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1365,11 +2101,21 @@
           </td>
         </tr>
         
-        <tr data-preco="145017.33" data-desconto="42.00" data-tipo="Apartamento">
+        <tr data-preco="145017.33" data-desconto="42.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.00" data-sort-preco="145017.33" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-84m-8021970019080/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 84 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA LINDOLFO FERNANDES, N. 214, Apto 304, BL A">RUA LINDOLFO FERNANDES, N. 214, Apto 304, BL A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-84m-8021970019080/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F802197001908021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-84m-8021970019080/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 84 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA LINDOLFO FERNANDES, N. 214, Apto 304, BL A">RUA LINDOLFO FERNANDES, N. 214, Apto 304, BL A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,0%</span></td>
           <td class="text-end">
@@ -1384,11 +2130,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83135.75" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="83135.75" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="83135.75" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444426606575/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARDEAL ARCO VERDE, N. 901, CS 07, QD 50, LT 28">RUA CARDEAL ARCO VERDE, N. 901, CS 07, QD 50, LT 28</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444426606575/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442660657521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-39m-8444426606575/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARDEAL ARCO VERDE, N. 901, CS 07, QD 50, LT 28">RUA CARDEAL ARCO VERDE, N. 901, CS 07, QD 50, LT 28</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1403,11 +2159,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="88404.91" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444429369930/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALUISIO DE AZEVEDO, N. 256, CS 5">RUA ALUISIO DE AZEVEDO, N. 256, CS 5</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444429369930/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442936993021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-36m-8444429369930/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALUISIO DE AZEVEDO, N. 256, CS 5">RUA ALUISIO DE AZEVEDO, N. 256, CS 5</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1422,11 +2188,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="88990.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8444426653816/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA CARDEAL SEBASTIAO LEME, N. 982, CS 02">AVENIDA CARDEAL SEBASTIAO LEME, N. 982, CS 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8444426653816/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442665381621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-35m-8444426653816/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA CARDEAL SEBASTIAO LEME, N. 982, CS 02">AVENIDA CARDEAL SEBASTIAO LEME, N. 982, CS 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1441,11 +2217,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="90746.77" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444430763515/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE ADALBERTO SEIXAS, N. 895, CS 04">RUA PADRE ADALBERTO SEIXAS, N. 895, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444430763515/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443076351521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444430763515/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE ADALBERTO SEIXAS, N. 895, CS 04">RUA PADRE ADALBERTO SEIXAS, N. 895, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1460,11 +2246,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92444.76" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="92444.76" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="92444.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-37m-8444439117489/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE PREVOT, N. 145, 06">RUA PADRE PREVOT, N. 145, 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-37m-8444439117489/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443911748921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-37m-8444439117489/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE PREVOT, N. 145, 06">RUA PADRE PREVOT, N. 145, 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1479,11 +2275,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="93629.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-77m-8787714230417/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 77 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA HILDA TINOCO, N. 264, Apto 102,">RUA HILDA TINOCO, N. 264, Apto 102,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-77m-8787714230417/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771423041721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-77m-8787714230417/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 77 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA HILDA TINOCO, N. 264, Apto 102,">RUA HILDA TINOCO, N. 264, Apto 102,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1498,11 +2304,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96592.92" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="96592.92" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="96592.92" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-47m-8444426756097/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALMIRANTE JACEGUAI, N. 505, CS 3">RUA ALMIRANTE JACEGUAI, N. 505, CS 3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-47m-8444426756097/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442675609721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-47m-8444426756097/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALMIRANTE JACEGUAI, N. 505, CS 3">RUA ALMIRANTE JACEGUAI, N. 505, CS 3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1517,11 +2333,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98963.30" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="98963.30" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="98963.30" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444430626739/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE ADALBERTO SEIXAS, N. 895, CASA 2">RUA PADRE ADALBERTO SEIXAS, N. 895, CASA 2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444430626739/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443062673921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444430626739/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE ADALBERTO SEIXAS, N. 895, CASA 2">RUA PADRE ADALBERTO SEIXAS, N. 895, CASA 2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1536,11 +2362,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100994.28" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="100994.28" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="100994.28" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444428742638/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA LUIS FELICIANO, N. 365, CASA 3">RUA LUIS FELICIANO, N. 365, CASA 3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444428742638/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442874263821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444428742638/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA LUIS FELICIANO, N. 365, CASA 3">RUA LUIS FELICIANO, N. 365, CASA 3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1555,11 +2391,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104296.65" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104296.65" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104296.65" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-43m-8787724005599/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANDRE DASIEUX, N. 177, Apto 202,">RUA ANDRE DASIEUX, N. 177, Apto 202,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-43m-8787724005599/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772400559921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-43m-8787724005599/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANDRE DASIEUX, N. 177, Apto 202,">RUA ANDRE DASIEUX, N. 177, Apto 202,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1574,11 +2420,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="114838.57" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-66m-8444410493067/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARISTIDES LIMA, N. 299, CS 04">RUA ARISTIDES LIMA, N. 299, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-66m-8444410493067/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441049306721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-66m-8444410493067/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARISTIDES LIMA, N. 299, CS 04">RUA ARISTIDES LIMA, N. 299, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1593,11 +2449,21 @@
           </td>
         </tr>
         
-        <tr data-preco="129948.90" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="129948.90" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="129948.90" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-54m-8444417276215/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIO DE ALENCAR, N. 37, CASA 02 LT 25 QD 50">RUA MARIO DE ALENCAR, N. 37, CASA 02 LT 25 QD 50</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-54m-8444417276215/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441727621521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-54m-8444417276215/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIO DE ALENCAR, N. 37, CASA 02 LT 25 QD 50">RUA MARIO DE ALENCAR, N. 37, CASA 02 LT 25 QD 50</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1612,11 +2478,21 @@
           </td>
         </tr>
         
-        <tr data-preco="129948.90" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="129948.90" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="129948.90" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-58m-8444434961320/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA REVERENDO LUIS FELICIANO, N. 230, Apto 201,">RUA REVERENDO LUIS FELICIANO, N. 230, Apto 201,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-58m-8444434961320/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443496132021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-58m-8444434961320/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA REVERENDO LUIS FELICIANO, N. 230, Apto 201,">RUA REVERENDO LUIS FELICIANO, N. 230, Apto 201,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1631,11 +2507,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132300.68" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="132300.68" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="132300.68" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-61m-8444424225051/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE LEITE FURTADO, N. 96, Apto 103,">RUA JOSE LEITE FURTADO, N. 96, Apto 103,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-61m-8444424225051/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442422505121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-61m-8444424225051/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE LEITE FURTADO, N. 96, Apto 103,">RUA JOSE LEITE FURTADO, N. 96, Apto 103,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1650,11 +2536,21 @@
           </td>
         </tr>
         
-        <tr data-preco="118835.12" data-desconto="37.06" data-tipo="Casa">
+        <tr data-preco="118835.12" data-desconto="37.06" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="37.06" data-sort-preco="118835.12" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-63m-8444413550622/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 63 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CESAR LATTES, N. 316, CS 04">RUA CESAR LATTES, N. 316, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-63m-8444413550622/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441355062221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-63m-8444413550622/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 63 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CESAR LATTES, N. 316, CS 04">RUA CESAR LATTES, N. 316, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1669,11 +2565,21 @@
           </td>
         </tr>
         
-        <tr data-preco="155000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="155000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="155000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444412446309/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARDEAL SEBASTIAO LEME, N. 636, CS 07">RUA CARDEAL SEBASTIAO LEME, N. 636, CS 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444412446309/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441244630921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-30m-8444412446309/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARDEAL SEBASTIAO LEME, N. 636, CS 07">RUA CARDEAL SEBASTIAO LEME, N. 636, CS 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1688,11 +2594,21 @@
           </td>
         </tr>
         
-        <tr data-preco="155000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="155000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="155000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-area-34m-8787725151513/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (34 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARISTIDES LIMA, N. 615, Apto 203, LT 21">RUA ARISTIDES LIMA, N. 615, Apto 203, LT 21</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-area-34m-8787725151513/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772515151321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-area-34m-8787725151513/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (34 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARISTIDES LIMA, N. 615, Apto 203, LT 21">RUA ARISTIDES LIMA, N. 615, Apto 203, LT 21</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1707,11 +2623,21 @@
           </td>
         </tr>
         
-        <tr data-preco="172939.61" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="172939.61" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="172939.61" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-37m-8444439109770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA GREGORIO DE MATOS, N. 103, Apto 206,">RUA GREGORIO DE MATOS, N. 103, Apto 206,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-37m-8444439109770/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443910977021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-37m-8444439109770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA GREGORIO DE MATOS, N. 103, Apto 206,">RUA GREGORIO DE MATOS, N. 103, Apto 206,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1726,11 +2652,21 @@
           </td>
         </tr>
         
-        <tr data-preco="182000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="182000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="182000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-47m-8444422772489/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VISCONDE NELSON, N. 289, CS02">RUA VISCONDE NELSON, N. 289, CS02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-47m-8444422772489/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442277248921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-47m-8444422772489/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VISCONDE NELSON, N. 289, CS02">RUA VISCONDE NELSON, N. 289, CS02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1745,11 +2681,21 @@
           </td>
         </tr>
         
-        <tr data-preco="184572.38" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="184572.38" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="184572.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-36m-8787723121900/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MONSENHOR LAMEGO, N. 215, CASA19 26A">RUA MONSENHOR LAMEGO, N. 215, CASA19 26A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-36m-8787723121900/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772312190021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-2-quartos-area-36m-8787723121900/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MONSENHOR LAMEGO, N. 215, CASA19 26A">RUA MONSENHOR LAMEGO, N. 215, CASA19 26A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1764,11 +2710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="192194.77" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="192194.77" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="192194.77" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-37m-8444439541981/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARDEAL SEBASTIAO LEME, N. 919, CS 14">RUA CARDEAL SEBASTIAO LEME, N. 919, CS 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-37m-8444439541981/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443954198121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/casa-1-quartos-area-37m-8444439541981/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARDEAL SEBASTIAO LEME, N. 919, CS 14">RUA CARDEAL SEBASTIAO LEME, N. 919, CS 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1783,11 +2739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="197674.70" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="197674.70" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="197674.70" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-37m-8444440097143/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA LAURA DE ALMEIDA BUARQUE, N. 247, Apto 203,">RUA LAURA DE ALMEIDA BUARQUE, N. 247, Apto 203,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-37m-8444440097143/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844444009714321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-1-quartos-area-37m-8444440097143/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA LAURA DE ALMEIDA BUARQUE, N. 247, Apto 203,">RUA LAURA DE ALMEIDA BUARQUE, N. 247, Apto 203,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1802,11 +2768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="243548.77" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="243548.77" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="243548.77" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-51m-8444439380449/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALMIRANTE JACEGUAI, N. 511, Apto 202, VAGA 01">RUA ALMIRANTE JACEGUAI, N. 511, Apto 202, VAGA 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-51m-8444439380449/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443938044921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-51m-8444439380449/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALMIRANTE JACEGUAI, N. 511, Apto 202, VAGA 01">RUA ALMIRANTE JACEGUAI, N. 511, Apto 202, VAGA 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1821,11 +2797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="254357.89" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="254357.89" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="254357.89" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-100m-8444432548840/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 100 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PADRE LABART, N. 32, Apto 201,">RUA PADRE LABART, N. 32, Apto 201,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-100m-8444432548840/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443254884021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/laranjal/apartamento-2-quartos-area-100m-8444432548840/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 100 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PADRE LABART, N. 32, Apto 201,">RUA PADRE LABART, N. 32, Apto 201,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1857,18 +2843,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1893,5 +2906,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

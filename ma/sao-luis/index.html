@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em SAO LUIS - MA com até 51,5% de Desconto (21 imóveis)</title>
   <meta name="description" content="Veja 21 imóveis da Caixa em SAO LUIS/MA em 17 bairros. Preços a partir de R$ 66.421,37 e desconto médio de 18,0%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Maranhão (MA)", "item": "https://imoveisparaleilao.com.br/ma/"}, {"@type": "ListItem", "position": 3, "name": "SAO LUIS", "item": "https://imoveisparaleilao.com.br/ma/sao-luis/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Sala • MA</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,5% OFF</span>
         </div>
+        
+        <a href="/ma/sao-luis/sao-francisco/sala-area-31m-1555527007298/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F155552700729821.jpg" alt="Sala em SAO FRANCISCO, SAO LUIS/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LUIS / MA</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Prédio • MA</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,6% OFF</span>
         </div>
+        
+        <a href="/ma/sao-luis/filipinho/predio-area-329m-10011938/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001001193821.jpg" alt="Prédio em FILIPINHO, SAO LUIS/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LUIS / MA</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MA</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,0% OFF</span>
         </div>
+        
+        <a href="/ma/sao-luis/alto-do-cutim/apartamento-2-quartos-area-56m-8444411635469/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441163546921.jpg" alt="Apartamento em ALTO DO CUTIM, SAO LUIS/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LUIS / MA</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MA</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,1% OFF</span>
         </div>
+        
+        <a href="/ma/sao-luis/cruzeiro-de-santa-barbara/apartamento-2-quartos-area-44m-8787705489012/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770548901221.jpg" alt="Apartamento em CRUZEIRO DE SANTA BARBARA, SAO LUIS/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LUIS / MA</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MA</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,0% OFF</span>
         </div>
+        
+        <a href="/ma/sao-luis/cidade-operaria/casa-2-quartos-area-141m-8555508841979/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550884197921.jpg" alt="Casa em CIDADE OPERARIA, SAO LUIS/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LUIS / MA</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MA</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-39,6% OFF</span>
         </div>
+        
+        <a href="/ma/sao-luis/vila-janaina/casa-2-quartos-area-75m-8444423797760/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442379776021.jpg" alt="Casa em VILA JANAINA, SAO LUIS/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LUIS / MA</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="ALTO DO CUTIM" data-sort-total="2" data-sort-desconto="45.96" data-sort-preco="85383.81">
           <td class="fw-bold">
             <a href="/ma/sao-luis/alto-do-cutim/" class="text-decoration-none text-dark">ALTO DO CUTIM</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE OPERARIA" data-sort-total="2" data-sort-desconto="40.00" data-sort-preco="147731.90">
           <td class="fw-bold">
             <a href="/ma/sao-luis/cidade-operaria/" class="text-decoration-none text-dark">CIDADE OPERARIA</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA BARBARA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="160000.00">
           <td class="fw-bold">
             <a href="/ma/sao-luis/santa-barbara/" class="text-decoration-none text-dark">SANTA BARBARA</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TURU" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="250000.00">
           <td class="fw-bold">
             <a href="/ma/sao-luis/turu/" class="text-decoration-none text-dark">TURU</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="APEADOURO" data-sort-total="1" data-sort-desconto="37.06" data-sort-preco="129031.78">
           <td class="fw-bold">
             <a href="/ma/sao-luis/apeadouro/" class="text-decoration-none text-dark">APEADOURO</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="388124.41">
           <td class="fw-bold">
             <a href="/ma/sao-luis/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CRUZEIRO DE SANTA BARBARA" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="76771.06">
           <td class="fw-bold">
             <a href="/ma/sao-luis/cruzeiro-de-santa-barbara/" class="text-decoration-none text-dark">CRUZEIRO DE SANTA BARBARA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FILIPINHO" data-sort-total="1" data-sort-desconto="49.63" data-sort-preco="262448.18">
           <td class="fw-bold">
             <a href="/ma/sao-luis/filipinho/" class="text-decoration-none text-dark">FILIPINHO</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAO CRISTOVAO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="230000.00">
           <td class="fw-bold">
             <a href="/ma/sao-luis/jardim-sao-cristovao/" class="text-decoration-none text-dark">JARDIM SAO CRISTOVAO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MIRITIUA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="189600.00">
           <td class="fw-bold">
             <a href="/ma/sao-luis/miritiua/" class="text-decoration-none text-dark">MIRITIUA</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PLANALTO VINHAIS II" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="185098.54">
           <td class="fw-bold">
             <a href="/ma/sao-luis/planalto-vinhais-ii/" class="text-decoration-none text-dark">PLANALTO VINHAIS II</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECANTO DOS VINHAIS" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="176536.06">
           <td class="fw-bold">
             <a href="/ma/sao-luis/recanto-dos-vinhais/" class="text-decoration-none text-dark">RECANTO DOS VINHAIS</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO FRANCISCO" data-sort-total="1" data-sort-desconto="51.52" data-sort-preco="66421.37">
           <td class="fw-bold">
             <a href="/ma/sao-luis/sao-francisco/" class="text-decoration-none text-dark">SAO FRANCISCO</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO RAIMUNDO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="148000.00">
           <td class="fw-bold">
             <a href="/ma/sao-luis/sao-raimundo/" class="text-decoration-none text-dark">SAO RAIMUNDO</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TIRIRICAL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="200000.00">
           <td class="fw-bold">
             <a href="/ma/sao-luis/tirirical/" class="text-decoration-none text-dark">TIRIRICAL</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA JANAINA" data-sort-total="1" data-sort-desconto="39.58" data-sort-preco="82786.76">
           <td class="fw-bold">
             <a href="/ma/sao-luis/vila-janaina/" class="text-decoration-none text-dark">VILA JANAINA</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VINHAIS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="530500.00">
           <td class="fw-bold">
             <a href="/ma/sao-luis/vinhais/" class="text-decoration-none text-dark">VINHAIS</a>
           </td>
@@ -704,5 +941,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

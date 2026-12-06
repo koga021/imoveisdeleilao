@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em MARILIA - SP com até 60,4% de Desconto (60 imóveis)</title>
   <meta name="description" content="Veja 60 imóveis da Caixa em MARILIA/SP em 26 bairros. Preços a partir de R$ 27.099,31 e desconto médio de 21,5%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "MARILIA", "item": "https://imoveisparaleilao.com.br/sp/marilia/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,4% OFF</span>
         </div>
+        
+        <a href="/sp/marilia/conjunto-habitacional-paulo-lucio-noguei/apartamento-2-quartos-area-45m-8444428869816/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442886981621.jpg" alt="Apartamento em CONJUNTO HABITACIONAL PAULO LUCIO NOGUEI, MARILIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MARILIA / SP</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,2% OFF</span>
         </div>
+        
+        <a href="/sp/marilia/conjunto-habitacional-paulo-lucio-noguei/apartamento-2-quartos-area-45m-8444425414281/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442541428121.jpg" alt="Apartamento em CONJUNTO HABITACIONAL PAULO LUCIO NOGUEI, MARILIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MARILIA / SP</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-48,1% OFF</span>
         </div>
+        
+        <a href="/sp/marilia/conj-res-san-remo/apartamento-2-quartos-area-44m-8444435490606/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443549060621.jpg" alt="Apartamento em CONJ RES SAN REMO, MARILIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MARILIA / SP</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,9% OFF</span>
         </div>
+        
+        <a href="/sp/marilia/jardim-teotonio-vilela/apartamento-2-quartos-area-45m-8444434526550/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443452655021.jpg" alt="Apartamento em JARDIM TEOTONIO VILELA, MARILIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MARILIA / SP</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,6% OFF</span>
         </div>
+        
+        <a href="/sp/marilia/jardim-california/apartamento-2-quartos-area-42m-8555537463820/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553746382021.jpg" alt="Apartamento em JARDIM CALIFORNIA, MARILIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MARILIA / SP</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,2% OFF</span>
         </div>
+        
+        <a href="/sp/marilia/jardim-california/apartamento-2-quartos-area-44m-8444436314372/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443631437221.jpg" alt="Apartamento em JARDIM CALIFORNIA, MARILIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MARILIA / SP</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="VEREADOR IVAN NEGAO" data-sort-total="14" data-sort-desconto="39.56" data-sort-preco="111816.50">
           <td class="fw-bold">
             <a href="/sp/marilia/vereador-ivan-negao/" class="text-decoration-none text-dark">VEREADOR IVAN NEGAO</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CALIFORNIA" data-sort-total="11" data-sort-desconto="45.61" data-sort-preco="84306.67">
           <td class="fw-bold">
             <a href="/sp/marilia/jardim-california/" class="text-decoration-none text-dark">JARDIM CALIFORNIA</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TERRAS DE SAO PAULO I" data-sort-total="6" data-sort-desconto="0.00" data-sort-preco="194535.29">
           <td class="fw-bold">
             <a href="/sp/marilia/terras-de-sao-paulo-i/" class="text-decoration-none text-dark">TERRAS DE SAO PAULO I</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANTENOR BARION" data-sort-total="4" data-sort-desconto="41.46" data-sort-preco="90746.77">
           <td class="fw-bold">
             <a href="/sp/marilia/antenor-barion/" class="text-decoration-none text-dark">ANTENOR BARION</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONJUNTO HABITACIONAL PAULO LUCIO NOGUEI" data-sort-total="2" data-sort-desconto="60.44" data-sort-preco="27099.31">
           <td class="fw-bold">
             <a href="/sp/marilia/conjunto-habitacional-paulo-lucio-noguei/" class="text-decoration-none text-dark">CONJUNTO HABITACIONAL PAULO LUCIO NOGUEI</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM LAVINIA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="164852.29">
           <td class="fw-bold">
             <a href="/sp/marilia/jardim-lavinia/" class="text-decoration-none text-dark">JARDIM LAVINIA</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VEREADOR EDUARDO ANDRADE REIS" data-sort-total="2" data-sort-desconto="16.75" data-sort-preco="104934.11">
           <td class="fw-bold">
             <a href="/sp/marilia/vereador-eduardo-andrade-reis/" class="text-decoration-none text-dark">VEREADOR EDUARDO ANDRADE REIS</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ALTOS DO PALMITAL DEPUTADO OSWALDO DORET" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="245435.73">
           <td class="fw-bold">
             <a href="/sp/marilia/altos-do-palmital-deputado-oswaldo-doret/" class="text-decoration-none text-dark">ALTOS DO PALMITAL DEPUTADO OSWALDO DORET</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CESAR DE ALMEIDA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="123300.35">
           <td class="fw-bold">
             <a href="/sp/marilia/cesar-de-almeida/" class="text-decoration-none text-dark">CESAR DE ALMEIDA</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONJ RES SAN REMO" data-sort-total="1" data-sort-desconto="48.15" data-sort-preco="83854.70">
           <td class="fw-bold">
             <a href="/sp/marilia/conj-res-san-remo/" class="text-decoration-none text-dark">CONJ RES SAN REMO</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DISTRITO INDUSTRIAL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="217562.36">
           <td class="fw-bold">
             <a href="/sp/marilia/distrito-industrial/" class="text-decoration-none text-dark">DISTRITO INDUSTRIAL</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CAVALLARI" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="203584.98">
           <td class="fw-bold">
             <a href="/sp/marilia/jardim-cavallari/" class="text-decoration-none text-dark">JARDIM CAVALLARI</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ESPLANADA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="298529.29">
           <td class="fw-bold">
             <a href="/sp/marilia/jardim-esplanada/" class="text-decoration-none text-dark">JARDIM ESPLANADA</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NAZARETH" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="225000.00">
           <td class="fw-bold">
             <a href="/sp/marilia/jardim-nazareth/" class="text-decoration-none text-dark">JARDIM NAZARETH</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM TEOTONIO VILELA" data-sort-total="1" data-sort-desconto="45.85" data-sort-preco="81232.99">
           <td class="fw-bold">
             <a href="/sp/marilia/jardim-teotonio-vilela/" class="text-decoration-none text-dark">JARDIM TEOTONIO VILELA</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO RESIDENCIAL E COMERCIAL FAZEN" data-sort-total="1" data-sort-desconto="38.96" data-sort-preco="91570.92">
           <td class="fw-bold">
             <a href="/sp/marilia/loteamento-residencial-e-comercial-fazen/" class="text-decoration-none text-dark">LOTEAMENTO RESIDENCIAL E COMERCIAL FAZEN</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARROCOS RESIDENCIAIS" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="103704.06">
           <td class="fw-bold">
             <a href="/sp/marilia/marrocos-residenciais/" class="text-decoration-none text-dark">MARROCOS RESIDENCIAIS</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NUCLEO HABITACIONAL JUSCELINO KUBITSCHEK" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="251232.37">
           <td class="fw-bold">
             <a href="/sp/marilia/nucleo-habitacional-juscelino-kubitschek/" class="text-decoration-none text-dark">NUCLEO HABITACIONAL JUSCELINO KUBITSCHEK</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OSVALDO FANCELI" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="103704.06">
           <td class="fw-bold">
             <a href="/sp/marilia/osvaldo-fanceli/" class="text-decoration-none text-dark">OSVALDO FANCELI</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PADRE DA NOBREGA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="190000.00">
           <td class="fw-bold">
             <a href="/sp/marilia/padre-da-nobrega/" class="text-decoration-none text-dark">PADRE DA NOBREGA</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS VIVENDAS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="255222.51">
           <td class="fw-bold">
             <a href="/sp/marilia/parque-das-vivendas/" class="text-decoration-none text-dark">PARQUE DAS VIVENDAS</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL SANTA GERTRUDES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="550000.00">
           <td class="fw-bold">
             <a href="/sp/marilia/parque-residencial-santa-gertrudes/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL SANTA GERTRUDES</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PAULO CORREA DE LARA" data-sort-total="1" data-sort-desconto="42.68" data-sort-preco="68787.97">
           <td class="fw-bold">
             <a href="/sp/marilia/paulo-correa-de-lara/" class="text-decoration-none text-dark">PAULO CORREA DE LARA</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RES ANGELO SPOSITO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="205794.71">
           <td class="fw-bold">
             <a href="/sp/marilia/res-angelo-sposito/" class="text-decoration-none text-dark">RES ANGELO SPOSITO</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOSE" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="93037.35">
           <td class="fw-bold">
             <a href="/sp/marilia/sao-jose/" class="text-decoration-none text-dark">SAO JOSE</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MARIA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="94908.21">
           <td class="fw-bold">
             <a href="/sp/marilia/vila-maria/" class="text-decoration-none text-dark">VILA MARIA</a>
           </td>
@@ -830,5 +1067,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

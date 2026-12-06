@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro GUAIANAZES, SAO PAULO/SP - Até 45,6% OFF</title>
   <meta name="description" content="Lista completa com 64 imóveis da Caixa no bairro GUAIANAZES em SAO PAULO/SP. Preços a partir de R$ 80.973,91 e descontos de até 45,6%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "SAO PAULO", "item": "https://imoveisparaleilao.com.br/sp/sao-paulo/"}, {"@type": "ListItem", "position": 4, "name": "GUAIANAZES", "item": "https://imoveisparaleilao.com.br/sp/sao-paulo/guaianazes/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,6% OFF</span>
         </div>
+        
+        <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787715644029/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771564402921.jpg" alt="Apartamento em GUAIANAZES, SAO PAULO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO PAULO / SP</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,6% OFF</span>
         </div>
+        
+        <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-34m-8787714847350/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771484735021.jpg" alt="Apartamento em GUAIANAZES, SAO PAULO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO PAULO / SP</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,6% OFF</span>
         </div>
+        
+        <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787717876393/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771787639321.jpg" alt="Apartamento em GUAIANAZES, SAO PAULO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO PAULO / SP</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-43,7% OFF</span>
         </div>
+        
+        <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8444429062568/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442906256821.jpg" alt="Apartamento em GUAIANAZES, SAO PAULO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO PAULO / SP</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,6% OFF</span>
         </div>
+        
+        <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787715539330/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771553933021.jpg" alt="Apartamento em GUAIANAZES, SAO PAULO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO PAULO / SP</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,1% OFF</span>
         </div>
+        
+        <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555536294448/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553629444821.jpg" alt="Apartamento em GUAIANAZES, SAO PAULO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO PAULO / SP</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em GUAIANAZES (64)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em GUAIANAZES
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">64</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (64)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (63)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="112602.23" data-desconto="45.61" data-tipo="Apartamento">
+        <tr data-preco="112602.23" data-desconto="45.61" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.61" data-sort-preco="112602.23" data-sort-financiamento="1">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787715644029/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 908, TORRE 01 HIS">RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 908, TORRE 01 HIS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787715644029/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771564402921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787715644029/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 908, TORRE 01 HIS">RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 908, TORRE 01 HIS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,6%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114234.15" data-desconto="45.61" data-tipo="Apartamento">
+        <tr data-preco="114234.15" data-desconto="45.61" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.61" data-sort-preco="114234.15" data-sort-financiamento="1">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-34m-8787714847350/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 34 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 1003, TORRE 02 HIS">RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 1003, TORRE 02 HIS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-34m-8787714847350/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771484735021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-34m-8787714847350/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 34 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 1003, TORRE 02 HIS">RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 1003, TORRE 02 HIS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,6%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="119673.87" data-desconto="45.61" data-tipo="Apartamento">
+        <tr data-preco="119673.87" data-desconto="45.61" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.61" data-sort-preco="119673.87" data-sort-financiamento="1">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787717876393/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 907, TORRE 02 HIS">RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 907, TORRE 02 HIS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787717876393/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771787639321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787717876393/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 907, TORRE 02 HIS">RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 907, TORRE 02 HIS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,6%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90074.38" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="90074.38" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="90074.38" data-sort-financiamento="1">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8444429062568/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA IGARAPE DA MISSAO, N. 428, Apto 12B,">RUA IGARAPE DA MISSAO, N. 428, Apto 12B,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8444429062568/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442906256821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8444429062568/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA IGARAPE DA MISSAO, N. 428, Apto 12B,">RUA IGARAPE DA MISSAO, N. 428, Apto 12B,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="123451.45" data-desconto="42.59" data-tipo="Apartamento">
+        <tr data-preco="123451.45" data-desconto="42.59" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.59" data-sort-preco="123451.45" data-sort-financiamento="1">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787715539330/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 902, TORRE 1 HIS">RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 902, TORRE 1 HIS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787715539330/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771553933021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787715539330/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 902, TORRE 1 HIS">RUA INACIO DE OLIVEIRA CAMPOS, N. 550, Apto 902, TORRE 1 HIS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="119206.44" data-desconto="41.07" data-tipo="Apartamento">
+        <tr data-preco="119206.44" data-desconto="41.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.07" data-sort-preco="119206.44" data-sort-financiamento="1">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555536294448/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TIBURCIO DE SOUSA, N. 3350, Apto 21, BL 02">RUA TIBURCIO DE SOUSA, N. 3350, Apto 21, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555536294448/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553629444821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555536294448/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TIBURCIO DE SOUSA, N. 3350, Apto 21, BL 02">RUA TIBURCIO DE SOUSA, N. 3350, Apto 21, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96000.33" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="96000.33" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="96000.33" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787718117585/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 1209, TORRE B HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 1209, TORRE B HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787718117585/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771811758521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787718117585/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 1209, TORRE B HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 1209, TORRE B HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99555.89" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="99555.89" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="99555.89" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-47m-8444420879600/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO BODIN, N. 225, Apto 21, 1 ANDAR">RUA JOAO BODIN, N. 225, Apto 21, 1 ANDAR</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-47m-8444420879600/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442087960021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-47m-8444420879600/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO BODIN, N. 225, Apto 21, 1 ANDAR">RUA JOAO BODIN, N. 225, Apto 21, 1 ANDAR</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106074.43" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106074.43" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106074.43" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-27m-8787721588836/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 27 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 08, TORRE 02">AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 08, TORRE 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-27m-8787721588836/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772158883621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-27m-8787721588836/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 27 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 08, TORRE 02">AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 08, TORRE 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80973.91" data-desconto="39.58" data-tipo="Apartamento">
+        <tr data-preco="80973.91" data-desconto="39.58" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.58" data-sort-preco="80973.91" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8444414896395/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EDSON DANILLO DOTTO, N. 381, Apto 13B, CJ HAB SANTA ETELVINA IIA">RUA EDSON DANILLO DOTTO, N. 381, Apto 13B, CJ HAB SANTA ETELVINA IIA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8444414896395/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441489639521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8444414896395/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EDSON DANILLO DOTTO, N. 381, Apto 13B, CJ HAB SANTA ETELVINA IIA">RUA EDSON DANILLO DOTTO, N. 381, Apto 13B, CJ HAB SANTA ETELVINA IIA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111516.88" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111516.88" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111516.88" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787712442107/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 191, Apto 08, TORRE B HIS">RUA TOMOICHI SHIMIZU, N. 191, Apto 08, TORRE B HIS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787712442107/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771244210721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787712442107/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 191, Apto 08, TORRE B HIS">RUA TOMOICHI SHIMIZU, N. 191, Apto 08, TORRE B HIS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="113508.86" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="113508.86" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="113508.86" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-44m-8444432445049/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARTUR FRANCO, N. 363, Apto 3, PAV TERREO">RUA ARTUR FRANCO, N. 363, Apto 3, PAV TERREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-44m-8444432445049/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443244504921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-44m-8444432445049/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARTUR FRANCO, N. 363, Apto 3, PAV TERREO">RUA ARTUR FRANCO, N. 363, Apto 3, PAV TERREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="114838.57" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787705876890/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARROIO SARANDI, N. 65, Apto 55, BL 01">RUA ARROIO SARANDI, N. 65, Apto 55, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787705876890/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770587689021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787705876890/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARROIO SARANDI, N. 65, Apto 55, BL 01">RUA ARROIO SARANDI, N. 65, Apto 55, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="115442.98" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="115442.98" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="115442.98" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-area-31m-8787720105343/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (31 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ESTALEIRADOR, N. 159, Apto 06, HIS">RUA ESTALEIRADOR, N. 159, Apto 06, HIS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-area-31m-8787720105343/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772010534321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-area-31m-8787720105343/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (31 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ESTALEIRADOR, N. 159, Apto 06, HIS">RUA ESTALEIRADOR, N. 159, Apto 06, HIS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="116047.39" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="116047.39" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="116047.39" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787702702939/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENTO SOARES MOTA, N. 65, Apto 43, BL 01">RUA BENTO SOARES MOTA, N. 65, Apto 43, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787702702939/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770270293921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787702702939/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENTO SOARES MOTA, N. 65, Apto 43, BL 01">RUA BENTO SOARES MOTA, N. 65, Apto 43, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="117860.63" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="117860.63" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="117860.63" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787707427910/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARROIO SARANDI, N. 65, Apto 106, BL 01">RUA ARROIO SARANDI, N. 65, Apto 106, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787707427910/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770742791021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787707427910/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARROIO SARANDI, N. 65, Apto 106, BL 01">RUA ARROIO SARANDI, N. 65, Apto 106, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="120882.70" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="120882.70" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="120882.70" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787716902811/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 802, TORRE A HIS">RUA TOMOICHI SHIMIZU, N. 181, Apto 802, TORRE A HIS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787716902811/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771690281121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787716902811/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 802, TORRE A HIS">RUA TOMOICHI SHIMIZU, N. 181, Apto 802, TORRE A HIS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="120882.70" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="120882.70" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="120882.70" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718553334/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 1111, TORRE A HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 1111, TORRE A HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718553334/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771855333421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718553334/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 1111, TORRE A HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 1111, TORRE A HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="123904.77" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="123904.77" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="123904.77" data-sort-financiamento="1">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787713709530/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ARROIO SARANDI, N. 93, Apto 609, HIS - 1 6º PAVIMENTO">RUA ARROIO SARANDI, N. 93, Apto 609, HIS - 1 6º PAVIMENTO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787713709530/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771370953021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787713709530/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ARROIO SARANDI, N. 93, Apto 609, HIS - 1 6º PAVIMENTO">RUA ARROIO SARANDI, N. 93, Apto 609, HIS - 1 6º PAVIMENTO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="127531.25" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="127531.25" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="127531.25" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718407583/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 1703, PAV 17 TORRE B HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 1703, PAV 17 TORRE B HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718407583/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771840758321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718407583/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 1703, PAV 17 TORRE B HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 1703, PAV 17 TORRE B HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="129948.90" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="129948.90" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="129948.90" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787717097505/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 711, TR B">RUA TOMOICHI SHIMIZU, N. 181, Apto 711, TR B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787717097505/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771709750521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787717097505/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 711, TR B">RUA TOMOICHI SHIMIZU, N. 181, Apto 711, TR B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132366.56" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="132366.56" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="132366.56" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787712302178/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="PRACA AMIANTO, N. 30, Apto 1004, BL 01 MOD I">PRACA AMIANTO, N. 30, Apto 1004, BL 01 MOD I</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787712302178/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771230217821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787712302178/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="PRACA AMIANTO, N. 30, Apto 1004, BL 01 MOD I">PRACA AMIANTO, N. 30, Apto 1004, BL 01 MOD I</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="132970.97" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787716825000/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JUA MIRIM, N. 385, Apto 1902, T A">RUA JUA MIRIM, N. 385, Apto 1902, T A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787716825000/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771682500021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787716825000/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JUA MIRIM, N. 385, Apto 1902, T A">RUA JUA MIRIM, N. 385, Apto 1902, T A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="137201.86" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="137201.86" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="137201.86" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787707232914/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AGRIMENSOR SUGAYA, N. SN, Apto 37, BL 02 ATUAL N 1210">RUA AGRIMENSOR SUGAYA, N. SN, Apto 37, BL 02 ATUAL N 1210</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787707232914/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770723291421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8787707232914/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AGRIMENSOR SUGAYA, N. SN, Apto 37, BL 02 ATUAL N 1210">RUA AGRIMENSOR SUGAYA, N. SN, Apto 37, BL 02 ATUAL N 1210</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="122609.12" data-desconto="35.47" data-tipo="Apartamento">
+        <tr data-preco="122609.12" data-desconto="35.47" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="35.47" data-sort-preco="122609.12" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-37m-8787710615047/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 07, TR 1">RUA SALVADOR GIANETTI, N. 201, Apto 07, TR 1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-37m-8787710615047/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771061504721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-37m-8787710615047/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 07, TR 1">RUA SALVADOR GIANETTI, N. 201, Apto 07, TR 1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-35,5%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="127395.56" data-desconto="32.95" data-tipo="Apartamento">
+        <tr data-preco="127395.56" data-desconto="32.95" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="32.95" data-sort-preco="127395.56" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-area-50m-8787705158601/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PEDRA BRANCA DO AMAPARI, N. 139, Apto T05, TORRE 03">RUA PEDRA BRANCA DO AMAPARI, N. 139, Apto T05, TORRE 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-area-50m-8787705158601/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770515860121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-area-50m-8787705158601/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PEDRA BRANCA DO AMAPARI, N. 139, Apto T05, TORRE 03">RUA PEDRA BRANCA DO AMAPARI, N. 139, Apto T05, TORRE 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-33,0%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="116361.02" data-desconto="32.43" data-tipo="Apartamento">
+        <tr data-preco="116361.02" data-desconto="32.43" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="32.43" data-sort-preco="116361.02" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555537950080/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAPOSO DA FONSECA, N. 1044, Apto 21, BL 07">RUA RAPOSO DA FONSECA, N. 1044, Apto 21, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555537950080/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553795008021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555537950080/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAPOSO DA FONSECA, N. 1044, Apto 21, BL 07">RUA RAPOSO DA FONSECA, N. 1044, Apto 21, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-32,4%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="125614.79" data-desconto="30.60" data-tipo="Apartamento">
+        <tr data-preco="125614.79" data-desconto="30.60" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="30.60" data-sort-preco="125614.79" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555535823676/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CUSTODIO PAIVA, N. 205, Apto 43, 4 PAV BL 1">RUA CUSTODIO PAIVA, N. 205, Apto 43, 4 PAV BL 1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555535823676/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553582367621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-39m-8555535823676/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CUSTODIO PAIVA, N. 205, Apto 43, 4 PAV BL 1">RUA CUSTODIO PAIVA, N. 205, Apto 43, 4 PAV BL 1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-30,6%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="119976.54" data-desconto="27.29" data-tipo="Apartamento">
+        <tr data-preco="119976.54" data-desconto="27.29" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="27.29" data-sort-preco="119976.54" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787710045216/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 25 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 505, TORRE 01">RUA SALVADOR GIANETTI, N. 201, Apto 505, TORRE 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787710045216/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771004521621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787710045216/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 25 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 505, TORRE 01">RUA SALVADOR GIANETTI, N. 201, Apto 505, TORRE 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-27,3%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="160705.92" data-desconto="26.96" data-tipo="Apartamento">
+        <tr data-preco="160705.92" data-desconto="26.96" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="26.96" data-sort-preco="160705.92" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787718759137/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 1209, TORRE A HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 1209, TORRE A HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787718759137/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771875913721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787718759137/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 1209, TORRE A HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 1209, TORRE A HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-27,0%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="185352.29" data-desconto="26.65" data-tipo="Apartamento">
+        <tr data-preco="185352.29" data-desconto="26.65" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="26.65" data-sort-preco="185352.29" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-36m-8787712022043/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 907, TORRE 1">AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 907, TORRE 1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-36m-8787712022043/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771202204321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-36m-8787712022043/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 907, TORRE 1">AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 907, TORRE 1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-26,6%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="154657.03" data-desconto="25.65" data-tipo="Apartamento">
+        <tr data-preco="154657.03" data-desconto="25.65" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="25.65" data-sort-preco="154657.03" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8555538320772/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SANTANA DO RIO PRETO, N. 440, Apto 507, BL 07">RUA SANTANA DO RIO PRETO, N. 440, Apto 507, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8555538320772/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553832077221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8555538320772/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SANTANA DO RIO PRETO, N. 440, Apto 507, BL 07">RUA SANTANA DO RIO PRETO, N. 440, Apto 507, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-25,6%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="168653.16" data-desconto="16.32" data-tipo="Apartamento">
+        <tr data-preco="168653.16" data-desconto="16.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="16.32" data-sort-preco="168653.16" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-26m-8787716786153/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 26 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 519, PAV 05 TR 3 HMP">AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 519, PAV 05 TR 3 HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-26m-8787716786153/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771678615321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-26m-8787716786153/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 26 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 519, PAV 05 TR 3 HMP">AVENIDA NAGIB FARAH MALUF, N. 2100, Apto 519, PAV 05 TR 3 HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-16,3%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="210722.52" data-desconto="8.39" data-tipo="Apartamento">
+        <tr data-preco="210722.52" data-desconto="8.39" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="8.39" data-sort-preco="210722.52" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719825060/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1706, BL 02 HMP">RUA TOMOICHI SHIMIZU, N. 440, Apto 1706, BL 02 HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719825060/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771982506021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719825060/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1706, BL 02 HMP">RUA TOMOICHI SHIMIZU, N. 440, Apto 1706, BL 02 HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-8,4%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="212429.05" data-desconto="7.64" data-tipo="Apartamento">
+        <tr data-preco="212429.05" data-desconto="7.64" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="7.64" data-sort-preco="212429.05" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-33m-8787717207220/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 33 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 191, Apto 1702, TORRE A">RUA TOMOICHI SHIMIZU, N. 191, Apto 1702, TORRE A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-33m-8787717207220/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771720722021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-33m-8787717207220/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 33 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 191, Apto 1702, TORRE A">RUA TOMOICHI SHIMIZU, N. 191, Apto 1702, TORRE A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-7,6%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="192185.80" data-desconto="6.26" data-tipo="Apartamento">
+        <tr data-preco="192185.80" data-desconto="6.26" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="6.26" data-sort-preco="192185.80" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787717108108/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 34 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VITOR GIANOTTI, N. 25, Apto 0910C, HIS">RUA VITOR GIANOTTI, N. 25, Apto 0910C, HIS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787717108108/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771710810821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787717108108/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 34 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VITOR GIANOTTI, N. 25, Apto 0910C, HIS">RUA VITOR GIANOTTI, N. 25, Apto 0910C, HIS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-6,3%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="194990.45" data-desconto="4.89" data-tipo="Apartamento">
+        <tr data-preco="194990.45" data-desconto="4.89" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="4.89" data-sort-preco="194990.45" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787709902720/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 34 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 106, 1 PAV TR 02">RUA SALVADOR GIANETTI, N. 201, Apto 106, 1 PAV TR 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787709902720/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770990272021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787709902720/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 34 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 106, 1 PAV TR 02">RUA SALVADOR GIANETTI, N. 201, Apto 106, 1 PAV TR 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-4,9%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="190578.71" data-desconto="3.75" data-tipo="Apartamento">
+        <tr data-preco="190578.71" data-desconto="3.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="3.75" data-sort-preco="190578.71" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787711055762/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JUA MIRIM, N. 350, Apto 1506, TORRE B">RUA JUA MIRIM, N. 350, Apto 1506, TORRE B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787711055762/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771105576221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-35m-8787711055762/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JUA MIRIM, N. 350, Apto 1506, TORRE B">RUA JUA MIRIM, N. 350, Apto 1506, TORRE B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-3,8%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="223117.97" data-desconto="3.00" data-tipo="Apartamento">
+        <tr data-preco="223117.97" data-desconto="3.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="3.00" data-sort-preco="223117.97" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720060749/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1704, TORRE 01 HMP">RUA TOMOICHI SHIMIZU, N. 440, Apto 1704, TORRE 01 HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720060749/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772006074921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720060749/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1704, TORRE 01 HMP">RUA TOMOICHI SHIMIZU, N. 440, Apto 1704, TORRE 01 HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-3,0%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="154408.69" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="154408.69" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="154408.69" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-area-50m-8787704926770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PEDRA BRANCA DO AMAPARI, N. 139, Apto 302, TORRE 03">RUA PEDRA BRANCA DO AMAPARI, N. 139, Apto 302, TORRE 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-area-50m-8787704926770/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770492677021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-area-50m-8787704926770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PEDRA BRANCA DO AMAPARI, N. 139, Apto 302, TORRE 03">RUA PEDRA BRANCA DO AMAPARI, N. 139, Apto 302, TORRE 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="169777.63" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="169777.63" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="169777.63" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787710833621/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 25 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 712, TORRE 01">RUA SALVADOR GIANETTI, N. 201, Apto 712, TORRE 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787710833621/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771083362121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787710833621/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 25 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 712, TORRE 01">RUA SALVADOR GIANETTI, N. 201, Apto 712, TORRE 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="170064.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="170064.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="170064.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787711668551/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 25 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 312, 3º PV TR 04">RUA SALVADOR GIANETTI, N. 201, Apto 312, 3º PV TR 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787711668551/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771166855121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-1-quartos-area-25m-8787711668551/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 25 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 312, 3º PV TR 04">RUA SALVADOR GIANETTI, N. 201, Apto 312, 3º PV TR 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1232,11 +1898,21 @@
           </td>
         </tr>
         
-        <tr data-preco="176926.63" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="176926.63" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="176926.63" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-36m-8444422164748/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SEBASTIAO DE BARROS, N. 200, Apto 11,">RUA SEBASTIAO DE BARROS, N. 200, Apto 11,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-36m-8444422164748/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442216474821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-36m-8444422164748/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SEBASTIAO DE BARROS, N. 200, Apto 11,">RUA SEBASTIAO DE BARROS, N. 200, Apto 11,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1251,11 +1927,21 @@
           </td>
         </tr>
         
-        <tr data-preco="184000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="184000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="184000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787708886950/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AGRIMENSOR SUGAYA, N. SN, Apto 51, BL 01">RUA AGRIMENSOR SUGAYA, N. SN, Apto 51, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787708886950/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770888695021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787708886950/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AGRIMENSOR SUGAYA, N. SN, Apto 51, BL 01">RUA AGRIMENSOR SUGAYA, N. SN, Apto 51, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1270,11 +1956,21 @@
           </td>
         </tr>
         
-        <tr data-preco="198000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="198000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="198000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787712255404/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="PRACA AMIANTO, N. 30, Apto 1203, BL 01 MODULO 01 12º PAV">PRACA AMIANTO, N. 30, Apto 1203, BL 01 MODULO 01 12º PAV</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787712255404/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771225540421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787712255404/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="PRACA AMIANTO, N. 30, Apto 1203, BL 01 MODULO 01 12º PAV">PRACA AMIANTO, N. 30, Apto 1203, BL 01 MODULO 01 12º PAV</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1289,11 +1985,21 @@
           </td>
         </tr>
         
-        <tr data-preco="206000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="206000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="206000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8555538389632/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SANTANA DO RIO PRETO, N. 440, Apto 301, BL 01">RUA SANTANA DO RIO PRETO, N. 440, Apto 301, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8555538389632/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553838963221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8555538389632/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SANTANA DO RIO PRETO, N. 440, Apto 301, BL 01">RUA SANTANA DO RIO PRETO, N. 440, Apto 301, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1308,11 +2014,21 @@
           </td>
         </tr>
         
-        <tr data-preco="208436.27" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="208436.27" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="208436.27" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718005434/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 908, TORRE B HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 908, TORRE B HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718005434/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771800543421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-32m-8787718005434/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 908, TORRE B HMP">RUA TOMOICHI SHIMIZU, N. 181, Apto 908, TORRE B HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1327,11 +2043,21 @@
           </td>
         </tr>
         
-        <tr data-preco="209133.09" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="209133.09" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="209133.09" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-area-33m-8787719359540/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (33 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 307, TORRE A">RUA TOMOICHI SHIMIZU, N. 181, Apto 307, TORRE A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-area-33m-8787719359540/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771935954021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-area-33m-8787719359540/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (33 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 307, TORRE A">RUA TOMOICHI SHIMIZU, N. 181, Apto 307, TORRE A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1346,11 +2072,21 @@
           </td>
         </tr>
         
-        <tr data-preco="217000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="217000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="217000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8555538750343/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NOVENTA E CINCO, N. 275, Apto 11, BL 02">RUA NOVENTA E CINCO, N. 275, Apto 11, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8555538750343/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553875034321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8555538750343/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NOVENTA E CINCO, N. 275, Apto 11, BL 02">RUA NOVENTA E CINCO, N. 275, Apto 11, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1365,11 +2101,21 @@
           </td>
         </tr>
         
-        <tr data-preco="237205.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="237205.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="237205.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787717695690/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 509, TORRE A">RUA TOMOICHI SHIMIZU, N. 181, Apto 509, TORRE A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787717695690/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771769569021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-area-32m-8787717695690/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 181, Apto 509, TORRE A">RUA TOMOICHI SHIMIZU, N. 181, Apto 509, TORRE A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1384,11 +2130,21 @@
           </td>
         </tr>
         
-        <tr data-preco="240000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="240000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="240000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-37m-8787720709648/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 104, TORRE 01 HIS 2">RUA TOMOICHI SHIMIZU, N. 440, Apto 104, TORRE 01 HIS 2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-37m-8787720709648/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772070964821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-37m-8787720709648/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 104, TORRE 01 HIS 2">RUA TOMOICHI SHIMIZU, N. 440, Apto 104, TORRE 01 HIS 2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1403,11 +2159,21 @@
           </td>
         </tr>
         
-        <tr data-preco="247070.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="247070.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="247070.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8444435895916/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA HIROVO KAMINOBO, N. 980, Apto 87, BL 04">RUA HIROVO KAMINOBO, N. 980, Apto 87, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8444435895916/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443589591621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-40m-8444435895916/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA HIROVO KAMINOBO, N. 980, Apto 87, BL 04">RUA HIROVO KAMINOBO, N. 980, Apto 87, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1422,11 +2188,21 @@
           </td>
         </tr>
         
-        <tr data-preco="252038.61" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="252038.61" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="252038.61" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719526519/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1402, 14 PAV TR 01 VG 249 HMP">RUA TOMOICHI SHIMIZU, N. 440, Apto 1402, 14 PAV TR 01 VG 249 HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719526519/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771952651921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719526519/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1402, 14 PAV TR 01 VG 249 HMP">RUA TOMOICHI SHIMIZU, N. 440, Apto 1402, 14 PAV TR 01 VG 249 HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1441,11 +2217,21 @@
           </td>
         </tr>
         
-        <tr data-preco="254145.52" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="254145.52" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="254145.52" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787717909992/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 34 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 701, TORRE 03">RUA SALVADOR GIANETTI, N. 201, Apto 701, TORRE 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787717909992/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771790999221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-34m-8787717909992/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 34 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SALVADOR GIANETTI, N. 201, Apto 701, TORRE 03">RUA SALVADOR GIANETTI, N. 201, Apto 701, TORRE 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1460,11 +2246,21 @@
           </td>
         </tr>
         
-        <tr data-preco="255931.91" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="255931.91" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="255931.91" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787716669548/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 480, Apto 105, TORRE 1">RUA TOMOICHI SHIMIZU, N. 480, Apto 105, TORRE 1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787716669548/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771666954821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787716669548/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 480, Apto 105, TORRE 1">RUA TOMOICHI SHIMIZU, N. 480, Apto 105, TORRE 1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1479,11 +2275,21 @@
           </td>
         </tr>
         
-        <tr data-preco="260000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="260000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="260000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787702709720/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENTO SOARES MOTA, N. 65, Apto 45, BL 02">RUA BENTO SOARES MOTA, N. 65, Apto 45, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787702709720/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770270972021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-42m-8787702709720/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENTO SOARES MOTA, N. 65, Apto 45, BL 02">RUA BENTO SOARES MOTA, N. 65, Apto 45, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1498,11 +2304,21 @@
           </td>
         </tr>
         
-        <tr data-preco="260325.55" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="260325.55" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="260325.55" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-area-43m-8787715865890/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 420, Apto 1208, TORRE 02 VG 174">RUA TOMOICHI SHIMIZU, N. 420, Apto 1208, TORRE 02 VG 174</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-area-43m-8787715865890/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771586589021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-area-43m-8787715865890/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 420, Apto 1208, TORRE 02 VG 174">RUA TOMOICHI SHIMIZU, N. 420, Apto 1208, TORRE 02 VG 174</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1517,11 +2333,21 @@
           </td>
         </tr>
         
-        <tr data-preco="265385.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="265385.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="265385.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-48m-8555538543801/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ADERVAL ALVES RODRIGUES, N. 260, Apto D028, PAV02 TORRED">RUA ADERVAL ALVES RODRIGUES, N. 260, Apto D028, PAV02 TORRED</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-48m-8555538543801/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553854380121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-48m-8555538543801/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ADERVAL ALVES RODRIGUES, N. 260, Apto D028, PAV02 TORRED">RUA ADERVAL ALVES RODRIGUES, N. 260, Apto D028, PAV02 TORRED</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1536,11 +2362,21 @@
           </td>
         </tr>
         
-        <tr data-preco="266833.81" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="266833.81" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="266833.81" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720754465/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 480, Apto 2003, TORRE 02 HMP">RUA TOMOICHI SHIMIZU, N. 480, Apto 2003, TORRE 02 HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720754465/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772075446521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720754465/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 480, Apto 2003, TORRE 02 HMP">RUA TOMOICHI SHIMIZU, N. 480, Apto 2003, TORRE 02 HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1555,11 +2391,21 @@
           </td>
         </tr>
         
-        <tr data-preco="267000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="267000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="267000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719293000/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1408, TORRE 02">RUA TOMOICHI SHIMIZU, N. 440, Apto 1408, TORRE 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719293000/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771929300021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719293000/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1408, TORRE 02">RUA TOMOICHI SHIMIZU, N. 440, Apto 1408, TORRE 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1574,11 +2420,21 @@
           </td>
         </tr>
         
-        <tr data-preco="268406.31" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="268406.31" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="268406.31" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-43m-8787719899501/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1602, BL 03 HMP">RUA TOMOICHI SHIMIZU, N. 440, Apto 1602, BL 03 HMP</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-43m-8787719899501/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771989950121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-43m-8787719899501/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1602, BL 03 HMP">RUA TOMOICHI SHIMIZU, N. 440, Apto 1602, BL 03 HMP</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1593,11 +2449,21 @@
           </td>
         </tr>
         
-        <tr data-preco="269192.31" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="269192.31" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="269192.31" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719241743/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1605, 16 PV TORRE 1 VG 210">RUA TOMOICHI SHIMIZU, N. 440, Apto 1605, 16 PV TORRE 1 VG 210</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719241743/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771924174321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787719241743/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1605, 16 PV TORRE 1 VG 210">RUA TOMOICHI SHIMIZU, N. 440, Apto 1605, 16 PV TORRE 1 VG 210</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1612,11 +2478,21 @@
           </td>
         </tr>
         
-        <tr data-preco="271607.73" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="271607.73" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="271607.73" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720287581/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1501, TORRE 02 VG 165">RUA TOMOICHI SHIMIZU, N. 440, Apto 1501, TORRE 02 VG 165</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720287581/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772028758121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/apartamento-2-quartos-area-44m-8787720287581/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOMOICHI SHIMIZU, N. 440, Apto 1501, TORRE 02 VG 165">RUA TOMOICHI SHIMIZU, N. 440, Apto 1501, TORRE 02 VG 165</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1631,11 +2507,21 @@
           </td>
         </tr>
         
-        <tr data-preco="367549.53" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="367549.53" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="367549.53" data-sort-financiamento="0">
           <td>
-            <a href="/sp/sao-paulo/guaianazes/casa-2-quartos-area-1m-8444432797573/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 1 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE FRANCISCO MAIA, N. 34, LT 09 QD 13G">RUA JOSE FRANCISCO MAIA, N. 34, LT 09 QD 13G</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/sao-paulo/guaianazes/casa-2-quartos-area-1m-8444432797573/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443279757321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/sao-paulo/guaianazes/casa-2-quartos-area-1m-8444432797573/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 1 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE FRANCISCO MAIA, N. 34, LT 09 QD 13G">RUA JOSE FRANCISCO MAIA, N. 34, LT 09 QD 13G</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1667,18 +2553,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1703,5 +2616,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro GERERAU, ITAITINGA/CE - Até 41,5% OFF</title>
   <meta name="description" content="Lista completa com 30 imóveis da Caixa no bairro GERERAU em ITAITINGA/CE. Preços a partir de R$ 88.990,38 e descontos de até 41,5%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Ceará (CE)", "item": "https://imoveisparaleilao.com.br/ce/"}, {"@type": "ListItem", "position": 3, "name": "ITAITINGA", "item": "https://imoveisparaleilao.com.br/ce/itaitinga/"}, {"@type": "ListItem", "position": 4, "name": "GERERAU", "item": "https://imoveisparaleilao.com.br/ce/itaitinga/gererau/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/ce/itaitinga/gererau/casa-area-70m-8444408206650/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440820665021.jpg" alt="Casa em GERERAU, ITAITINGA/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAITINGA / CE</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/ce/itaitinga/gererau/casa-2-quartos-area-75m-8444411575105/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441157510521.jpg" alt="Casa em GERERAU, ITAITINGA/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAITINGA / CE</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/ce/itaitinga/gererau/casa-3-quartos-area-74m-8444411288181/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441128818121.jpg" alt="Casa em GERERAU, ITAITINGA/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAITINGA / CE</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • CE</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-55m-8444430192119/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443019211921.jpg" alt="Apartamento em GERERAU, ITAITINGA/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAITINGA / CE</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444405794925/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440579492521.jpg" alt="Casa em GERERAU, ITAITINGA/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAITINGA / CE</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • CE</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/ce/itaitinga/gererau/casa-2-quartos-area-73m-8444422694372/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442269437221.jpg" alt="Casa em GERERAU, ITAITINGA/CE" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAITINGA / CE</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em GERERAU (30)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em GERERAU
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">30</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,57 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (30)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (17)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (10)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Terreno">Terreno (3)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="88990.38" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-area-70m-8444408206650/" class="fw-bold text-decoration-none text-dark d-block">Casa (70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PROJETADA, N. 130, LOTEAMENTO MENINO JESUS I">RUA PROJETADA, N. 130, LOTEAMENTO MENINO JESUS I</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-area-70m-8444408206650/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440820665021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-area-70m-8444408206650/" class="fw-bold text-decoration-none text-dark d-block">Casa (70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PROJETADA, N. 130, LOTEAMENTO MENINO JESUS I">RUA PROJETADA, N. 130, LOTEAMENTO MENINO JESUS I</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -453,11 +710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="90746.77" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-75m-8444411575105/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 75 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FRANCISCO DAMIÃO IRINEU, N. 75,">RUA FRANCISCO DAMIÃO IRINEU, N. 75,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-75m-8444411575105/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441157510521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-75m-8444411575105/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 75 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FRANCISCO DAMIÃO IRINEU, N. 75,">RUA FRANCISCO DAMIÃO IRINEU, N. 75,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -472,11 +739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="93629.95" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-3-quartos-area-74m-8444411288181/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 74 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA IDELZUITE SILVEIRA, N. 52, LOTEAMENTO CAMPO BELO I">RUA IDELZUITE SILVEIRA, N. 52, LOTEAMENTO CAMPO BELO I</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-3-quartos-area-74m-8444411288181/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441128818121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-3-quartos-area-74m-8444411288181/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 74 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA IDELZUITE SILVEIRA, N. 52, LOTEAMENTO CAMPO BELO I">RUA IDELZUITE SILVEIRA, N. 52, LOTEAMENTO CAMPO BELO I</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -491,11 +768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="93629.95" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-55m-8444430192119/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLGA LUCIA ESPINDOLA FREIRE, N. 294, Apto 201, TR D LT 11 E 12 QD F">RUA OLGA LUCIA ESPINDOLA FREIRE, N. 294, Apto 201, TR D LT 11 E 12 QD F</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-55m-8444430192119/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443019211921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-55m-8444430192119/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLGA LUCIA ESPINDOLA FREIRE, N. 294, Apto 201, TR D LT 11 E 12 QD F">RUA OLGA LUCIA ESPINDOLA FREIRE, N. 294, Apto 201, TR D LT 11 E 12 QD F</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -510,11 +797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444405794925/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA LUCIO LEAL NOGUEIRA, N. 89, LOTEAMENTO JARDIM LEAL II">RUA LUCIO LEAL NOGUEIRA, N. 89, LOTEAMENTO JARDIM LEAL II</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444405794925/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440579492521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444405794925/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA LUCIO LEAL NOGUEIRA, N. 89, LOTEAMENTO JARDIM LEAL II">RUA LUCIO LEAL NOGUEIRA, N. 89, LOTEAMENTO JARDIM LEAL II</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -529,11 +826,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95407.73" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="95407.73" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="95407.73" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-73m-8444422694372/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 73 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SABIA, N. 160, LT 03 QD 03">RUA SABIA, N. 160, LT 03 QD 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-73m-8444422694372/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442269437221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-73m-8444422694372/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 73 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SABIA, N. 160, LT 03 QD 03">RUA SABIA, N. 160, LT 03 QD 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -548,11 +855,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96592.92" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="96592.92" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="96592.92" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444426338341/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA CORONEL ANTONIO FERREIRA, N. 524, Apto 103,">AVENIDA CORONEL ANTONIO FERREIRA, N. 524, Apto 103,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444426338341/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442633834121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444426338341/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA CORONEL ANTONIO FERREIRA, N. 524, Apto 103,">AVENIDA CORONEL ANTONIO FERREIRA, N. 524, Apto 103,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -567,11 +884,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444428950206/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JANDAIRA, N. 42, Apto 101,">RUA JANDAIRA, N. 42, Apto 101,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444428950206/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442895020621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444428950206/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JANDAIRA, N. 42, Apto 101,">RUA JANDAIRA, N. 42, Apto 101,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -586,11 +913,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103111.46" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103111.46" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103111.46" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-49m-8444429200405/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JANDAIRA, N. 149, Apto 101,">RUA JANDAIRA, N. 149, Apto 101,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-49m-8444429200405/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442920040521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-49m-8444429200405/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JANDAIRA, N. 149, Apto 101,">RUA JANDAIRA, N. 149, Apto 101,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -605,11 +942,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-area-82m-8444420230344/" class="fw-bold text-decoration-none text-dark d-block">Casa (82 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EVANGELISTA, N. 76, LT 24 QD 05">RUA EVANGELISTA, N. 76, LT 24 QD 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-area-82m-8444420230344/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442023034421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-area-82m-8444420230344/" class="fw-bold text-decoration-none text-dark d-block">Casa (82 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EVANGELISTA, N. 76, LT 24 QD 05">RUA EVANGELISTA, N. 76, LT 24 QD 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -624,11 +971,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444426029900/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA CORONEL ANTONIO FERREIRA, N. 524, Apto 101, LOTES 01, 02 E 03 QD 01">AVENIDA CORONEL ANTONIO FERREIRA, N. 524, Apto 101, LOTES 01, 02 E 03 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444426029900/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442602990021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-48m-8444426029900/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA CORONEL ANTONIO FERREIRA, N. 524, Apto 101, LOTES 01, 02 E 03 QD 01">AVENIDA CORONEL ANTONIO FERREIRA, N. 524, Apto 101, LOTES 01, 02 E 03 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -643,11 +1000,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-47m-8444429733985/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RENIS ESPINDOLA FREIRE, N. 260, Apto 102,">RUA RENIS ESPINDOLA FREIRE, N. 260, Apto 102,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-47m-8444429733985/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442973398521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-47m-8444429733985/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RENIS ESPINDOLA FREIRE, N. 260, Apto 102,">RUA RENIS ESPINDOLA FREIRE, N. 260, Apto 102,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -662,11 +1029,21 @@
           </td>
         </tr>
         
-        <tr data-preco="117860.63" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="117860.63" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="117860.63" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444421334550/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DARCILA FERREIRA SERPA (S.D.O), N. 74,">RUA DARCILA FERREIRA SERPA (S.D.O), N. 74,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444421334550/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442133455021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444421334550/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DARCILA FERREIRA SERPA (S.D.O), N. 74,">RUA DARCILA FERREIRA SERPA (S.D.O), N. 74,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -681,11 +1058,21 @@
           </td>
         </tr>
         
-        <tr data-preco="120278.29" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="120278.29" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="120278.29" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-87m-8444430292156/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 87 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANA MARIA FREIRE PITTA PINHEIRO, N. 230, QD H LT 01">RUA ANA MARIA FREIRE PITTA PINHEIRO, N. 230, QD H LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-87m-8444430292156/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443029215621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-87m-8444430292156/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 87 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANA MARIA FREIRE PITTA PINHEIRO, N. 230, QD H LT 01">RUA ANA MARIA FREIRE PITTA PINHEIRO, N. 230, QD H LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -700,11 +1087,21 @@
           </td>
         </tr>
         
-        <tr data-preco="123904.77" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="123904.77" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="123904.77" data-sort-financiamento="1">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-85m-8444430534605/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 85 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DINAMARCA, N. 200,">RUA DINAMARCA, N. 200,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-85m-8444430534605/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443053460521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-85m-8444430534605/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 85 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DINAMARCA, N. 200,">RUA DINAMARCA, N. 200,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -719,11 +1116,21 @@
           </td>
         </tr>
         
-        <tr data-preco="130000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="130000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="130000.00" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444429264250/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DAS GOIABEIRAS, N. 325, LT 05 E 06 Q E">RUA DAS GOIABEIRAS, N. 325, LT 05 E 06 Q E</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444429264250/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442926425021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-68m-8444429264250/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DAS GOIABEIRAS, N. 325, LT 05 E 06 Q E">RUA DAS GOIABEIRAS, N. 325, LT 05 E 06 Q E</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -738,11 +1145,21 @@
           </td>
         </tr>
         
-        <tr data-preco="134080.86" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="134080.86" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="134080.86" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-52m-8787715569604/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PICAPAU, N. 43, LT 20 QD 11">RUA PICAPAU, N. 43, LT 20 QD 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-52m-8787715569604/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771556960421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-52m-8787715569604/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PICAPAU, N. 43, LT 20 QD 11">RUA PICAPAU, N. 43, LT 20 QD 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -757,11 +1174,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="150000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="150000.00" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-53m-8444427874182/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PEDRO VALENTIM, N. 621, Apto 101, LT 01 Q 01 LOT RES PASSARINHOS E">RUA PEDRO VALENTIM, N. 621, Apto 101, LT 01 Q 01 LOT RES PASSARINHOS E</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-53m-8444427874182/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442787418221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-53m-8444427874182/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PEDRO VALENTIM, N. 621, Apto 101, LT 01 Q 01 LOT RES PASSARINHOS E">RUA PEDRO VALENTIM, N. 621, Apto 101, LT 01 Q 01 LOT RES PASSARINHOS E</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -776,11 +1203,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150376.09" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="150376.09" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="150376.09" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-69m-8444424668140/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 69 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TURQUESA, N. 46, LT 34 Q B">RUA TURQUESA, N. 46, LT 34 Q B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-69m-8444424668140/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442466814021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-69m-8444424668140/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 69 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TURQUESA, N. 46, LT 34 Q B">RUA TURQUESA, N. 46, LT 34 Q B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -795,11 +1232,21 @@
           </td>
         </tr>
         
-        <tr data-preco="155000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="155000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="155000.00" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-70m-8444409175685/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PROJETADA, N. 158, QD 2 LT 49 50">RUA PROJETADA, N. 158, QD 2 LT 49 50</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-70m-8444409175685/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440917568521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-70m-8444409175685/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PROJETADA, N. 158, QD 2 LT 49 50">RUA PROJETADA, N. 158, QD 2 LT 49 50</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -814,11 +1261,21 @@
           </td>
         </tr>
         
-        <tr data-preco="156114.98" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="156114.98" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="156114.98" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-72m-1444416305663/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DO SOL, N. 212, TERRENO X18">RUA DO SOL, N. 212, TERRENO X18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-72m-1444416305663/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441630566321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-72m-1444416305663/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DO SOL, N. 212, TERRENO X18">RUA DO SOL, N. 212, TERRENO X18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -833,11 +1290,21 @@
           </td>
         </tr>
         
-        <tr data-preco="157642.16" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="157642.16" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="157642.16" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-area-56m-8444429257741/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLGA LUCIA ESPINDOLA FREIRE, N. 264, Apto 101, LT 05 06 QD F">RUA OLGA LUCIA ESPINDOLA FREIRE, N. 264, Apto 101, LT 05 06 QD F</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-area-56m-8444429257741/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442925774121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-area-56m-8444429257741/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLGA LUCIA ESPINDOLA FREIRE, N. 264, Apto 101, LT 05 06 QD F">RUA OLGA LUCIA ESPINDOLA FREIRE, N. 264, Apto 101, LT 05 06 QD F</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -852,11 +1319,21 @@
           </td>
         </tr>
         
-        <tr data-preco="165000.00" data-desconto="0.00" data-tipo="Terreno">
+        <tr data-preco="165000.00" data-desconto="0.00" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="0.00" data-sort-preco="165000.00" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/terreno-area-82m-8444419827839/" class="fw-bold text-decoration-none text-dark d-block">Terreno (82 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EVANGELISTA, N. 64,">RUA EVANGELISTA, N. 64,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/terreno-area-82m-8444419827839/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441982783921.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/terreno-area-82m-8444419827839/" class="fw-bold text-decoration-none text-dark d-block">Terreno (82 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EVANGELISTA, N. 64,">RUA EVANGELISTA, N. 64,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -871,11 +1348,21 @@
           </td>
         </tr>
         
-        <tr data-preco="167000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="167000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="167000.00" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-80m-8444425688799/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 80 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DEUSIMAR FERREIRA LUZ, N. 301,">RUA DEUSIMAR FERREIRA LUZ, N. 301,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-80m-8444425688799/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442568879921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-80m-8444425688799/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 80 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DEUSIMAR FERREIRA LUZ, N. 301,">RUA DEUSIMAR FERREIRA LUZ, N. 301,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -890,11 +1377,21 @@
           </td>
         </tr>
         
-        <tr data-preco="167970.05" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="167970.05" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="167970.05" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-49m-8444429816023/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DAS ABELHAS, N. 240, Apto 204, BL A">RUA DAS ABELHAS, N. 240, Apto 204, BL A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-49m-8444429816023/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442981602321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-49m-8444429816023/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DAS ABELHAS, N. 240, Apto 204, BL A">RUA DAS ABELHAS, N. 240, Apto 204, BL A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -909,11 +1406,21 @@
           </td>
         </tr>
         
-        <tr data-preco="171850.78" data-desconto="0.00" data-tipo="Terreno">
+        <tr data-preco="171850.78" data-desconto="0.00" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="0.00" data-sort-preco="171850.78" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/terreno-area-82m-8444426299850/" class="fw-bold text-decoration-none text-dark d-block">Terreno (82 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CANARIO, N. 304, LT 08 QD 01">RUA CANARIO, N. 304, LT 08 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/terreno-area-82m-8444426299850/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442629985021.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/terreno-area-82m-8444426299850/" class="fw-bold text-decoration-none text-dark d-block">Terreno (82 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CANARIO, N. 304, LT 08 QD 01">RUA CANARIO, N. 304, LT 08 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -928,11 +1435,21 @@
           </td>
         </tr>
         
-        <tr data-preco="173000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="173000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="173000.00" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-70m-8444410034267/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SDO A, N. 287, 0112 13">RUA SDO A, N. 287, 0112 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-70m-8444410034267/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441003426721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-70m-8444410034267/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SDO A, N. 287, 0112 13">RUA SDO A, N. 287, 0112 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -947,11 +1464,21 @@
           </td>
         </tr>
         
-        <tr data-preco="176309.73" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="176309.73" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="176309.73" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-50m-8444432937685/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALDENOR NUNES FREIRE JUNIOR, N. 275, Apto 101,">RUA ALDENOR NUNES FREIRE JUNIOR, N. 275, Apto 101,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-50m-8444432937685/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443293768521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/apartamento-2-quartos-area-50m-8444432937685/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALDENOR NUNES FREIRE JUNIOR, N. 275, Apto 101,">RUA ALDENOR NUNES FREIRE JUNIOR, N. 275, Apto 101,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -966,11 +1493,21 @@
           </td>
         </tr>
         
-        <tr data-preco="178000.00" data-desconto="0.00" data-tipo="Terreno">
+        <tr data-preco="178000.00" data-desconto="0.00" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="0.00" data-sort-preco="178000.00" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/terreno-area-82m-8444423101740/" class="fw-bold text-decoration-none text-dark d-block">Terreno (82 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MACAIBA, N. 350, QD 1 LT 51">RUA MACAIBA, N. 350, QD 1 LT 51</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/terreno-area-82m-8444423101740/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442310174021.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/terreno-area-82m-8444423101740/" class="fw-bold text-decoration-none text-dark d-block">Terreno (82 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MACAIBA, N. 350, QD 1 LT 51">RUA MACAIBA, N. 350, QD 1 LT 51</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -985,11 +1522,21 @@
           </td>
         </tr>
         
-        <tr data-preco="210000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="210000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="210000.00" data-sort-financiamento="0">
           <td>
-            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-87m-8444409098419/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 87 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PROJETADA 01, N. 65, QD A LT 24">RUA PROJETADA 01, N. 65, QD A LT 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/ce/itaitinga/gererau/casa-2-quartos-area-87m-8444409098419/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440909841921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/ce/itaitinga/gererau/casa-2-quartos-area-87m-8444409098419/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 87 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PROJETADA 01, N. 65, QD A LT 24">RUA PROJETADA 01, N. 65, QD A LT 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1021,18 +1568,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1057,5 +1631,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

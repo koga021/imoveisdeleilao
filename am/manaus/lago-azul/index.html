@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro LAGO AZUL, MANAUS/AM - Até 60,9% OFF</title>
   <meta name="description" content="Lista completa com 60 imóveis da Caixa no bairro LAGO AZUL em MANAUS/AM. Preços a partir de R$ 56.321,79 e descontos de até 60,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Amazonas (AM)", "item": "https://imoveisparaleilao.com.br/am/"}, {"@type": "ListItem", "position": 3, "name": "MANAUS", "item": "https://imoveisparaleilao.com.br/am/manaus/"}, {"@type": "ListItem", "position": 4, "name": "LAGO AZUL", "item": "https://imoveisparaleilao.com.br/am/manaus/lago-azul/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • AM</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,9% OFF</span>
         </div>
+        
+        <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502996270/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550299627021.jpg" alt="Apartamento em LAGO AZUL, MANAUS/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MANAUS / AM</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • AM</span>
           <span class="badge bg-success fs-6 px-2 py-1">-58,1% OFF</span>
         </div>
+        
+        <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555506042211/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550604221121.jpg" alt="Apartamento em LAGO AZUL, MANAUS/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MANAUS / AM</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • AM</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,7% OFF</span>
         </div>
+        
+        <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555521686698/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552168669821.jpg" alt="Apartamento em LAGO AZUL, MANAUS/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MANAUS / AM</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • AM</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,7% OFF</span>
         </div>
+        
+        <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555532418703/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553241870321.jpg" alt="Apartamento em LAGO AZUL, MANAUS/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MANAUS / AM</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • AM</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,7% OFF</span>
         </div>
+        
+        <a href="/am/manaus/lago-azul/apartamento-area-40m-8555514229988/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551422998821.jpg" alt="Apartamento em LAGO AZUL, MANAUS/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MANAUS / AM</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • AM</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,7% OFF</span>
         </div>
+        
+        <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555525207913/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552520791321.jpg" alt="Apartamento em LAGO AZUL, MANAUS/AM" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MANAUS / AM</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em LAGO AZUL (60)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em LAGO AZUL
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">60</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,55 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (60)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (60)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="56321.79" data-desconto="60.89" data-tipo="Apartamento">
+        <tr data-preco="56321.79" data-desconto="60.89" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.89" data-sort-preco="56321.79" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502996270/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 204, BL 98">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 204, BL 98</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502996270/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550299627021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502996270/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 204, BL 98">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 204, BL 98</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,9%</span></td>
           <td class="text-end">
@@ -453,11 +708,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60763.84" data-desconto="58.10" data-tipo="Apartamento">
+        <tr data-preco="60763.84" data-desconto="58.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.10" data-sort-preco="60763.84" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555506042211/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 76">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 76</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555506042211/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550604221121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555506042211/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 76">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 76</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,1%</span></td>
           <td class="text-end">
@@ -472,11 +737,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60919.53" data-desconto="51.66" data-tipo="Apartamento">
+        <tr data-preco="60919.53" data-desconto="51.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.66" data-sort-preco="60919.53" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555521686698/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 56">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 56</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555521686698/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552168669821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555521686698/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 56">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 56</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,7%</span></td>
           <td class="text-end">
@@ -491,11 +766,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61403.02" data-desconto="51.66" data-tipo="Apartamento">
+        <tr data-preco="61403.02" data-desconto="51.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.66" data-sort-preco="61403.02" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555532418703/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 34">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 34</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555532418703/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553241870321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555532418703/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 34">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 34</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,7%</span></td>
           <td class="text-end">
@@ -510,11 +795,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63820.46" data-desconto="51.66" data-tipo="Apartamento">
+        <tr data-preco="63820.46" data-desconto="51.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.66" data-sort-preco="63820.46" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-area-40m-8555514229988/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 91">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 91</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-area-40m-8555514229988/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551422998821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-area-40m-8555514229988/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 91">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 91</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,7%</span></td>
           <td class="text-end">
@@ -529,11 +824,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64303.95" data-desconto="51.66" data-tipo="Apartamento">
+        <tr data-preco="64303.95" data-desconto="51.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.66" data-sort-preco="64303.95" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555525207913/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 132">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 132</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555525207913/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552520791321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555525207913/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 132">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 132</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,7%</span></td>
           <td class="text-end">
@@ -548,11 +853,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67957.72" data-desconto="51.11" data-tipo="Apartamento">
+        <tr data-preco="67957.72" data-desconto="51.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.11" data-sort-preco="67957.72" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555518405683/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 204, BL 112">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 204, BL 112</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555518405683/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551840568321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555518405683/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 204, BL 112">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 204, BL 112</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -567,11 +882,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63517.29" data-desconto="50.77" data-tipo="Apartamento">
+        <tr data-preco="63517.29" data-desconto="50.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.77" data-sort-preco="63517.29" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555522043227/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 55">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 55</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555522043227/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552204322721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555522043227/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 55">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 55</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -586,11 +911,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64502.06" data-desconto="50.77" data-tipo="Apartamento">
+        <tr data-preco="64502.06" data-desconto="50.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.77" data-sort-preco="64502.06" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555503079475/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 87">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 87</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555503079475/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550307947521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555503079475/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 87">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 87</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -605,11 +940,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66650.61" data-desconto="48.74" data-tipo="Apartamento">
+        <tr data-preco="66650.61" data-desconto="48.74" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.74" data-sort-preco="66650.61" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555506233319/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 40">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 40</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555506233319/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550623331921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555506233319/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 40">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 40</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,7%</span></td>
           <td class="text-end">
@@ -624,11 +969,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66508.60" data-desconto="47.64" data-tipo="Apartamento">
+        <tr data-preco="66508.60" data-desconto="47.64" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.64" data-sort-preco="66508.60" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555510231988/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 108">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 108</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555510231988/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551023198821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555510231988/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 108">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 108</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,6%</span></td>
           <td class="text-end">
@@ -643,11 +998,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70865.57" data-desconto="47.51" data-tipo="Apartamento">
+        <tr data-preco="70865.57" data-desconto="47.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.51" data-sort-preco="70865.57" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555508054268/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 46">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 46</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555508054268/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550805426821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555508054268/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 46">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 46</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -662,11 +1027,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71800.90" data-desconto="46.42" data-tipo="Apartamento">
+        <tr data-preco="71800.90" data-desconto="46.42" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.42" data-sort-preco="71800.90" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555526879222/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 84">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 84</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555526879222/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552687922221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555526879222/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 84">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 84</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,4%</span></td>
           <td class="text-end">
@@ -681,11 +1056,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72336.72" data-desconto="46.42" data-tipo="Apartamento">
+        <tr data-preco="72336.72" data-desconto="46.42" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.42" data-sort-preco="72336.72" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555504310081/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 25">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 25</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555504310081/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550431008121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555504310081/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 25">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 25</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,4%</span></td>
           <td class="text-end">
@@ -700,11 +1085,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82857.65" data-desconto="45.85" data-tipo="Apartamento">
+        <tr data-preco="82857.65" data-desconto="45.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.85" data-sort-preco="82857.65" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555504023040/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 38">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 38</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555504023040/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550402304021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555504023040/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 38">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 38</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -719,11 +1114,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89348.45" data-desconto="45.19" data-tipo="Apartamento">
+        <tr data-preco="89348.45" data-desconto="45.19" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.19" data-sort-preco="89348.45" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555500570380/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 73">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 73</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555500570380/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550057038021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555500570380/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 73">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 73</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,2%</span></td>
           <td class="text-end">
@@ -738,11 +1143,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66509.37" data-desconto="44.11" data-tipo="Apartamento">
+        <tr data-preco="66509.37" data-desconto="44.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.11" data-sort-preco="66509.37" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555511704839/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 103">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555511704839/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551170483921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555511704839/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 103">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -757,11 +1172,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83911.48" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="83911.48" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="83911.48" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555500477755/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 45">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 45</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555500477755/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550047775521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555500477755/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 45">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 45</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -776,11 +1201,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="94755.87" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555508407810/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 41">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 41</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555508407810/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550840781021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555508407810/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 41">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 41</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -795,11 +1230,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77622.60" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="77622.60" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="77622.60" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555525404557/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 120">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 120</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555525404557/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552540455721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555525404557/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 120">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 120</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -814,11 +1259,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83135.75" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="83135.75" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="83135.75" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502800421/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 102, BL 108">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 102, BL 108</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502800421/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550280042121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502800421/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 102, BL 108">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 102, BL 108</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -833,11 +1288,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502804117/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 102">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 102</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502804117/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550280411721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555502804117/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 102">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 102</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -852,11 +1317,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87233.99" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87233.99" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87233.99" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-1-quartos-area-42m-8787713249734/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DAS TORRES, N. 8292, Apto 112, BL 02 UNIDADE TIPO PCD">AVENIDA DAS TORRES, N. 8292, Apto 112, BL 02 UNIDADE TIPO PCD</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-1-quartos-area-42m-8787713249734/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771324973421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-1-quartos-area-42m-8787713249734/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DAS TORRES, N. 8292, Apto 112, BL 02 UNIDADE TIPO PCD">AVENIDA DAS TORRES, N. 8292, Apto 112, BL 02 UNIDADE TIPO PCD</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -871,11 +1346,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="88990.38" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555524774679/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 127">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 127</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555524774679/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552477467921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-8555524774679/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 127">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 127</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -890,11 +1375,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8555534391411/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 653, Apto 401, BLOCO 06">AVENIDA COMENDADOR JOSE CRUZ, N. 653, Apto 401, BLOCO 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8555534391411/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553439141121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8555534391411/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 653, Apto 401, BLOCO 06">AVENIDA COMENDADOR JOSE CRUZ, N. 653, Apto 401, BLOCO 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -909,11 +1404,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96592.92" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="96592.92" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="96592.92" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787707368980/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA JOSE NAPOLES HITOTUZI, N. 131, Apto 501, BL 07">AVENIDA JOSE NAPOLES HITOTUZI, N. 131, Apto 501, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787707368980/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770736898021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787707368980/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA JOSE NAPOLES HITOTUZI, N. 131, Apto 501, BL 07">AVENIDA JOSE NAPOLES HITOTUZI, N. 131, Apto 501, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -928,11 +1433,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98370.70" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="98370.70" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="98370.70" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787712355778/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 505, BL 09">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 505, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787712355778/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771235577821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787712355778/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 505, BL 09">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 505, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -947,11 +1462,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100148.49" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100148.49" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100148.49" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8555536817424/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 653, Apto 301, BL 16">AVENIDA COMENDADOR JOSE CRUZ, N. 653, Apto 301, BL 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8555536817424/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553681742421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8555536817424/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 653, Apto 301, BL 16">AVENIDA COMENDADOR JOSE CRUZ, N. 653, Apto 301, BL 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -966,11 +1491,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102518.87" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="102518.87" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="102518.87" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715245337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 304, BL 02 LT REM1">RUA DONA DEBLA HENRIQUES, N. 244, Apto 304, BL 02 LT REM1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715245337/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771524533721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715245337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 304, BL 02 LT REM1">RUA DONA DEBLA HENRIQUES, N. 244, Apto 304, BL 02 LT REM1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -985,11 +1520,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103111.46" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103111.46" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103111.46" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787713934712/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DAS TORRES, N. 8292, Apto AP 30, BL 2">AVENIDA DAS TORRES, N. 8292, Apto AP 30, BL 2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787713934712/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771393471221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787713934712/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DAS TORRES, N. 8292, Apto AP 30, BL 2">AVENIDA DAS TORRES, N. 8292, Apto AP 30, BL 2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1004,11 +1549,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104296.65" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104296.65" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104296.65" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787707661190/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA JOSE NAPOLES HITOTUZI, N. 131, Apto 501, BL 05">AVENIDA JOSE NAPOLES HITOTUZI, N. 131, Apto 501, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787707661190/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770766119021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787707661190/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA JOSE NAPOLES HITOTUZI, N. 131, Apto 501, BL 05">AVENIDA JOSE NAPOLES HITOTUZI, N. 131, Apto 501, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1023,11 +1578,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787710504865/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 503, 5º PAV BL 07 LT 09">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 503, 5º PAV BL 07 LT 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787710504865/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771050486521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787710504865/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 503, 5º PAV BL 07 LT 09">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 503, 5º PAV BL 07 LT 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1042,11 +1607,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107852.22" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="107852.22" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="107852.22" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787710994196/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DAS TORRES, N. 8120, Apto 408, BL 03">AVENIDA DAS TORRES, N. 8120, Apto 408, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787710994196/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771099419621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787710994196/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DAS TORRES, N. 8120, Apto 408, BL 03">AVENIDA DAS TORRES, N. 8120, Apto 408, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1061,11 +1636,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111212.08" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111212.08" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111212.08" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711617493/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 305, BL 04">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 305, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711617493/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771161749321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711617493/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 305, BL 04">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 305, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1080,11 +1665,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111212.08" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111212.08" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111212.08" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787712172169/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DAS TORRES, N. 8292, Apto 409, BL 03 4° PAVIMENTO">AVENIDA DAS TORRES, N. 8292, Apto 409, BL 03 4° PAVIMENTO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787712172169/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771217216921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787712172169/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DAS TORRES, N. 8292, Apto 409, BL 03 4° PAVIMENTO">AVENIDA DAS TORRES, N. 8292, Apto 409, BL 03 4° PAVIMENTO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1099,11 +1694,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112420.91" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="112420.91" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="112420.91" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711680659/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 09">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711680659/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771168065921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711680659/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 09">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1118,11 +1723,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112420.91" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="112420.91" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="112420.91" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711724591/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 205, BL 05">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 205, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711724591/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771172459121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787711724591/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 205, BL 05">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 205, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1137,11 +1752,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112420.91" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="112420.91" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="112420.91" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787713641774/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DAS TORRES, N. 8280, Apto 306, BL 01 PAV 03">AVENIDA DAS TORRES, N. 8280, Apto 306, BL 01 PAV 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787713641774/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771364177421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787713641774/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DAS TORRES, N. 8280, Apto 306, BL 01 PAV 03">AVENIDA DAS TORRES, N. 8280, Apto 306, BL 01 PAV 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1156,11 +1781,21 @@
           </td>
         </tr>
         
-        <tr data-preco="130553.32" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="130553.32" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="130553.32" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787717133129/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 212, BL 07">RUA DONA DEBLA HENRIQUES, N. 244, Apto 212, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787717133129/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771713312921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787717133129/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 212, BL 07">RUA DONA DEBLA HENRIQUES, N. 244, Apto 212, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1175,11 +1810,21 @@
           </td>
         </tr>
         
-        <tr data-preco="139619.52" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="139619.52" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="139619.52" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-1-quartos-area-58m-8787720451144/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 101, BL 08 LT REM1">RUA DONA DEBLA HENRIQUES, N. 244, Apto 101, BL 08 LT REM1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-1-quartos-area-58m-8787720451144/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772045114421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-1-quartos-area-58m-8787720451144/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 101, BL 08 LT REM1">RUA DONA DEBLA HENRIQUES, N. 244, Apto 101, BL 08 LT REM1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1194,11 +1839,21 @@
           </td>
         </tr>
         
-        <tr data-preco="101904.73" data-desconto="38.24" data-tipo="Apartamento">
+        <tr data-preco="101904.73" data-desconto="38.24" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.24" data-sort-preco="101904.73" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-44m-1555533489673/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 165, Apto 406, BL 09 4° PAVIMENTO">AVENIDA COMENDADOR JOSE CRUZ, N. 165, Apto 406, BL 09 4° PAVIMENTO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-44m-1555533489673/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F155553348967321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-44m-1555533489673/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 165, Apto 406, BL 09 4° PAVIMENTO">AVENIDA COMENDADOR JOSE CRUZ, N. 165, Apto 406, BL 09 4° PAVIMENTO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,2%</span></td>
           <td class="text-end">
@@ -1213,11 +1868,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112404.00" data-desconto="38.24" data-tipo="Apartamento">
+        <tr data-preco="112404.00" data-desconto="38.24" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.24" data-sort-preco="112404.00" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-1787700825326/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 510, BL 10">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 510, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-1787700825326/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770082532621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-1787700825326/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 510, BL 10">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 510, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,2%</span></td>
           <td class="text-end">
@@ -1232,11 +1897,21 @@
           </td>
         </tr>
         
-        <tr data-preco="116443.31" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="116443.31" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="116443.31" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-1787701115721/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 412, BL 10">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 412, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-1787701115721/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770111572121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-1787701115721/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 412, BL 10">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 412, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1251,11 +1926,21 @@
           </td>
         </tr>
         
-        <tr data-preco="118331.58" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="118331.58" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="118331.58" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-1787701126294/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 04">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-1787701126294/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770112629421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-1787701126294/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 04">AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1270,11 +1955,21 @@
           </td>
         </tr>
         
-        <tr data-preco="122108.12" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="122108.12" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="122108.12" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-57m-1787700978149/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DAS TORRES, N. 8120, Apto 105, BL 04">AVENIDA DAS TORRES, N. 8120, Apto 105, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-57m-1787700978149/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770097814921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-57m-1787700978149/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DAS TORRES, N. 8120, Apto 105, BL 04">AVENIDA DAS TORRES, N. 8120, Apto 105, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1289,11 +1984,21 @@
           </td>
         </tr>
         
-        <tr data-preco="155504.69" data-desconto="36.27" data-tipo="Apartamento">
+        <tr data-preco="155504.69" data-desconto="36.27" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="36.27" data-sort-preco="155504.69" data-sort-financiamento="1">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-3-quartos-area-61m-8555525378505/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 386, Apto 201, BL 16">AVENIDA COMENDADOR JOSE CRUZ, N. 386, Apto 201, BL 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-3-quartos-area-61m-8555525378505/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552537850521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-3-quartos-area-61m-8555525378505/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA COMENDADOR JOSE CRUZ, N. 386, Apto 201, BL 16">AVENIDA COMENDADOR JOSE CRUZ, N. 386, Apto 201, BL 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-36,3%</span></td>
           <td class="text-end">
@@ -1308,11 +2013,21 @@
           </td>
         </tr>
         
-        <tr data-preco="135050.41" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="135050.41" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="135050.41" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-1444425305115/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 54">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 54</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-1444425305115/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144442530511521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-40m-1444425305115/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 54">AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 201, BL 54</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1327,11 +2042,21 @@
           </td>
         </tr>
         
-        <tr data-preco="159343.44" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="159343.44" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="159343.44" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715230593/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 510, 510 03">RUA DONA DEBLA HENRIQUES, N. 244, Apto 510, 510 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715230593/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771523059321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715230593/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 510, 510 03">RUA DONA DEBLA HENRIQUES, N. 244, Apto 510, 510 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1346,11 +2071,21 @@
           </td>
         </tr>
         
-        <tr data-preco="159343.50" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="159343.50" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="159343.50" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715363607/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 506, 506 03">RUA DONA DEBLA HENRIQUES, N. 244, Apto 506, 506 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715363607/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771536360721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715363607/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 506, 506 03">RUA DONA DEBLA HENRIQUES, N. 244, Apto 506, 506 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1365,11 +2100,21 @@
           </td>
         </tr>
         
-        <tr data-preco="167000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="167000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="167000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787716157350/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 501, BL 06">RUA DONA DEBLA HENRIQUES, N. 244, Apto 501, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787716157350/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771615735021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-42m-8787716157350/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 501, BL 06">RUA DONA DEBLA HENRIQUES, N. 244, Apto 501, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1384,11 +2129,21 @@
           </td>
         </tr>
         
-        <tr data-preco="183000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="183000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="183000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715480239/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 411, BL 04">RUA DONA DEBLA HENRIQUES, N. 244, Apto 411, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715480239/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771548023921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715480239/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 411, BL 04">RUA DONA DEBLA HENRIQUES, N. 244, Apto 411, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1403,11 +2158,21 @@
           </td>
         </tr>
         
-        <tr data-preco="183000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="183000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="183000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716790010/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 509, 509 8">RUA DONA DEBLA HENRIQUES, N. 244, Apto 509, 509 8</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716790010/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771679001021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716790010/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 509, 509 8">RUA DONA DEBLA HENRIQUES, N. 244, Apto 509, 509 8</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1422,11 +2187,21 @@
           </td>
         </tr>
         
-        <tr data-preco="183452.92" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="183452.92" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="183452.92" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-area-42m-8787716596427/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 307, BL.6">RUA DONA DEBLA HENRIQUES, N. 244, Apto 307, BL.6</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-area-42m-8787716596427/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771659642721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-area-42m-8787716596427/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 307, BL.6">RUA DONA DEBLA HENRIQUES, N. 244, Apto 307, BL.6</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1441,11 +2216,21 @@
           </td>
         </tr>
         
-        <tr data-preco="185000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="185000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="185000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716009050/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 303, BL 06">RUA DONA DEBLA HENRIQUES, N. 244, Apto 303, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716009050/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771600905021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716009050/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 303, BL 06">RUA DONA DEBLA HENRIQUES, N. 244, Apto 303, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1460,11 +2245,21 @@
           </td>
         </tr>
         
-        <tr data-preco="188000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="188000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="188000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716563030/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 402, 402 8">RUA DONA DEBLA HENRIQUES, N. 244, Apto 402, 402 8</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716563030/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771656303021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787716563030/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 402, 402 8">RUA DONA DEBLA HENRIQUES, N. 244, Apto 402, 402 8</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1479,11 +2274,21 @@
           </td>
         </tr>
         
-        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="195000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715261073/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 311, BL 2">RUA DONA DEBLA HENRIQUES, N. 244, Apto 311, BL 2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715261073/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771526107321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715261073/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 311, BL 2">RUA DONA DEBLA HENRIQUES, N. 244, Apto 311, BL 2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1498,11 +2303,21 @@
           </td>
         </tr>
         
-        <tr data-preco="200000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="200000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="200000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715511673/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 309, BL 05">RUA DONA DEBLA HENRIQUES, N. 244, Apto 309, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715511673/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771551167321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715511673/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 309, BL 05">RUA DONA DEBLA HENRIQUES, N. 244, Apto 309, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1517,11 +2332,21 @@
           </td>
         </tr>
         
-        <tr data-preco="213000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="213000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="213000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715463792/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 311, BL 04">RUA DONA DEBLA HENRIQUES, N. 244, Apto 311, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715463792/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771546379221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787715463792/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 311, BL 04">RUA DONA DEBLA HENRIQUES, N. 244, Apto 311, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1536,11 +2361,21 @@
           </td>
         </tr>
         
-        <tr data-preco="215000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="215000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="215000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787717033922/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 209, BL 03 LT 01">RUA DONA DEBLA HENRIQUES, N. 244, Apto 209, BL 03 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787717033922/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771703392221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-41m-8787717033922/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 209, BL 03 LT 01">RUA DONA DEBLA HENRIQUES, N. 244, Apto 209, BL 03 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1555,11 +2390,21 @@
           </td>
         </tr>
         
-        <tr data-preco="231000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="231000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="231000.00" data-sort-financiamento="0">
           <td>
-            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-57m-8787719061249/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 111, BL 08 LT 01">RUA DONA DEBLA HENRIQUES, N. 244, Apto 111, BL 08 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-57m-8787719061249/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771906124921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/am/manaus/lago-azul/apartamento-2-quartos-area-57m-8787719061249/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA DEBLA HENRIQUES, N. 244, Apto 111, BL 08 LT 01">RUA DONA DEBLA HENRIQUES, N. 244, Apto 111, BL 08 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1591,18 +2436,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1627,5 +2499,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

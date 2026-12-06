@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em BETIM - MG com até 44,3% de Desconto (35 imóveis)</title>
   <meta name="description" content="Veja 35 imóveis da Caixa em BETIM/MG em 25 bairros. Preços a partir de R$ 83.391,04 e desconto médio de 13,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Minas Gerais (MG)", "item": "https://imoveisparaleilao.com.br/mg/"}, {"@type": "ListItem", "position": 3, "name": "BETIM", "item": "https://imoveisparaleilao.com.br/mg/betim/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Comercial • MG</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,3% OFF</span>
         </div>
+        
+        <a href="/mg/betim/inga/comercial-area-360m-1555533075933/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F155553307593321.jpg" alt="Comercial em INGA, BETIM/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BETIM / MG</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • MG</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,8% OFF</span>
         </div>
+        
+        <a href="/mg/betim/icaivera/terreno-area-563m-10222637/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001022263721.jpg" alt="Terreno em ICAIVERA, BETIM/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BETIM / MG</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,6% OFF</span>
         </div>
+        
+        <a href="/mg/betim/chacara/apartamento-3-quartos-area-81m-1555533733205/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F155553373320521.jpg" alt="Apartamento em CHACARA, BETIM/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BETIM / MG</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/mg/betim/sao-jorge/apartamento-2-quartos-area-44m-8444437791271/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443779127121.jpg" alt="Apartamento em SAO JORGE, BETIM/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BETIM / MG</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/mg/betim/duque-de-caxias/apartamento-2-quartos-area-44m-8787703473984/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770347398421.jpg" alt="Apartamento em DUQUE DE CAXIAS, BETIM/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BETIM / MG</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MG</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,8% OFF</span>
         </div>
+        
+        <a href="/mg/betim/vila-das-flores/apartamento-2-quartos-area-48m-8444436413230/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443641323021.jpg" alt="Apartamento em VILA DAS FLORES, BETIM/MG" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">BETIM / MG</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="JARDIM BRASILIA" data-sort-total="4" data-sort-desconto="0.00" data-sort-preco="172000.00">
           <td class="fw-bold">
             <a href="/mg/betim/jardim-brasilia/" class="text-decoration-none text-dark">JARDIM BRASILIA</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GRANJA VERDE" data-sort-total="3" data-sort-desconto="37.06" data-sort-preco="148212.89">
           <td class="fw-bold">
             <a href="/mg/betim/granja-verde/" class="text-decoration-none text-dark">GRANJA VERDE</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NITEROI" data-sort-total="3" data-sort-desconto="39.56" data-sort-preco="129701.24">
           <td class="fw-bold">
             <a href="/mg/betim/niteroi/" class="text-decoration-none text-dark">NITEROI</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BANDEIRINHAS" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="190000.00">
           <td class="fw-bold">
             <a href="/mg/betim/bandeirinhas/" class="text-decoration-none text-dark">BANDEIRINHAS</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BETIM INDUSTRIAL" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="197056.30">
           <td class="fw-bold">
             <a href="/mg/betim/betim-industrial/" class="text-decoration-none text-dark">BETIM INDUSTRIAL</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA VERDE" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="150647.40">
           <td class="fw-bold">
             <a href="/mg/betim/vila-verde/" class="text-decoration-none text-dark">VILA VERDE</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOM RETIRO" data-sort-total="1" data-sort-desconto="38.24" data-sort-preco="111168.79">
           <td class="fw-bold">
             <a href="/mg/betim/bom-retiro/" class="text-decoration-none text-dark">BOM RETIRO</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARA" data-sort-total="1" data-sort-desconto="41.62" data-sort-preco="248150.83">
           <td class="fw-bold">
             <a href="/mg/betim/chacara/" class="text-decoration-none text-dark">CHACARA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DISTRITO INDUSTRIAL JARDIM PIEMONT NORTE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="291547.73">
           <td class="fw-bold">
             <a href="/mg/betim/distrito-industrial-jardim-piemont-norte/" class="text-decoration-none text-dark">DISTRITO INDUSTRIAL JARDIM PIEMONT NORTE</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DUQUE DE CAXIAS" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="90746.77">
           <td class="fw-bold">
             <a href="/mg/betim/duque-de-caxias/" class="text-decoration-none text-dark">DUQUE DE CAXIAS</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ESPIRITO SANTO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="242179.43">
           <td class="fw-bold">
             <a href="/mg/betim/espirito-santo/" class="text-decoration-none text-dark">ESPIRITO SANTO</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA DAS POÇOES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="164000.00">
           <td class="fw-bold">
             <a href="/mg/betim/fazenda-das-pocoes/" class="text-decoration-none text-dark">FAZENDA DAS POÇOES</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ICAIVERA" data-sort-total="1" data-sort-desconto="42.75" data-sort-preco="125966.03">
           <td class="fw-bold">
             <a href="/mg/betim/icaivera/" class="text-decoration-none text-dark">ICAIVERA</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="INGA" data-sort-total="1" data-sort-desconto="44.29" data-sort-preco="1345563.86">
           <td class="fw-bold">
             <a href="/mg/betim/inga/" class="text-decoration-none text-dark">INGA</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITACOLOMI" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="346720.66">
           <td class="fw-bold">
             <a href="/mg/betim/itacolomi/" class="text-decoration-none text-dark">ITACOLOMI</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DAS ALTEROSAS 1A SECAO" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="150626.91">
           <td class="fw-bold">
             <a href="/mg/betim/jardim-das-alterosas-1a-secao/" class="text-decoration-none text-dark">JARDIM DAS ALTEROSAS 1A SECAO</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LARANJEIRAS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="198000.00">
           <td class="fw-bold">
             <a href="/mg/betim/laranjeiras/" class="text-decoration-none text-dark">LARANJEIRAS</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT SITIO SAO JOAO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="221395.92">
           <td class="fw-bold">
             <a href="/mg/betim/lot-sitio-sao-joao/" class="text-decoration-none text-dark">LOT SITIO SAO JOAO</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORADA DO TREVO" data-sort-total="1" data-sort-desconto="39.58" data-sort-preco="83391.04">
           <td class="fw-bold">
             <a href="/mg/betim/morada-do-trevo/" class="text-decoration-none text-dark">MORADA DO TREVO</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA BADEN" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="180000.00">
           <td class="fw-bold">
             <a href="/mg/betim/nova-baden/" class="text-decoration-none text-dark">NOVA BADEN</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PINGO D&#x27;AGUA" data-sort-total="1" data-sort-desconto="3.92" data-sort-preco="187368.84">
           <td class="fw-bold">
             <a href="/mg/betim/pingo-d-agua/" class="text-decoration-none text-dark">PINGO D&#x27;AGUA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRESIDENTE KENNEDY" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="147974.98">
           <td class="fw-bold">
             <a href="/mg/betim/presidente-kennedy/" class="text-decoration-none text-dark">PRESIDENTE KENNEDY</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JORGE" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="86648.52">
           <td class="fw-bold">
             <a href="/mg/betim/sao-jorge/" class="text-decoration-none text-dark">SAO JORGE</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SITIO SAO JOAO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="160302.38">
           <td class="fw-bold">
             <a href="/mg/betim/sitio-sao-joao/" class="text-decoration-none text-dark">SITIO SAO JOAO</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA DAS FLORES" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="100741.08">
           <td class="fw-bold">
             <a href="/mg/betim/vila-das-flores/" class="text-decoration-none text-dark">VILA DAS FLORES</a>
           </td>
@@ -816,5 +1053,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

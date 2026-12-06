@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro LAGOINHA, SAO GONCALO/RJ - Até 67,7% OFF</title>
   <meta name="description" content="Lista completa com 28 imóveis da Caixa no bairro LAGOINHA em SAO GONCALO/RJ. Preços a partir de R$ 55.539,55 e descontos de até 67,7%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "SAO GONCALO", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/"}, {"@type": "ListItem", "position": 4, "name": "LAGOINHA", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/lagoinha/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-67,7% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/lagoinha/casa-3-quartos-area-84m-8444409267849/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440926784921.jpg" alt="Casa em LAGOINHA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,9% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/lagoinha/casa-area-45m-8444420220012/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442022001221.jpg" alt="Casa em LAGOINHA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,9% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/lagoinha/apartamento-1-quartos-area-38m-8444433512076/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443351207621.jpg" alt="Apartamento em LAGOINHA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-57,6% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-54m-8444412744768/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441274476821.jpg" alt="Apartamento em LAGOINHA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,8% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/lagoinha/apartamento-1-quartos-area-43m-8444427902909/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442790290921.jpg" alt="Apartamento em LAGOINHA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,7% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-83m-8444407907867/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440790786721.jpg" alt="Casa em LAGOINHA, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em LAGOINHA (28)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em LAGOINHA
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">28</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (28)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (15)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (13)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="63581.44" data-desconto="67.73" data-tipo="Casa">
+        <tr data-preco="63581.44" data-desconto="67.73" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="67.73" data-sort-preco="63581.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-3-quartos-area-84m-8444409267849/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 84 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALVORADA, N. 540">RUA ALVORADA, N. 540</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-3-quartos-area-84m-8444409267849/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440926784921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-3-quartos-area-84m-8444409267849/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 84 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALVORADA, N. 540">RUA ALVORADA, N. 540</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-67,7%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55539.55" data-desconto="60.89" data-tipo="Casa">
+        <tr data-preco="55539.55" data-desconto="60.89" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="60.89" data-sort-preco="55539.55" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-area-45m-8444420220012/" class="fw-bold text-decoration-none text-dark d-block">Casa (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CASTRO ALVES, N. 836, CS 04">RUA CASTRO ALVES, N. 836, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-area-45m-8444420220012/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442022001221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-area-45m-8444420220012/" class="fw-bold text-decoration-none text-dark d-block">Casa (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CASTRO ALVES, N. 836, CS 04">RUA CASTRO ALVES, N. 836, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,9%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="57104.04" data-desconto="60.89" data-tipo="Apartamento">
+        <tr data-preco="57104.04" data-desconto="60.89" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.89" data-sort-preco="57104.04" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-1-quartos-area-38m-8444433512076/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 38 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DEPUTADO PEDRO ALEIXO, N. 285, Apto 202,">RUA DEPUTADO PEDRO ALEIXO, N. 285, Apto 202,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-1-quartos-area-38m-8444433512076/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443351207621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-1-quartos-area-38m-8444433512076/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 38 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DEPUTADO PEDRO ALEIXO, N. 285, Apto 202,">RUA DEPUTADO PEDRO ALEIXO, N. 285, Apto 202,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,9%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73300.95" data-desconto="57.56" data-tipo="Apartamento">
+        <tr data-preco="73300.95" data-desconto="57.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="57.56" data-sort-preco="73300.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-54m-8444412744768/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BASILIO DA GAMA, N. 720, Apto 201,">RUA BASILIO DA GAMA, N. 720, Apto 201,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-54m-8444412744768/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441274476821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-54m-8444412744768/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BASILIO DA GAMA, N. 720, Apto 201,">RUA BASILIO DA GAMA, N. 720, Apto 201,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,6%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58350.13" data-desconto="55.80" data-tipo="Apartamento">
+        <tr data-preco="58350.13" data-desconto="55.80" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.80" data-sort-preco="58350.13" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-1-quartos-area-43m-8444427902909/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DEPUTADO PEDRO ALEIXO, N. 285, Apto 101,">RUA DEPUTADO PEDRO ALEIXO, N. 285, Apto 101,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-1-quartos-area-43m-8444427902909/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442790290921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-1-quartos-area-43m-8444427902909/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DEPUTADO PEDRO ALEIXO, N. 285, Apto 101,">RUA DEPUTADO PEDRO ALEIXO, N. 285, Apto 101,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73565.73" data-desconto="55.69" data-tipo="Casa">
+        <tr data-preco="73565.73" data-desconto="55.69" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="55.69" data-sort-preco="73565.73" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-83m-8444407907867/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 83 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALVORADA, N. 540, CS 01, QD 03, LT 17">RUA ALVORADA, N. 540, CS 01, QD 03, LT 17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-83m-8444407907867/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440790786721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-83m-8444407907867/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 83 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALVORADA, N. 540, CS 01, QD 03, LT 17">RUA ALVORADA, N. 540, CS 01, QD 03, LT 17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,7%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65708.76" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="65708.76" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="65708.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-49m-8787711506063/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BASILIO DA GAMA, N. 158, Apto 201, CS 04">RUA BASILIO DA GAMA, N. 158, Apto 201, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-49m-8787711506063/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771150606321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-49m-8787711506063/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BASILIO DA GAMA, N. 158, Apto 201, CS 04">RUA BASILIO DA GAMA, N. 158, Apto 201, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67440.88" data-desconto="51.49" data-tipo="Casa">
+        <tr data-preco="67440.88" data-desconto="51.49" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.49" data-sort-preco="67440.88" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-40m-8444425114490/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BASILIO DA GAMA, N. 123, CS 06">RUA BASILIO DA GAMA, N. 123, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-40m-8444425114490/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442511449021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-40m-8444425114490/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BASILIO DA GAMA, N. 123, CS 06">RUA BASILIO DA GAMA, N. 123, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,5%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67633.11" data-desconto="50.27" data-tipo="Casa">
+        <tr data-preco="67633.11" data-desconto="50.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.27" data-sort-preco="67633.11" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-33m-8444422690768/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 33 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BASILIO DA GAMA, N. 741, CS 03">RUA BASILIO DA GAMA, N. 741, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-33m-8444422690768/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442269076821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-33m-8444422690768/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 33 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BASILIO DA GAMA, N. 741, CS 03">RUA BASILIO DA GAMA, N. 741, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,3%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77836.42" data-desconto="49.46" data-tipo="Casa">
+        <tr data-preco="77836.42" data-desconto="49.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.46" data-sort-preco="77836.42" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-45m-8444419410997/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CASTRO ALVES, N. 836, CS 05">RUA CASTRO ALVES, N. 836, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-45m-8444419410997/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441941099721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-45m-8444419410997/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CASTRO ALVES, N. 836, CS 05">RUA CASTRO ALVES, N. 836, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100090.87" data-desconto="45.61" data-tipo="Apartamento">
+        <tr data-preco="100090.87" data-desconto="45.61" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.61" data-sort-preco="100090.87" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787706642183/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 504, BL 10">ESTRADA DO PACHECO, N. 200, Apto 504, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787706642183/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770664218321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787706642183/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 504, BL 10">ESTRADA DO PACHECO, N. 200, Apto 504, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,6%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75942.70" data-desconto="44.97" data-tipo="Casa">
+        <tr data-preco="75942.70" data-desconto="44.97" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.97" data-sort-preco="75942.70" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-area-36m-8444435653998/" class="fw-bold text-decoration-none text-dark d-block">Casa (36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA HENRIQUE MARTINS, N. 326, CS 06">RUA HENRIQUE MARTINS, N. 326, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-area-36m-8444435653998/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443565399821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-area-36m-8444435653998/" class="fw-bold text-decoration-none text-dark d-block">Casa (36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA HENRIQUE MARTINS, N. 326, CS 06">RUA HENRIQUE MARTINS, N. 326, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98760.13" data-desconto="44.83" data-tipo="Apartamento">
+        <tr data-preco="98760.13" data-desconto="44.83" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.83" data-sort-preco="98760.13" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787708069928/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 502, BL 05">ESTRADA DO PACHECO, N. 200, Apto 502, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787708069928/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770806992821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787708069928/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 502, BL 05">ESTRADA DO PACHECO, N. 200, Apto 502, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61285.44" data-desconto="44.29" data-tipo="Casa">
+        <tr data-preco="61285.44" data-desconto="44.29" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.29" data-sort-preco="61285.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-35m-8444414382553/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CASTRO ALVES, N. 749, CS 01">RUA CASTRO ALVES, N. 749, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-35m-8444414382553/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441438255321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-35m-8444414382553/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CASTRO ALVES, N. 749, CS 01">RUA CASTRO ALVES, N. 749, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,3%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.56" data-desconto="42.59" data-tipo="Casa">
+        <tr data-preco="114838.56" data-desconto="42.59" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.59" data-sort-preco="114838.56" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-79m-8444426499922/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 79 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CASTRO ALVES, N. 296, CS 06, QD 25, LT 42">RUA CASTRO ALVES, N. 296, CS 06, QD 25, LT 42</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-79m-8444426499922/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442649992221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-79m-8444426499922/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 79 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CASTRO ALVES, N. 296, CS 06, QD 25, LT 42">RUA CASTRO ALVES, N. 296, CS 06, QD 25, LT 42</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="91635.86" data-desconto="42.23" data-tipo="Casa">
+        <tr data-preco="91635.86" data-desconto="42.23" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.23" data-sort-preco="91635.86" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-51m-8444427697108/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CASTRO ALVES, N. 171, CS 01">RUA CASTRO ALVES, N. 171, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-51m-8444427697108/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442769710821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-51m-8444427697108/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CASTRO ALVES, N. 171, CS 01">RUA CASTRO ALVES, N. 171, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83721.21" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="83721.21" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="83721.21" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-36m-8444427988331/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PEDRO ALEIXO, N. 139,">RUA PEDRO ALEIXO, N. 139,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-36m-8444427988331/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442798833121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-1-quartos-area-36m-8444427988331/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PEDRO ALEIXO, N. 139,">RUA PEDRO ALEIXO, N. 139,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104296.65" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104296.65" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104296.65" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-area-68m-8787704437809/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 504, BL 04">ESTRADA DO PACHECO, N. 200, Apto 504, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-area-68m-8787704437809/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770443780921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-area-68m-8787704437809/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 504, BL 04">ESTRADA DO PACHECO, N. 200, Apto 504, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104296.65" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104296.65" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104296.65" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787709230463/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 404, BL 06">ESTRADA DO PACHECO, N. 200, Apto 404, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787709230463/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770923046321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787709230463/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 404, BL 06">ESTRADA DO PACHECO, N. 200, Apto 404, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="114838.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-32m-8787706569290/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 32 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BASILIO DA GAMA, N. 158, 21 CASA">RUA BASILIO DA GAMA, N. 158, 21 CASA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-32m-8787706569290/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770656929021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-32m-8787706569290/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 32 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BASILIO DA GAMA, N. 158, 21 CASA">RUA BASILIO DA GAMA, N. 158, 21 CASA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="114838.57" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="114838.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787709674361/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 402, BL 05">ESTRADA DO PACHECO, N. 200, Apto 402, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787709674361/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770967436121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787709674361/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 402, BL 05">ESTRADA DO PACHECO, N. 200, Apto 402, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="125743.34" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="125743.34" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="125743.34" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787710131180/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 204, BL 05">ESTRADA DO PACHECO, N. 200, Apto 204, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787710131180/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771013118021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-8787710131180/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 204, BL 05">ESTRADA DO PACHECO, N. 200, Apto 204, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="129948.90" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="129948.90" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="129948.90" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-83m-8787707578560/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 83 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 503, BL 11">ESTRADA DO PACHECO, N. 200, Apto 503, BL 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-83m-8787707578560/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770757856021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-83m-8787707578560/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 83 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 503, BL 11">ESTRADA DO PACHECO, N. 200, Apto 503, BL 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="132970.97" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-43m-8444433560488/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CASTRO ALVES, N. 1068, CS 05">RUA CASTRO ALVES, N. 1068, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-43m-8444433560488/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443356048821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/casa-2-quartos-area-43m-8444433560488/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CASTRO ALVES, N. 1068, CS 05">RUA CASTRO ALVES, N. 1068, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="142366.57" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="142366.57" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="142366.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-83m-8787709312940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 83 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 301, BL 14">ESTRADA DO PACHECO, N. 200, Apto 301, BL 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-83m-8787709312940/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770931294021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-83m-8787709312940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 83 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 301, BL 14">ESTRADA DO PACHECO, N. 200, Apto 301, BL 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="117702.16" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="117702.16" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="117702.16" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-1787700759617/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PACHECO, N. 200, Apto 501, BL 12">ESTRADA DO PACHECO, N. 200, Apto 501, BL 12</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-1787700759617/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770075961721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-68m-1787700759617/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PACHECO, N. 200, Apto 501, BL 12">ESTRADA DO PACHECO, N. 200, Apto 501, BL 12</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78543.03" data-desconto="28.60" data-tipo="Apartamento">
+        <tr data-preco="78543.03" data-desconto="28.60" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="28.60" data-sort-preco="78543.03" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-46m-8444407090119/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PEDRO ALEIXO, N. S/N, Apto 201, BL 12 LOT JD N SRA AUXILIADORA">RUA PEDRO ALEIXO, N. S/N, Apto 201, BL 12 LOT JD N SRA AUXILIADORA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-46m-8444407090119/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440709011921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-2-quartos-area-46m-8444407090119/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PEDRO ALEIXO, N. S/N, Apto 201, BL 12 LOT JD N SRA AUXILIADORA">RUA PEDRO ALEIXO, N. S/N, Apto 201, BL 12 LOT JD N SRA AUXILIADORA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-28,6%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="206071.67" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="206071.67" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="206071.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/lagoinha/apartamento-area-61m-8444431339911/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA MARECHAL POVOAS, N. 1583, Apto 301, BL C">AVENIDA MARECHAL POVOAS, N. 1583, Apto 301, BL C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/lagoinha/apartamento-area-61m-8444431339911/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443133991121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/lagoinha/apartamento-area-61m-8444431339911/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA MARECHAL POVOAS, N. 1583, Apto 301, BL C">AVENIDA MARECHAL POVOAS, N. 1583, Apto 301, BL C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -983,18 +1509,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1019,5 +1572,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

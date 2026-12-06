@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro RESIDENCIAL ALFREDO BENEDETTI, MORRO AGUDO/SP - Até 44,1% OFF</title>
   <meta name="description" content="Lista completa com 42 imóveis da Caixa no bairro RESIDENCIAL ALFREDO BENEDETTI em MORRO AGUDO/SP. Preços a partir de R$ 94.815,14 e descontos de até 44,1%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "MORRO AGUDO", "item": "https://imoveisparaleilao.com.br/sp/morro-agudo/"}, {"@type": "ListItem", "position": 4, "name": "RESIDENCIAL ALFREDO BENEDETTI", "item": "https://imoveisparaleilao.com.br/sp/morro-agudo/residencial-alfredo-benedetti/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,1% OFF</span>
         </div>
+        
+        <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719291724/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771929172421.jpg" alt="Casa em RESIDENCIAL ALFREDO BENEDETTI, MORRO AGUDO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MORRO AGUDO / SP</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,1% OFF</span>
         </div>
+        
+        <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718519780/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771851978021.jpg" alt="Casa em RESIDENCIAL ALFREDO BENEDETTI, MORRO AGUDO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MORRO AGUDO / SP</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,6% OFF</span>
         </div>
+        
+        <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718785898/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771878589821.jpg" alt="Casa em RESIDENCIAL ALFREDO BENEDETTI, MORRO AGUDO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MORRO AGUDO / SP</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,2% OFF</span>
         </div>
+        
+        <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718084407/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771808440721.jpg" alt="Casa em RESIDENCIAL ALFREDO BENEDETTI, MORRO AGUDO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MORRO AGUDO / SP</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,1% OFF</span>
         </div>
+        
+        <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718660807/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771866080721.jpg" alt="Casa em RESIDENCIAL ALFREDO BENEDETTI, MORRO AGUDO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MORRO AGUDO / SP</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,1% OFF</span>
         </div>
+        
+        <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718128005/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771812800521.jpg" alt="Casa em RESIDENCIAL ALFREDO BENEDETTI, MORRO AGUDO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MORRO AGUDO / SP</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em RESIDENCIAL ALFREDO BENEDETTI (42)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em RESIDENCIAL ALFREDO BENEDETTI
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">42</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (42)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (39)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Terreno">Terreno (3)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="106225.67" data-desconto="44.10" data-tipo="Casa">
+        <tr data-preco="106225.67" data-desconto="44.10" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.10" data-sort-preco="106225.67" data-sort-financiamento="1">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719291724/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AUGUSTO CEZAR MAZZA (ANTIGA RUA SETE), N. 95,">RUA AUGUSTO CEZAR MAZZA (ANTIGA RUA SETE), N. 95,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719291724/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771929172421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719291724/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AUGUSTO CEZAR MAZZA (ANTIGA RUA SETE), N. 95,">RUA AUGUSTO CEZAR MAZZA (ANTIGA RUA SETE), N. 95,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="109021.08" data-desconto="44.10" data-tipo="Casa">
+        <tr data-preco="109021.08" data-desconto="44.10" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.10" data-sort-preco="109021.08" data-sort-financiamento="1">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718519780/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ADEVAIR BENEDETTI, N. 69, LT 02 QD 29">RUA ADEVAIR BENEDETTI, N. 69, LT 02 QD 29</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718519780/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771851978021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718519780/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ADEVAIR BENEDETTI, N. 69, LT 02 QD 29">RUA ADEVAIR BENEDETTI, N. 69, LT 02 QD 29</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="109096.64" data-desconto="42.59" data-tipo="Casa">
+        <tr data-preco="109096.64" data-desconto="42.59" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.59" data-sort-preco="109096.64" data-sort-financiamento="1">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718785898/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AUGUSTO CEZAR MAZZA, N. 55, QD 28 LT 09">RUA AUGUSTO CEZAR MAZZA, N. 55, QD 28 LT 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718785898/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771878589821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718785898/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AUGUSTO CEZAR MAZZA, N. 55, QD 28 LT 09">RUA AUGUSTO CEZAR MAZZA, N. 55, QD 28 LT 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102844.79" data-desconto="42.23" data-tipo="Casa">
+        <tr data-preco="102844.79" data-desconto="42.23" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.23" data-sort-preco="102844.79" data-sort-financiamento="1">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718084407/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA LAIR FRANZONI, N. 67, 00,">RUA LAIR FRANZONI, N. 67, 00,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718084407/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771808440721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718084407/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA LAIR FRANZONI, N. 67, 00,">RUA LAIR FRANZONI, N. 67, 00,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107937.78" data-desconto="41.07" data-tipo="Casa">
+        <tr data-preco="107937.78" data-desconto="41.07" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.07" data-sort-preco="107937.78" data-sort-financiamento="1">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718660807/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALCIDES ANTONIO, N. 180, LOTE 03 QUADRA 09">RUA ALCIDES ANTONIO, N. 180, LOTE 03 QUADRA 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718660807/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771866080721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718660807/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALCIDES ANTONIO, N. 180, LOTE 03 QUADRA 09">RUA ALCIDES ANTONIO, N. 180, LOTE 03 QUADRA 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="109021.08" data-desconto="41.07" data-tipo="Casa">
+        <tr data-preco="109021.08" data-desconto="41.07" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.07" data-sort-preco="109021.08" data-sort-financiamento="1">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718128005/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DORCELINO DE FIGUEIREDO, N. 76,">RUA DORCELINO DE FIGUEIREDO, N. 76,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718128005/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771812800521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718128005/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DORCELINO DE FIGUEIREDO, N. 76,">RUA DORCELINO DE FIGUEIREDO, N. 76,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719290582/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AUGUSTO CEZAR MAZZA, N. 46, LT 18 QD 27 ANTIGA RUA 07">RUA AUGUSTO CEZAR MAZZA, N. 46, LT 18 QD 27 ANTIGA RUA 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719290582/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771929058221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719290582/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AUGUSTO CEZAR MAZZA, N. 46, LT 18 QD 27 ANTIGA RUA 07">RUA AUGUSTO CEZAR MAZZA, N. 46, LT 18 QD 27 ANTIGA RUA 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="97778.11" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="97778.11" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="97778.11" data-sort-financiamento="1">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719336256/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AUGUSTO CEZAR MAZZA, N. 75, LT 07 QD 28">RUA AUGUSTO CEZAR MAZZA, N. 75, LT 07 QD 28</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719336256/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771933625621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719336256/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AUGUSTO CEZAR MAZZA, N. 75, LT 07 QD 28">RUA AUGUSTO CEZAR MAZZA, N. 75, LT 07 QD 28</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99555.89" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="99555.89" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="99555.89" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718662311/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AUGUSTO CEZAR MAZZA, N. 116, LT 25 QD 27 RUA 07">RUA AUGUSTO CEZAR MAZZA, N. 116, LT 25 QD 27 RUA 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718662311/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771866231121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718662311/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AUGUSTO CEZAR MAZZA, N. 116, LT 25 QD 27 RUA 07">RUA AUGUSTO CEZAR MAZZA, N. 116, LT 25 QD 27 RUA 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103935.78" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="103935.78" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="103935.78" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718661137/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AUGUSTO CEZAR MAZZA, N. 126, LT 26 QD 27 ANTIGA RUA 07">RUA AUGUSTO CEZAR MAZZA, N. 126, LT 26 QD 27 ANTIGA RUA 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718661137/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771866113721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787718661137/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AUGUSTO CEZAR MAZZA, N. 126, LT 26 QD 27 ANTIGA RUA 07">RUA AUGUSTO CEZAR MAZZA, N. 126, LT 26 QD 27 ANTIGA RUA 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="114135.39" data-desconto="39.93" data-tipo="Casa">
+        <tr data-preco="114135.39" data-desconto="39.93" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.93" data-sort-preco="114135.39" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720063691/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 116,">RUA JOSE RODRIGUES DE CARVALHO, N. 116,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720063691/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772006369121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720063691/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 116,">RUA JOSE RODRIGUES DE CARVALHO, N. 116,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,9%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150652.62" data-desconto="27.23" data-tipo="Casa">
+        <tr data-preco="150652.62" data-desconto="27.23" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="27.23" data-sort-preco="150652.62" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787723024204/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HONORATO DA SILVA, N. 85,">RUA JOAO HONORATO DA SILVA, N. 85,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787723024204/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772302420421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787723024204/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HONORATO DA SILVA, N. 85,">RUA JOAO HONORATO DA SILVA, N. 85,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-27,2%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="157283.80" data-desconto="24.02" data-tipo="Casa">
+        <tr data-preco="157283.80" data-desconto="24.02" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="24.02" data-sort-preco="157283.80" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719396402/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 241, 0">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 241, 0</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719396402/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771939640221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719396402/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 241, 0">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 241, 0</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-24,0%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="161791.10" data-desconto="21.85" data-tipo="Casa">
+        <tr data-preco="161791.10" data-desconto="21.85" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="21.85" data-sort-preco="161791.10" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720041051/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 95, 0">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 95, 0</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720041051/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772004105121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720041051/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 95, 0">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 95, 0</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-21,9%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="145634.37" data-desconto="21.28" data-tipo="Casa">
+        <tr data-preco="145634.37" data-desconto="21.28" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="21.28" data-sort-preco="145634.37" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719802109/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 86,">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 86,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719802109/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771980210921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719802109/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 86,">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 86,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-21,3%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="173892.08" data-desconto="6.01" data-tipo="Casa">
+        <tr data-preco="173892.08" data-desconto="6.01" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="6.01" data-sort-preco="173892.08" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721451997/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HONORATO DA SILVA, N. 195,">RUA JOAO HONORATO DA SILVA, N. 195,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721451997/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772145199721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721451997/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HONORATO DA SILVA, N. 195,">RUA JOAO HONORATO DA SILVA, N. 195,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-6,0%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="192525.50" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="192525.50" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="192525.50" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721654731/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 85, LT 12 QD 23">RUA JOSE RODRIGUES DE CARVALHO, N. 85, LT 12 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721654731/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772165473121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721654731/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 85, LT 12 QD 23">RUA JOSE RODRIGUES DE CARVALHO, N. 85, LT 12 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="192675.77" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="192675.77" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="192675.77" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720538746/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 106, LT 27 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 106, LT 27 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720538746/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772053874621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720538746/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 106, LT 27 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 106, LT 27 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="192780.98" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="192780.98" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="192780.98" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720336639/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 66, LT 23 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 66, LT 23 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720336639/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772033663921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720336639/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 66, LT 23 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 66, LT 23 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="192994.58" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="192994.58" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="192994.58" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720563058/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HONORATO DA SILVA, N. 125, LT 08 QD 22">RUA JOAO HONORATO DA SILVA, N. 125, LT 08 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720563058/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772056305821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720563058/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HONORATO DA SILVA, N. 125, LT 08 QD 22">RUA JOAO HONORATO DA SILVA, N. 125, LT 08 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="193026.56" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="193026.56" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="193026.56" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721418981/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 116, LT 28 QD 23">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 116, LT 28 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721418981/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772141898121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721418981/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 116, LT 28 QD 23">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 116, LT 28 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="193106.19" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="193106.19" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="193106.19" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720387322/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 126, QD 23 LT 29">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 126, QD 23 LT 29</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720387322/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772038732221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720387322/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 126, QD 23 LT 29">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 126, QD 23 LT 29</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="193130.84" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="193130.84" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="193130.84" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720123376/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA GUMERCINDO PEREIRA, N. 437, LT 16 QD 04">RUA GUMERCINDO PEREIRA, N. 437, LT 16 QD 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720123376/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772012337621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720123376/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA GUMERCINDO PEREIRA, N. 437, LT 16 QD 04">RUA GUMERCINDO PEREIRA, N. 437, LT 16 QD 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="193175.41" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="193175.41" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="193175.41" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720051790/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OSVALDO CAMPI ANTIGA RUA 10, N. 36, LT 20 QD 24">RUA OSVALDO CAMPI ANTIGA RUA 10, N. 36, LT 20 QD 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720051790/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772005179021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720051790/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OSVALDO CAMPI ANTIGA RUA 10, N. 36, LT 20 QD 24">RUA OSVALDO CAMPI ANTIGA RUA 10, N. 36, LT 20 QD 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="193453.84" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="193453.84" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="193453.84" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-area-46m-8787720132049/" class="fw-bold text-decoration-none text-dark d-block">Casa (46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HONORATO DA SILVA, N. 135, QD 22 LT 07">RUA JOAO HONORATO DA SILVA, N. 135, QD 22 LT 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-area-46m-8787720132049/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772013204921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-area-46m-8787720132049/" class="fw-bold text-decoration-none text-dark d-block">Casa (46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HONORATO DA SILVA, N. 135, QD 22 LT 07">RUA JOAO HONORATO DA SILVA, N. 135, QD 22 LT 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="193876.55" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="193876.55" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="193876.55" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719596088/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO ANTIGA RUA 12, N. 115, LT 09 QD 23">RUA JOSE RODRIGUES DE CARVALHO ANTIGA RUA 12, N. 115, LT 09 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719596088/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771959608821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719596088/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO ANTIGA RUA 12, N. 115, LT 09 QD 23">RUA JOSE RODRIGUES DE CARVALHO ANTIGA RUA 12, N. 115, LT 09 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="195000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719368840/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 46, LT 21 QD 23">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 46, LT 21 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719368840/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771936884021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719368840/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 46, LT 21 QD 23">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 46, LT 21 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="195000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719650090/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 95, LT 11 QD 23">RUA JOSE RODRIGUES DE CARVALHO, N. 95, LT 11 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719650090/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771965009021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719650090/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 95, LT 11 QD 23">RUA JOSE RODRIGUES DE CARVALHO, N. 95, LT 11 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="195000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720000037/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 136, LT 30 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 136, LT 30 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720000037/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772000003721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720000037/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 136, LT 30 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 136, LT 30 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="195000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720009883/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HONORATO DA SILVA ANTIGA RUA 13, N. 55, LT 15 QD 22">RUA JOAO HONORATO DA SILVA ANTIGA RUA 13, N. 55, LT 15 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720009883/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772000988321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720009883/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HONORATO DA SILVA ANTIGA RUA 13, N. 55, LT 15 QD 22">RUA JOAO HONORATO DA SILVA ANTIGA RUA 13, N. 55, LT 15 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="195000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="195000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720912770/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HONORATO DA SILVA, N. 35, LT 17 QD 22">RUA JOAO HONORATO DA SILVA, N. 35, LT 17 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720912770/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772091277021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720912770/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HONORATO DA SILVA, N. 35, LT 17 QD 22">RUA JOAO HONORATO DA SILVA, N. 35, LT 17 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="195470.67" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="195470.67" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="195470.67" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787721936591/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 45, LT 16 QD 23">RUA JOSE RODRIGUES DE CARVALHO, N. 45, LT 16 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787721936591/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772193659121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787721936591/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 45, LT 16 QD 23">RUA JOSE RODRIGUES DE CARVALHO, N. 45, LT 16 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="195914.52" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="195914.52" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="195914.52" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721184093/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 196, LT 36 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 196, LT 36 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721184093/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772118409321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787721184093/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 196, LT 36 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 196, LT 36 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="196084.53" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="196084.53" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="196084.53" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787720756662/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 36, LT 20 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 36, LT 20 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787720756662/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772075666221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787720756662/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 36, LT 20 QD 22">RUA JOSE RODRIGUES DE CARVALHO, N. 36, LT 20 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="196268.59" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="196268.59" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="196268.59" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720061788/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HONORATO DA SILVA ANTIGA RUA 13, N. 25, LT 18 QD 22">RUA JOAO HONORATO DA SILVA ANTIGA RUA 13, N. 25, LT 18 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720061788/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772006178821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720061788/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HONORATO DA SILVA ANTIGA RUA 13, N. 25, LT 18 QD 22">RUA JOAO HONORATO DA SILVA ANTIGA RUA 13, N. 25, LT 18 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="196647.55" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="196647.55" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="196647.55" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719338208/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 25, LT 18 QD 23">RUA JOSE RODRIGUES DE CARVALHO, N. 25, LT 18 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719338208/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771933820821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719338208/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO, N. 25, LT 18 QD 23">RUA JOSE RODRIGUES DE CARVALHO, N. 25, LT 18 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="196800.56" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="196800.56" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="196800.56" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787720042740/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE RODRIGUES DE CARVALHO ANTIGA RUA 12, N. 35, LT 17 QD 23">RUA JOSE RODRIGUES DE CARVALHO ANTIGA RUA 12, N. 35, LT 17 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787720042740/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772004274021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-49m-8787720042740/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE RODRIGUES DE CARVALHO ANTIGA RUA 12, N. 35, LT 17 QD 23">RUA JOSE RODRIGUES DE CARVALHO ANTIGA RUA 12, N. 35, LT 17 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="207000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="207000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="207000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719537952/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 105, LT 10 QD 24">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 105, LT 10 QD 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719537952/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771953795221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787719537952/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 105, LT 10 QD 24">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 105, LT 10 QD 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="207000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="207000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="207000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720022502/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 156, LT 32 QD 23">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 156, LT 32 QD 23</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720022502/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772002250221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/casa-2-quartos-area-46m-8787720022502/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO ANTONIO DO NASCIMENTO, N. 156, LT 32 QD 23">RUA BENEDITO ANTONIO DO NASCIMENTO, N. 156, LT 32 QD 23</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="245000.00" data-desconto="0.00" data-tipo="Terreno">
+        <tr data-preco="245000.00" data-desconto="0.00" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="0.00" data-sort-preco="245000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318293/" class="fw-bold text-decoration-none text-dark d-block">Terreno (620 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 22">AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318293/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001031829321.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318293/" class="fw-bold text-decoration-none text-dark d-block">Terreno (620 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 22">AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="245000.00" data-desconto="0.00" data-tipo="Terreno">
+        <tr data-preco="245000.00" data-desconto="0.00" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="0.00" data-sort-preco="245000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318294/" class="fw-bold text-decoration-none text-dark d-block">Terreno (620 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 24">AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318294/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001031829421.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318294/" class="fw-bold text-decoration-none text-dark d-block">Terreno (620 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 24">AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="245000.00" data-desconto="0.00" data-tipo="Terreno">
+        <tr data-preco="245000.00" data-desconto="0.00" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="0.00" data-sort-preco="245000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318295/" class="fw-bold text-decoration-none text-dark d-block">Terreno (620 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 21">AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 21</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318295/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001031829521.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/morro-agudo/residencial-alfredo-benedetti/terreno-area-620m-10318295/" class="fw-bold text-decoration-none text-dark d-block">Terreno (620 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 21">AVENIDA ALBERTO BENEDETTI, N. 00, QD 01, LT 21</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1249,18 +1915,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1285,5 +1978,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

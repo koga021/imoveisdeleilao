@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em Mato Grosso do Sul (MS) com até 60,8% de Desconto (248 imóveis)</title>
   <meta name="description" content="Confira 248 imóveis da Caixa em Mato Grosso do Sul (MS) distribuídos em 19 cidades. Preços a partir de R$ 47.776,82 e descontos de até 60,8%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Mato Grosso do Sul (MS)", "item": "https://imoveisparaleilao.com.br/ms/"}]}</script>
@@ -179,6 +334,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,8% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/jardim-colorado/casa-area-90m-8444416627715/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441662771521.jpg" alt="Casa em JARDIM COLORADO, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -216,6 +382,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-56,8% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/jardim-centenario/casa-1-quartos-area-55m-8444406667722/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440666772221.jpg" alt="Casa em JARDIM CENTENARIO, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -253,6 +430,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-53,8% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/loteamento-rancho-alegre-ii/casa-2-quartos-area-59m-8444410354466/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441035446621.jpg" alt="Casa em LOTEAMENTO RANCHO ALEGRE II, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -290,6 +478,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,7% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/varandas-do-campo/apartamento-2-quartos-area-43m-8555516375760/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551637576021.jpg" alt="Apartamento em VARANDAS DO CAMPO, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -327,6 +526,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • MS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-48,6% OFF</span>
         </div>
+        
+        <a href="/ms/dourados/jardim-deoclecio-artuzzi-ii/terreno-area-230m-10286358/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001028635821.jpg" alt="Terreno em JARDIM DEOCLECIO ARTUZZI II, DOURADOS/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DOURADOS / MS</div>
@@ -364,6 +574,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-47,3% OFF</span>
         </div>
+        
+        <a href="/ms/ladario/santo-antonio/casa-2-quartos-area-63m-8444411389573/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441138957321.jpg" alt="Casa em SANTO ANTONIO, LADARIO/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LADARIO / MS</div>
@@ -412,20 +633,40 @@
             <p class="text-muted small mb-0">Clique na cidade desejada para explorar os bairros e imóveis disponíveis.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Cidade</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center d-none d-sm-table-cell">Bairros</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Cidade">
+                      <span>Cidade</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-sm-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="bairros" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Bairros">
+                      <span>Bairros</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="CAMPO GRANDE" data-sort-total="188" data-sort-bairros="77" data-sort-desconto="60.83" data-sort-preco="57050.29">
           <td class="fw-bold">
             <a href="/ms/campo-grande/" class="text-decoration-none text-dark">CAMPO GRANDE</a>
           </td>
@@ -440,7 +681,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DOURADOS" data-sort-total="22" data-sort-bairros="10" data-sort-desconto="48.59" data-sort-preco="47776.82">
           <td class="fw-bold">
             <a href="/ms/dourados/" class="text-decoration-none text-dark">DOURADOS</a>
           </td>
@@ -455,7 +696,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AQUIDAUANA" data-sort-total="12" data-sort-bairros="9" data-sort-desconto="45.19" data-sort-preco="90746.77">
           <td class="fw-bold">
             <a href="/ms/aquidauana/" class="text-decoration-none text-dark">AQUIDAUANA</a>
           </td>
@@ -470,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TRES LAGOAS" data-sort-total="4" data-sort-bairros="4" data-sort-desconto="40.00" data-sort-preco="127401.54">
           <td class="fw-bold">
             <a href="/ms/tres-lagoas/" class="text-decoration-none text-dark">TRES LAGOAS</a>
           </td>
@@ -485,7 +726,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA ALVORADA DO SUL" data-sort-total="3" data-sort-bairros="2" data-sort-desconto="41.46" data-sort-preco="83135.75">
           <td class="fw-bold">
             <a href="/ms/nova-alvorada-do-sul/" class="text-decoration-none text-dark">NOVA ALVORADA DO SUL</a>
           </td>
@@ -500,7 +741,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SIDROLANDIA" data-sort-total="3" data-sort-bairros="2" data-sort-desconto="0.00" data-sort-preco="165096.56">
           <td class="fw-bold">
             <a href="/ms/sidrolandia/" class="text-decoration-none text-dark">SIDROLANDIA</a>
           </td>
@@ -515,7 +756,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANTONIO JOAO" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="3.82" data-sort-preco="120000.00">
           <td class="fw-bold">
             <a href="/ms/antonio-joao/" class="text-decoration-none text-dark">ANTONIO JOAO</a>
           </td>
@@ -530,7 +771,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CORUMBA" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="39.58" data-sort-preco="80973.91">
           <td class="fw-bold">
             <a href="/ms/corumba/" class="text-decoration-none text-dark">CORUMBA</a>
           </td>
@@ -545,7 +786,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA ANDRADINA" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="37.06" data-sort-preco="132178.89">
           <td class="fw-bold">
             <a href="/ms/nova-andradina/" class="text-decoration-none text-dark">NOVA ANDRADINA</a>
           </td>
@@ -560,7 +801,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="APARECIDA DO TABOADO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="163134.17">
           <td class="fw-bold">
             <a href="/ms/aparecida-do-taboado/" class="text-decoration-none text-dark">APARECIDA DO TABOADO</a>
           </td>
@@ -575,7 +816,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COSTA RICA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="40.00" data-sort-preco="93000.00">
           <td class="fw-bold">
             <a href="/ms/costa-rica/" class="text-decoration-none text-dark">COSTA RICA</a>
           </td>
@@ -590,7 +831,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="IVINHEMA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="37.06" data-sort-preco="144767.36">
           <td class="fw-bold">
             <a href="/ms/ivinhema/" class="text-decoration-none text-dark">IVINHEMA</a>
           </td>
@@ -605,7 +846,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="825322.02">
           <td class="fw-bold">
             <a href="/ms/jardim/" class="text-decoration-none text-dark">JARDIM</a>
           </td>
@@ -620,7 +861,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LADARIO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="47.31" data-sort-preco="76929.84">
           <td class="fw-bold">
             <a href="/ms/ladario/" class="text-decoration-none text-dark">LADARIO</a>
           </td>
@@ -635,7 +876,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARACAJU" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="180000.00">
           <td class="fw-bold">
             <a href="/ms/maracaju/" class="text-decoration-none text-dark">MARACAJU</a>
           </td>
@@ -650,7 +891,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIBAS DO RIO PARDO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="1005201.56">
           <td class="fw-bold">
             <a href="/ms/ribas-do-rio-pardo/" class="text-decoration-none text-dark">RIBAS DO RIO PARDO</a>
           </td>
@@ -665,7 +906,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO GABRIEL DO OESTE" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="155000.00">
           <td class="fw-bold">
             <a href="/ms/sao-gabriel-do-oeste/" class="text-decoration-none text-dark">SAO GABRIEL DO OESTE</a>
           </td>
@@ -680,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TAQUARUSSU" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="42.68" data-sort-preco="71654.14">
           <td class="fw-bold">
             <a href="/ms/taquarussu/" class="text-decoration-none text-dark">TAQUARUSSU</a>
           </td>
@@ -695,7 +936,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TERENOS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="42.08" data-sort-preco="75305.50">
           <td class="fw-bold">
             <a href="/ms/terenos/" class="text-decoration-none text-dark">TERENOS</a>
           </td>
@@ -744,5 +985,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

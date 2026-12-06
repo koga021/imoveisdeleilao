@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em Piauí (PI) com até 83,4% de Desconto (500 imóveis)</title>
   <meta name="description" content="Confira 500 imóveis da Caixa em Piauí (PI) distribuídos em 42 cidades. Preços a partir de R$ 13.454,64 e descontos de até 83,4%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Piauí (PI)", "item": "https://imoveisparaleilao.com.br/pi/"}]}</script>
@@ -179,6 +334,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PI</span>
           <span class="badge bg-success fs-6 px-2 py-1">-83,4% OFF</span>
         </div>
+        
+        <a href="/pi/piracuruca/nova-piracuruca/casa-2-quartos-area-70m-8444405624132/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440562413221.jpg" alt="Casa em NOVA PIRACURUCA, PIRACURUCA/PI" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PIRACURUCA / PI</div>
@@ -216,6 +382,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PI</span>
           <span class="badge bg-success fs-6 px-2 py-1">-81,3% OFF</span>
         </div>
+        
+        <a href="/pi/demerval-lobao/piacava-ii/casa-2-quartos-area-60m-8444414096437/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441409643721.jpg" alt="Casa em PIAÇAVA II, DEMERVAL LOBAO/PI" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DEMERVAL LOBAO / PI</div>
@@ -253,6 +430,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PI</span>
           <span class="badge bg-success fs-6 px-2 py-1">-81,2% OFF</span>
         </div>
+        
+        <a href="/pi/altos/sao-luis/casa-3-quartos-area-195m-8444404224475/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440422447521.jpg" alt="Casa em SAO LUIS, ALTOS/PI" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ALTOS / PI</div>
@@ -290,6 +478,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PI</span>
           <span class="badge bg-success fs-6 px-2 py-1">-77,2% OFF</span>
         </div>
+        
+        <a href="/pi/alagoinha-do-piaui/lot-vaquejada/casa-2-quartos-area-92m-8444403933502/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440393350221.jpg" alt="Casa em LOT VAQUEJADA, ALAGOINHA DO PIAUI/PI" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ALAGOINHA DO PIAUI / PI</div>
@@ -327,6 +526,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • PI</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,6% OFF</span>
         </div>
+        
+        <a href="/pi/teresina/santa-maria/apartamento-2-quartos-area-45m-8555537713860/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553771386021.jpg" alt="Apartamento em SANTA MARIA, TERESINA/PI" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">TERESINA / PI</div>
@@ -364,6 +574,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • PI</span>
           <span class="badge bg-success fs-6 px-2 py-1">-71,6% OFF</span>
         </div>
+        
+        <a href="/pi/demerval-lobao/sao-pedro/casa-2-quartos-area-53m-8444419148389/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441914838921.jpg" alt="Casa em SAO PEDRO, DEMERVAL LOBAO/PI" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DEMERVAL LOBAO / PI</div>
@@ -412,20 +633,40 @@
             <p class="text-muted small mb-0">Clique na cidade desejada para explorar os bairros e imóveis disponíveis.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Cidade</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center d-none d-sm-table-cell">Bairros</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Cidade">
+                      <span>Cidade</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-sm-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="bairros" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Bairros">
+                      <span>Bairros</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="TERESINA" data-sort-total="142" data-sort-bairros="34" data-sort-desconto="76.58" data-sort-preco="17427.32">
           <td class="fw-bold">
             <a href="/pi/teresina/" class="text-decoration-none text-dark">TERESINA</a>
           </td>
@@ -440,7 +681,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ALTOS" data-sort-total="106" data-sort-bairros="30" data-sort-desconto="81.18" data-sort-preco="22549.79">
           <td class="fw-bold">
             <a href="/pi/altos/" class="text-decoration-none text-dark">ALTOS</a>
           </td>
@@ -455,7 +696,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DEMERVAL LOBAO" data-sort-total="102" data-sort-bairros="22" data-sort-desconto="81.30" data-sort-preco="19859.71">
           <td class="fw-bold">
             <a href="/pi/demerval-lobao/" class="text-decoration-none text-dark">DEMERVAL LOBAO</a>
           </td>
@@ -470,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AGUA BRANCA" data-sort-total="24" data-sort-bairros="10" data-sort-desconto="52.60" data-sort-preco="49786.93">
           <td class="fw-bold">
             <a href="/pi/agua-branca/" class="text-decoration-none text-dark">AGUA BRANCA</a>
           </td>
@@ -485,7 +726,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JOSE DE FREITAS" data-sort-total="17" data-sort-bairros="12" data-sort-desconto="51.28" data-sort-preco="49888.48">
           <td class="fw-bold">
             <a href="/pi/jose-de-freitas/" class="text-decoration-none text-dark">JOSE DE FREITAS</a>
           </td>
@@ -500,7 +741,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARNAIBA" data-sort-total="15" data-sort-bairros="9" data-sort-desconto="52.34" data-sort-preco="42516.85">
           <td class="fw-bold">
             <a href="/pi/parnaiba/" class="text-decoration-none text-dark">PARNAIBA</a>
           </td>
@@ -515,7 +756,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAGOA DO PIAUI" data-sort-total="14" data-sort-bairros="5" data-sort-desconto="0.00" data-sort-preco="70000.00">
           <td class="fw-bold">
             <a href="/pi/lagoa-do-piaui/" class="text-decoration-none text-dark">LAGOA DO PIAUI</a>
           </td>
@@ -530,7 +771,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PIRACURUCA" data-sort-total="10" data-sort-bairros="5" data-sort-desconto="83.38" data-sort-preco="13454.64">
           <td class="fw-bold">
             <a href="/pi/piracuruca/" class="text-decoration-none text-dark">PIRACURUCA</a>
           </td>
@@ -545,7 +786,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPO MAIOR" data-sort-total="7" data-sort-bairros="6" data-sort-desconto="52.34" data-sort-preco="51475.20">
           <td class="fw-bold">
             <a href="/pi/campo-maior/" class="text-decoration-none text-dark">CAMPO MAIOR</a>
           </td>
@@ -560,7 +801,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ALAGOINHA DO PIAUI" data-sort-total="4" data-sort-bairros="3" data-sort-desconto="77.22" data-sort-preco="22971.14">
           <td class="fw-bold">
             <a href="/pi/alagoinha-do-piaui/" class="text-decoration-none text-dark">ALAGOINHA DO PIAUI</a>
           </td>
@@ -575,7 +816,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CASTELO DO PIAUI" data-sort-total="4" data-sort-bairros="3" data-sort-desconto="63.75" data-sort-preco="39341.80">
           <td class="fw-bold">
             <a href="/pi/castelo-do-piaui/" class="text-decoration-none text-dark">CASTELO DO PIAUI</a>
           </td>
@@ -590,7 +831,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COCAL" data-sort-total="4" data-sort-bairros="4" data-sort-desconto="66.53" data-sort-preco="67515.38">
           <td class="fw-bold">
             <a href="/pi/cocal/" class="text-decoration-none text-dark">COCAL</a>
           </td>
@@ -605,7 +846,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MONSENHOR GIL" data-sort-total="4" data-sort-bairros="4" data-sort-desconto="71.09" data-sort-preco="24290.82">
           <td class="fw-bold">
             <a href="/pi/monsenhor-gil/" class="text-decoration-none text-dark">MONSENHOR GIL</a>
           </td>
@@ -620,7 +861,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="UNIAO" data-sort-total="4" data-sort-bairros="3" data-sort-desconto="42.11" data-sort-preco="17717.77">
           <td class="fw-bold">
             <a href="/pi/uniao/" class="text-decoration-none text-dark">UNIAO</a>
           </td>
@@ -635,7 +876,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARRAS" data-sort-total="3" data-sort-bairros="2" data-sort-desconto="56.56" data-sort-preco="33666.31">
           <td class="fw-bold">
             <a href="/pi/barras/" class="text-decoration-none text-dark">BARRAS</a>
           </td>
@@ -650,7 +891,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BATALHA" data-sort-total="3" data-sort-bairros="2" data-sort-desconto="42.08" data-sort-preco="68797.93">
           <td class="fw-bold">
             <a href="/pi/batalha/" class="text-decoration-none text-dark">BATALHA</a>
           </td>
@@ -665,7 +906,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PIO IX" data-sort-total="3" data-sort-bairros="3" data-sort-desconto="44.25" data-sort-preco="96310.62">
           <td class="fw-bold">
             <a href="/pi/pio-ix/" class="text-decoration-none text-dark">PIO IX</a>
           </td>
@@ -680,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PIRIPIRI" data-sort-total="3" data-sort-bairros="3" data-sort-desconto="42.68" data-sort-preco="48395.74">
           <td class="fw-bold">
             <a href="/pi/piripiri/" class="text-decoration-none text-dark">PIRIPIRI</a>
           </td>
@@ -695,7 +936,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOAO DA FRONTEIRA" data-sort-total="3" data-sort-bairros="1" data-sort-desconto="47.87" data-sort-preco="71424.36">
           <td class="fw-bold">
             <a href="/pi/sao-joao-da-fronteira/" class="text-decoration-none text-dark">SAO JOAO DA FRONTEIRA</a>
           </td>
@@ -710,7 +951,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOM JESUS" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="39.56" data-sort-preco="107463.17">
           <td class="fw-bold">
             <a href="/pi/bom-jesus/" class="text-decoration-none text-dark">BOM JESUS</a>
           </td>
@@ -725,7 +966,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPO GRANDE DO PIAUI" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="44.82" data-sort-preco="44149.20">
           <td class="fw-bold">
             <a href="/pi/campo-grande-do-piaui/" class="text-decoration-none text-dark">CAMPO GRANDE DO PIAUI</a>
           </td>
@@ -740,7 +981,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FLORIANO" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="48.41" data-sort-preco="59336.27">
           <td class="fw-bold">
             <a href="/pi/floriano/" class="text-decoration-none text-dark">FLORIANO</a>
           </td>
@@ -755,7 +996,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OEIRAS" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="47.66" data-sort-preco="76436.72">
           <td class="fw-bold">
             <a href="/pi/oeiras/" class="text-decoration-none text-dark">OEIRAS</a>
           </td>
@@ -770,7 +1011,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO RAIMUNDO NONATO" data-sort-total="2" data-sort-bairros="1" data-sort-desconto="59.14" data-sort-preco="59251.41">
           <td class="fw-bold">
             <a href="/pi/sao-raimundo-nonato/" class="text-decoration-none text-dark">SAO RAIMUNDO NONATO</a>
           </td>
@@ -785,7 +1026,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AMARANTE" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="52.18" data-sort-preco="55232.48">
           <td class="fw-bold">
             <a href="/pi/amarante/" class="text-decoration-none text-dark">AMARANTE</a>
           </td>
@@ -800,7 +1041,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ARRAIAL" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="39.56" data-sort-preco="125718.01">
           <td class="fw-bold">
             <a href="/pi/arraial/" class="text-decoration-none text-dark">ARRAIAL</a>
           </td>
@@ -815,7 +1056,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARRO DURO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="43.54" data-sort-preco="79056.22">
           <td class="fw-bold">
             <a href="/pi/barro-duro/" class="text-decoration-none text-dark">BARRO DURO</a>
           </td>
@@ -830,7 +1071,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BENEDITINOS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="43.37" data-sort-preco="43786.22">
           <td class="fw-bold">
             <a href="/pi/beneditinos/" class="text-decoration-none text-dark">BENEDITINOS</a>
           </td>
@@ -845,7 +1086,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOM PRINCIPIO DO PIAUI" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="191194.29">
           <td class="fw-bold">
             <a href="/pi/bom-principio-do-piaui/" class="text-decoration-none text-dark">BOM PRINCIPIO DO PIAUI</a>
           </td>
@@ -860,7 +1101,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BONFIM DO PIAUI" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="43.54" data-sort-preco="83573.72">
           <td class="fw-bold">
             <a href="/pi/bonfim-do-piaui/" class="text-decoration-none text-dark">BONFIM DO PIAUI</a>
           </td>
@@ -875,7 +1116,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPINAS DO PIAUI" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="183140.73">
           <td class="fw-bold">
             <a href="/pi/campinas-do-piaui/" class="text-decoration-none text-dark">CAMPINAS DO PIAUI</a>
           </td>
@@ -890,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CANTO DO BURITI" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="57.26" data-sort-preco="144895.21">
           <td class="fw-bold">
             <a href="/pi/canto-do-buriti/" class="text-decoration-none text-dark">CANTO DO BURITI</a>
           </td>
@@ -905,7 +1146,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CURIMATA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="39.41" data-sort-preco="45444.03">
           <td class="fw-bold">
             <a href="/pi/curimata/" class="text-decoration-none text-dark">CURIMATA</a>
           </td>
@@ -920,7 +1161,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CURRALINHOS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="107578.03">
           <td class="fw-bold">
             <a href="/pi/curralinhos/" class="text-decoration-none text-dark">CURRALINHOS</a>
           </td>
@@ -935,7 +1176,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ELISEU MARTINS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="59.14" data-sort-preco="58005.03">
           <td class="fw-bold">
             <a href="/pi/eliseu-martins/" class="text-decoration-none text-dark">ELISEU MARTINS</a>
           </td>
@@ -950,7 +1191,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FRONTEIRAS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="46.57" data-sort-preco="102707.26">
           <td class="fw-bold">
             <a href="/pi/fronteiras/" class="text-decoration-none text-dark">FRONTEIRAS</a>
           </td>
@@ -965,7 +1206,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITAUEIRA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="48.09" data-sort-preco="60745.48">
           <td class="fw-bold">
             <a href="/pi/itaueira/" class="text-decoration-none text-dark">ITAUEIRA</a>
           </td>
@@ -980,7 +1221,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAGOA ALEGRE" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="50.13" data-sort-preco="21579.04">
           <td class="fw-bold">
             <a href="/pi/lagoa-alegre/" class="text-decoration-none text-dark">LAGOA ALEGRE</a>
           </td>
@@ -995,7 +1236,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARNAGUA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="1003000.00">
           <td class="fw-bold">
             <a href="/pi/parnagua/" class="text-decoration-none text-dark">PARNAGUA</a>
           </td>
@@ -1010,7 +1251,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOAO DA SERRA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="45.85" data-sort-preco="80823.82">
           <td class="fw-bold">
             <a href="/pi/sao-joao-da-serra/" class="text-decoration-none text-dark">SAO JOAO DA SERRA</a>
           </td>
@@ -1025,7 +1266,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO MIGUEL DA BAIXA GRANDE" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="170000.00">
           <td class="fw-bold">
             <a href="/pi/sao-miguel-da-baixa-grande/" class="text-decoration-none text-dark">SAO MIGUEL DA BAIXA GRANDE</a>
           </td>
@@ -1040,7 +1281,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VALENCA DO PIAUI" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="51.66" data-sort-preco="61403.02">
           <td class="fw-bold">
             <a href="/pi/valenca-do-piaui/" class="text-decoration-none text-dark">VALENCA DO PIAUI</a>
           </td>
@@ -1089,5 +1330,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

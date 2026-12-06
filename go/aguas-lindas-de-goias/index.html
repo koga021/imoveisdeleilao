@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em AGUAS LINDAS DE GOIAS - GO com até 84,6% de Desconto (315 imóveis)</title>
   <meta name="description" content="Veja 315 imóveis da Caixa em AGUAS LINDAS DE GOIAS/GO em 54 bairros. Preços a partir de R$ 24.597,58 e desconto médio de 44,3%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "AGUAS LINDAS DE GOIAS", "item": "https://imoveisparaleilao.com.br/go/aguas-lindas-de-goias/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-84,6% OFF</span>
         </div>
+        
+        <a href="/go/aguas-lindas-de-goias/jardim-da-barragem-vi/apartamento-2-quartos-area-62m-8444419318748/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441931874821.jpg" alt="Apartamento em JARDIM DA BARRAGEM VI, AGUAS LINDAS DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">AGUAS LINDAS DE GOIAS / GO</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-80,5% OFF</span>
         </div>
+        
+        <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-11/apartamento-2-quartos-area-59m-8444426177690/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442617769021.jpg" alt="Apartamento em PARQUE DA BARRAGEM SETOR 11, AGUAS LINDAS DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">AGUAS LINDAS DE GOIAS / GO</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-79,0% OFF</span>
         </div>
+        
+        <a href="/go/aguas-lindas-de-goias/jardim-da-barragem-vi/apartamento-2-quartos-area-62m-8787706865670/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770686567021.jpg" alt="Apartamento em JARDIM DA BARRAGEM VI, AGUAS LINDAS DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">AGUAS LINDAS DE GOIAS / GO</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,6% OFF</span>
         </div>
+        
+        <a href="/go/aguas-lindas-de-goias/jardim-santa-lucia/apartamento-2-quartos-area-65m-8444414239904/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441423990421.jpg" alt="Apartamento em JARDIM SANTA LUCIA, AGUAS LINDAS DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">AGUAS LINDAS DE GOIAS / GO</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,0% OFF</span>
         </div>
+        
+        <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-11/apartamento-2-quartos-area-59m-8444426737785/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442673778521.jpg" alt="Apartamento em PARQUE DA BARRAGEM SETOR 11, AGUAS LINDAS DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">AGUAS LINDAS DE GOIAS / GO</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-75,7% OFF</span>
         </div>
+        
+        <a href="/go/aguas-lindas-de-goias/jardim-da-barragem-vi/apartamento-2-quartos-area-64m-8787706931886/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770693188621.jpg" alt="Apartamento em JARDIM DA BARRAGEM VI, AGUAS LINDAS DE GOIAS/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">AGUAS LINDAS DE GOIAS / GO</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="JARDIM SANTA LUCIA" data-sort-total="26" data-sort-desconto="76.61" data-sort-preco="27726.62">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-santa-lucia/" class="text-decoration-none text-dark">JARDIM SANTA LUCIA</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 11" data-sort-total="24" data-sort-desconto="80.51" data-sort-preco="33524.88">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-11/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 11</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS QUEDAS DO DESCOBERTO" data-sort-total="19" data-sort-desconto="68.82" data-sort-preco="36802.06">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/chacaras-quedas-do-descoberto/" class="text-decoration-none text-dark">CHACARAS QUEDAS DO DESCOBERTO</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DA BARRAGEM VI" data-sort-total="17" data-sort-desconto="84.63" data-sort-preco="24597.58">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-da-barragem-vi/" class="text-decoration-none text-dark">JARDIM DA BARRAGEM VI</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 12" data-sort-total="17" data-sort-desconto="72.96" data-sort-preco="34344.74">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-12/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 12</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AMERICA IV" data-sort-total="16" data-sort-desconto="69.27" data-sort-preco="47018.64">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-america-iv/" class="text-decoration-none text-dark">JARDIM AMERICA IV</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PEROLA DA BARRAGEM I" data-sort-total="10" data-sort-desconto="51.11" data-sort-preco="70891.15">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-perola-da-barragem-i/" class="text-decoration-none text-dark">JARDIM PEROLA DA BARRAGEM I</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES CENTRO OESTE" data-sort-total="10" data-sort-desconto="47.31" data-sort-preco="74313.48">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-centro-oeste/" class="text-decoration-none text-dark">MANSOES CENTRO OESTE</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 06" data-sort-total="9" data-sort-desconto="57.56" data-sort-preco="54993.38">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-06/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 06</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DA BARRAGEM V" data-sort-total="8" data-sort-desconto="58.10" data-sort-preco="60763.84">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-da-barragem-v/" class="text-decoration-none text-dark">JARDIM DA BARRAGEM V</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES OLINDA" data-sort-total="8" data-sort-desconto="44.39" data-sort-preco="69361.21">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-olinda/" class="text-decoration-none text-dark">MANSOES OLINDA</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 05" data-sort-total="8" data-sort-desconto="55.31" data-sort-preco="64814.76">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-05/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 05</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 08" data-sort-total="8" data-sort-desconto="50.27" data-sort-preco="66924.39">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-08/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 08</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AMERICA II" data-sort-total="7" data-sort-desconto="57.56" data-sort-preco="66491.01">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-america-ii/" class="text-decoration-none text-dark">JARDIM AMERICA II</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES POR DO SOL" data-sort-total="7" data-sort-desconto="56.28" data-sort-preco="53340.16">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-por-do-sol/" class="text-decoration-none text-dark">MANSOES POR DO SOL</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 10" data-sort-total="7" data-sort-desconto="63.22" data-sort-preco="59219.30">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-10/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 10</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS COIMBRA" data-sort-total="6" data-sort-desconto="71.71" data-sort-preco="44138.61">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/chacaras-coimbra/" class="text-decoration-none text-dark">CHACARAS COIMBRA</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE JARDIM" data-sort-total="6" data-sort-desconto="54.73" data-sort-preco="70891.15">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/cidade-jardim/" class="text-decoration-none text-dark">CIDADE JARDIM</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PEROLA DA BARRAGEM II" data-sort-total="6" data-sort-desconto="49.72" data-sort-preco="72413.73">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-perola-da-barragem-ii/" class="text-decoration-none text-dark">JARDIM PEROLA DA BARRAGEM II</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM RECANTO" data-sort-total="6" data-sort-desconto="52.12" data-sort-preco="28606.68">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-recanto/" class="text-decoration-none text-dark">JARDIM RECANTO</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES IMPERATRIZ" data-sort-total="6" data-sort-desconto="59.59" data-sort-preco="50521.95">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-imperatriz/" class="text-decoration-none text-dark">MANSOES IMPERATRIZ</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 09" data-sort-total="6" data-sort-desconto="48.78" data-sort-preco="85026.25">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-09/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 09</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DA BARRAGEM III" data-sort-total="5" data-sort-desconto="46.58" data-sort-preco="87233.99">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-da-barragem-iii/" class="text-decoration-none text-dark">JARDIM DA BARRAGEM III</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES CAMARGO" data-sort-total="5" data-sort-desconto="44.83" data-sort-preco="79939.69">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-camargo/" class="text-decoration-none text-dark">MANSOES CAMARGO</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES VILLAGE" data-sort-total="5" data-sort-desconto="57.56" data-sort-preco="70452.00">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-village/" class="text-decoration-none text-dark">MANSOES VILLAGE</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 02" data-sort-total="5" data-sort-desconto="45.19" data-sort-preco="87233.99">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-02/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 02</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 03" data-sort-total="5" data-sort-desconto="48.63" data-sort-preco="86063.06">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-03/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 03</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL BOA VISTA" data-sort-total="5" data-sort-desconto="54.73" data-sort-preco="56155.03">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/residencial-boa-vista/" class="text-decoration-none text-dark">RESIDENCIAL BOA VISTA</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ROYAL PARQUE" data-sort-total="5" data-sort-desconto="46.80" data-sort-preco="78208.85">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/royal-parque/" class="text-decoration-none text-dark">ROYAL PARQUE</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DA BARRAGEM IV" data-sort-total="4" data-sort-desconto="48.63" data-sort-preco="87819.45">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-da-barragem-iv/" class="text-decoration-none text-dark">JARDIM DA BARRAGEM IV</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 04" data-sort-total="4" data-sort-desconto="40.75" data-sort-preco="103111.46">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-04/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 04</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 16" data-sort-total="4" data-sort-desconto="55.31" data-sort-preco="57345.81">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-16/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 16</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS AGUAS BONITAS I" data-sort-total="4" data-sort-desconto="57.56" data-sort-preco="50908.65">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-das-aguas-bonitas-i/" class="text-decoration-none text-dark">PARQUE DAS AGUAS BONITAS I</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES ODISSEIA" data-sort-total="3" data-sort-desconto="42.75" data-sort-preco="97778.11">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-odisseia/" class="text-decoration-none text-dark">MANSOES ODISSEIA</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AGUAS LINDAS II" data-sort-total="2" data-sort-desconto="50.82" data-sort-preco="61483.28">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-aguas-lindas-ii/" class="text-decoration-none text-dark">JARDIM AGUAS LINDAS II</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM BRASILIA II" data-sort-total="2" data-sort-desconto="44.83" data-sort-preco="86622.02">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-brasilia-ii/" class="text-decoration-none text-dark">JARDIM BRASILIA II</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RES SANTA LUCIA" data-sort-total="2" data-sort-desconto="48.78" data-sort-preco="72874.70">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/res-santa-lucia/" class="text-decoration-none text-dark">RES SANTA LUCIA</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL JARDIM PARAISO" data-sort-total="2" data-sort-desconto="61.75" data-sort-preco="45998.05">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/residencial-jardim-paraiso/" class="text-decoration-none text-dark">RESIDENCIAL JARDIM PARAISO</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPING CLUBE" data-sort-total="1" data-sort-desconto="42.00" data-sort-preco="454194.28">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/camping-clube/" class="text-decoration-none text-dark">CAMPING CLUBE</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AGUAS LINDAS" data-sort-total="1" data-sort-desconto="51.91" data-sort-preco="84174.59">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-aguas-lindas/" class="text-decoration-none text-dark">JARDIM AGUAS LINDAS</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AMERICA I" data-sort-total="1" data-sort-desconto="54.78" data-sort-preco="66567.97">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-america-i/" class="text-decoration-none text-dark">JARDIM AMERICA I</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DOS PINHEIROS" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="84306.67">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-dos-pinheiros/" class="text-decoration-none text-dark">JARDIM DOS PINHEIROS</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM GUAIRA I" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="103704.06">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jardim-guaira-i/" class="text-decoration-none text-dark">JARDIM GUAIRA I</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JD AGUAS LINDAS" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="94815.14">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/jd-aguas-lindas/" class="text-decoration-none text-dark">JD AGUAS LINDAS</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT MANSOES ODISSEIA" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="77506.74">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/lot-mansoes-odisseia/" class="text-decoration-none text-dark">LOT MANSOES ODISSEIA</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES AGUAS LINDAS" data-sort-total="1" data-sort-desconto="51.11" data-sort-preco="69913.34">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-aguas-lindas/" class="text-decoration-none text-dark">MANSOES AGUAS LINDAS</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES ILHA BELA" data-sort-total="1" data-sort-desconto="68.45" data-sort-preco="42593.29">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/mansoes-ilha-bela/" class="text-decoration-none text-dark">MANSOES ILHA BELA</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="77622.60">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM</a>
           </td>
@@ -1104,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 01" data-sort-total="1" data-sort-desconto="48.30" data-sort-preco="83500.06">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-01/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 01</a>
           </td>
@@ -1118,7 +1355,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA BARRAGEM SETOR 07" data-sort-total="1" data-sort-desconto="46.58" data-sort-preco="152268.20">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-da-barragem-setor-07/" class="text-decoration-none text-dark">PARQUE DA BARRAGEM SETOR 07</a>
           </td>
@@ -1132,7 +1369,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS AGUAS BONITAS I ETAPA B" data-sort-total="1" data-sort-desconto="59.88" data-sort-preco="38519.91">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/parque-das-aguas-bonitas-i-etapa-b/" class="text-decoration-none text-dark">PARQUE DAS AGUAS BONITAS I ETAPA B</a>
           </td>
@@ -1146,7 +1383,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PQ DA BARRAGEM" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="95111.43">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/pq-da-barragem/" class="text-decoration-none text-dark">PQ DA BARRAGEM</a>
           </td>
@@ -1160,7 +1397,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RES. OURO VILLE" data-sort-total="1" data-sort-desconto="47.51" data-sort-preco="68240.92">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/res-ouro-ville/" class="text-decoration-none text-dark">RES. OURO VILLE</a>
           </td>
@@ -1174,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VIVENDAS PARAISO" data-sort-total="1" data-sort-desconto="58.10" data-sort-preco="59716.19">
           <td class="fw-bold">
             <a href="/go/aguas-lindas-de-goias/vivendas-paraiso/" class="text-decoration-none text-dark">VIVENDAS PARAISO</a>
           </td>
@@ -1222,5 +1459,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

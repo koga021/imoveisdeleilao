@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro PARQUE ARAGUARI, CIDADE OCIDENTAL/GO - Até 68,9% OFF</title>
   <meta name="description" content="Lista completa com 34 imóveis da Caixa no bairro PARQUE ARAGUARI em CIDADE OCIDENTAL/GO. Preços a partir de R$ 39.902,08 e descontos de até 68,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "CIDADE OCIDENTAL", "item": "https://imoveisparaleilao.com.br/go/cidade-ocidental/"}, {"@type": "ListItem", "position": 4, "name": "PARQUE ARAGUARI", "item": "https://imoveisparaleilao.com.br/go/cidade-ocidental/parque-araguari/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-68,9% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-58m-8444413283802/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441328380221.jpg" alt="Apartamento em PARQUE ARAGUARI, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-59,0% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-51m-8787709521867/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770952186721.jpg" alt="Apartamento em PARQUE ARAGUARI, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,8% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-48m-8787707425720/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770742572021.jpg" alt="Apartamento em PARQUE ARAGUARI, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-53,5% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444425630758/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442563075821.jpg" alt="Apartamento em PARQUE ARAGUARI, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-53,0% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-55m-8444426220375/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442622037521.jpg" alt="Apartamento em PARQUE ARAGUARI, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-53,0% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428236724/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442823672421.jpg" alt="Apartamento em PARQUE ARAGUARI, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em PARQUE ARAGUARI (34)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em PARQUE ARAGUARI
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">34</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,55 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (34)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (34)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="50419.87" data-desconto="68.88" data-tipo="Apartamento">
+        <tr data-preco="50419.87" data-desconto="68.88" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="68.88" data-sort-preco="50419.87" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-58m-8444413283802/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 50, N. SN, Apto 104, LT 26 QD 50 - TÉRREO">QUADRA QUADRA 50, N. SN, Apto 104, LT 26 QD 50 - TÉRREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-58m-8444413283802/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441328380221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-58m-8444413283802/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 50, N. SN, Apto 104, LT 26 QD 50 - TÉRREO">QUADRA QUADRA 50, N. SN, Apto 104, LT 26 QD 50 - TÉRREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,9%</span></td>
           <td class="text-end">
@@ -453,11 +708,21 @@
           </td>
         </tr>
         
-        <tr data-preco="48366.85" data-desconto="59.02" data-tipo="Apartamento">
+        <tr data-preco="48366.85" data-desconto="59.02" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="59.02" data-sort-preco="48366.85" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-51m-8787709521867/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MACEIO, N. S/N, Apto 001, LT 25 QD 43">RUA MACEIO, N. S/N, Apto 001, LT 25 QD 43</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-51m-8787709521867/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770952186721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-51m-8787709521867/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MACEIO, N. S/N, Apto 001, LT 25 QD 43">RUA MACEIO, N. S/N, Apto 001, LT 25 QD 43</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,0%</span></td>
           <td class="text-end">
@@ -472,11 +737,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56581.95" data-desconto="55.80" data-tipo="Apartamento">
+        <tr data-preco="56581.95" data-desconto="55.80" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.80" data-sort-preco="56581.95" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-48m-8787707425720/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 43, N. SN, Apto 101, LT 49">QUADRA 43, N. SN, Apto 101, LT 49</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-48m-8787707425720/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770742572021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-48m-8787707425720/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 43, N. SN, Apto 101, LT 49">QUADRA 43, N. SN, Apto 101, LT 49</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -491,11 +766,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56673.92" data-desconto="53.55" data-tipo="Apartamento">
+        <tr data-preco="56673.92" data-desconto="53.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.55" data-sort-preco="56673.92" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444425630758/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 33, N. SN, Apto 202, A PAV 02 LT 01 R CURITIBA">QUADRA QUADRA 33, N. SN, Apto 202, A PAV 02 LT 01 R CURITIBA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444425630758/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442563075821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444425630758/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 33, N. SN, Apto 202, A PAV 02 LT 01 R CURITIBA">QUADRA QUADRA 33, N. SN, Apto 202, A PAV 02 LT 01 R CURITIBA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,5%</span></td>
           <td class="text-end">
@@ -510,11 +795,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61057.66" data-desconto="53.04" data-tipo="Apartamento">
+        <tr data-preco="61057.66" data-desconto="53.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.04" data-sort-preco="61057.66" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-55m-8444426220375/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA GOIANIA, N. SN, Apto 101, QD 16, LT 12">RUA GOIANIA, N. SN, Apto 101, QD 16, LT 12</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-55m-8444426220375/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442622037521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-55m-8444426220375/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA GOIANIA, N. SN, Apto 101, QD 16, LT 12">RUA GOIANIA, N. SN, Apto 101, QD 16, LT 12</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -529,11 +824,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64345.39" data-desconto="53.04" data-tipo="Apartamento">
+        <tr data-preco="64345.39" data-desconto="53.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.04" data-sort-preco="64345.39" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428236724/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FORTALEZA, N. SN, Apto 203, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 203, QD 18, LT 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428236724/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442823672421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428236724/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FORTALEZA, N. SN, Apto 203, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 203, QD 18, LT 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -548,11 +853,21 @@
           </td>
         </tr>
         
-        <tr data-preco="53926.39" data-desconto="50.98" data-tipo="Apartamento">
+        <tr data-preco="53926.39" data-desconto="50.98" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.98" data-sort-preco="53926.39" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428228780/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FORTALEZA, N. SN, Apto 201, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 201, QD 18, LT 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428228780/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442822878021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428228780/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FORTALEZA, N. SN, Apto 201, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 201, QD 18, LT 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,0%</span></td>
           <td class="text-end">
@@ -567,11 +882,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56564.62" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="56564.62" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="56564.62" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428215522/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FORTALEZA, N. SN, Apto 101, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 101, QD 18, LT 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428215522/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442821552221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428215522/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FORTALEZA, N. SN, Apto 101, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 101, QD 18, LT 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -586,11 +911,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59515.82" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="59515.82" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="59515.82" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-54m-8787705401654/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SALVADOR, N. SN, Apto 102, QD 45, LT 05">RUA SALVADOR, N. SN, Apto 102, QD 45, LT 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-54m-8787705401654/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770540165421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-54m-8787705401654/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SALVADOR, N. SN, Apto 102, QD 45, LT 05">RUA SALVADOR, N. SN, Apto 102, QD 45, LT 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -605,11 +940,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60007.68" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="60007.68" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="60007.68" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787703974398/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 35, N. SN, Apto 102, VG 102 PAV TERREO LT 21 RUA PORTO ALEG">QUADRA 35, N. SN, Apto 102, VG 102 PAV TERREO LT 21 RUA PORTO ALEG</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787703974398/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770397439821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787703974398/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 35, N. SN, Apto 102, VG 102 PAV TERREO LT 21 RUA PORTO ALEG">QUADRA 35, N. SN, Apto 102, VG 102 PAV TERREO LT 21 RUA PORTO ALEG</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -624,11 +969,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60302.80" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="60302.80" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="60302.80" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428914102/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FORTALEZA, N. SN, Apto 301, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 301, QD 18, LT 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428914102/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442891410221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428914102/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FORTALEZA, N. SN, Apto 301, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 301, QD 18, LT 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -643,11 +998,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62908.74" data-desconto="50.27" data-tipo="Apartamento">
+        <tr data-preco="62908.74" data-desconto="50.27" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.27" data-sort-preco="62908.74" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428943838/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FORTALEZA, N. SN, Apto 303, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 303, QD 18, LT 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428943838/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442894383821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428943838/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FORTALEZA, N. SN, Apto 303, QD 18, LT 10">RUA FORTALEZA, N. SN, Apto 303, QD 18, LT 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,3%</span></td>
           <td class="text-end">
@@ -662,11 +1027,21 @@
           </td>
         </tr>
         
-        <tr data-preco="39902.08" data-desconto="50.13" data-tipo="Apartamento">
+        <tr data-preco="39902.08" data-desconto="50.13" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.13" data-sort-preco="39902.08" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444429151129/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 18, N. SN, Apto 202, LT10 PAV02 RUA FORTALEZA VG202">QUADRA 18, N. SN, Apto 202, LT10 PAV02 RUA FORTALEZA VG202</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444429151129/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442915112921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444429151129/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 18, N. SN, Apto 202, LT10 PAV02 RUA FORTALEZA VG202">QUADRA 18, N. SN, Apto 202, LT10 PAV02 RUA FORTALEZA VG202</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,1%</span></td>
           <td class="text-end">
@@ -681,11 +1056,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58183.16" data-desconto="49.85" data-tipo="Apartamento">
+        <tr data-preco="58183.16" data-desconto="49.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.85" data-sort-preco="58183.16" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428211373/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FORTALEZA, N. SN, Apto 103, QD 18, LT 10, PAV TERREO, VG 103">RUA FORTALEZA, N. SN, Apto 103, QD 18, LT 10, PAV TERREO, VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428211373/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442821137321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428211373/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FORTALEZA, N. SN, Apto 103, QD 18, LT 10, PAV TERREO, VG 103">RUA FORTALEZA, N. SN, Apto 103, QD 18, LT 10, PAV TERREO, VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,9%</span></td>
           <td class="text-end">
@@ -700,11 +1085,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63860.64" data-desconto="48.09" data-tipo="Apartamento">
+        <tr data-preco="63860.64" data-desconto="48.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.09" data-sort-preco="63860.64" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444422778649/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 38, N. S/N, Apto 201, LT 09 RUA FERNANDO DE NORONHA">QUADRA 38, N. S/N, Apto 201, LT 09 RUA FERNANDO DE NORONHA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444422778649/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442277864921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444422778649/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 38, N. S/N, Apto 201, LT 09 RUA FERNANDO DE NORONHA">QUADRA 38, N. S/N, Apto 201, LT 09 RUA FERNANDO DE NORONHA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -719,11 +1114,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64899.02" data-desconto="48.09" data-tipo="Apartamento">
+        <tr data-preco="64899.02" data-desconto="48.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.09" data-sort-preco="64899.02" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-56m-8444402737475/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 50, N. S/N, Apto 112, LOTE 19 QUADRA 50">QUADRA 50, N. S/N, Apto 112, LOTE 19 QUADRA 50</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-56m-8444402737475/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440273747521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-56m-8444402737475/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 50, N. S/N, Apto 112, LOTE 19 QUADRA 50">QUADRA 50, N. S/N, Apto 112, LOTE 19 QUADRA 50</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -738,11 +1143,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70381.68" data-desconto="47.87" data-tipo="Apartamento">
+        <tr data-preco="70381.68" data-desconto="47.87" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.87" data-sort-preco="70381.68" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444427012431/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MACAPA, N. SN, Apto 301, QD08 LT 19">RUA MACAPA, N. SN, Apto 301, QD08 LT 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444427012431/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442701243121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444427012431/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MACAPA, N. SN, Apto 301, QD08 LT 19">RUA MACAPA, N. SN, Apto 301, QD08 LT 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,9%</span></td>
           <td class="text-end">
@@ -757,11 +1172,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70340.65" data-desconto="47.51" data-tipo="Apartamento">
+        <tr data-preco="70340.65" data-desconto="47.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.51" data-sort-preco="70340.65" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-46m-8444423768973/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 35 (RUA RIO DE JANEIRO), N. SN, Apto 101, LT 24 VG 101">QUADRA 35 (RUA RIO DE JANEIRO), N. SN, Apto 101, LT 24 VG 101</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-46m-8444423768973/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442376897321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-46m-8444423768973/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 35 (RUA RIO DE JANEIRO), N. SN, Apto 101, LT 24 VG 101">QUADRA 35 (RUA RIO DE JANEIRO), N. SN, Apto 101, LT 24 VG 101</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -776,11 +1201,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72336.72" data-desconto="46.42" data-tipo="Apartamento">
+        <tr data-preco="72336.72" data-desconto="46.42" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.42" data-sort-preco="72336.72" data-sort-financiamento="1">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444419301900/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 26, N. S/N, Apto 201, LT 20 RUA ARACAJU">QUADRA 26, N. S/N, Apto 201, LT 20 RUA ARACAJU</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444419301900/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441930190021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444419301900/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 26, N. S/N, Apto 201, LT 20 RUA ARACAJU">QUADRA 26, N. S/N, Apto 201, LT 20 RUA ARACAJU</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,4%</span></td>
           <td class="text-end">
@@ -795,11 +1230,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65391.56" data-desconto="44.11" data-tipo="Apartamento">
+        <tr data-preco="65391.56" data-desconto="44.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.11" data-sort-preco="65391.56" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-51m-8444413010849/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 48, N. SN, Apto 203, LT 21 RUA NITERÓI VG 203 PQ ARAGUARI-A">QUADRA 48, N. SN, Apto 203, LT 21 RUA NITERÓI VG 203 PQ ARAGUARI-A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-51m-8444413010849/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441301084921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-51m-8444413010849/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 48, N. SN, Apto 203, LT 21 RUA NITERÓI VG 203 PQ ARAGUARI-A">QUADRA 48, N. SN, Apto 203, LT 21 RUA NITERÓI VG 203 PQ ARAGUARI-A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -814,11 +1259,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79915.69" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="79915.69" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="79915.69" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-53m-8444426795165/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PORTO ALOEGRE, N. SN, Apto 101, LT 28 QD 34">RUA PORTO ALOEGRE, N. SN, Apto 101, LT 28 QD 34</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-53m-8444426795165/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442679516521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-53m-8444426795165/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PORTO ALOEGRE, N. SN, Apto 101, LT 28 QD 34">RUA PORTO ALOEGRE, N. SN, Apto 101, LT 28 QD 34</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -833,11 +1288,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59428.31" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="59428.31" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="59428.31" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444423224264/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 42, N. SN, Apto 303, LT 48, RUA MACEIO">QUADRA 42, N. SN, Apto 303, LT 48, RUA MACEIO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444423224264/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442322426421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444423224264/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 42, N. SN, Apto 303, LT 48, RUA MACEIO">QUADRA 42, N. SN, Apto 303, LT 48, RUA MACEIO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -852,11 +1317,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64571.15" data-desconto="42.86" data-tipo="Apartamento">
+        <tr data-preco="64571.15" data-desconto="42.86" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.86" data-sort-preco="64571.15" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444425129463/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 33, N. SN, Apto 106, LT 02 R FLORIANOPOLIS VG 106">QUADRA 33, N. SN, Apto 106, LT 02 R FLORIANOPOLIS VG 106</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444425129463/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442512946321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444425129463/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 33, N. SN, Apto 106, LT 02 R FLORIANOPOLIS VG 106">QUADRA 33, N. SN, Apto 106, LT 02 R FLORIANOPOLIS VG 106</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -871,11 +1346,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69934.44" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="69934.44" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="69934.44" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428789529/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FORTALEZA, N. S/N, Apto 303, LT 08 QD 18">RUA FORTALEZA, N. S/N, Apto 303, LT 08 QD 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428789529/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442878952921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444428789529/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FORTALEZA, N. S/N, Apto 303, LT 08 QD 18">RUA FORTALEZA, N. S/N, Apto 303, LT 08 QD 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -890,11 +1375,21 @@
           </td>
         </tr>
         
-        <tr data-preco="52102.60" data-desconto="42.11" data-tipo="Apartamento">
+        <tr data-preco="52102.60" data-desconto="42.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.11" data-sort-preco="52102.60" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787706439841/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 45, N. SN, Apto 103, LOTE 29">QUADRA 45, N. SN, Apto 103, LOTE 29</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787706439841/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770643984121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787706439841/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 45, N. SN, Apto 103, LOTE 29">QUADRA 45, N. SN, Apto 103, LOTE 29</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -909,11 +1404,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84306.67" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444421118696/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 45, N. SN, Apto 101, LT 05 RUA SALVADOR">QUADRA 45, N. SN, Apto 101, LT 05 RUA SALVADOR</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444421118696/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442111869621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-52m-8444421118696/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 45, N. SN, Apto 101, LT 05 RUA SALVADOR">QUADRA 45, N. SN, Apto 101, LT 05 RUA SALVADOR</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -928,11 +1433,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-55m-8444422035409/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 25, N. SN, Apto 103, LT 24 TERREO VG III RUA MACEIO">QUADRA 25, N. SN, Apto 103, LT 24 TERREO VG III RUA MACEIO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-55m-8444422035409/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442203540921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-55m-8444422035409/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 25, N. SN, Apto 103, LT 24 TERREO VG III RUA MACEIO">QUADRA 25, N. SN, Apto 103, LT 24 TERREO VG III RUA MACEIO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -947,11 +1462,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-58m-8444412168163/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 50, N. SN, Apto 203, LT 26 QD 50 VAGA 203">QUADRA 50, N. SN, Apto 203, LT 26 QD 50 VAGA 203</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-58m-8444412168163/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441216816321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-58m-8444412168163/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 50, N. SN, Apto 203, LT 26 QD 50 VAGA 203">QUADRA 50, N. SN, Apto 203, LT 26 QD 50 VAGA 203</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -966,11 +1491,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-53m-8444420831038/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 45, N. SN, Apto 102, TERREO LT 16 RUA BELO HORIZONTE">QUADRA 45, N. SN, Apto 102, TERREO LT 16 RUA BELO HORIZONTE</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-53m-8444420831038/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442083103821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-53m-8444420831038/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 45, N. SN, Apto 102, TERREO LT 16 RUA BELO HORIZONTE">QUADRA 45, N. SN, Apto 102, TERREO LT 16 RUA BELO HORIZONTE</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -985,11 +1520,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89575.84" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="89575.84" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="89575.84" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-54m-8444423466012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CAMPO GRANDE, N. SN, Apto 103, PAV TERREO LT 30 QD 14">RUA CAMPO GRANDE, N. SN, Apto 103, PAV TERREO LT 30 QD 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-54m-8444423466012/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442346601221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-54m-8444423466012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CAMPO GRANDE, N. SN, Apto 103, PAV TERREO LT 30 QD 14">RUA CAMPO GRANDE, N. SN, Apto 103, PAV TERREO LT 30 QD 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1004,11 +1549,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-3-quartos-area-62m-8787706663580/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 62 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 42, N. SN, Apto 103, PV TERREO, LT 50, RUA MACEIÓ, VG 103">QUADRA 42, N. SN, Apto 103, PV TERREO, LT 50, RUA MACEIÓ, VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-3-quartos-area-62m-8787706663580/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770666358021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-3-quartos-area-62m-8787706663580/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 62 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 42, N. SN, Apto 103, PV TERREO, LT 50, RUA MACEIÓ, VG 103">QUADRA 42, N. SN, Apto 103, PV TERREO, LT 50, RUA MACEIÓ, VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1023,11 +1578,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96592.92" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="96592.92" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="96592.92" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444439561818/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 16, N. SN, Apto 203, PAV SUPERIOR LT 04 RUA GOIANIA">QUADRA 16, N. SN, Apto 203, PAV SUPERIOR LT 04 RUA GOIANIA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444439561818/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443956181821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8444439561818/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 16, N. SN, Apto 203, PAV SUPERIOR LT 04 RUA GOIANIA">QUADRA 16, N. SN, Apto 203, PAV SUPERIOR LT 04 RUA GOIANIA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1042,11 +1607,21 @@
           </td>
         </tr>
         
-        <tr data-preco="135000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="135000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="135000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444426386230/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 33, N. SN, Apto 205, LT01 RUA CURITIBA PAV2 VG205">QUADRA 33, N. SN, Apto 205, LT01 RUA CURITIBA PAV2 VG205</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444426386230/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442638623021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-42m-8444426386230/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 33, N. SN, Apto 205, LT01 RUA CURITIBA PAV2 VG205">QUADRA 33, N. SN, Apto 205, LT01 RUA CURITIBA PAV2 VG205</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1061,11 +1636,21 @@
           </td>
         </tr>
         
-        <tr data-preco="145000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="145000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="145000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787704437884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PORTO ALEGRE, N. SN, Apto 102, VG 102 LT 23 QD 35">RUA PORTO ALEGRE, N. SN, Apto 102, VG 102 LT 23 QD 35</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787704437884/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770443788421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/cidade-ocidental/parque-araguari/apartamento-2-quartos-area-50m-8787704437884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PORTO ALEGRE, N. SN, Apto 102, VG 102 LT 23 QD 35">RUA PORTO ALEGRE, N. SN, Apto 102, VG 102 LT 23 QD 35</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1097,18 +1682,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1133,5 +1745,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

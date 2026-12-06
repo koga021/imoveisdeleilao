@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro WEDA, ITAGUAI/RJ - Até 58,6% OFF</title>
   <meta name="description" content="Lista completa com 39 imóveis da Caixa no bairro WEDA em ITAGUAI/RJ. Preços a partir de R$ 50.789,96 e descontos de até 58,6%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "ITAGUAI", "item": "https://imoveisparaleilao.com.br/rj/itaguai/"}, {"@type": "ListItem", "position": 4, "name": "WEDA", "item": "https://imoveisparaleilao.com.br/rj/itaguai/weda/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-58,6% OFF</span>
         </div>
+        
+        <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787707530079/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770753007921.jpg" alt="Apartamento em WEDA, ITAGUAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAGUAI / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-57,7% OFF</span>
         </div>
+        
+        <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705414101/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770541410121.jpg" alt="Apartamento em WEDA, ITAGUAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAGUAI / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,3% OFF</span>
         </div>
+        
+        <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703616661/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770361666121.jpg" alt="Apartamento em WEDA, ITAGUAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAGUAI / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-54,5% OFF</span>
         </div>
+        
+        <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706238994/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770623899421.jpg" alt="Apartamento em WEDA, ITAGUAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAGUAI / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-54,0% OFF</span>
         </div>
+        
+        <a href="/rj/itaguai/weda/apartamento-2-quartos-area-54m-8787705720253/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770572025321.jpg" alt="Apartamento em WEDA, ITAGUAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAGUAI / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-54,0% OFF</span>
         </div>
+        
+        <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704642330/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770464233021.jpg" alt="Apartamento em WEDA, ITAGUAI/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ITAGUAI / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em WEDA (39)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em WEDA
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">39</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,57 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (39)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (37)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (1)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Terreno">Terreno (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="52631.16" data-desconto="58.56" data-tipo="Apartamento">
+        <tr data-preco="52631.16" data-desconto="58.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.56" data-sort-preco="52631.16" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787707530079/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 24">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787707530079/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770753007921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787707530079/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 24">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -453,11 +710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="50789.96" data-desconto="57.68" data-tipo="Apartamento">
+        <tr data-preco="50789.96" data-desconto="57.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="57.68" data-sort-preco="50789.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705414101/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 20">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705414101/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770541410121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705414101/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 20">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,7%</span></td>
           <td class="text-end">
@@ -472,11 +739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67720.25" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="67720.25" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="67720.25" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703616661/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 202, TORRE 08">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 202, TORRE 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703616661/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770361666121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703616661/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 202, TORRE 08">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 202, TORRE 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -491,11 +768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55488.98" data-desconto="54.52" data-tipo="Apartamento">
+        <tr data-preco="55488.98" data-desconto="54.52" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="54.52" data-sort-preco="55488.98" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706238994/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 18">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706238994/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770623899421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706238994/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 18">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,5%</span></td>
           <td class="text-end">
@@ -510,11 +797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61655.10" data-desconto="53.99" data-tipo="Apartamento">
+        <tr data-preco="61655.10" data-desconto="53.99" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.99" data-sort-preco="61655.10" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-54m-8787705720253/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 15">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-54m-8787705720253/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770572025321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-54m-8787705720253/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 15">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,0%</span></td>
           <td class="text-end">
@@ -529,11 +826,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63587.58" data-desconto="53.99" data-tipo="Apartamento">
+        <tr data-preco="63587.58" data-desconto="53.99" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.99" data-sort-preco="63587.58" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704642330/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 302, TORRE 22">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 302, TORRE 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704642330/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770464233021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704642330/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 302, TORRE 22">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 302, TORRE 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,0%</span></td>
           <td class="text-end">
@@ -548,11 +855,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64836.45" data-desconto="52.68" data-tipo="Apartamento">
+        <tr data-preco="64836.45" data-desconto="52.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.68" data-sort-preco="64836.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703368340/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 01">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703368340/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770336834021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703368340/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 01">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,7%</span></td>
           <td class="text-end">
@@ -567,11 +884,21 @@
           </td>
         </tr>
         
-        <tr data-preco="52428.44" data-desconto="52.34" data-tipo="Apartamento">
+        <tr data-preco="52428.44" data-desconto="52.34" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.34" data-sort-preco="52428.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704335429/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 18">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704335429/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770433542921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704335429/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 18">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,3%</span></td>
           <td class="text-end">
@@ -586,11 +913,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66637.46" data-desconto="51.36" data-tipo="Apartamento">
+        <tr data-preco="66637.46" data-desconto="51.36" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.36" data-sort-preco="66637.46" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705277821/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 203, TORRE 19">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 203, TORRE 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705277821/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770527782121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705277821/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 203, TORRE 19">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 203, TORRE 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,4%</span></td>
           <td class="text-end">
@@ -605,11 +942,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59444.27" data-desconto="51.28" data-tipo="Apartamento">
+        <tr data-preco="59444.27" data-desconto="51.28" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.28" data-sort-preco="59444.27" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704205940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 26">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 26</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704205940/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770420594021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704205940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 26">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 26</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,3%</span></td>
           <td class="text-end">
@@ -624,11 +971,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="59023.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706235898/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 24">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706235898/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770623589821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706235898/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 24">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -643,11 +1000,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66939.83" data-desconto="50.05" data-tipo="Apartamento">
+        <tr data-preco="66939.83" data-desconto="50.05" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.05" data-sort-preco="66939.83" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705018060/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 19">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705018060/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770501806021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705018060/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 19">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,0%</span></td>
           <td class="text-end">
@@ -662,11 +1029,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59510.34" data-desconto="50.00" data-tipo="Apartamento">
+        <tr data-preco="59510.34" data-desconto="50.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.00" data-sort-preco="59510.34" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704527980/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 103, TORRE 28">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 103, TORRE 28</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704527980/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770452798021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704527980/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 103, TORRE 28">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 103, TORRE 28</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,0%</span></td>
           <td class="text-end">
@@ -681,11 +1058,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60816.96" data-desconto="49.32" data-tipo="Apartamento">
+        <tr data-preco="60816.96" data-desconto="49.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.32" data-sort-preco="60816.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703831104/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 14">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703831104/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770383110421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703831104/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 14">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,3%</span></td>
           <td class="text-end">
@@ -700,11 +1087,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60816.96" data-desconto="49.32" data-tipo="Apartamento">
+        <tr data-preco="60816.96" data-desconto="49.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.32" data-sort-preco="60816.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705888880/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 10">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705888880/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770588888021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705888880/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 10">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,3%</span></td>
           <td class="text-end">
@@ -719,11 +1116,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67698.01" data-desconto="48.74" data-tipo="Apartamento">
+        <tr data-preco="67698.01" data-desconto="48.74" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.74" data-sort-preco="67698.01" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703760495/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 17">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703760495/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770376049521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703760495/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 17">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,7%</span></td>
           <td class="text-end">
@@ -738,11 +1145,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62303.06" data-desconto="48.09" data-tipo="Apartamento">
+        <tr data-preco="62303.06" data-desconto="48.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.09" data-sort-preco="62303.06" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704572676/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 02">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704572676/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770457267621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704572676/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 02">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -757,11 +1174,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99670.32" data-desconto="48.01" data-tipo="Apartamento">
+        <tr data-preco="99670.32" data-desconto="48.01" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.01" data-sort-preco="99670.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787708186665/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 06">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787708186665/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770818666521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787708186665/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 06">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 402, TORRE 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,0%</span></td>
           <td class="text-end">
@@ -776,11 +1203,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67721.46" data-desconto="47.51" data-tipo="Apartamento">
+        <tr data-preco="67721.46" data-desconto="47.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.51" data-sort-preco="67721.46" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705421604/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 404, TORRE 19">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 404, TORRE 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705421604/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770542160421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705421604/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 404, TORRE 19">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 404, TORRE 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -795,11 +1232,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75375.10" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="75375.10" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="75375.10" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704673111/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 301, TORRE 21">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 301, TORRE 21</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704673111/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770467311121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704673111/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 301, TORRE 21">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 301, TORRE 21</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -814,11 +1261,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78525.22" data-desconto="45.85" data-tipo="Apartamento">
+        <tr data-preco="78525.22" data-desconto="45.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.85" data-sort-preco="78525.22" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703791706/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 01">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703791706/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770379170621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703791706/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 01">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TORRE 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -833,11 +1290,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78525.22" data-desconto="45.85" data-tipo="Apartamento">
+        <tr data-preco="78525.22" data-desconto="45.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.85" data-sort-preco="78525.22" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703892855/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 01">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703892855/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770389285521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703892855/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 01">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 304, TORRE 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -852,11 +1319,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78525.22" data-desconto="45.85" data-tipo="Apartamento">
+        <tr data-preco="78525.22" data-desconto="45.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.85" data-sort-preco="78525.22" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704709167/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 27">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 27</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704709167/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770470916721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704709167/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 27">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 204, TORRE 27</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -871,11 +1348,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78525.22" data-desconto="45.85" data-tipo="Apartamento">
+        <tr data-preco="78525.22" data-desconto="45.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.85" data-sort-preco="78525.22" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705273770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 303, TORRE 19">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 303, TORRE 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705273770/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770527377021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705273770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 303, TORRE 19">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 303, TORRE 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,9%</span></td>
           <td class="text-end">
@@ -890,11 +1377,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68071.43" data-desconto="45.55" data-tipo="Apartamento">
+        <tr data-preco="68071.43" data-desconto="45.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.55" data-sort-preco="68071.43" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703370603/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 201, TORRE 05">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 201, TORRE 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703370603/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770337060321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703370603/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 201, TORRE 05">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 201, TORRE 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -909,11 +1406,21 @@
           </td>
         </tr>
         
-        <tr data-preco="124635.56" data-desconto="45.12" data-tipo="Apartamento">
+        <tr data-preco="124635.56" data-desconto="45.12" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.12" data-sort-preco="124635.56" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703320282/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 201, TORRE 16">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 201, TORRE 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703320282/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770332028221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703320282/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 201, TORRE 16">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 201, TORRE 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,1%</span></td>
           <td class="text-end">
@@ -928,11 +1435,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69338.98" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="69338.98" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="69338.98" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787707267998/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 404, TORRE 18">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 404, TORRE 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787707267998/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770726799821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787707267998/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 404, TORRE 18">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 404, TORRE 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -947,11 +1464,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73741.47" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="73741.47" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="73741.47" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704446409/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 401, TORRE 16">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 401, TORRE 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704446409/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770444640921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787704446409/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 401, TORRE 16">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 401, TORRE 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -966,11 +1493,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="78201.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703895366/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 103, BL 13">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 103, BL 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703895366/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770389536621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703895366/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 103, BL 13">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 103, BL 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -985,11 +1522,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="78201.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706174538/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 06 TIPO 1">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 06 TIPO 1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706174538/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770617453821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706174538/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 06 TIPO 1">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, TORRE 06 TIPO 1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1004,11 +1551,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79360.41" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="79360.41" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="79360.41" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703369451/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, 4º PAV TORRE 05 TIPO 01">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, 4º PAV TORRE 05 TIPO 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703369451/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770336945121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787703369451/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, 4º PAV TORRE 05 TIPO 01">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, 4º PAV TORRE 05 TIPO 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1023,11 +1580,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79360.41" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="79360.41" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="79360.41" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705271769/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, 403 09TORRE 09">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, 403 09TORRE 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705271769/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770527176921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705271769/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, 403 09TORRE 09">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 403, 403 09TORRE 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1042,11 +1609,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79360.41" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="79360.41" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="79360.41" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705801865/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 303, TR05">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 303, TR05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705801865/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770580186521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705801865/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 303, TR05">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 303, TR05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1061,11 +1638,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100329.23" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100329.23" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100329.23" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705498410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. 0, Apto 201, TORRE 03">RUA VICTOR EMANUEL CICARINO, N. 0, Apto 201, TORRE 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705498410/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770549841021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787705498410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. 0, Apto 201, TORRE 03">RUA VICTOR EMANUEL CICARINO, N. 0, Apto 201, TORRE 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1080,11 +1667,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87908.08" data-desconto="38.96" data-tipo="Apartamento">
+        <tr data-preco="87908.08" data-desconto="38.96" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.96" data-sort-preco="87908.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-1787700194156/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 202, TORRE 07">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 202, TORRE 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-1787700194156/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770019415621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-1787700194156/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 202, TORRE 07">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 202, TORRE 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,0%</span></td>
           <td class="text-end">
@@ -1099,11 +1696,21 @@
           </td>
         </tr>
         
-        <tr data-preco="397046.81" data-desconto="36.27" data-tipo="Casa">
+        <tr data-preco="397046.81" data-desconto="36.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="36.27" data-sort-preco="397046.81" data-sort-financiamento="1">
           <td>
-            <a href="/rj/itaguai/weda/casa-3-quartos-area-273m-1444416133269/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 273 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA THIERES TEIXEIRA LEITE, N. S/N, QD 69, LT 18">RUA THIERES TEIXEIRA LEITE, N. S/N, QD 69, LT 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/casa-3-quartos-area-273m-1444416133269/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441613326921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/casa-3-quartos-area-273m-1444416133269/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 273 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA THIERES TEIXEIRA LEITE, N. S/N, QD 69, LT 18">RUA THIERES TEIXEIRA LEITE, N. S/N, QD 69, LT 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-36,3%</span></td>
           <td class="text-end">
@@ -1118,11 +1725,21 @@
           </td>
         </tr>
         
-        <tr data-preco="137933.62" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="137933.62" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="137933.62" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706151805/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TR 20">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TR 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706151805/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770615180521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-47m-8787706151805/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TR 20">RUA VICTOR EMANUEL CICARINO, N. SN, Apto 104, TR 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1137,11 +1754,21 @@
           </td>
         </tr>
         
-        <tr data-preco="157625.53" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="157625.53" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="157625.53" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-54m-8787708049021/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. 1997, Apto 404, TORRE15 183">RUA VICTOR EMANUEL CICARINO, N. 1997, Apto 404, TORRE15 183</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/apartamento-2-quartos-area-54m-8787708049021/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770804902121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/apartamento-2-quartos-area-54m-8787708049021/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. 1997, Apto 404, TORRE15 183">RUA VICTOR EMANUEL CICARINO, N. 1997, Apto 404, TORRE15 183</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1156,11 +1783,21 @@
           </td>
         </tr>
         
-        <tr data-preco="838827.60" data-desconto="0.00" data-tipo="Terreno">
+        <tr data-preco="838827.60" data-desconto="0.00" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="0.00" data-sort-preco="838827.60" data-sort-financiamento="0">
           <td>
-            <a href="/rj/itaguai/weda/terreno-area-5000m-1444418676693/" class="fw-bold text-decoration-none text-dark d-block">Terreno (5000 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICTOR EMANUEL CICARINO, N. 728,">RUA VICTOR EMANUEL CICARINO, N. 728,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/itaguai/weda/terreno-area-5000m-1444418676693/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441867669321.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/itaguai/weda/terreno-area-5000m-1444418676693/" class="fw-bold text-decoration-none text-dark d-block">Terreno (5000 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICTOR EMANUEL CICARINO, N. 728,">RUA VICTOR EMANUEL CICARINO, N. 728,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1192,18 +1829,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1228,5 +1892,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

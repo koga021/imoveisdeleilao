@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em CAMPO GRANDE - MS com até 60,8% de Desconto (188 imóveis)</title>
   <meta name="description" content="Veja 188 imóveis da Caixa em CAMPO GRANDE/MS em 77 bairros. Preços a partir de R$ 57.050,29 e desconto médio de 19,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Mato Grosso do Sul (MS)", "item": "https://imoveisparaleilao.com.br/ms/"}, {"@type": "ListItem", "position": 3, "name": "CAMPO GRANDE", "item": "https://imoveisparaleilao.com.br/ms/campo-grande/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,8% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/jardim-colorado/casa-area-90m-8444416627715/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441662771521.jpg" alt="Casa em JARDIM COLORADO, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-56,8% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/jardim-centenario/casa-1-quartos-area-55m-8444406667722/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440666772221.jpg" alt="Casa em JARDIM CENTENARIO, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-53,8% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/loteamento-rancho-alegre-ii/casa-2-quartos-area-59m-8444410354466/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441035446621.jpg" alt="Casa em LOTEAMENTO RANCHO ALEGRE II, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,7% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/varandas-do-campo/apartamento-2-quartos-area-43m-8555516375760/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551637576021.jpg" alt="Apartamento em VARANDAS DO CAMPO, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,6% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/caioba/casa-4-quartos-area-110m-1444418876650/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441887665021.jpg" alt="Casa em CAIOBA, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,0% OFF</span>
         </div>
+        
+        <a href="/ms/campo-grande/portal-caioba/casa-area-70m-8444400602165/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440060216521.jpg" alt="Casa em PORTAL CAIOBA, CAMPO GRANDE/MS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPO GRANDE / MS</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="VARANDAS DO CAMPO" data-sort-total="34" data-sort-desconto="50.70" data-sort-preco="57050.29">
           <td class="fw-bold">
             <a href="/ms/campo-grande/varandas-do-campo/" class="text-decoration-none text-dark">VARANDAS DO CAMPO</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOS ANGELES" data-sort-total="10" data-sort-desconto="40.75" data-sort-preco="107259.62">
           <td class="fw-bold">
             <a href="/ms/campo-grande/los-angeles/" class="text-decoration-none text-dark">LOS ANGELES</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CENTENARIO" data-sort-total="7" data-sort-desconto="56.83" data-sort-preco="85488.44">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-centenario/" class="text-decoration-none text-dark">JARDIM CENTENARIO</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAO CONRADO" data-sort-total="7" data-sort-desconto="44.37" data-sort-preco="71789.15">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-sao-conrado/" class="text-decoration-none text-dark">JARDIM SAO CONRADO</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAIOBA" data-sort-total="6" data-sort-desconto="46.58" data-sort-preco="126623.02">
           <td class="fw-bold">
             <a href="/ms/campo-grande/caioba/" class="text-decoration-none text-dark">CAIOBA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTENARIO" data-sort-total="6" data-sort-desconto="44.39" data-sort-preco="57373.12">
           <td class="fw-bold">
             <a href="/ms/campo-grande/centenario/" class="text-decoration-none text-dark">CENTENARIO</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CORONEL ANTONINO" data-sort-total="6" data-sort-desconto="39.56" data-sort-preco="114838.57">
           <td class="fw-bold">
             <a href="/ms/campo-grande/coronel-antonino/" class="text-decoration-none text-dark">CORONEL ANTONINO</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PARATI" data-sort-total="4" data-sort-desconto="39.56" data-sort-preco="132970.97">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-parati/" class="text-decoration-none text-dark">JARDIM PARATI</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PAULO COELHO MACHADO" data-sort-total="4" data-sort-desconto="0.00" data-sort-preco="117468.96">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-paulo-coelho-machado/" class="text-decoration-none text-dark">JARDIM PAULO COELHO MACHADO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL DOS GIRASSOIS" data-sort-total="4" data-sort-desconto="39.56" data-sort-preco="119673.87">
           <td class="fw-bold">
             <a href="/ms/campo-grande/parque-residencial-dos-girassois/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL DOS GIRASSOIS</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO CONRADO" data-sort-total="4" data-sort-desconto="39.56" data-sort-preco="127531.25">
           <td class="fw-bold">
             <a href="/ms/campo-grande/sao-conrado/" class="text-decoration-none text-dark">SAO CONRADO</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA NOVA CAMPO GRANDE" data-sort-total="4" data-sort-desconto="40.75" data-sort-preco="106667.03">
           <td class="fw-bold">
             <a href="/ms/campo-grande/vila-nova-campo-grande/" class="text-decoration-none text-dark">VILA NOVA CAMPO GRANDE</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AERO RANCHO" data-sort-total="3" data-sort-desconto="39.61" data-sort-preco="104488.19">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-aero-rancho/" class="text-decoration-none text-dark">JARDIM AERO RANCHO</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ANACHE" data-sort-total="3" data-sort-desconto="40.75" data-sort-preco="106667.03">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-anache/" class="text-decoration-none text-dark">JARDIM ANACHE</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOROESTE" data-sort-total="3" data-sort-desconto="45.19" data-sort-preco="86059.54">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-noroeste/" class="text-decoration-none text-dark">JARDIM NOROESTE</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORADA DO SOSSEGO" data-sort-total="3" data-sort-desconto="0.00" data-sort-preco="208268.39">
           <td class="fw-bold">
             <a href="/ms/campo-grande/morada-do-sossego/" class="text-decoration-none text-dark">MORADA DO SOSSEGO</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PIONEIROS" data-sort-total="3" data-sort-desconto="36.27" data-sort-preco="165000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/pioneiros/" class="text-decoration-none text-dark">PIONEIROS</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTAL CAIOBA" data-sort-total="3" data-sort-desconto="45.96" data-sort-preco="97272.69">
           <td class="fw-bold">
             <a href="/ms/campo-grande/portal-caioba/" class="text-decoration-none text-dark">PORTAL CAIOBA</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="142989.23">
           <td class="fw-bold">
             <a href="/ms/campo-grande/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO OESTE" data-sort-total="2" data-sort-desconto="42.68" data-sort-preco="65921.81">
           <td class="fw-bold">
             <a href="/ms/campo-grande/centro-oeste/" class="text-decoration-none text-dark">CENTRO OESTE</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CENTRO OESTE" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="156000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-centro-oeste/" class="text-decoration-none text-dark">JARDIM CENTRO OESTE</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM COLUMBIA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="173000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-columbia/" class="text-decoration-none text-dark">JARDIM COLUMBIA</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM MONTE ALEGRE" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-monte-alegre/" class="text-decoration-none text-dark">JARDIM MONTE ALEGRE</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NHANHA" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="86063.06">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-nhanha/" class="text-decoration-none text-dark">JARDIM NHANHA</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SANTA EMILIA" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="118465.05">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-santa-emilia/" class="text-decoration-none text-dark">JARDIM SANTA EMILIA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM UIRAPURU" data-sort-total="2" data-sort-desconto="40.75" data-sort-preco="96592.92">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-uirapuru/" class="text-decoration-none text-dark">JARDIM UIRAPURU</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARATI" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="114838.57">
           <td class="fw-bold">
             <a href="/ms/campo-grande/parati/" class="text-decoration-none text-dark">PARATI</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL FIGUEIRAS DO PARQUE" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="217948.13">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residencial-figueiras-do-parque/" class="text-decoration-none text-dark">RESIDENCIAL FIGUEIRAS DO PARQUE</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL NOVO SEMINARIO" data-sort-total="2" data-sort-desconto="13.59" data-sort-preco="171111.04">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residencial-novo-seminario/" class="text-decoration-none text-dark">RESIDENCIAL NOVO SEMINARIO</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL RAMEZ TEBET" data-sort-total="2" data-sort-desconto="42.68" data-sort-preco="71654.14">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residencial-ramez-tebet/" class="text-decoration-none text-dark">RESIDENCIAL RAMEZ TEBET</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RITA VIEIRA" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="128135.66">
           <td class="fw-bold">
             <a href="/ms/campo-grande/rita-vieira/" class="text-decoration-none text-dark">RITA VIEIRA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TIRADENTES" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="171445.26">
           <td class="fw-bold">
             <a href="/ms/campo-grande/tiradentes/" class="text-decoration-none text-dark">TIRADENTES</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA NOGUEIRA" data-sort-total="2" data-sort-desconto="38.24" data-sort-preco="108080.77">
           <td class="fw-bold">
             <a href="/ms/campo-grande/vila-nogueira/" class="text-decoration-none text-dark">VILA NOGUEIRA</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AGUA LIMPA PARK" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="293164.58">
           <td class="fw-bold">
             <a href="/ms/campo-grande/agua-limpa-park/" class="text-decoration-none text-dark">AGUA LIMPA PARK</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AMAMBAI" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="681926.30">
           <td class="fw-bold">
             <a href="/ms/campo-grande/amambai/" class="text-decoration-none text-dark">AMAMBAI</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARRA DA TIJUCA II" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="107852.22">
           <td class="fw-bold">
             <a href="/ms/campo-grande/barra-da-tijuca-ii/" class="text-decoration-none text-dark">BARRA DA TIJUCA II</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CARANDA BOSQUE" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="407881.15">
           <td class="fw-bold">
             <a href="/ms/campo-grande/caranda-bosque/" class="text-decoration-none text-dark">CARANDA BOSQUE</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COLINAS DE CAMPO GRANDE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="260000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/colinas-de-campo-grande/" class="text-decoration-none text-dark">COLINAS DE CAMPO GRANDE</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONJUNTO AERO RANCHO" data-sort-total="1" data-sort-desconto="37.06" data-sort-preco="127143.51">
           <td class="fw-bold">
             <a href="/ms/campo-grande/conjunto-aero-rancho/" class="text-decoration-none text-dark">CONJUNTO AERO RANCHO</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONJUNTO RESIDENCIAL BOTAFOGO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="144000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/conjunto-residencial-botafogo/" class="text-decoration-none text-dark">CONJUNTO RESIDENCIAL BOTAFOGO</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COOPHAVILA II" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="268274.50">
           <td class="fw-bold">
             <a href="/ms/campo-grande/coophavila-ii/" class="text-decoration-none text-dark">COOPHAVILA II</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FLOR DE LIZ" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="128000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/flor-de-liz/" class="text-decoration-none text-dark">FLOR DE LIZ</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GUANANDI" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="233000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/guanandi/" class="text-decoration-none text-dark">GUANANDI</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CAMPO NOBRE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="128509.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-campo-nobre/" class="text-decoration-none text-dark">JARDIM CAMPO NOBRE</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CARIOCA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="94222.54">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-carioca/" class="text-decoration-none text-dark">JARDIM CARIOCA</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM COLORADO" data-sort-total="1" data-sort-desconto="60.83" data-sort-preco="73237.36">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-colorado/" class="text-decoration-none text-dark">JARDIM COLORADO</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM INAPOLIS" data-sort-total="1" data-sort-desconto="42.23" data-sort-preco="96489.21">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-inapolis/" class="text-decoration-none text-dark">JARDIM INAPOLIS</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM MONTEREY" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="113629.74">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-monterey/" class="text-decoration-none text-dark">JARDIM MONTEREY</a>
           </td>
@@ -1104,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM MONTEVIDEU" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="248552.58">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-montevideu/" class="text-decoration-none text-dark">JARDIM MONTEVIDEU</a>
           </td>
@@ -1118,7 +1355,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PENFIGO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="169637.05">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-penfigo/" class="text-decoration-none text-dark">JARDIM PENFIGO</a>
           </td>
@@ -1132,7 +1369,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAYONARA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="183161.56">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-sayonara/" class="text-decoration-none text-dark">JARDIM SAYONARA</a>
           </td>
@@ -1146,7 +1383,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM TIJUCA" data-sort-total="1" data-sort-desconto="26.40" data-sort-preco="268673.50">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-tijuca/" class="text-decoration-none text-dark">JARDIM TIJUCA</a>
           </td>
@@ -1160,7 +1397,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM TV MORENA" data-sort-total="1" data-sort-desconto="41.05" data-sort-preco="828859.11">
           <td class="fw-bold">
             <a href="/ms/campo-grande/jardim-tv-morena/" class="text-decoration-none text-dark">JARDIM TV MORENA</a>
           </td>
@@ -1174,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT VARANDASDO CAMPO" data-sort-total="1" data-sort-desconto="42.68" data-sort-preco="70507.67">
           <td class="fw-bold">
             <a href="/ms/campo-grande/lot-varandasdo-campo/" class="text-decoration-none text-dark">LOT VARANDASDO CAMPO</a>
           </td>
@@ -1188,7 +1425,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO RANCHO ALEGRE II" data-sort-total="1" data-sort-desconto="53.79" data-sort-preco="89751.24">
           <td class="fw-bold">
             <a href="/ms/campo-grande/loteamento-rancho-alegre-ii/" class="text-decoration-none text-dark">LOTEAMENTO RANCHO ALEGRE II</a>
           </td>
@@ -1202,7 +1439,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO VESPASIANO MARTINS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="190000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/loteamento-vespasiano-martins/" class="text-decoration-none text-dark">LOTEAMENTO VESPASIANO MARTINS</a>
           </td>
@@ -1216,7 +1453,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MATA DO SEGREDO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="139015.11">
           <td class="fw-bold">
             <a href="/ms/campo-grande/mata-do-segredo/" class="text-decoration-none text-dark">MATA DO SEGREDO</a>
           </td>
@@ -1230,7 +1467,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOROESTE" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="258112.29">
           <td class="fw-bold">
             <a href="/ms/campo-grande/noroeste/" class="text-decoration-none text-dark">NOROESTE</a>
           </td>
@@ -1244,7 +1481,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA LIMA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="100148.49">
           <td class="fw-bold">
             <a href="/ms/campo-grande/nova-lima/" class="text-decoration-none text-dark">NOVA LIMA</a>
           </td>
@@ -1258,7 +1495,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NUCLEO INDUSTRIAL" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="75305.50">
           <td class="fw-bold">
             <a href="/ms/campo-grande/nucleo-industrial/" class="text-decoration-none text-dark">NUCLEO INDUSTRIAL</a>
           </td>
@@ -1272,7 +1509,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL DAMHA IV" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="3481580.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/parque-residencial-damha-iv/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL DAMHA IV</a>
           </td>
@@ -1286,7 +1523,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PIRATININGA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="169000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/piratininga/" class="text-decoration-none text-dark">PIRATININGA</a>
           </td>
@@ -1300,7 +1537,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTAL CAIOBA II" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="73567.68">
           <td class="fw-bold">
             <a href="/ms/campo-grande/portal-caioba-ii/" class="text-decoration-none text-dark">PORTAL CAIOBA II</a>
           </td>
@@ -1314,7 +1551,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDECIAL NELSON TRAD" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="79939.69">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residecial-nelson-trad/" class="text-decoration-none text-dark">RESIDECIAL NELSON TRAD</a>
           </td>
@@ -1328,7 +1565,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL GAMA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="97185.51">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residencial-gama/" class="text-decoration-none text-dark">RESIDENCIAL GAMA</a>
           </td>
@@ -1342,7 +1579,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL OLIVEIRA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="245959.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residencial-oliveira/" class="text-decoration-none text-dark">RESIDENCIAL OLIVEIRA</a>
           </td>
@@ -1356,7 +1593,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL TERRA DOS PEQUIS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="173786.91">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residencial-terra-dos-pequis/" class="text-decoration-none text-dark">RESIDENCIAL TERRA DOS PEQUIS</a>
           </td>
@@ -1370,7 +1607,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL TERRA MORENA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="170000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residencial-terra-morena/" class="text-decoration-none text-dark">RESIDENCIAL TERRA MORENA</a>
           </td>
@@ -1384,7 +1621,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL TOLENTINO" data-sort-total="1" data-sort-desconto="15.74" data-sort-preco="187064.50">
           <td class="fw-bold">
             <a href="/ms/campo-grande/residencial-tolentino/" class="text-decoration-none text-dark">RESIDENCIAL TOLENTINO</a>
           </td>
@@ -1398,7 +1635,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTO AMARO" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="154300.73">
           <td class="fw-bold">
             <a href="/ms/campo-grande/santo-amaro/" class="text-decoration-none text-dark">SANTO AMARO</a>
           </td>
@@ -1412,7 +1649,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO FRANCISCO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="1130000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/sao-francisco/" class="text-decoration-none text-dark">SAO FRANCISCO</a>
           </td>
@@ -1426,7 +1663,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA CIDADE MORENA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="100741.08">
           <td class="fw-bold">
             <a href="/ms/campo-grande/vila-cidade-morena/" class="text-decoration-none text-dark">VILA CIDADE MORENA</a>
           </td>
@@ -1440,7 +1677,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA FERNANDA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="133575.38">
           <td class="fw-bold">
             <a href="/ms/campo-grande/vila-fernanda/" class="text-decoration-none text-dark">VILA FERNANDA</a>
           </td>
@@ -1454,7 +1691,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MARGARIDA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="690000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/vila-margarida/" class="text-decoration-none text-dark">VILA MARGARIDA</a>
           </td>
@@ -1468,7 +1705,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA NASSER" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="230000.00">
           <td class="fw-bold">
             <a href="/ms/campo-grande/vila-nasser/" class="text-decoration-none text-dark">VILA NASSER</a>
           </td>
@@ -1482,7 +1719,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA NHANHÁ" data-sort-total="1" data-sort-desconto="45.12" data-sort-preco="126227.12">
           <td class="fw-bold">
             <a href="/ms/campo-grande/vila-nhanha/" class="text-decoration-none text-dark">VILA NHANHÁ</a>
           </td>
@@ -1496,7 +1733,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA SAO JORGE DA LAGOA" data-sort-total="1" data-sort-desconto="43.37" data-sort-preco="135931.59">
           <td class="fw-bold">
             <a href="/ms/campo-grande/vila-sao-jorge-da-lagoa/" class="text-decoration-none text-dark">VILA SAO JORGE DA LAGOA</a>
           </td>
@@ -1544,5 +1781,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro LOTEAMENTO RAQUEL PIMENTEL, LUZIANIA/GO - Até 68,9% OFF</title>
   <meta name="description" content="Lista completa com 51 imóveis da Caixa no bairro LOTEAMENTO RAQUEL PIMENTEL em LUZIANIA/GO. Preços a partir de R$ 45.907,51 e descontos de até 68,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "LUZIANIA", "item": "https://imoveisparaleilao.com.br/go/luziania/"}, {"@type": "ListItem", "position": 4, "name": "LOTEAMENTO RAQUEL PIMENTEL", "item": "https://imoveisparaleilao.com.br/go/luziania/loteamento-raquel-pimentel/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-68,9% OFF</span>
         </div>
+        
+        <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706822351/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770682235121.jpg" alt="Apartamento em LOTEAMENTO RAQUEL PIMENTEL, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-66,0% OFF</span>
         </div>
+        
+        <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787702703692/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770270369221.jpg" alt="Apartamento em LOTEAMENTO RAQUEL PIMENTEL, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-64,1% OFF</span>
         </div>
+        
+        <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703768160/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770376816021.jpg" alt="Apartamento em LOTEAMENTO RAQUEL PIMENTEL, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-64,1% OFF</span>
         </div>
+        
+        <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706720079/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770672007921.jpg" alt="Apartamento em LOTEAMENTO RAQUEL PIMENTEL, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-62,0% OFF</span>
         </div>
+        
+        <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707227708/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770722770821.jpg" alt="Apartamento em LOTEAMENTO RAQUEL PIMENTEL, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-61,8% OFF</span>
         </div>
+        
+        <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707009670/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770700967021.jpg" alt="Apartamento em LOTEAMENTO RAQUEL PIMENTEL, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em LOTEAMENTO RAQUEL PIMENTEL (51)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em LOTEAMENTO RAQUEL PIMENTEL
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">51</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,55 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (51)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (51)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="52287.27" data-desconto="68.88" data-tipo="Apartamento">
+        <tr data-preco="52287.27" data-desconto="68.88" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="68.88" data-sort-preco="52287.27" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706822351/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP5, N. SN, Apto 303, BL D, QD 11, LT 01">RUA RP5, N. SN, Apto 303, BL D, QD 11, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706822351/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770682235121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706822351/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP5, N. SN, Apto 303, BL D, QD 11, LT 01">RUA RP5, N. SN, Apto 303, BL D, QD 11, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,9%</span></td>
           <td class="text-end">
@@ -453,11 +708,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56361.60" data-desconto="66.05" data-tipo="Apartamento">
+        <tr data-preco="56361.60" data-desconto="66.05" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="66.05" data-sort-preco="56361.60" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787702703692/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 401, BL B, QD 12, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 401, BL B, QD 12, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787702703692/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770270369221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787702703692/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 401, BL B, QD 12, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 401, BL B, QD 12, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-66,0%</span></td>
           <td class="text-end">
@@ -472,11 +737,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46691.15" data-desconto="64.09" data-tipo="Apartamento">
+        <tr data-preco="46691.15" data-desconto="64.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="64.09" data-sort-preco="46691.15" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703768160/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="LOTE 01 QD 12, N. S/N, Apto 103, RUA RP3, TÉRREO BL D">LOTE 01 QD 12, N. S/N, Apto 103, RUA RP3, TÉRREO BL D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703768160/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770376816021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703768160/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="LOTE 01 QD 12, N. S/N, Apto 103, RUA RP3, TÉRREO BL D">LOTE 01 QD 12, N. S/N, Apto 103, RUA RP3, TÉRREO BL D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-64,1%</span></td>
           <td class="text-end">
@@ -491,11 +766,21 @@
           </td>
         </tr>
         
-        <tr data-preco="48674.88" data-desconto="64.09" data-tipo="Apartamento">
+        <tr data-preco="48674.88" data-desconto="64.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="64.09" data-sort-preco="48674.88" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706720079/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP5, N. SN, Apto 103, BL C, QD 11, LT 01">RUA RP5, N. SN, Apto 103, BL C, QD 11, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706720079/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770672007921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706720079/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP5, N. SN, Apto 103, BL C, QD 11, LT 01">RUA RP5, N. SN, Apto 103, BL C, QD 11, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-64,1%</span></td>
           <td class="text-end">
@@ -510,11 +795,21 @@
           </td>
         </tr>
         
-        <tr data-preco="53277.13" data-desconto="61.95" data-tipo="Apartamento">
+        <tr data-preco="53277.13" data-desconto="61.95" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="61.95" data-sort-preco="53277.13" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707227708/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP4, N. SN, Apto 403, BL E - 3° PAV - QD 09-LT01">RUA RP4, N. SN, Apto 403, BL E - 3° PAV - QD 09-LT01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707227708/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770722770821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707227708/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP4, N. SN, Apto 403, BL E - 3° PAV - QD 09-LT01">RUA RP4, N. SN, Apto 403, BL E - 3° PAV - QD 09-LT01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-62,0%</span></td>
           <td class="text-end">
@@ -529,11 +824,21 @@
           </td>
         </tr>
         
-        <tr data-preco="45907.51" data-desconto="61.75" data-tipo="Apartamento">
+        <tr data-preco="45907.51" data-desconto="61.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="61.75" data-sort-preco="45907.51" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707009670/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP3, N. SN, Apto 203, BL B, LT 01, QD 11">RUA RP3, N. SN, Apto 203, BL B, LT 01, QD 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707009670/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770700967021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707009670/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP3, N. SN, Apto 203, BL B, LT 01, QD 11">RUA RP3, N. SN, Apto 203, BL B, LT 01, QD 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,8%</span></td>
           <td class="text-end">
@@ -548,11 +853,21 @@
           </td>
         </tr>
         
-        <tr data-preco="47782.07" data-desconto="61.75" data-tipo="Apartamento">
+        <tr data-preco="47782.07" data-desconto="61.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="61.75" data-sort-preco="47782.07" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707466664/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="LOTE 01, QUADRA 12, N. S/N, Apto 102, RUA RP3, BLOCO B">LOTE 01, QUADRA 12, N. S/N, Apto 102, RUA RP3, BLOCO B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707466664/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770746666421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707466664/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="LOTE 01, QUADRA 12, N. S/N, Apto 102, RUA RP3, BLOCO B">LOTE 01, QUADRA 12, N. S/N, Apto 102, RUA RP3, BLOCO B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,8%</span></td>
           <td class="text-end">
@@ -567,11 +882,21 @@
           </td>
         </tr>
         
-        <tr data-preco="50282.78" data-desconto="61.33" data-tipo="Apartamento">
+        <tr data-preco="50282.78" data-desconto="61.33" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="61.33" data-sort-preco="50282.78" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708304978/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP4, N. SN, Apto 202, BL H, QD 09, LT 01">RUA RP4, N. SN, Apto 202, BL H, QD 09, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708304978/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770830497821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708304978/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP4, N. SN, Apto 202, BL H, QD 09, LT 01">RUA RP4, N. SN, Apto 202, BL H, QD 09, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,3%</span></td>
           <td class="text-end">
@@ -586,11 +911,21 @@
           </td>
         </tr>
         
-        <tr data-preco="51984.66" data-desconto="61.33" data-tipo="Apartamento">
+        <tr data-preco="51984.66" data-desconto="61.33" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="61.33" data-sort-preco="51984.66" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705631269/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 401, PV 03 BL A QD 09 LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 401, PV 03 BL A QD 09 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705631269/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770563126921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705631269/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 401, PV 03 BL A QD 09 LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 401, PV 03 BL A QD 09 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,3%</span></td>
           <td class="text-end">
@@ -605,11 +940,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46727.29" data-desconto="59.02" data-tipo="Apartamento">
+        <tr data-preco="46727.29" data-desconto="59.02" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="59.02" data-sort-preco="46727.29" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707222374/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP4, N. SN, Apto 401, QD 09 BL G LT 01">RUA RP4, N. SN, Apto 401, QD 09 BL G LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707222374/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770722237421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707222374/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP4, N. SN, Apto 401, QD 09 BL G LT 01">RUA RP4, N. SN, Apto 401, QD 09 BL G LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,0%</span></td>
           <td class="text-end">
@@ -624,11 +969,21 @@
           </td>
         </tr>
         
-        <tr data-preco="51503.86" data-desconto="56.28" data-tipo="Apartamento">
+        <tr data-preco="51503.86" data-desconto="56.28" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="56.28" data-sort-preco="51503.86" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705746651/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 301, BL D, QD 09, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 301, BL D, QD 09, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705746651/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770574665121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705746651/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 301, BL D, QD 09, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 301, BL D, QD 09, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,3%</span></td>
           <td class="text-end">
@@ -643,11 +998,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54722.85" data-desconto="53.55" data-tipo="Apartamento">
+        <tr data-preco="54722.85" data-desconto="53.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.55" data-sort-preco="54722.85" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703710927/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 303, BL F, QD13, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 303, BL F, QD13, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703710927/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770371092721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703710927/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 303, BL F, QD13, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 303, BL F, QD13, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,5%</span></td>
           <td class="text-end">
@@ -662,11 +1027,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54722.85" data-desconto="53.55" data-tipo="Apartamento">
+        <tr data-preco="54722.85" data-desconto="53.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.55" data-sort-preco="54722.85" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703734737/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL E, QD13, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL E, QD13, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703734737/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770373473721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703734737/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL E, QD13, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL E, QD13, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,5%</span></td>
           <td class="text-end">
@@ -681,11 +1056,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54722.85" data-desconto="53.55" data-tipo="Apartamento">
+        <tr data-preco="54722.85" data-desconto="53.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.55" data-sort-preco="54722.85" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703916371/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 202, BL C, QD 12, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 202, BL C, QD 12, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703916371/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770391637121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703916371/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 202, BL C, QD 12, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 202, BL C, QD 12, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,5%</span></td>
           <td class="text-end">
@@ -700,11 +1085,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54722.85" data-desconto="53.55" data-tipo="Apartamento">
+        <tr data-preco="54722.85" data-desconto="53.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.55" data-sort-preco="54722.85" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705853091/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL D, QD 07, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL D, QD 07, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705853091/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770585309121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705853091/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL D, QD 07, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL D, QD 07, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,5%</span></td>
           <td class="text-end">
@@ -719,11 +1114,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60587.99" data-desconto="53.04" data-tipo="Apartamento">
+        <tr data-preco="60587.99" data-desconto="53.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.04" data-sort-preco="60587.99" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706114225/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP4, N. SN, Apto 302, BL D, QD 09, LT 01">RUA RP4, N. SN, Apto 302, BL D, QD 09, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706114225/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770611422521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706114225/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP4, N. SN, Apto 302, BL D, QD 09, LT 01">RUA RP4, N. SN, Apto 302, BL D, QD 09, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -738,11 +1143,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56332.35" data-desconto="52.18" data-tipo="Apartamento">
+        <tr data-preco="56332.35" data-desconto="52.18" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.18" data-sort-preco="56332.35" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429664070/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL E, QD 04, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL E, QD 04, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429664070/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442966407021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429664070/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL E, QD 04, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL E, QD 04, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,2%</span></td>
           <td class="text-end">
@@ -757,11 +1172,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56332.35" data-desconto="52.18" data-tipo="Apartamento">
+        <tr data-preco="56332.35" data-desconto="52.18" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.18" data-sort-preco="56332.35" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705991486/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 402, BL B, QD13, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 402, BL B, QD13, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705991486/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770599148621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705991486/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 402, BL B, QD13, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 402, BL B, QD13, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,2%</span></td>
           <td class="text-end">
@@ -776,11 +1201,21 @@
           </td>
         </tr>
         
-        <tr data-preco="53926.39" data-desconto="50.98" data-tipo="Apartamento">
+        <tr data-preco="53926.39" data-desconto="50.98" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.98" data-sort-preco="53926.39" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707044530/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 9, N. SN, Apto 302, BL A, QD 14, LT 01">RUA 9, N. SN, Apto 302, BL A, QD 14, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707044530/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770704453021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707044530/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 9, N. SN, Apto 302, BL A, QD 14, LT 01">RUA 9, N. SN, Apto 302, BL A, QD 14, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,0%</span></td>
           <td class="text-end">
@@ -795,11 +1230,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56564.62" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="56564.62" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="56564.62" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707150152/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP5, N. SN, Apto 303, BL E, QD 11, LT 01">RUA RP5, N. SN, Apto 303, BL E, QD 11, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707150152/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770715015221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707150152/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP5, N. SN, Apto 303, BL E, QD 11, LT 01">RUA RP5, N. SN, Apto 303, BL E, QD 11, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -814,11 +1259,21 @@
           </td>
         </tr>
         
-        <tr data-preco="57941.84" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="57941.84" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="57941.84" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703272857/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 201, BL D, QD 12, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 201, BL D, QD 12, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703272857/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770327285721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703272857/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 201, BL D, QD 12, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 201, BL D, QD 12, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -833,11 +1288,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Apartamento">
+        <tr data-preco="59023.95" data-desconto="50.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.82" data-sort-preco="59023.95" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707210821/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP4, N. SN, Apto 302, BL E, QD 09, LT 01">RUA RP4, N. SN, Apto 302, BL E, QD 09, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707210821/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770721082121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707210821/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP4, N. SN, Apto 302, BL E, QD 09, LT 01">RUA RP4, N. SN, Apto 302, BL E, QD 09, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -852,11 +1317,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72743.78" data-desconto="48.78" data-tipo="Apartamento">
+        <tr data-preco="72743.78" data-desconto="48.78" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.78" data-sort-preco="72743.78" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705713168/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP5, N. SN, Apto 401, BL F, QD 08, LT 01">RUA RP5, N. SN, Apto 401, BL F, QD 08, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705713168/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770571316821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705713168/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP5, N. SN, Apto 401, BL F, QD 08, LT 01">RUA RP5, N. SN, Apto 401, BL F, QD 08, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -871,11 +1346,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55542.61" data-desconto="48.58" data-tipo="Apartamento">
+        <tr data-preco="55542.61" data-desconto="48.58" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.58" data-sort-preco="55542.61" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707457290/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP5, N. SN, Apto 401, BL F, QD 11, LT 01">RUA RP5, N. SN, Apto 401, BL F, QD 11, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707457290/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770745729021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707457290/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP5, N. SN, Apto 401, BL F, QD 11, LT 01">RUA RP5, N. SN, Apto 401, BL F, QD 11, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,6%</span></td>
           <td class="text-end">
@@ -890,11 +1375,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61160.83" data-desconto="48.09" data-tipo="Apartamento">
+        <tr data-preco="61160.83" data-desconto="48.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.09" data-sort-preco="61160.83" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703486130/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 403, BLOCO C">RUA RAQUEL PIMENTEL, N. SN, Apto 403, BLOCO C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703486130/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770348613021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703486130/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 403, BLOCO C">RUA RAQUEL PIMENTEL, N. SN, Apto 403, BLOCO C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -909,11 +1404,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61160.83" data-desconto="48.09" data-tipo="Apartamento">
+        <tr data-preco="61160.83" data-desconto="48.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.09" data-sort-preco="61160.83" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706805244/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 101, BL E, QD 11, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 101, BL E, QD 11, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706805244/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770680524421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706805244/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 101, BL E, QD 11, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 101, BL E, QD 11, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -928,11 +1433,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92648.63" data-desconto="47.66" data-tipo="Apartamento">
+        <tr data-preco="92648.63" data-desconto="47.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.66" data-sort-preco="92648.63" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706942403/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 9, N. SN, Apto 302, BL H, QD13, LT 01">RUA 9, N. SN, Apto 302, BL H, QD13, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706942403/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770694240321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787706942403/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 9, N. SN, Apto 302, BL H, QD13, LT 01">RUA 9, N. SN, Apto 302, BL H, QD13, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -947,11 +1462,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60977.67" data-desconto="46.98" data-tipo="Apartamento">
+        <tr data-preco="60977.67" data-desconto="46.98" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.98" data-sort-preco="60977.67" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704136264/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 9, N. S/N, Apto 401, QD 13 BL B">RUA 9, N. S/N, Apto 401, QD 13 BL B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704136264/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770413626421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704136264/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 9, N. S/N, Apto 401, QD 13 BL B">RUA 9, N. S/N, Apto 401, QD 13 BL B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,0%</span></td>
           <td class="text-end">
@@ -966,11 +1491,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62462.34" data-desconto="46.98" data-tipo="Apartamento">
+        <tr data-preco="62462.34" data-desconto="46.98" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.98" data-sort-preco="62462.34" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704166953/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL G, LT 01, QD 13">RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL G, LT 01, QD 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704166953/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770416695321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704166953/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL G, LT 01, QD 13">RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL G, LT 01, QD 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,0%</span></td>
           <td class="text-end">
@@ -985,11 +1520,21 @@
           </td>
         </tr>
         
-        <tr data-preco="57570.51" data-desconto="46.90" data-tipo="Apartamento">
+        <tr data-preco="57570.51" data-desconto="46.90" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.90" data-sort-preco="57570.51" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700889799/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL F- 3º PAV - QD 14 - LT 01 RUA 09">RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL F- 3º PAV - QD 14 - LT 01 RUA 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700889799/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770088979921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700889799/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL F- 3º PAV - QD 14 - LT 01 RUA 09">RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL F- 3º PAV - QD 14 - LT 01 RUA 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -1004,11 +1549,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento">
+        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.72" data-sort-preco="62770.33" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700830425/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL C, QD 14, LT 01 RUA 09">RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL C, QD 14, LT 01 RUA 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700830425/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770083042521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700830425/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL C, QD 14, LT 01 RUA 09">RUA RAQUEL PIMENTEL, N. SN, Apto 403, BL C, QD 14, LT 01 RUA 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -1023,11 +1578,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento">
+        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.72" data-sort-preco="62770.33" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704383725/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 203, BL G, QD13, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 203, BL G, QD13, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704383725/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770438372521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704383725/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 203, BL G, QD13, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 203, BL G, QD13, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -1042,11 +1607,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento">
+        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.72" data-sort-preco="62770.33" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705771303/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 401, BL D, QD 09, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 401, BL D, QD 09, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705771303/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770577130321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705771303/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 401, BL D, QD 09, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 401, BL D, QD 09, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -1061,11 +1636,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento">
+        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.72" data-sort-preco="62770.33" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705927125/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL E, QD 09, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL E, QD 09, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705927125/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770592712521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705927125/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL E, QD 09, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL E, QD 09, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -1080,11 +1665,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento">
+        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.72" data-sort-preco="62770.33" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707602193/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 203, BL G, QD 11, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 203, BL G, QD 11, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707602193/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770760219321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707602193/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 203, BL G, QD 11, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 203, BL G, QD 11, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -1099,11 +1694,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento">
+        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.72" data-sort-preco="62770.33" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708229526/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL F, QD 04, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL F, QD 04, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708229526/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770822952621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708229526/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL F, QD 04, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 104, BL F, QD 04, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -1118,11 +1723,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento">
+        <tr data-preco="62770.33" data-desconto="46.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.72" data-sort-preco="62770.33" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708654642/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP5, N. SN, Apto 103, BL A, QD 08, LT 01">RUA RP5, N. SN, Apto 103, BL A, QD 08, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708654642/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770865464221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708654642/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP5, N. SN, Apto 103, BL A, QD 08, LT 01">RUA RP5, N. SN, Apto 103, BL A, QD 08, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -1137,11 +1752,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72336.72" data-desconto="46.42" data-tipo="Apartamento">
+        <tr data-preco="72336.72" data-desconto="46.42" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.42" data-sort-preco="72336.72" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429747315/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP5, N. SN, Apto 302, BL F, QD 07, LT 01">RUA RP5, N. SN, Apto 302, BL F, QD 07, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429747315/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442974731521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429747315/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP5, N. SN, Apto 302, BL F, QD 07, LT 01">RUA RP5, N. SN, Apto 302, BL F, QD 07, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,4%</span></td>
           <td class="text-end">
@@ -1156,11 +1781,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72407.21" data-desconto="46.13" data-tipo="Apartamento">
+        <tr data-preco="72407.21" data-desconto="46.13" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.13" data-sort-preco="72407.21" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429750855/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 404, BL F LT 01 QD 01">RUA RAQUEL PIMENTEL, N. SN, Apto 404, BL F LT 01 QD 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429750855/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442975085521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429750855/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 404, BL F LT 01 QD 01">RUA RAQUEL PIMENTEL, N. SN, Apto 404, BL F LT 01 QD 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,1%</span></td>
           <td class="text-end">
@@ -1175,11 +1810,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72407.21" data-desconto="46.13" data-tipo="Apartamento">
+        <tr data-preco="72407.21" data-desconto="46.13" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.13" data-sort-preco="72407.21" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429773600/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 203, QD09 BL F">RUA RAQUEL PIMENTEL, N. SN, Apto 203, QD09 BL F</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429773600/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442977360021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429773600/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 203, QD09 BL F">RUA RAQUEL PIMENTEL, N. SN, Apto 203, QD09 BL F</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,1%</span></td>
           <td class="text-end">
@@ -1194,11 +1839,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64379.83" data-desconto="45.35" data-tipo="Apartamento">
+        <tr data-preco="64379.83" data-desconto="45.35" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.35" data-sort-preco="64379.83" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705780760/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 404, BL H, QD 09, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 404, BL H, QD 09, LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705780760/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770578076021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705780760/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 404, BL H, QD 09, LT 01">RUA RAQUEL PIMENTEL, N. SN, Apto 404, BL H, QD 09, LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,4%</span></td>
           <td class="text-end">
@@ -1213,11 +1868,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74511.90" data-desconto="44.97" data-tipo="Apartamento">
+        <tr data-preco="74511.90" data-desconto="44.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.97" data-sort-preco="74511.90" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707052010/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP3, N. SN, Apto 204, BL C 01º PAV">RUA RP3, N. SN, Apto 204, BL C 01º PAV</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707052010/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770705201021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787707052010/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP3, N. SN, Apto 204, BL C 01º PAV">RUA RP3, N. SN, Apto 204, BL C 01º PAV</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -1232,11 +1897,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92691.07" data-desconto="44.83" data-tipo="Apartamento">
+        <tr data-preco="92691.07" data-desconto="44.83" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.83" data-sort-preco="92691.07" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705708636/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP4, N. SN, Apto 303, BL E">RUA RP4, N. SN, Apto 303, BL E</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705708636/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770570863621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705708636/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP4, N. SN, Apto 303, BL E">RUA RP4, N. SN, Apto 303, BL E</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -1251,11 +1926,21 @@
           </td>
         </tr>
         
-        <tr data-preco="50802.66" data-desconto="44.78" data-tipo="Apartamento">
+        <tr data-preco="50802.66" data-desconto="44.78" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.78" data-sort-preco="50802.66" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705945344/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 9, N. S/N, Apto 204, BL G, QD 13 LT 01 BL G">RUA 9, N. S/N, Apto 204, BL G, QD 13 LT 01 BL G</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705945344/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770594534421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705945344/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 9, N. S/N, Apto 204, BL G, QD 13 LT 01 BL G">RUA 9, N. S/N, Apto 204, BL G, QD 13 LT 01 BL G</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -1270,11 +1955,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65838.68" data-desconto="44.11" data-tipo="Apartamento">
+        <tr data-preco="65838.68" data-desconto="44.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.11" data-sort-preco="65838.68" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700916958/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL G, QD 14, LT 01 RUA 09">RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL G, QD 14, LT 01 RUA 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700916958/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770091695821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787700916958/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL G, QD 14, LT 01 RUA 09">RUA RAQUEL PIMENTEL, N. SN, Apto 304, BL G, QD 14, LT 01 RUA 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -1289,11 +1984,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="71654.14" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705428358/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP3, N. SN, Apto 104, QUADRA 12, BL C">RUA RP3, N. SN, Apto 104, QUADRA 12, BL C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705428358/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770542835821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787705428358/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP3, N. SN, Apto 104, QUADRA 12, BL C">RUA RP3, N. SN, Apto 104, QUADRA 12, BL C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1308,11 +2013,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703239051/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP3, N. SN, Apto 404, BL D01">RUA RP3, N. SN, Apto 404, BL D01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703239051/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770323905121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787703239051/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP3, N. SN, Apto 404, BL D01">RUA RP3, N. SN, Apto 404, BL D01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1327,11 +2042,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704161064/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP3, N. SN, Apto 104, BL B QD 12">RUA RP3, N. SN, Apto 104, BL B QD 12</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704161064/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770416106421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787704161064/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP3, N. SN, Apto 104, BL B QD 12">RUA RP3, N. SN, Apto 104, BL B QD 12</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1346,11 +2071,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787709263981/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 07, N. SN, Apto 403, BL E LT 01 RUA RP5">QUADRA 07, N. SN, Apto 403, BL E LT 01 RUA RP5</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787709263981/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770926398121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787709263981/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 07, N. SN, Apto 403, BL E LT 01 RUA RP5">QUADRA 07, N. SN, Apto 403, BL E LT 01 RUA RP5</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1365,11 +2100,21 @@
           </td>
         </tr>
         
-        <tr data-preco="113443.32" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="113443.32" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="113443.32" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429742011/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP8, N. SN, Apto 203, BLG LT01 RUA RP8">RUA RP8, N. SN, Apto 203, BLG LT01 RUA RP8</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429742011/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442974201121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8444429742011/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP8, N. SN, Apto 203, BLG LT01 RUA RP8">RUA RP8, N. SN, Apto 203, BLG LT01 RUA RP8</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1384,11 +2129,21 @@
           </td>
         </tr>
         
-        <tr data-preco="138500.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="138500.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="138500.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708886691/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RP4, N. SN, Apto 102, BL G QD 09 LT 01">RUA RP4, N. SN, Apto 102, BL G QD 09 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708886691/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770888669121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/loteamento-raquel-pimentel/apartamento-2-quartos-area-46m-8787708886691/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RP4, N. SN, Apto 102, BL G QD 09 LT 01">RUA RP4, N. SN, Apto 102, BL G QD 09 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1420,18 +2175,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1456,5 +2238,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

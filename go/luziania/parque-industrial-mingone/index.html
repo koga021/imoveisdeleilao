@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro PARQUE INDUSTRIAL MINGONE, LUZIANIA/GO - Até 59,0% OFF</title>
   <meta name="description" content="Lista completa com 42 imóveis da Caixa no bairro PARQUE INDUSTRIAL MINGONE em LUZIANIA/GO. Preços a partir de R$ 41.897,18 e descontos de até 59,0%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "LUZIANIA", "item": "https://imoveisparaleilao.com.br/go/luziania/"}, {"@type": "ListItem", "position": 4, "name": "PARQUE INDUSTRIAL MINGONE", "item": "https://imoveisparaleilao.com.br/go/luziania/parque-industrial-mingone/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-59,0% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8555513934700/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551393470021.jpg" alt="Casa em PARQUE INDUSTRIAL MINGONE, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-59,0% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-61m-8444405669233/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440566923321.jpg" alt="Apartamento em PARQUE INDUSTRIAL MINGONE, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-58,1% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444421935996/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442193599621.jpg" alt="Apartamento em PARQUE INDUSTRIAL MINGONE, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-56,3% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-56m-8444401018785/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440101878521.jpg" alt="Casa em PARQUE INDUSTRIAL MINGONE, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,8% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514915300/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551491530021.jpg" alt="Casa em PARQUE INDUSTRIAL MINGONE, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,3% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444413952518/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441395251821.jpg" alt="Apartamento em PARQUE INDUSTRIAL MINGONE, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em PARQUE INDUSTRIAL MINGONE (42)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em PARQUE INDUSTRIAL MINGONE
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">42</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (42)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (26)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (16)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="49186.62" data-desconto="59.02" data-tipo="Casa">
+        <tr data-preco="49186.62" data-desconto="59.02" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.02" data-sort-preco="49186.62" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8555513934700/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 59 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 203, N. SN, CS 03 LT N RUA 46">QUADRA 203, N. SN, CS 03 LT N RUA 46</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8555513934700/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551393470021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8555513934700/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 59 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 203, N. SN, CS 03 LT N RUA 46">QUADRA 203, N. SN, CS 03 LT N RUA 46</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,0%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="50416.29" data-desconto="59.02" data-tipo="Apartamento">
+        <tr data-preco="50416.29" data-desconto="59.02" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="59.02" data-sort-preco="50416.29" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-61m-8444405669233/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 173, N. SN, Apto 102, PAV T - LT B - QD 173">QUADRA QUADRA 173, N. SN, Apto 102, PAV T - LT B - QD 173</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-61m-8444405669233/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440566923321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-61m-8444405669233/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 173, N. SN, Apto 102, PAV T - LT B - QD 173">QUADRA QUADRA 173, N. SN, Apto 102, PAV T - LT B - QD 173</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,0%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60763.84" data-desconto="58.10" data-tipo="Apartamento">
+        <tr data-preco="60763.84" data-desconto="58.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.10" data-sort-preco="60763.84" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444421935996/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 222, N. SN, Apto 12, LT Q, RUA 36">QUADRA 222, N. SN, Apto 12, LT Q, RUA 36</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444421935996/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442193599621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444421935996/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 222, N. SN, Apto 12, LT Q, RUA 36">QUADRA 222, N. SN, Apto 12, LT Q, RUA 36</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,1%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="53777.38" data-desconto="56.28" data-tipo="Casa">
+        <tr data-preco="53777.38" data-desconto="56.28" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="56.28" data-sort-preco="53777.38" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-56m-8444401018785/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 38, N. SN, CS 03 LT F RUA 07">QUADRA 38, N. SN, CS 03 LT F RUA 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-56m-8444401018785/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440101878521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-56m-8444401018785/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 38, N. SN, CS 03 LT F RUA 07">QUADRA 38, N. SN, CS 03 LT F RUA 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,3%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59676.27" data-desconto="55.80" data-tipo="Casa">
+        <tr data-preco="59676.27" data-desconto="55.80" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="55.80" data-sort-preco="59676.27" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514915300/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 210, N. SN, CS 02 LT FG RUA 45">QUADRA 210, N. SN, CS 02 LT FG RUA 45</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514915300/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551491530021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514915300/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 210, N. SN, CS 02 LT FG RUA 45">QUADRA 210, N. SN, CS 02 LT FG RUA 45</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69284.75" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="69284.75" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="69284.75" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444413952518/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 104 LOTE A RUA 16, N. SN, Apto 302,">QUADRA 104 LOTE A RUA 16, N. SN, Apto 302,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444413952518/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441395251821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444413952518/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 104 LOTE A RUA 16, N. SN, Apto 302,">QUADRA 104 LOTE A RUA 16, N. SN, Apto 302,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69284.75" data-desconto="55.31" data-tipo="Apartamento">
+        <tr data-preco="69284.75" data-desconto="55.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.31" data-sort-preco="69284.75" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-66m-8787706671337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 149, N. SN, Apto T02, PAVIMENTO TERREO, VAGA NºAPART T02">QUADRA QUADRA 149, N. SN, Apto T02, PAVIMENTO TERREO, VAGA NºAPART T02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-66m-8787706671337/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770667133721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-66m-8787706671337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 149, N. SN, Apto T02, PAVIMENTO TERREO, VAGA NºAPART T02">QUADRA QUADRA 149, N. SN, Apto T02, PAVIMENTO TERREO, VAGA NºAPART T02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49078.47" data-desconto="53.70" data-tipo="Casa">
+        <tr data-preco="49078.47" data-desconto="53.70" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.70" data-sort-preco="49078.47" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555511997631/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 12, N. S/N, CS A LT A RUA 06 E RUA 01">QUADRA QUADRA 12, N. S/N, CS A LT A RUA 06 E RUA 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555511997631/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551199763121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555511997631/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 12, N. S/N, CS A LT A RUA 06 E RUA 01">QUADRA QUADRA 12, N. S/N, CS A LT A RUA 06 E RUA 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,7%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60118.32" data-desconto="53.04" data-tipo="Casa">
+        <tr data-preco="60118.32" data-desconto="53.04" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.04" data-sort-preco="60118.32" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-51m-8555507663830/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 35, N. S/N, LT 11 R 10">QUADRA QUADRA 35, N. S/N, LT 11 R 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-51m-8555507663830/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550766383021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-51m-8555507663830/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 35, N. S/N, LT 11 R 10">QUADRA QUADRA 35, N. S/N, LT 11 R 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61527.34" data-desconto="53.04" data-tipo="Apartamento">
+        <tr data-preco="61527.34" data-desconto="53.04" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.04" data-sort-preco="61527.34" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444416447792/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 128, N. SN, Apto 01, LT P RUA 30 VG 01">QUADRA 128, N. SN, Apto 01, LT P RUA 30 VG 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444416447792/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441644779221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444416447792/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 128, N. SN, Apto 01, LT P RUA 30 VG 01">QUADRA 128, N. SN, Apto 01, LT P RUA 30 VG 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67915.81" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="67915.81" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="67915.81" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444423622138/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA 03, N. SN, Apto 103, LT E QD 171 VAGA DE GARAGEM 103">AVENIDA 03, N. SN, Apto 103, LT E QD 171 VAGA DE GARAGEM 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444423622138/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442362213821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444423622138/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA 03, N. SN, Apto 103, LT E QD 171 VAGA DE GARAGEM 103">AVENIDA 03, N. SN, Apto 103, LT E QD 171 VAGA DE GARAGEM 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70765.43" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="70765.43" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="70765.43" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444417992247/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="LOTE C QUADRA 22 ZONA SUBURBANA, N. S/N, Apto 201, 2° PAVIMENTO">LOTE C QUADRA 22 ZONA SUBURBANA, N. S/N, Apto 201, 2° PAVIMENTO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444417992247/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441799224721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444417992247/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="LOTE C QUADRA 22 ZONA SUBURBANA, N. S/N, Apto 201, 2° PAVIMENTO">LOTE C QUADRA 22 ZONA SUBURBANA, N. S/N, Apto 201, 2° PAVIMENTO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65979.21" data-desconto="50.77" data-tipo="Apartamento">
+        <tr data-preco="65979.21" data-desconto="50.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.77" data-sort-preco="65979.21" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444426935110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 89, N. SN, Apto 102, TÉRREO VG 102 AVENIDA 5">QUADRA 89, N. SN, Apto 102, TÉRREO VG 102 AVENIDA 5</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444426935110/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442693511021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444426935110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 89, N. SN, Apto 102, TÉRREO VG 102 AVENIDA 5">QUADRA 89, N. SN, Apto 102, TÉRREO VG 102 AVENIDA 5</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,8%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="48505.49" data-desconto="50.31" data-tipo="Casa">
+        <tr data-preco="48505.49" data-desconto="50.31" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.31" data-sort-preco="48505.49" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514864063/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 210, N. SN, CS 01 LT FG RUA 45">QUADRA 210, N. SN, CS 01 LT FG RUA 45</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514864063/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551486406321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514864063/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 210, N. SN, CS 01 LT FG RUA 45">QUADRA 210, N. SN, CS 01 LT FG RUA 45</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,3%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64649.29" data-desconto="50.27" data-tipo="Apartamento">
+        <tr data-preco="64649.29" data-desconto="50.27" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.27" data-sort-preco="64649.29" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444418844330/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 01, N. S/N, Apto 102, LT C, QD 22">RUA 01, N. S/N, Apto 102, LT C, QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444418844330/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441884433021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444418844330/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 01, N. S/N, Apto 102, LT C, QD 22">RUA 01, N. S/N, Apto 102, LT C, QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,3%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="41897.18" data-desconto="50.13" data-tipo="Casa">
+        <tr data-preco="41897.18" data-desconto="50.13" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.13" data-sort-preco="41897.18" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514573301/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 45, N. S/Nº, CASA 03, LT FG - QD 210">RUA 45, N. S/Nº, CASA 03, LT FG - QD 210</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514573301/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551457330121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-61m-8555514573301/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 45, N. S/Nº, CASA 03, LT FG - QD 210">RUA 45, N. S/Nº, CASA 03, LT FG - QD 210</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,1%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71910.86" data-desconto="49.72" data-tipo="Casa">
+        <tr data-preco="71910.86" data-desconto="49.72" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.72" data-sort-preco="71910.86" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-76m-8444427844089/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 76 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 151, N. SN, CASA 02,LOTE J QD. 151 VG. 02">QUADRA QUADRA 151, N. SN, CASA 02,LOTE J QD. 151 VG. 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-76m-8444427844089/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442784408921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-76m-8444427844089/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 76 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 151, N. SN, CASA 02,LOTE J QD. 151 VG. 02">QUADRA QUADRA 151, N. SN, CASA 02,LOTE J QD. 151 VG. 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,7%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="91674.38" data-desconto="49.63" data-tipo="Apartamento">
+        <tr data-preco="91674.38" data-desconto="49.63" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.63" data-sort-preco="91674.38" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-55m-8444432792202/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 56, N. SN, Apto 102, TÉRREO VG 102 LT J RUA 15">QUADRA 56, N. SN, Apto 102, TÉRREO VG 102 LT J RUA 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-55m-8444432792202/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443279220221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-55m-8444432792202/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 56, N. SN, Apto 102, TÉRREO VG 102 LT J RUA 15">QUADRA 56, N. SN, Apto 102, TÉRREO VG 102 LT J RUA 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,6%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62685.62" data-desconto="49.45" data-tipo="Casa">
+        <tr data-preco="62685.62" data-desconto="49.45" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.45" data-sort-preco="62685.62" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-60m-8444430009799/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 238 LOTE C RUA 42, N. SN, CS 01">QUADRA 238 LOTE C RUA 42, N. SN, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-60m-8444430009799/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443000979921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-60m-8444430009799/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 238 LOTE C RUA 42, N. SN, CS 01">QUADRA 238 LOTE C RUA 42, N. SN, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93172.07" data-desconto="47.66" data-tipo="Apartamento">
+        <tr data-preco="93172.07" data-desconto="47.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.66" data-sort-preco="93172.07" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444412200423/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 16, N. S/N, Apto T01, LT V, QD 105">RUA 16, N. S/N, Apto T01, LT V, QD 105</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444412200423/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441220042321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-70m-8444412200423/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 16, N. S/N, Apto T01, LT V, QD 105">RUA 16, N. S/N, Apto T01, LT V, QD 105</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76967.53" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="76967.53" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="76967.53" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8787705279883/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 15, N. S/N, Apto 103, QD 60, LT H, TÉRREO">RUA 15, N. S/N, Apto 103, QD 60, LT H, TÉRREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8787705279883/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770527988321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8787705279883/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 15, N. S/N, Apto 103, QD 60, LT H, TÉRREO">RUA 15, N. S/N, Apto 103, QD 60, LT H, TÉRREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89066.97" data-desconto="46.67" data-tipo="Apartamento">
+        <tr data-preco="89066.97" data-desconto="46.67" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.67" data-sort-preco="89066.97" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-61m-8444432394894/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 111, N. SN, Apto 201, 1º PAV LT B-1 VG 201">QUADRA 111, N. SN, Apto 201, 1º PAV LT B-1 VG 201</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-61m-8444432394894/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443239489421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-61m-8444432394894/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 111, N. SN, Apto 201, 1º PAV LT B-1 VG 201">QUADRA 111, N. SN, Apto 201, 1º PAV LT B-1 VG 201</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="91389.55" data-desconto="46.25" data-tipo="Apartamento">
+        <tr data-preco="91389.55" data-desconto="46.25" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.25" data-sort-preco="91389.55" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444433854791/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 228, N. SN, Apto 01, RUA 39">QUADRA 228, N. SN, Apto 01, RUA 39</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444433854791/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443385479121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444433854791/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 228, N. SN, Apto 01, RUA 39">QUADRA 228, N. SN, Apto 01, RUA 39</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,2%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104765.62" data-desconto="43.68" data-tipo="Apartamento">
+        <tr data-preco="104765.62" data-desconto="43.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.68" data-sort-preco="104765.62" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-60m-8444432267884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QD 228, N. SN, Apto 102, LT C RUA 39">QD 228, N. SN, Apto 102, LT C RUA 39</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-60m-8444432267884/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443226788421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-60m-8444432267884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QD 228, N. SN, Apto 102, LT C RUA 39">QD 228, N. SN, Apto 102, LT C RUA 39</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67297.57" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="67297.57" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="67297.57" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-56m-8444401693520/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 215, N. ., CS 02 LT D RUA 41 VG 2">QUADRA 215, N. ., CS 02 LT D RUA 41 VG 2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-56m-8444401693520/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440169352021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-56m-8444401693520/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 215, N. ., CS 02 LT D RUA 41 VG 2">QUADRA 215, N. ., CS 02 LT D RUA 41 VG 2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68214.74" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="68214.74" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="68214.74" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-3-quartos-area-69m-8444401776701/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 69 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 15, N. SN, CS 02 VG 02 LT O QD 52">RUA 15, N. SN, CS 02 VG 02 LT O QD 52</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-3-quartos-area-69m-8444401776701/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440177670121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-3-quartos-area-69m-8444401776701/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 69 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 15, N. SN, CS 02 VG 02 LT O QD 52">RUA 15, N. SN, CS 02 VG 02 LT O QD 52</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74726.23" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="74726.23" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="74726.23" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8555512573517/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 59 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 16, N. SN, CS 01 LT U RUA 16">QUADRA 16, N. SN, CS 01 LT U RUA 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8555512573517/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551257351721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8555512573517/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 59 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 16, N. SN, CS 01 LT U RUA 16">QUADRA 16, N. SN, CS 01 LT U RUA 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76464.05" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="76464.05" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="76464.05" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444421534070/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 40, N. SN, Apto 302, PAV 2 LT L QD 231">RUA 40, N. SN, Apto 302, PAV 2 LT L QD 231</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444421534070/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442153407021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444421534070/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 40, N. SN, Apto 302, PAV 2 LT L QD 231">RUA 40, N. SN, Apto 302, PAV 2 LT L QD 231</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78781.14" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="78781.14" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="78781.14" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-53m-8444435533666/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 42, N. SN, Apto PNE3, LOTE I, QUADRA 55, VAGA PNE 03">RUA 42, N. SN, Apto PNE3, LOTE I, QUADRA 55, VAGA PNE 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-53m-8444435533666/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443553366621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-53m-8444435533666/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 42, N. SN, Apto PNE3, LOTE I, QUADRA 55, VAGA PNE 03">RUA 42, N. SN, Apto PNE3, LOTE I, QUADRA 55, VAGA PNE 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444413416438/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 104, N. SN, Apto 101, RUA 16 LT A VG 06">QUADRA 104, N. SN, Apto 101, RUA 16 LT A VG 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444413416438/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441341643821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-68m-8444413416438/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 68 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 104, N. SN, Apto 101, RUA 16 LT A VG 06">QUADRA 104, N. SN, Apto 101, RUA 16 LT A VG 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-50m-8444431199150/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PERNAMBUCO, N. SN, Apto 102, LT L QD 156 PAV TERREO VG 102">RUA PERNAMBUCO, N. SN, Apto 102, LT L QD 156 PAV TERREO VG 102</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-50m-8444431199150/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443119915021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-50m-8444431199150/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PERNAMBUCO, N. SN, Apto 102, LT L QD 156 PAV TERREO VG 102">RUA PERNAMBUCO, N. SN, Apto 102, LT L QD 156 PAV TERREO VG 102</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="86648.52" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-51m-8444433525569/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 143, N. SN, Apto AP 20, QD 143 LT M">QUADRA QUADRA 143, N. SN, Apto AP 20, QD 143 LT M</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-51m-8444433525569/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443352556921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-51m-8444433525569/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 143, N. SN, Apto AP 20, QD 143 LT M">QUADRA QUADRA 143, N. SN, Apto AP 20, QD 143 LT M</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88170.73" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="88170.73" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="88170.73" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-66m-8444411879422/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA 03, N. SN, CS 01 BOX 01 LT J QD 58">AVENIDA 03, N. SN, CS 01 BOX 01 LT J QD 58</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-66m-8444411879422/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441187942221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-66m-8444411879422/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA 03, N. SN, CS 01 BOX 01 LT J QD 58">AVENIDA 03, N. SN, CS 01 BOX 01 LT J QD 58</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="88404.91" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="88404.91" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-63m-8444401425003/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 63 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 48 QUADRA 206, N. SN, CASA 01 QUADRA 206 LT B">RUA 48 QUADRA 206, N. SN, CASA 01 QUADRA 206 LT B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-63m-8444401425003/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440142500321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-63m-8444401425003/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 63 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 48 QUADRA 206, N. SN, CASA 01 QUADRA 206 LT B">RUA 48 QUADRA 206, N. SN, CASA 01 QUADRA 206 LT B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="93629.95" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444425988601/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 31, N. SN, Apto 301, 2º PAVIMENTO, LT M, QD 33, VAGA 301">RUA 31, N. SN, Apto 301, 2º PAVIMENTO, LT M, QD 33, VAGA 301</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444425988601/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442598860121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-57m-8444425988601/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 31, N. SN, Apto 301, 2º PAVIMENTO, LT M, QD 33, VAGA 301">RUA 31, N. SN, Apto 301, 2º PAVIMENTO, LT M, QD 33, VAGA 301</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93926.24" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="93926.24" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="93926.24" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444416176101/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 231 RUA 40, N. SN, Apto 201, PAV 01 VG 02 LT L">QUADRA 231 RUA 40, N. SN, Apto 201, PAV 01 VG 02 LT L</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444416176101/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441617610121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444416176101/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 231 RUA 40, N. SN, Apto 201, PAV 01 VG 02 LT L">QUADRA 231 RUA 40, N. SN, Apto 201, PAV 01 VG 02 LT L</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-59m-8444437385672/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 186, N. SN, Apto AP 10, LT R">QUADRA QUADRA 186, N. SN, Apto AP 10, LT R</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-59m-8444437385672/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443738567221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-59m-8444437385672/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 186, N. SN, Apto AP 10, LT R">QUADRA QUADRA 186, N. SN, Apto AP 10, LT R</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102518.87" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="102518.87" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="102518.87" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-56m-8444438497067/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 15, N. SN, Apto 202, LT I QD 56 2 PAV VG 202">RUA 15, N. SN, Apto 202, LT I QD 56 2 PAV VG 202</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-56m-8444438497067/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443849706721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-56m-8444438497067/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 15, N. SN, Apto 202, LT I QD 56 2 PAV VG 202">RUA 15, N. SN, Apto 202, LT I QD 56 2 PAV VG 202</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82786.76" data-desconto="39.58" data-tipo="Casa">
+        <tr data-preco="82786.76" data-desconto="39.58" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.58" data-sort-preco="82786.76" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8444404122850/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 59 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 212, N. SN, CS 01 RUA 19 LT G">QUADRA 212, N. SN, CS 01 RUA 19 LT G</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8444404122850/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440412285021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-59m-8444404122850/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 59 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 212, N. SN, CS 01 RUA 19 LT G">QUADRA 212, N. SN, CS 01 RUA 19 LT G</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="117639.21" data-desconto="37.06" data-tipo="Casa">
+        <tr data-preco="117639.21" data-desconto="37.06" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="37.06" data-sort-preco="117639.21" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-63m-1444408178070/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 63 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 113, N. SN, CS 02, LT E, RUA 15">QUADRA 113, N. SN, CS 02, LT E, RUA 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-63m-1444408178070/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440817807021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/casa-2-quartos-area-63m-1444408178070/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 63 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 113, N. SN, CS 02, LT E, RUA 15">QUADRA 113, N. SN, CS 02, LT E, RUA 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="161000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="161000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="161000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-66m-8444411975324/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 169, N. SN, Apto 04, BL 02 LT G RUA 40">QUADRA 169, N. SN, Apto 04, BL 02 LT G RUA 40</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-66m-8444411975324/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441197532421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-66m-8444411975324/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 169, N. SN, Apto 04, BL 02 LT G RUA 40">QUADRA 169, N. SN, Apto 04, BL 02 LT G RUA 40</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="181376.30" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="181376.30" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="181376.30" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444438690274/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 129, N. SN, Apto 102, AVENIDA 06 LT Q QD 129">QUADRA 129, N. SN, Apto 102, AVENIDA 06 LT Q QD 129</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444438690274/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443869027421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-industrial-mingone/apartamento-2-quartos-area-58m-8444438690274/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 129, N. SN, Apto 102, AVENIDA 06 LT Q QD 129">QUADRA 129, N. SN, Apto 102, AVENIDA 06 LT Q QD 129</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1249,18 +1915,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1285,5 +1978,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro CORDOVIL, RIO DE JANEIRO/RJ - Até 76,7% OFF</title>
   <meta name="description" content="Lista completa com 36 imóveis da Caixa no bairro CORDOVIL em RIO DE JANEIRO/RJ. Preços a partir de R$ 24.917,31 e descontos de até 76,7%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "RIO DE JANEIRO", "item": "https://imoveisparaleilao.com.br/rj/rio-de-janeiro/"}, {"@type": "ListItem", "position": 4, "name": "CORDOVIL", "item": "https://imoveisparaleilao.com.br/rj/rio-de-janeiro/cordovil/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,7% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cordovil/apartamento-3-quartos-area-116m-8021270011435/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F802127001143521.jpg" alt="Apartamento em CORDOVIL, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-75,5% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8022270005344/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F802227000534421.jpg" alt="Apartamento em CORDOVIL, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-72,5% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444408517515/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440851751521.jpg" alt="Apartamento em CORDOVIL, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-70,8% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-41m-8444413851118/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441385111821.jpg" alt="Apartamento em CORDOVIL, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-69,6% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-48m-8444408110067/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440811006721.jpg" alt="Apartamento em CORDOVIL, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-68,6% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-33m-8444404785272/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440478527221.jpg" alt="Apartamento em CORDOVIL, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em CORDOVIL (36)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em CORDOVIL
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">36</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (36)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (30)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (6)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="71000.33" data-desconto="76.65" data-tipo="Apartamento">
+        <tr data-preco="71000.33" data-desconto="76.65" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="76.65" data-sort-preco="71000.33" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-3-quartos-area-116m-8021270011435/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 116 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA SCHULTZ WENCK, N. 486, Apto 201">AVENIDA SCHULTZ WENCK, N. 486, Apto 201</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-3-quartos-area-116m-8021270011435/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F802127001143521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-3-quartos-area-116m-8021270011435/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 116 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA SCHULTZ WENCK, N. 486, Apto 201">AVENIDA SCHULTZ WENCK, N. 486, Apto 201</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-76,7%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="28929.56" data-desconto="75.49" data-tipo="Apartamento">
+        <tr data-preco="28929.56" data-desconto="75.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="75.49" data-sort-preco="28929.56" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8022270005344/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SERRA DO NAVIO, N. 245, Apto 505, BL 02">RUA SERRA DO NAVIO, N. 245, Apto 505, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8022270005344/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F802227000534421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8022270005344/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SERRA DO NAVIO, N. 245, Apto 505, BL 02">RUA SERRA DO NAVIO, N. 245, Apto 505, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-75,5%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="25047.64" data-desconto="72.48" data-tipo="Apartamento">
+        <tr data-preco="25047.64" data-desconto="72.48" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="72.48" data-sort-preco="25047.64" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444408517515/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AGUA DOCE, N. 35, Apto 501, BL 04">RUA AGUA DOCE, N. 35, Apto 501, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444408517515/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440851751521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444408517515/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AGUA DOCE, N. 35, Apto 501, BL 04">RUA AGUA DOCE, N. 35, Apto 501, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-72,5%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="42906.20" data-desconto="70.82" data-tipo="Apartamento">
+        <tr data-preco="42906.20" data-desconto="70.82" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="70.82" data-sort-preco="42906.20" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-41m-8444413851118/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PORTO VELHO, N. 545, Apto 402, BL 05">ESTRADA DO PORTO VELHO, N. 545, Apto 402, BL 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-41m-8444413851118/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441385111821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-41m-8444413851118/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PORTO VELHO, N. 545, Apto 402, BL 05">ESTRADA DO PORTO VELHO, N. 545, Apto 402, BL 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-70,8%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="24917.31" data-desconto="69.62" data-tipo="Apartamento">
+        <tr data-preco="24917.31" data-desconto="69.62" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="69.62" data-sort-preco="24917.31" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-48m-8444408110067/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MAR GRANDE, N. 252, Apto 102, .">RUA MAR GRANDE, N. 252, Apto 102, .</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-48m-8444408110067/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440811006721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-48m-8444408110067/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MAR GRANDE, N. 252, Apto 102, .">RUA MAR GRANDE, N. 252, Apto 102, .</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-69,6%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="38192.35" data-desconto="68.57" data-tipo="Apartamento">
+        <tr data-preco="38192.35" data-desconto="68.57" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="68.57" data-sort-preco="38192.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-33m-8444404785272/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (33 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HENRIQUE, N. 154, Apto 103,">RUA JOAO HENRIQUE, N. 154, Apto 103,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-33m-8444404785272/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440478527221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-33m-8444404785272/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (33 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HENRIQUE, N. 154, Apto 103,">RUA JOAO HENRIQUE, N. 154, Apto 103,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,6%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="32208.46" data-desconto="65.37" data-tipo="Apartamento">
+        <tr data-preco="32208.46" data-desconto="65.37" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="65.37" data-sort-preco="32208.46" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444404984062/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CINCO RIOS, N. 101, Apto 407, BL 03, LT 10">RUA CINCO RIOS, N. 101, Apto 407, BL 03, LT 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444404984062/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440498406221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444404984062/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CINCO RIOS, N. 101, Apto 407, BL 03, LT 10">RUA CINCO RIOS, N. 101, Apto 407, BL 03, LT 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-65,4%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="51670.00" data-desconto="61.45" data-tipo="Apartamento">
+        <tr data-preco="51670.00" data-desconto="61.45" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="61.45" data-sort-preco="51670.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8022270009846/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PONTO CHIQUE, N. 97, Apto 303, BL 01">RUA PONTO CHIQUE, N. 97, Apto 303, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8022270009846/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F802227000984621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8022270009846/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PONTO CHIQUE, N. 97, Apto 303, BL 01">RUA PONTO CHIQUE, N. 97, Apto 303, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,5%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="47608.27" data-desconto="60.00" data-tipo="Apartamento">
+        <tr data-preco="47608.27" data-desconto="60.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.00" data-sort-preco="47608.27" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-37m-8444403183910/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO HENRIQUE, N. 154, Apto 105,">RUA JOAO HENRIQUE, N. 154, Apto 105,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-37m-8444403183910/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440318391021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-37m-8444403183910/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO HENRIQUE, N. 154, Apto 105,">RUA JOAO HENRIQUE, N. 154, Apto 105,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,0%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79487.07" data-desconto="56.81" data-tipo="Casa">
+        <tr data-preco="79487.07" data-desconto="56.81" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="56.81" data-sort-preco="79487.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/casa-3-quartos-area-61m-8444411492889/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PAULO BREGARO, N. 163, .">RUA PAULO BREGARO, N. 163, .</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/casa-3-quartos-area-61m-8444411492889/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441149288921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/casa-3-quartos-area-61m-8444411492889/" class="fw-bold text-decoration-none text-dark d-block">Casa (3 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PAULO BREGARO, N. 163, .">RUA PAULO BREGARO, N. 163, .</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,8%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62388.79" data-desconto="55.44" data-tipo="Apartamento">
+        <tr data-preco="62388.79" data-desconto="55.44" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.44" data-sort-preco="62388.79" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-41m-8444405556455/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PORTO VELHO, N. 545, Apto 402, BL 07">ESTRADA DO PORTO VELHO, N. 545, Apto 402, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-41m-8444405556455/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440555645521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-41m-8444405556455/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PORTO VELHO, N. 545, Apto 402, BL 07">ESTRADA DO PORTO VELHO, N. 545, Apto 402, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,4%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70050.93" data-desconto="53.30" data-tipo="Casa">
+        <tr data-preco="70050.93" data-desconto="53.30" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.30" data-sort-preco="70050.93" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-50m-8444405756209/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OTINGA, N. 55, CS 01">RUA OTINGA, N. 55, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-50m-8444405756209/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440575620921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-50m-8444405756209/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OTINGA, N. 55, CS 01">RUA OTINGA, N. 55, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,3%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="43048.91" data-desconto="53.21" data-tipo="Apartamento">
+        <tr data-preco="43048.91" data-desconto="53.21" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.21" data-sort-preco="43048.91" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444413980368/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AGUA DOCE (ANTIGA RUA A), N. 108, Apto 508, BL 02, LT 24">RUA AGUA DOCE (ANTIGA RUA A), N. 108, Apto 508, BL 02, LT 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444413980368/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441398036821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444413980368/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AGUA DOCE (ANTIGA RUA A), N. 108, Apto 508, BL 02, LT 24">RUA AGUA DOCE (ANTIGA RUA A), N. 108, Apto 508, BL 02, LT 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,2%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66288.09" data-desconto="52.66" data-tipo="Casa">
+        <tr data-preco="66288.09" data-desconto="52.66" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.66" data-sort-preco="66288.09" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/casa-1-quartos-area-35m-1444404820916/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PORTO VELHO, N. 275, FUNDOS, CS 06">ESTRADA DO PORTO VELHO, N. 275, FUNDOS, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/casa-1-quartos-area-35m-1444404820916/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440482091621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/casa-1-quartos-area-35m-1444404820916/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PORTO VELHO, N. 275, FUNDOS, CS 06">ESTRADA DO PORTO VELHO, N. 275, FUNDOS, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,7%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69602.49" data-desconto="52.66" data-tipo="Apartamento">
+        <tr data-preco="69602.49" data-desconto="52.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.66" data-sort-preco="69602.49" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-8444402067755/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO PORTO VELHO, N. 545, Apto 201, BL 06">ESTRADA DO PORTO VELHO, N. 545, Apto 201, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-8444402067755/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440206775521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-8444402067755/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO PORTO VELHO, N. 545, Apto 201, BL 06">ESTRADA DO PORTO VELHO, N. 545, Apto 201, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,7%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="45870.31" data-desconto="51.84" data-tipo="Apartamento">
+        <tr data-preco="45870.31" data-desconto="51.84" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.84" data-sort-preco="45870.31" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444404739106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AGUA DOCE, N. 105, Apto 204, BL 02, LT 29">RUA AGUA DOCE, N. 105, Apto 204, BL 02, LT 29</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444404739106/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440473910621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444404739106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AGUA DOCE, N. 105, Apto 204, BL 02, LT 29">RUA AGUA DOCE, N. 105, Apto 204, BL 02, LT 29</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,8%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64298.24" data-desconto="51.81" data-tipo="Apartamento">
+        <tr data-preco="64298.24" data-desconto="51.81" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.81" data-sort-preco="64298.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-43m-8444406672106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FUNDAO, N. 70, Apto 501, BL 02">RUA FUNDAO, N. 70, Apto 501, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-43m-8444406672106/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440667210621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-43m-8444406672106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FUNDAO, N. 70, Apto 501, BL 02">RUA FUNDAO, N. 70, Apto 501, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,8%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="37934.69" data-desconto="51.37" data-tipo="Apartamento">
+        <tr data-preco="37934.69" data-desconto="51.37" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.37" data-sort-preco="37934.69" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-43m-1444406415733/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PONTO CHIQUE, N. 103, Apto 508, BL 04">RUA PONTO CHIQUE, N. 103, Apto 508, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-43m-1444406415733/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440641573321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-43m-1444406415733/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PONTO CHIQUE, N. 103, Apto 508, BL 04">RUA PONTO CHIQUE, N. 103, Apto 508, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,4%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="36996.74" data-desconto="49.32" data-tipo="Apartamento">
+        <tr data-preco="36996.74" data-desconto="49.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.32" data-sort-preco="36996.74" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-48m-8444410210634/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MAR GRANDE, N. 163, Apto 203,">RUA MAR GRANDE, N. 163, Apto 203,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-48m-8444410210634/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441021063421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-48m-8444410210634/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MAR GRANDE, N. 163, Apto 203,">RUA MAR GRANDE, N. 163, Apto 203,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,3%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89365.22" data-desconto="49.23" data-tipo="Casa">
+        <tr data-preco="89365.22" data-desconto="49.23" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.23" data-sort-preco="89365.22" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-55m-1444405555167/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OTINGA, N. 55, CASA IV">RUA OTINGA, N. 55, CASA IV</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-55m-1444405555167/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440555516721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-55m-1444405555167/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OTINGA, N. 55, CASA IV">RUA OTINGA, N. 55, CASA IV</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,2%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79858.07" data-desconto="47.47" data-tipo="Apartamento">
+        <tr data-preco="79858.07" data-desconto="47.47" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.47" data-sort-preco="79858.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-65m-1444417672694/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 65 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BOM JARDIM, N. 170, Apto 102, FUNDOS">RUA BOM JARDIM, N. 170, Apto 102, FUNDOS</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-65m-1444417672694/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441767269421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-65m-1444417672694/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 65 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BOM JARDIM, N. 170, Apto 102, FUNDOS">RUA BOM JARDIM, N. 170, Apto 102, FUNDOS</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60267.61" data-desconto="47.14" data-tipo="Apartamento">
+        <tr data-preco="60267.61" data-desconto="47.14" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.14" data-sort-preco="60267.61" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444409259978/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PONTO CHIQUE, N. 90, Apto 301, BL 01">RUA PONTO CHIQUE, N. 90, Apto 301, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444409259978/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440925997821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444409259978/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PONTO CHIQUE, N. 90, Apto 301, BL 01">RUA PONTO CHIQUE, N. 90, Apto 301, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,1%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106593.81" data-desconto="46.45" data-tipo="Casa">
+        <tr data-preco="106593.81" data-desconto="46.45" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.45" data-sort-preco="106593.81" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-45m-1444405509130/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OTINGA, N. 55, CASA II">RUA OTINGA, N. 55, CASA II</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-45m-1444405509130/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440550913021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-45m-1444405509130/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OTINGA, N. 55, CASA II">RUA OTINGA, N. 55, CASA II</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,5%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62213.52" data-desconto="44.46" data-tipo="Apartamento">
+        <tr data-preco="62213.52" data-desconto="44.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.46" data-sort-preco="62213.52" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444411546466/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AGUA DOCE, N. 36, Apto 104, BL 03, LT 23, RUA BREJO NOVO 33">RUA AGUA DOCE, N. 36, Apto 104, BL 03, LT 23, RUA BREJO NOVO 33</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444411546466/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441154646621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444411546466/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AGUA DOCE, N. 36, Apto 104, BL 03, LT 23, RUA BREJO NOVO 33">RUA AGUA DOCE, N. 36, Apto 104, BL 03, LT 23, RUA BREJO NOVO 33</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,5%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="115199.76" data-desconto="43.85" data-tipo="Apartamento">
+        <tr data-preco="115199.76" data-desconto="43.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.85" data-sort-preco="115199.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-3-quartos-area-72m-8444406798770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BOM JARDIM, N. 170, Apto 202, .">RUA BOM JARDIM, N. 170, Apto 202, .</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-3-quartos-area-72m-8444406798770/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440679877021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-3-quartos-area-72m-8444406798770/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BOM JARDIM, N. 170, Apto 202, .">RUA BOM JARDIM, N. 170, Apto 202, .</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,9%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="53464.32" data-desconto="43.73" data-tipo="Apartamento">
+        <tr data-preco="53464.32" data-desconto="43.73" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.73" data-sort-preco="53464.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8555524757340/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PONTO CHIQUE, N. 259, Apto 104, BL 04">RUA PONTO CHIQUE, N. 259, Apto 104, BL 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8555524757340/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552475734021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8555524757340/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PONTO CHIQUE, N. 259, Apto 104, BL 04">RUA PONTO CHIQUE, N. 259, Apto 104, BL 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="44048.56" data-desconto="43.53" data-tipo="Apartamento">
+        <tr data-preco="44048.56" data-desconto="43.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.53" data-sort-preco="44048.56" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-54m-8555519283670/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MAR GRANDE, N. 92, Apto 301,">RUA MAR GRANDE, N. 92, Apto 301,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-54m-8555519283670/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551928367021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-54m-8555519283670/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MAR GRANDE, N. 92, Apto 301,">RUA MAR GRANDE, N. 92, Apto 301,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78360.38" data-desconto="41.09" data-tipo="Apartamento">
+        <tr data-preco="78360.38" data-desconto="41.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.09" data-sort-preco="78360.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-54m-8322500000232/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MAR GRANDE, N. 92, Apto 203,">RUA MAR GRANDE, N. 92, Apto 203,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-54m-8322500000232/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F832250000023221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-54m-8322500000232/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MAR GRANDE, N. 92, Apto 203,">RUA MAR GRANDE, N. 92, Apto 203,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64415.08" data-desconto="40.36" data-tipo="Apartamento">
+        <tr data-preco="64415.08" data-desconto="40.36" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.36" data-sort-preco="64415.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-42m-8444410654850/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PONTO CHIQUE, N. 33, Apto 504, BL01">RUA PONTO CHIQUE, N. 33, Apto 504, BL01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-42m-8444410654850/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441065485021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-area-42m-8444410654850/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PONTO CHIQUE, N. 33, Apto 504, BL01">RUA PONTO CHIQUE, N. 33, Apto 504, BL01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,4%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70592.66" data-desconto="40.18" data-tipo="Apartamento">
+        <tr data-preco="70592.66" data-desconto="40.18" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.18" data-sort-preco="70592.66" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8406370003819/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA AGUA DOCE, N. 108, Apto 401, BLOCO 04">RUA AGUA DOCE, N. 108, Apto 401, BLOCO 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8406370003819/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F840637000381921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8406370003819/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA AGUA DOCE, N. 108, Apto 401, BLOCO 04">RUA AGUA DOCE, N. 108, Apto 401, BLOCO 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,2%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79573.45" data-desconto="39.58" data-tipo="Apartamento">
+        <tr data-preco="79573.45" data-desconto="39.58" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.58" data-sort-preco="79573.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-45m-8444409078485/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MAR GRANDE, N. 215, Apto 402, LT 36, PA 30278">RUA MAR GRANDE, N. 215, Apto 402, LT 36, PA 30278</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-45m-8444409078485/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440907848521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-45m-8444409078485/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MAR GRANDE, N. 215, Apto 402, LT 36, PA 30278">RUA MAR GRANDE, N. 215, Apto 402, LT 36, PA 30278</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85466.19" data-desconto="38.96" data-tipo="Apartamento">
+        <tr data-preco="85466.19" data-desconto="38.96" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.96" data-sort-preco="85466.19" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-8444407289152/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MINISTRO RIBEIRO DA COSTA, N. 40, Apto 201, BL 01, LT 01, QD E">RUA MINISTRO RIBEIRO DA COSTA, N. 40, Apto 201, BL 01, LT 01, QD E</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-8444407289152/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440728915221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-8444407289152/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MINISTRO RIBEIRO DA COSTA, N. 40, Apto 201, BL 01, LT 01, QD E">RUA MINISTRO RIBEIRO DA COSTA, N. 40, Apto 201, BL 01, LT 01, QD E</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,0%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="91570.92" data-desconto="38.96" data-tipo="Apartamento">
+        <tr data-preco="91570.92" data-desconto="38.96" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.96" data-sort-preco="91570.92" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-1444417553490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALMIRANTE ISAIAS DE NORONHA, N. 42, Apto 201, BL 01">RUA ALMIRANTE ISAIAS DE NORONHA, N. 42, Apto 201, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-1444417553490/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441755349021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-50m-1444417553490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALMIRANTE ISAIAS DE NORONHA, N. 42, Apto 201, BL 01">RUA ALMIRANTE ISAIAS DE NORONHA, N. 42, Apto 201, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,0%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59334.66" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="59334.66" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="59334.66" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444403313261/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PONTO CHIQUE, N. 259, Apto 208, BL 02">RUA PONTO CHIQUE, N. 259, Apto 208, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444403313261/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440331326121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-44m-8444403313261/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PONTO CHIQUE, N. 259, Apto 208, BL 02">RUA PONTO CHIQUE, N. 259, Apto 208, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="215000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="215000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="215000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-50m-1555516217210/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA IPANE, N. 52,">RUA IPANE, N. 52,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-50m-1555516217210/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F155551621721021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/casa-2-quartos-area-50m-1555516217210/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 50 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA IPANE, N. 52,">RUA IPANE, N. 52,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="268482.78" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="268482.78" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="268482.78" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-59m-1444415999521/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CECARI, N. 145, Apto 205, LT 02 PA 44163">RUA CECARI, N. 145, Apto 205, LT 02 PA 44163</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-59m-1444415999521/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441599952121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/cordovil/apartamento-2-quartos-area-59m-1444415999521/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CECARI, N. 145, Apto 205, LT 02 PA 44163">RUA CECARI, N. 145, Apto 205, LT 02 PA 44163</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1135,18 +1741,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1171,5 +1804,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

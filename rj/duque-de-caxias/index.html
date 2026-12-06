@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em DUQUE DE CAXIAS - RJ com até 88,9% de Desconto (116 imóveis)</title>
   <meta name="description" content="Veja 116 imóveis da Caixa em DUQUE DE CAXIAS/RJ em 35 bairros. Preços a partir de R$ 29.447,73 e desconto médio de 38,1%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "DUQUE DE CAXIAS", "item": "https://imoveisparaleilao.com.br/rj/duque-de-caxias/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-88,9% OFF</span>
         </div>
+        
+        <a href="/rj/duque-de-caxias/vila-centenario/casa-2-quartos-area-53m-8555502700680/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550270068021.jpg" alt="Casa em VILA CENTENARIO, DUQUE DE CAXIAS/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DUQUE DE CAXIAS / RJ</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,7% OFF</span>
         </div>
+        
+        <a href="/rj/duque-de-caxias/olavo-bilac/casa-2-quartos-area-156m-8444400446279/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440044627921.jpg" alt="Casa em OLAVO BILAC, DUQUE DE CAXIAS/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DUQUE DE CAXIAS / RJ</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,5% OFF</span>
         </div>
+        
+        <a href="/rj/duque-de-caxias/chacaras-arcampo/apartamento-2-quartos-area-41m-8019870028353/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F801987002835321.jpg" alt="Apartamento em CHACARAS ARCAMPO, DUQUE DE CAXIAS/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DUQUE DE CAXIAS / RJ</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-71,2% OFF</span>
         </div>
+        
+        <a href="/rj/duque-de-caxias/parque-paulista/casa-2-quartos-area-62m-1444405849934/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440584993421.jpg" alt="Casa em PARQUE PAULISTA, DUQUE DE CAXIAS/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DUQUE DE CAXIAS / RJ</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-70,9% OFF</span>
         </div>
+        
+        <a href="/rj/duque-de-caxias/vila-centenario/apartamento-2-quartos-area-63m-8555517312010/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551731201021.jpg" alt="Apartamento em VILA CENTENARIO, DUQUE DE CAXIAS/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DUQUE DE CAXIAS / RJ</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-69,4% OFF</span>
         </div>
+        
+        <a href="/rj/duque-de-caxias/parque-chuno/casa-2-quartos-area-18m-8444406797812/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440679781221.jpg" alt="Casa em PARQUE CHUNO, DUQUE DE CAXIAS/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">DUQUE DE CAXIAS / RJ</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="JARDIM GRAMACHO" data-sort-total="38" data-sort-desconto="51.91" data-sort-preco="79403.42">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/jardim-gramacho/" class="text-decoration-none text-dark">JARDIM GRAMACHO</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANTIQUIRA" data-sort-total="12" data-sort-desconto="0.00" data-sort-preco="250000.00">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/mantiquira/" class="text-decoration-none text-dark">MANTIQUIRA</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE PAULISTA" data-sort-total="11" data-sort-desconto="71.25" data-sort-preco="47406.04">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/parque-paulista/" class="text-decoration-none text-dark">PARQUE PAULISTA</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARRO BRANCO" data-sort-total="10" data-sort-desconto="63.22" data-sort-preco="57189.76">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/barro-branco/" class="text-decoration-none text-dark">BARRO BRANCO</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA CENTENARIO" data-sort-total="5" data-sort-desconto="88.86" data-sort-preco="41230.52">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-centenario/" class="text-decoration-none text-dark">VILA CENTENARIO</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS RIO-PETROPOLIS" data-sort-total="4" data-sort-desconto="39.56" data-sort-preco="120882.70">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/chacaras-rio-petropolis/" class="text-decoration-none text-dark">CHACARAS RIO-PETROPOLIS</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OLAVO BILAC" data-sort-total="3" data-sort-desconto="76.65" data-sort-preco="29447.73">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/olavo-bilac/" class="text-decoration-none text-dark">OLAVO BILAC</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS ARCAMPO" data-sort-total="2" data-sort-desconto="74.54" data-sort-preco="43458.64">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/chacaras-arcampo/" class="text-decoration-none text-dark">CHACARAS ARCAMPO</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CAROLINA" data-sort-total="2" data-sort-desconto="42.75" data-sort-preco="124820.88">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/jardim-carolina/" class="text-decoration-none text-dark">JARDIM CAROLINA</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM VINTE E CINCO DE AGOSTO" data-sort-total="2" data-sort-desconto="54.21" data-sort-preco="679597.02">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/jardim-vinte-e-cinco-de-agosto/" class="text-decoration-none text-dark">JARDIM VINTE E CINCO DE AGOSTO</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA OURO PRETO" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="219120.64">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-ouro-preto/" class="text-decoration-none text-dark">VILA OURO PRETO</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="XEREM" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="134179.80">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/xerem/" class="text-decoration-none text-dark">XEREM</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="2 DISTRITO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="1637167.92">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/2-distrito/" class="text-decoration-none text-dark">2 DISTRITO</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPOS ELISEOS" data-sort-total="1" data-sort-desconto="50.94" data-sort-preco="251223.15">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/campos-eliseos/" class="text-decoration-none text-dark">CAMPOS ELISEOS</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DUQUE DE CAXIAS" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="93629.95">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/duque-de-caxias/" class="text-decoration-none text-dark">DUQUE DE CAXIAS</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENGENHO DO PORTO" data-sort-total="1" data-sort-desconto="49.08" data-sort-preco="86579.57">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/engenho-do-porto/" class="text-decoration-none text-dark">ENGENHO DO PORTO</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GRAMACHO" data-sort-total="1" data-sort-desconto="37.87" data-sort-preco="146646.01">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/gramacho/" class="text-decoration-none text-dark">GRAMACHO</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM IMBARIE" data-sort-total="1" data-sort-desconto="49.61" data-sort-preco="94750.89">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/jardim-imbarie/" class="text-decoration-none text-dark">JARDIM IMBARIE</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PRIMAVERA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="310000.00">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/jardim-primavera/" class="text-decoration-none text-dark">JARDIM PRIMAVERA</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ROSARIO" data-sort-total="1" data-sort-desconto="45.29" data-sort-preco="118193.82">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/jardim-rosario/" class="text-decoration-none text-dark">JARDIM ROSARIO</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA CAMPINAS" data-sort-total="1" data-sort-desconto="39.41" data-sort-preco="41808.51">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/nova-campinas/" class="text-decoration-none text-dark">NOVA CAMPINAS</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARADA MORABI" data-sort-total="1" data-sort-desconto="44.83" data-sort-preco="56090.81">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/parada-morabi/" class="text-decoration-none text-dark">PARADA MORABI</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE CHUNO" data-sort-total="1" data-sort-desconto="69.39" data-sort-preco="91049.68">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/parque-chuno/" class="text-decoration-none text-dark">PARQUE CHUNO</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SARAPUI" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="93629.95">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/parque-sarapui/" class="text-decoration-none text-dark">PARQUE SARAPUI</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE URUGUAIANA" data-sort-total="1" data-sort-desconto="62.45" data-sort-preco="81484.37">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/parque-uruguaiana/" class="text-decoration-none text-dark">PARQUE URUGUAIANA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SARACURUNA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="176500.00">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/saracuruna/" class="text-decoration-none text-dark">SARACURUNA</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TAQUARA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="318321.00">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/taquara/" class="text-decoration-none text-dark">TAQUARA</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA COCOTA" data-sort-total="1" data-sort-desconto="67.32" data-sort-preco="37592.08">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-cocota/" class="text-decoration-none text-dark">VILA COCOTA</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA GUANABARA" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="248552.58">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-guanabara/" class="text-decoration-none text-dark">VILA GUANABARA</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA LEOPOLDINA" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="203940.58">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-leopoldina/" class="text-decoration-none text-dark">VILA LEOPOLDINA</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MARIA HELENA" data-sort-total="1" data-sort-desconto="37.87" data-sort-preco="241717.37">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-maria-helena/" class="text-decoration-none text-dark">VILA MARIA HELENA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MERITI" data-sort-total="1" data-sort-desconto="45.05" data-sort-preco="153871.02">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-meriti/" class="text-decoration-none text-dark">VILA MERITI</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA SAO JUDAS TADEU" data-sort-total="1" data-sort-desconto="47.82" data-sort-preco="81387.45">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-sao-judas-tadeu/" class="text-decoration-none text-dark">VILA SAO JUDAS TADEU</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA SAO SEBASTIAO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="582505.27">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-sao-sebastiao/" class="text-decoration-none text-dark">VILA SAO SEBASTIAO</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA SARAPUI" data-sort-total="1" data-sort-desconto="52.73" data-sort-preco="76579.26">
           <td class="fw-bold">
             <a href="/rj/duque-de-caxias/vila-sarapui/" class="text-decoration-none text-dark">VILA SARAPUI</a>
           </td>
@@ -956,5 +1193,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

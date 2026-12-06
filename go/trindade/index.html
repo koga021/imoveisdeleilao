@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em TRINDADE - GO com até 47,3% de Desconto (29 imóveis)</title>
   <meta name="description" content="Veja 29 imóveis da Caixa em TRINDADE/GO em 18 bairros. Preços a partir de R$ 81.672,09 e desconto médio de 10,7%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "TRINDADE", "item": "https://imoveisparaleilao.com.br/go/trindade/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-47,3% OFF</span>
         </div>
+        
+        <a href="/go/trindade/fazenda-barro-branco/apartamento-2-quartos-area-45m-8444434948307/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443494830721.jpg" alt="Apartamento em FAZENDA BARRO BRANCO, TRINDADE/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">TRINDADE / GO</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-39,6% OFF</span>
         </div>
+        
+        <a href="/go/trindade/residencial-rosa-morena/casa-1-quartos-area-63m-8444438026951/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443802695121.jpg" alt="Casa em RESIDENCIAL ROSA MORENA, TRINDADE/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">TRINDADE / GO</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-39,0% OFF</span>
         </div>
+        
+        <a href="/go/trindade/setor-jardim-imperial/casa-3-quartos-area-67m-8444402076754/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440207675421.jpg" alt="Casa em SETOR JARDIM IMPERIAL, TRINDADE/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">TRINDADE / GO</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-38,8% OFF</span>
         </div>
+        
+        <a href="/go/trindade/residencial-nova-canaa/casa-2-quartos-area-87m-8444433962624/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443396262421.jpg" alt="Casa em RESIDENCIAL NOVA CANAA, TRINDADE/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">TRINDADE / GO</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-38,8% OFF</span>
         </div>
+        
+        <a href="/go/trindade/jardim-decolores/casa-1-quartos-area-90m-8444436231493/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443623149321.jpg" alt="Casa em JARDIM DECOLORES, TRINDADE/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">TRINDADE / GO</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-36,3% OFF</span>
         </div>
+        
+        <a href="/go/trindade/conjunto-dona-iris-ii/casa-3-quartos-area-180m-1444423220317/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144442322031721.jpg" alt="Casa em CONJUNTO DONA IRIS II, TRINDADE/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">TRINDADE / GO</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="SETOR JARDIM IMPERIAL" data-sort-total="5" data-sort-desconto="38.96" data-sort-preco="88518.56">
           <td class="fw-bold">
             <a href="/go/trindade/setor-jardim-imperial/" class="text-decoration-none text-dark">SETOR JARDIM IMPERIAL</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR LAGUNA PARQUE" data-sort-total="3" data-sort-desconto="34.86" data-sort-preco="119207.71">
           <td class="fw-bold">
             <a href="/go/trindade/setor-laguna-parque/" class="text-decoration-none text-dark">SETOR LAGUNA PARQUE</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR MAYSA" data-sort-total="3" data-sort-desconto="36.27" data-sort-preco="175000.00">
           <td class="fw-bold">
             <a href="/go/trindade/setor-maysa/" class="text-decoration-none text-dark">SETOR MAYSA</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DECOLORES" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="149402.30">
           <td class="fw-bold">
             <a href="/go/trindade/jardim-decolores/" class="text-decoration-none text-dark">JARDIM DECOLORES</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL ROSA MORENA" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="139317.31">
           <td class="fw-bold">
             <a href="/go/trindade/residencial-rosa-morena/" class="text-decoration-none text-dark">RESIDENCIAL ROSA MORENA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL SOLAR EMBAUBA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="155000.00">
           <td class="fw-bold">
             <a href="/go/trindade/residencial-solar-embauba/" class="text-decoration-none text-dark">RESIDENCIAL SOLAR EMBAUBA</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS SANTA LUZIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="147500.00">
           <td class="fw-bold">
             <a href="/go/trindade/chacaras-santa-luzia/" class="text-decoration-none text-dark">CHACARAS SANTA LUZIA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONJUNTO DONA IRIS II" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="210313.72">
           <td class="fw-bold">
             <a href="/go/trindade/conjunto-dona-iris-ii/" class="text-decoration-none text-dark">CONJUNTO DONA IRIS II</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA BARRO BRANCO" data-sort-total="1" data-sort-desconto="47.31" data-sort-preco="81672.09">
           <td class="fw-bold">
             <a href="/go/trindade/fazenda-barro-branco/" class="text-decoration-none text-dark">FAZENDA BARRO BRANCO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CALIFORNIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="433936.44">
           <td class="fw-bold">
             <a href="/go/trindade/jardim-california/" class="text-decoration-none text-dark">JARDIM CALIFORNIA</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL CIDADE JARDIM" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="337008.91">
           <td class="fw-bold">
             <a href="/go/trindade/residencial-cidade-jardim/" class="text-decoration-none text-dark">RESIDENCIAL CIDADE JARDIM</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL NOVA CANAA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="145728.47">
           <td class="fw-bold">
             <a href="/go/trindade/residencial-nova-canaa/" class="text-decoration-none text-dark">RESIDENCIAL NOVA CANAA</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR CRISTINA II EXPANSAO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="266000.00">
           <td class="fw-bold">
             <a href="/go/trindade/setor-cristina-ii-expansao/" class="text-decoration-none text-dark">SETOR CRISTINA II EXPANSAO</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR DOS BANDEIRANTES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="134238.80">
           <td class="fw-bold">
             <a href="/go/trindade/setor-dos-bandeirantes/" class="text-decoration-none text-dark">SETOR DOS BANDEIRANTES</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR MORADA DO BOSQUE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="284709.72">
           <td class="fw-bold">
             <a href="/go/trindade/setor-morada-do-bosque/" class="text-decoration-none text-dark">SETOR MORADA DO BOSQUE</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR PONTA KAYANA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="210000.00">
           <td class="fw-bold">
             <a href="/go/trindade/setor-ponta-kayana/" class="text-decoration-none text-dark">SETOR PONTA KAYANA</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR RESIDENCIAL GARAVELO I" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="196000.00">
           <td class="fw-bold">
             <a href="/go/trindade/setor-residencial-garavelo-i/" class="text-decoration-none text-dark">SETOR RESIDENCIAL GARAVELO I</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR SERRA DOURADA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="215000.00">
           <td class="fw-bold">
             <a href="/go/trindade/setor-serra-dourada/" class="text-decoration-none text-dark">SETOR SERRA DOURADA</a>
           </td>
@@ -718,5 +955,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro PONTO CHIC, NOVA IGUACU/RJ - Até 69,3% OFF</title>
   <meta name="description" content="Lista completa com 74 imóveis da Caixa no bairro PONTO CHIC em NOVA IGUACU/RJ. Preços a partir de R$ 47.633,26 e descontos de até 69,3%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "NOVA IGUACU", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/"}, {"@type": "ListItem", "position": 4, "name": "PONTO CHIC", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/ponto-chic/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-69,3% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706379490/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770637949021.jpg" alt="Apartamento em PONTO CHIC, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-68,9% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705923758/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770592375821.jpg" alt="Apartamento em PONTO CHIC, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-63,2% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787706380014/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770638001421.jpg" alt="Apartamento em PONTO CHIC, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-63,1% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787710818657/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771081865721.jpg" alt="Apartamento em PONTO CHIC, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-62,5% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706380634/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770638063421.jpg" alt="Apartamento em PONTO CHIC, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,9% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706380278/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770638027821.jpg" alt="Apartamento em PONTO CHIC, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em PONTO CHIC (74)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em PONTO CHIC
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">74</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (74)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (72)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (2)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="47633.26" data-desconto="69.27" data-tipo="Apartamento">
+        <tr data-preco="47633.26" data-desconto="69.27" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="69.27" data-sort-preco="47633.26" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706379490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 503, BL 05, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 503, BL 05, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706379490/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770637949021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706379490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 503, BL 05, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 503, BL 05, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-69,3%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="52909.74" data-desconto="68.88" data-tipo="Apartamento">
+        <tr data-preco="52909.74" data-desconto="68.88" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="68.88" data-sort-preco="52909.74" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705923758/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 10, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 10, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705923758/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770592375821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705923758/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 10, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 10, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,9%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64695.80" data-desconto="63.22" data-tipo="Apartamento">
+        <tr data-preco="64695.80" data-desconto="63.22" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="63.22" data-sort-preco="64695.80" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787706380014/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 501, BL 09, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 501, BL 09, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787706380014/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770638001421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787706380014/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 501, BL 09, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 501, BL 09, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-63,2%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="66207.91" data-desconto="63.14" data-tipo="Apartamento">
+        <tr data-preco="66207.91" data-desconto="63.14" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="63.14" data-sort-preco="66207.91" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787710818657/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 17, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787710818657/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771081865721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787710818657/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 17, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-63,1%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69843.74" data-desconto="62.45" data-tipo="Apartamento">
+        <tr data-preco="69843.74" data-desconto="62.45" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="62.45" data-sort-preco="69843.74" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706380634/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 05, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 05, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706380634/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770638063421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706380634/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 05, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 05, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-62,5%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54366.17" data-desconto="60.89" data-tipo="Apartamento">
+        <tr data-preco="54366.17" data-desconto="60.89" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.89" data-sort-preco="54366.17" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706380278/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 403, BL 11, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 403, BL 11, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706380278/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770638027821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787706380278/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 403, BL 11, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 403, BL 11, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,9%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83188.58" data-desconto="56.68" data-tipo="Apartamento">
+        <tr data-preco="83188.58" data-desconto="56.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="56.68" data-sort-preco="83188.58" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787710337926/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 503, BL 04, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 503, BL 04, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787710337926/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771033792621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787710337926/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 503, BL 04, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 503, BL 04, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,7%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85961.53" data-desconto="53.79" data-tipo="Apartamento">
+        <tr data-preco="85961.53" data-desconto="53.79" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.79" data-sort-preco="85961.53" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710268584/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 01, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 01, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710268584/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771026858421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710268584/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 01, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 01, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,8%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86885.85" data-desconto="53.79" data-tipo="Apartamento">
+        <tr data-preco="86885.85" data-desconto="53.79" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.79" data-sort-preco="86885.85" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-53m-8787707924921/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 204, BL 13, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 204, BL 13, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-53m-8787707924921/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770792492121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-53m-8787707924921/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 204, BL 13, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 204, BL 13, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,8%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89705.02" data-desconto="53.79" data-tipo="Apartamento">
+        <tr data-preco="89705.02" data-desconto="53.79" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.79" data-sort-preco="89705.02" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787708129300/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 301, BL 05, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 301, BL 05, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787708129300/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770812930021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787708129300/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 301, BL 05, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 301, BL 05, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,8%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73615.04" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="73615.04" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="73615.04" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710423997/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 11, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 11, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710423997/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771042399721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710423997/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 11, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 11, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74877.20" data-desconto="51.91" data-tipo="Apartamento">
+        <tr data-preco="74877.20" data-desconto="51.91" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.91" data-sort-preco="74877.20" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705878183/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 04, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 04, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705878183/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770587818321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705878183/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 04, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 404, BL 04, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,9%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71718.40" data-desconto="50.24" data-tipo="Apartamento">
+        <tr data-preco="71718.40" data-desconto="50.24" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.24" data-sort-preco="71718.40" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787712857439/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 16, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 16, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787712857439/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771285743921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787712857439/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 16, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 16, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,2%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73651.24" data-desconto="50.24" data-tipo="Apartamento">
+        <tr data-preco="73651.24" data-desconto="50.24" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.24" data-sort-preco="73651.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787710966338/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 12, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 12, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787710966338/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771096633821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787710966338/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 12, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 12, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,2%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73670.92" data-desconto="49.72" data-tipo="Apartamento">
+        <tr data-preco="73670.92" data-desconto="49.72" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.72" data-sort-preco="73670.92" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706380308/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 11, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 11, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706380308/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770638030821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706380308/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 11, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 11, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,7%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84118.80" data-desconto="49.63" data-tipo="Apartamento">
+        <tr data-preco="84118.80" data-desconto="49.63" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.63" data-sort-preco="84118.80" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716681270/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 15, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 15, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716681270/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771668127021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716681270/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 15, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 15, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,6%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102209.31" data-desconto="49.46" data-tipo="Apartamento">
+        <tr data-preco="102209.31" data-desconto="49.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.46" data-sort-preco="102209.31" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710397520/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 17, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710397520/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771039752021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710397520/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 17, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="91778.08" data-desconto="48.15" data-tipo="Apartamento">
+        <tr data-preco="91778.08" data-desconto="48.15" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.15" data-sort-preco="91778.08" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787712898763/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 16, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 16, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787712898763/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771289876321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787712898763/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 16, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 16, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="109185.02" data-desconto="48.01" data-tipo="Apartamento">
+        <tr data-preco="109185.02" data-desconto="48.01" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.01" data-sort-preco="109185.02" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787716263819/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 12, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 12, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787716263819/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771626381921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787716263819/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 12, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 12, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,0%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="112304.59" data-desconto="48.01" data-tipo="Apartamento">
+        <tr data-preco="112304.59" data-desconto="48.01" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.01" data-sort-preco="112304.59" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715057441/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 05, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 05, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715057441/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771505744121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715057441/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 05, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 303, BL 05, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,0%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95789.27" data-desconto="47.66" data-tipo="Apartamento">
+        <tr data-preco="95789.27" data-desconto="47.66" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.66" data-sort-preco="95789.27" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787707934790/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 303, BL 09, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 303, BL 09, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787707934790/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770793479021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787707934790/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 303, BL 09, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 303, BL 09, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,7%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79621.59" data-desconto="46.92" data-tipo="Apartamento">
+        <tr data-preco="79621.59" data-desconto="46.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.92" data-sort-preco="79621.59" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710272964/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 504, BL 01, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 504, BL 01, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710272964/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771027296421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710272964/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 504, BL 01, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 504, BL 01, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,9%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85333.62" data-desconto="46.67" data-tipo="Apartamento">
+        <tr data-preco="85333.62" data-desconto="46.67" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.67" data-sort-preco="85333.62" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706477484/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 501, BL 07, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 501, BL 07, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706477484/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770647748421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706477484/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 501, BL 07, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 501, BL 07, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93866.98" data-desconto="46.67" data-tipo="Apartamento">
+        <tr data-preco="93866.98" data-desconto="46.67" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.67" data-sort-preco="93866.98" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715842912/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 05, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 05, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715842912/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771584291221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715842912/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 05, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 05, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94668.79" data-desconto="46.67" data-tipo="Apartamento">
+        <tr data-preco="94668.79" data-desconto="46.67" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.67" data-sort-preco="94668.79" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706656338/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 02, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 02, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706656338/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770665633821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787706656338/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 02, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 02, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68050.10" data-desconto="46.42" data-tipo="Apartamento">
+        <tr data-preco="68050.10" data-desconto="46.42" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.42" data-sort-preco="68050.10" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705884710/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 502, BL 01, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 502, BL 01, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705884710/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770588471021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705884710/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 502, BL 01, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 502, BL 01, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,4%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85344.77" data-desconto="45.19" data-tipo="Apartamento">
+        <tr data-preco="85344.77" data-desconto="45.19" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.19" data-sort-preco="85344.77" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716781097/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 16, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 16, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716781097/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771678109721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716781097/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 16, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 16, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,2%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87704.00" data-desconto="45.19" data-tipo="Apartamento">
+        <tr data-preco="87704.00" data-desconto="45.19" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.19" data-sort-preco="87704.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716563618/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 17, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716563618/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771656361821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716563618/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 17, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,2%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="91541.05" data-desconto="45.19" data-tipo="Apartamento">
+        <tr data-preco="91541.05" data-desconto="45.19" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.19" data-sort-preco="91541.05" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705891694/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 01, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 01, LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705891694/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770589169421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705891694/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 01, LT 6A2">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 401, BL 01, LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,2%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93452.16" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="93452.16" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="93452.16" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710280940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 302, BL 08, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 302, BL 08, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710280940/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771028094021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710280940/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 302, BL 08, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 302, BL 08, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95704.02" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="95704.02" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="95704.02" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716906299/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 14, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 14, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716906299/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771690629921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716906299/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 14, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 14, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="97955.88" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="97955.88" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="97955.88" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716064506/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 18, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 18, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716064506/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771606450621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716064506/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 18, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 18, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99081.81" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="99081.81" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="99081.81" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716930831/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 203, BL 20, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 203, BL 20, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716930831/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771693083121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716930831/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 203, BL 20, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 203, BL 20, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103022.56" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="103022.56" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="103022.56" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710273227/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 17, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710273227/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771027322721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710273227/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 17, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111806.32" data-desconto="43.68" data-tipo="Apartamento">
+        <tr data-preco="111806.32" data-desconto="43.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.68" data-sort-preco="111806.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710580090/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 08, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 08, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710580090/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771058009021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710580090/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 08, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 08, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85623.96" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="85623.96" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="85623.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787711021760/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 06, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 06, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787711021760/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771102176021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787711021760/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 06, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 06, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87336.44" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="87336.44" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="87336.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710326223/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 404, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 404, BL 17, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710326223/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771032622321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710326223/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 404, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 404, BL 17, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99403.43" data-desconto="42.88" data-tipo="Apartamento">
+        <tr data-preco="99403.43" data-desconto="42.88" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.88" data-sort-preco="99403.43" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-1787700830397/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 304, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 304, BL 17, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-1787700830397/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770083039721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-1787700830397/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 304, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 304, BL 17, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="105651.47" data-desconto="42.59" data-tipo="Apartamento">
+        <tr data-preco="105651.47" data-desconto="42.59" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.59" data-sort-preco="105651.47" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716807592/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 203, BL 21, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 203, BL 21, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716807592/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771680759221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787716807592/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 203, BL 21, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 203, BL 21, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111778.12" data-desconto="42.59" data-tipo="Apartamento">
+        <tr data-preco="111778.12" data-desconto="42.59" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.59" data-sort-preco="111778.12" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-52m-8787718162335/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 102, BL 05, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 102, BL 05, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-52m-8787718162335/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771816233521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-52m-8787718162335/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 102, BL 05, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 102, BL 05, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="120580.49" data-desconto="42.59" data-tipo="Apartamento">
+        <tr data-preco="120580.49" data-desconto="42.59" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.59" data-sort-preco="120580.49" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715976579/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 16, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 16, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715976579/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771597657921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787715976579/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 16, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 204, BL 16, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95333.65" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="95333.65" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="95333.65" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787712856114/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 503, BL 15, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 503, BL 15, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787712856114/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771285611421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787712856114/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 503, BL 15, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 503, BL 15, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1232,11 +1898,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99591.89" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="99591.89" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="99591.89" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710334463/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 09, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 09, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710334463/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771033446321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710334463/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 09, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 09, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1251,11 +1927,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100533.67" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="100533.67" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="100533.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710288690/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 12, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 12, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710288690/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771028869021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710288690/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 12, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 12, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1270,11 +1956,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100533.67" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="100533.67" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="100533.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710365369/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 01, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 01, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710365369/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771036536921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710365369/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 01, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 01, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1289,11 +1985,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100533.67" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="100533.67" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="100533.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710398410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 09, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 09, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710398410/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771039841021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710398410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 09, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 402, BL 09, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1308,11 +2014,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102844.79" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="102844.79" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="102844.79" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787715852365/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 05, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 05, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787715852365/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771585236521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-45m-8787715852365/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 05, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 05, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1327,11 +2043,21 @@
           </td>
         </tr>
         
-        <tr data-preco="141815.84" data-desconto="41.84" data-tipo="Apartamento">
+        <tr data-preco="141815.84" data-desconto="41.84" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.84" data-sort-preco="141815.84" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711415262/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 11">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711415262/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771141526221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711415262/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 11">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,8%</span></td>
           <td class="text-end">
@@ -1346,11 +2072,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81906.27" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="81906.27" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="81906.27" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710934541/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 10, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 10, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710934541/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771093454121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710934541/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 10, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 10, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1365,11 +2101,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85477.60" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="85477.60" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="85477.60" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-43m-8787710305790/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. SN, Apto 301, BL 06">ESTRADA VELHA DE SANTA RITA, N. SN, Apto 301, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-43m-8787710305790/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771030579021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-43m-8787710305790/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. SN, Apto 301, BL 06">ESTRADA VELHA DE SANTA RITA, N. SN, Apto 301, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1384,11 +2130,21 @@
           </td>
         </tr>
         
-        <tr data-preco="85477.60" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="85477.60" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="85477.60" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710337993/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 11, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 11, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710337993/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771033799321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710337993/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 11, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 11, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1403,11 +2159,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711542280/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 10, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 10, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711542280/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771154228021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711542280/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 10, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 301, BL 10, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1422,11 +2188,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90161.30" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90161.30" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90161.30" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716904199/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 15, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 15, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716904199/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771690419921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787716904199/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 15, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 202, BL 15, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1441,11 +2217,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92264.62" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="92264.62" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="92264.62" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787712892307/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 19, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 19, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787712892307/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771289230721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787712892307/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 19, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 19, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1460,11 +2246,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92264.62" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="92264.62" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="92264.62" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787712919914/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 18, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 18, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787712919914/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771291991421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787712919914/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 18, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 18, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1479,11 +2275,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92264.62" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="92264.62" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="92264.62" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787713021610/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 18, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 18, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787713021610/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771302161021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787713021610/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 18, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 401, BL 18, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1498,11 +2304,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="93629.95" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="93629.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787717014200/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 14 LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 14 LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787717014200/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771701420021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787717014200/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 14 LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 14 LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1517,11 +2333,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710270520/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. SN, Apto 503, BL 02">ESTRADA VELHA DE SANTA RITA, N. SN, Apto 503, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710270520/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771027052021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787710270520/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. SN, Apto 503, BL 02">ESTRADA VELHA DE SANTA RITA, N. SN, Apto 503, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1536,11 +2362,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787714005880/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 304, BL 06">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 304, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787714005880/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771400588021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787714005880/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 304, BL 06">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 304, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1555,11 +2391,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787717008278/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 15">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787717008278/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771700827821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787717008278/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 15">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BL 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1574,11 +2420,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100745.59" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100745.59" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100745.59" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787714051075/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 403, BL 13, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 403, BL 13, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787714051075/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771405107521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787714051075/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 403, BL 13, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 403, BL 13, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1593,11 +2449,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103704.06" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-62m-8787708407904/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (62 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. SN, Apto 104, BL 01">ESTRADA VELHA DE SANTA RITA, N. SN, Apto 104, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-62m-8787708407904/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770840790421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-62m-8787708407904/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (62 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. SN, Apto 104, BL 01">ESTRADA VELHA DE SANTA RITA, N. SN, Apto 104, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1612,11 +2478,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="104889.24" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="104889.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711037870/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 09, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 09, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711037870/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771103787021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711037870/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 09, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 09, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1631,11 +2507,21 @@
           </td>
         </tr>
         
-        <tr data-preco="145547.84" data-desconto="40.31" data-tipo="Apartamento">
+        <tr data-preco="145547.84" data-desconto="40.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.31" data-sort-preco="145547.84" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711019545/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 06, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 06, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711019545/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771101954521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787711019545/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 06, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 201, BL 06, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,3%</span></td>
           <td class="text-end">
@@ -1650,11 +2536,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111816.50" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705874137/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. SN, Apto 404, BL 12 LT 6A2">ESTRADA VELHA DE SANTA RITA, N. SN, Apto 404, BL 12 LT 6A2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705874137/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770587413721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787705874137/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. SN, Apto 404, BL 12 LT 6A2">ESTRADA VELHA DE SANTA RITA, N. SN, Apto 404, BL 12 LT 6A2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1669,11 +2565,21 @@
           </td>
         </tr>
         
-        <tr data-preco="127011.50" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="127011.50" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="127011.50" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/casa-2-quartos-area-74m-8787713463329/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 74 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EPITACIO MENDES COSTA, N. SN, CASA 12 QD 05 LT01">RUA EPITACIO MENDES COSTA, N. SN, CASA 12 QD 05 LT01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/casa-2-quartos-area-74m-8787713463329/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771346332921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/casa-2-quartos-area-74m-8787713463329/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 74 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EPITACIO MENDES COSTA, N. SN, CASA 12 QD 05 LT01">RUA EPITACIO MENDES COSTA, N. SN, CASA 12 QD 05 LT01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1688,11 +2594,21 @@
           </td>
         </tr>
         
-        <tr data-preco="149279.84" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="149279.84" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="149279.84" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710320772/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 07, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 07, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710320772/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771032077221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710320772/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 07, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 502, BL 07, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1707,11 +2623,21 @@
           </td>
         </tr>
         
-        <tr data-preco="149279.84" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="149279.84" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="149279.84" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710371490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 17, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710371490/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771037149021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-45m-8787710371490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 17, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 501, BL 17, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1726,11 +2652,21 @@
           </td>
         </tr>
         
-        <tr data-preco="149279.84" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="149279.84" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="149279.84" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787710414254/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 403, BL 11, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 403, BL 11, LT 6A3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787710414254/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771041425421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787710414254/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 403, BL 11, LT 6A3">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 403, BL 11, LT 6A3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1745,11 +2681,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150749.37" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="150749.37" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="150749.37" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787715719150/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BLOCO 13">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BLOCO 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787715719150/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771571915021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-area-44m-8787715719150/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BLOCO 13">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 103, BLOCO 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1764,11 +2710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111786.40" data-desconto="38.24" data-tipo="Casa">
+        <tr data-preco="111786.40" data-desconto="38.24" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="38.24" data-sort-preco="111786.40" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/casa-2-quartos-area-65m-1444408100080/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 65 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANA PAULA, N. 5, QD D LT 17">RUA ANA PAULA, N. 5, QD D LT 17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/casa-2-quartos-area-65m-1444408100080/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440810008021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/casa-2-quartos-area-65m-1444408100080/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 65 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANA PAULA, N. 5, QD D LT 17">RUA ANA PAULA, N. 5, QD D LT 17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,2%</span></td>
           <td class="text-end">
@@ -1783,11 +2739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="156000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="156000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="156000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787712857625/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 504, BL 14">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 504, BL 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787712857625/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771285762521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-46m-8787712857625/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 504, BL 14">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 504, BL 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1802,11 +2768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="166000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="166000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="166000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705875230/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 402, BL 6">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 402, BL 6</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705875230/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770587523021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-44m-8787705875230/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 402, BL 6">ESTRADA VELHA DE SANTA RITA, N. 1060, Apto 402, BL 6</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1821,11 +2797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="198000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="198000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="198000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710733856/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 101, BL 02">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 101, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710733856/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771073385621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/ponto-chic/apartamento-2-quartos-area-43m-8787710733856/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 101, BL 02">ESTRADA VELHA DE SANTA RITA, N. 1052, Apto 101, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1857,18 +2843,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1893,5 +2906,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

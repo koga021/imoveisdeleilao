@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em LUZIANIA - GO com até 79,6% de Desconto (622 imóveis)</title>
   <meta name="description" content="Veja 622 imóveis da Caixa em LUZIANIA/GO em 54 bairros. Preços a partir de R$ 11.657,32 e desconto médio de 45,5%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "LUZIANIA", "item": "https://imoveisparaleilao.com.br/go/luziania/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-79,6% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-alvorada-ii/terreno-area-5625m-1444406117503/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440611750321.jpg" alt="Terreno em PARQUE ALVORADA II, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-75,3% OFF</span>
         </div>
+        
+        <a href="/go/luziania/jardim-central/casa-2-quartos-area-57m-8444401113630/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440111363021.jpg" alt="Casa em JARDIM CENTRAL, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,1% OFF</span>
         </div>
+        
+        <a href="/go/luziania/mansoes-de-recreio-estrela-dalva-vi/casa-2-quartos-area-58m-8444402244088/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440224408821.jpg" alt="Casa em MANSOES DE RECREIO ESTRELA DALVA VI, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,0% OFF</span>
         </div>
+        
+        <a href="/go/luziania/cidade-osfaya/apartamento-2-quartos-area-100m-8787700251271/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770025127121.jpg" alt="Apartamento em CIDADE OSFAYA, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-72,8% OFF</span>
         </div>
+        
+        <a href="/go/luziania/jardim-planalto/casa-2-quartos-area-55m-8555516583096/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551658309621.jpg" alt="Casa em JARDIM PLANALTO, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-70,3% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-estrela-dalva-ix/apartamento-2-quartos-area-66m-8444415963819/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441596381921.jpg" alt="Apartamento em PARQUE ESTRELA DALVA IX, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="PARQUE ESTRELA DALVA IX" data-sort-total="144" data-sort-desconto="70.35" data-sort-preco="35950.93">
           <td class="fw-bold">
             <a href="/go/luziania/parque-estrela-dalva-ix/" class="text-decoration-none text-dark">PARQUE ESTRELA DALVA IX</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ESTRELA DALVA X" data-sort-total="62" data-sort-desconto="68.93" data-sort-preco="34809.33">
           <td class="fw-bold">
             <a href="/go/luziania/parque-estrela-dalva-x/" class="text-decoration-none text-dark">PARQUE ESTRELA DALVA X</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA SAIA VELHA" data-sort-total="52" data-sort-desconto="59.25" data-sort-preco="57466.04">
           <td class="fw-bold">
             <a href="/go/luziania/fazenda-saia-velha/" class="text-decoration-none text-dark">FAZENDA SAIA VELHA</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO RAQUEL PIMENTEL" data-sort-total="51" data-sort-desconto="68.88" data-sort-preco="45907.51">
           <td class="fw-bold">
             <a href="/go/luziania/loteamento-raquel-pimentel/" class="text-decoration-none text-dark">LOTEAMENTO RAQUEL PIMENTEL</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ZULEIKA" data-sort-total="50" data-sort-desconto="60.39" data-sort-preco="50760.26">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-zuleika/" class="text-decoration-none text-dark">JARDIM ZULEIKA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE INDUSTRIAL MINGONE" data-sort-total="42" data-sort-desconto="59.02" data-sort-preco="41897.18">
           <td class="fw-bold">
             <a href="/go/luziania/parque-industrial-mingone/" class="text-decoration-none text-dark">PARQUE INDUSTRIAL MINGONE</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DO INGA" data-sort-total="39" data-sort-desconto="60.39" data-sort-preco="59676.27">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-do-inga/" class="text-decoration-none text-dark">JARDIM DO INGA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS MARAJOARA" data-sort-total="17" data-sort-desconto="66.87" data-sort-preco="31475.56">
           <td class="fw-bold">
             <a href="/go/luziania/chacaras-marajoara/" class="text-decoration-none text-dark">CHACARAS MARAJOARA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE JARDIM MARILIA" data-sort-total="12" data-sort-desconto="60.39" data-sort-preco="36364.39">
           <td class="fw-bold">
             <a href="/go/luziania/cidade-jardim-marilia/" class="text-decoration-none text-dark">CIDADE JARDIM MARILIA</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE OSFAYA" data-sort-total="11" data-sort-desconto="74.01" data-sort-preco="35866.41">
           <td class="fw-bold">
             <a href="/go/luziania/cidade-osfaya/" class="text-decoration-none text-dark">CIDADE OSFAYA</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM FLAMBOYANT" data-sort-total="11" data-sort-desconto="57.56" data-sort-preco="61714.02">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-flamboyant/" class="text-decoration-none text-dark">JARDIM FLAMBOYANT</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES DE RECREIO ESTRELA DALVA IV" data-sort-total="10" data-sort-desconto="56.71" data-sort-preco="41398.40">
           <td class="fw-bold">
             <a href="/go/luziania/mansoes-de-recreio-estrela-dalva-iv/" class="text-decoration-none text-dark">MANSOES DE RECREIO ESTRELA DALVA IV</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="9" data-sort-desconto="52.51" data-sort-preco="58171.16">
           <td class="fw-bold">
             <a href="/go/luziania/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SION" data-sort-total="9" data-sort-desconto="61.75" data-sort-preco="43803.42">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-sion/" class="text-decoration-none text-dark">JARDIM SION</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PLANALTO" data-sort-total="8" data-sort-desconto="72.77" data-sort-preco="21778.12">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-planalto/" class="text-decoration-none text-dark">JARDIM PLANALTO</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ESTRELA DALVA III" data-sort-total="8" data-sort-desconto="42.08" data-sort-preco="64415.08">
           <td class="fw-bold">
             <a href="/go/luziania/parque-estrela-dalva-iii/" class="text-decoration-none text-dark">PARQUE ESTRELA DALVA III</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE INDUSTRIAL FRACAROLI" data-sort-total="7" data-sort-desconto="58.56" data-sort-preco="52050.97">
           <td class="fw-bold">
             <a href="/go/luziania/cidade-industrial-fracaroli/" class="text-decoration-none text-dark">CIDADE INDUSTRIAL FRACAROLI</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ALVORADA I" data-sort-total="7" data-sort-desconto="58.56" data-sort-preco="52465.73">
           <td class="fw-bold">
             <a href="/go/luziania/parque-alvorada-i/" class="text-decoration-none text-dark">PARQUE ALVORADA I</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ALVORADA II" data-sort-total="6" data-sort-desconto="79.57" data-sort-preco="71407.99">
           <td class="fw-bold">
             <a href="/go/luziania/parque-alvorada-ii/" class="text-decoration-none text-dark">PARQUE ALVORADA II</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE PAULISTANO GLEBA A" data-sort-total="5" data-sort-desconto="53.04" data-sort-preco="61057.66">
           <td class="fw-bold">
             <a href="/go/luziania/parque-paulistano-gleba-a/" class="text-decoration-none text-dark">PARQUE PAULISTANO GLEBA A</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA GUARA" data-sort-total="5" data-sort-desconto="49.72" data-sort-preco="70905.12">
           <td class="fw-bold">
             <a href="/go/luziania/vila-guara/" class="text-decoration-none text-dark">VILA GUARA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM EUROPA" data-sort-total="4" data-sort-desconto="49.47" data-sort-preco="34404.80">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-europa/" class="text-decoration-none text-dark">JARDIM EUROPA</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JOCKEI CLUBE" data-sort-total="4" data-sort-desconto="48.10" data-sort-preco="89575.84">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-jockei-clube/" class="text-decoration-none text-dark">JARDIM JOCKEI CLUBE</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ESTRELA DALVA I" data-sort-total="4" data-sort-desconto="43.68" data-sort-preco="71190.91">
           <td class="fw-bold">
             <a href="/go/luziania/parque-estrela-dalva-i/" class="text-decoration-none text-dark">PARQUE ESTRELA DALVA I</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ESTRELA DALVA II" data-sort-total="4" data-sort-desconto="50.94" data-sort-preco="46609.92">
           <td class="fw-bold">
             <a href="/go/luziania/parque-estrela-dalva-ii/" class="text-decoration-none text-dark">PARQUE ESTRELA DALVA II</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SOL NASCENTE" data-sort-total="4" data-sort-desconto="61.33" data-sort-preco="48366.85">
           <td class="fw-bold">
             <a href="/go/luziania/parque-sol-nascente/" class="text-decoration-none text-dark">PARQUE SOL NASCENTE</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO CAETANO" data-sort-total="3" data-sort-desconto="40.75" data-sort-preco="98963.30">
           <td class="fw-bold">
             <a href="/go/luziania/sao-caetano/" class="text-decoration-none text-dark">SAO CAETANO</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS MARAJOARA A" data-sort-total="2" data-sort-desconto="55.80" data-sort-preco="55786.26">
           <td class="fw-bold">
             <a href="/go/luziania/chacaras-marajoara-a/" class="text-decoration-none text-dark">CHACARAS MARAJOARA A</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM BANDEIRANTE" data-sort-total="2" data-sort-desconto="64.48" data-sort-preco="29095.26">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-bandeirante/" class="text-decoration-none text-dark">JARDIM BANDEIRANTE</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DO INGA GLEBA B" data-sort-total="2" data-sort-desconto="42.92" data-sort-preco="82769.83">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-do-inga-gleba-b/" class="text-decoration-none text-dark">JARDIM DO INGA GLEBA B</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES DE RECREIO ESTRELA DALVA VI" data-sort-total="2" data-sort-desconto="74.11" data-sort-preco="29007.78">
           <td class="fw-bold">
             <a href="/go/luziania/mansoes-de-recreio-estrela-dalva-vi/" class="text-decoration-none text-dark">MANSOES DE RECREIO ESTRELA DALVA VI</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ESTRELA DALVA VIII" data-sort-total="2" data-sort-desconto="42.08" data-sort-preco="77622.60">
           <td class="fw-bold">
             <a href="/go/luziania/parque-estrela-dalva-viii/" class="text-decoration-none text-dark">PARQUE ESTRELA DALVA VIII</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE NOVA IGUACU" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="169995.66">
           <td class="fw-bold">
             <a href="/go/luziania/parque-nova-iguacu/" class="text-decoration-none text-dark">PARQUE NOVA IGUACU</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SANTA FE" data-sort-total="2" data-sort-desconto="58.56" data-sort-preco="50310.37">
           <td class="fw-bold">
             <a href="/go/luziania/parque-santa-fe/" class="text-decoration-none text-dark">PARQUE SANTA FE</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DIOGO MACHADO DE ARAUJO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="454231.58">
           <td class="fw-bold">
             <a href="/go/luziania/diogo-machado-de-araujo/" class="text-decoration-none text-dark">DIOGO MACHADO DE ARAUJO</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM BAMDEIRANTES" data-sort-total="1" data-sort-desconto="55.17" data-sort-preco="11657.32">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-bamdeirantes/" class="text-decoration-none text-dark">JARDIM BAMDEIRANTES</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM BANDEIRANTE D" data-sort-total="1" data-sort-desconto="55.17" data-sort-preco="17485.97">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-bandeirante-d/" class="text-decoration-none text-dark">JARDIM BANDEIRANTE D</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CENTRAL" data-sort-total="1" data-sort-desconto="75.29" data-sort-preco="31634.06">
           <td class="fw-bold">
             <a href="/go/luziania/jardim-central/" class="text-decoration-none text-dark">JARDIM CENTRAL</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JD ZULEIKA GLEBA A" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="173137.83">
           <td class="fw-bold">
             <a href="/go/luziania/jd-zuleika-gleba-a/" class="text-decoration-none text-dark">JD ZULEIKA GLEBA A</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ALVORADA III" data-sort-total="1" data-sort-desconto="55.67" data-sort-preco="35468.52">
           <td class="fw-bold">
             <a href="/go/luziania/parque-alvorada-iii/" class="text-decoration-none text-dark">PARQUE ALVORADA III</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ESTRELA DALVA V" data-sort-total="1" data-sort-desconto="44.10" data-sort-preco="111816.49">
           <td class="fw-bold">
             <a href="/go/luziania/parque-estrela-dalva-v/" class="text-decoration-none text-dark">PARQUE ESTRELA DALVA V</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ESTRELA DALVA VII" data-sort-total="1" data-sort-desconto="45.53" data-sort-preco="80627.33">
           <td class="fw-bold">
             <a href="/go/luziania/parque-estrela-dalva-vii/" class="text-decoration-none text-dark">PARQUE ESTRELA DALVA VII</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE INDUSTRIAL MI" data-sort-total="1" data-sort-desconto="56.28" data-sort-preco="52902.95">
           <td class="fw-bold">
             <a href="/go/luziania/parque-industrial-mi/" class="text-decoration-none text-dark">PARQUE INDUSTRIAL MI</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE INDUSTRIAL SAO JOSE" data-sort-total="1" data-sort-desconto="52.51" data-sort-preco="66965.94">
           <td class="fw-bold">
             <a href="/go/luziania/parque-industrial-sao-jose/" class="text-decoration-none text-dark">PARQUE INDUSTRIAL SAO JOSE</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE JARDIM SAO PAULO" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="100741.08">
           <td class="fw-bold">
             <a href="/go/luziania/parque-jardim-sao-paulo/" class="text-decoration-none text-dark">PARQUE JARDIM SAO PAULO</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL FARO" data-sort-total="1" data-sort-desconto="47.87" data-sort-preco="69338.98">
           <td class="fw-bold">
             <a href="/go/luziania/parque-residencial-faro/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL FARO</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SAO JUDAS TADEU" data-sort-total="1" data-sort-desconto="58.56" data-sort-preco="52153.21">
           <td class="fw-bold">
             <a href="/go/luziania/parque-sao-judas-tadeu/" class="text-decoration-none text-dark">PARQUE SAO JUDAS TADEU</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PQ ESTRELA DALVA" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="84306.67">
           <td class="fw-bold">
             <a href="/go/luziania/pq-estrela-dalva/" class="text-decoration-none text-dark">PQ ESTRELA DALVA</a>
           </td>
@@ -1104,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRAIA" data-sort-total="1" data-sort-desconto="11.39" data-sort-preco="155078.90">
           <td class="fw-bold">
             <a href="/go/luziania/praia/" class="text-decoration-none text-dark">PRAIA</a>
           </td>
@@ -1118,7 +1355,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR FUMAL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="277927.67">
           <td class="fw-bold">
             <a href="/go/luziania/setor-fumal/" class="text-decoration-none text-dark">SETOR FUMAL</a>
           </td>
@@ -1132,7 +1369,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR MANDU" data-sort-total="1" data-sort-desconto="46.42" data-sort-preco="71265.07">
           <td class="fw-bold">
             <a href="/go/luziania/setor-mandu/" class="text-decoration-none text-dark">SETOR MANDU</a>
           </td>
@@ -1146,7 +1383,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VERA CRUZ" data-sort-total="1" data-sort-desconto="42.68" data-sort-preco="71195.55">
           <td class="fw-bold">
             <a href="/go/luziania/vera-cruz/" class="text-decoration-none text-dark">VERA CRUZ</a>
           </td>
@@ -1160,7 +1397,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA JURACY" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="98963.30">
           <td class="fw-bold">
             <a href="/go/luziania/vila-juracy/" class="text-decoration-none text-dark">VILA JURACY</a>
           </td>
@@ -1174,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ZONA SUBURBANA" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="89985.66">
           <td class="fw-bold">
             <a href="/go/luziania/zona-suburbana/" class="text-decoration-none text-dark">ZONA SUBURBANA</a>
           </td>
@@ -1222,5 +1459,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

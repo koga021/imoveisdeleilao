@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro COELHO, SAO GONCALO/RJ - Até 81,7% OFF</title>
   <meta name="description" content="Lista completa com 70 imóveis da Caixa no bairro COELHO em SAO GONCALO/RJ. Preços a partir de R$ 16.315,82 e descontos de até 81,7%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "SAO GONCALO", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/"}, {"@type": "ListItem", "position": 4, "name": "COELHO", "item": "https://imoveisparaleilao.com.br/rj/sao-goncalo/coelho/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-81,7% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419948750/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441994875021.jpg" alt="Casa em COELHO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-79,3% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/coelho/terreno-area-424m-1444421039607/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144442103960721.jpg" alt="Terreno em COELHO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,9% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8555503866086/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550386608621.jpg" alt="Casa em COELHO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,6% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-56m-8444403886628/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440388662821.jpg" alt="Casa em COELHO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-75,7% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-52m-8444421834391/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442183439121.jpg" alt="Casa em COELHO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,4% OFF</span>
         </div>
+        
+        <a href="/rj/sao-goncalo/coelho/casa-area-55m-8444423184840/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442318484021.jpg" alt="Casa em COELHO, SAO GONCALO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO GONCALO / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em COELHO (70)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em COELHO
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">70</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,58 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (70)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (53)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (15)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Prédio">Prédio (1)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Terreno">Terreno (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="16315.82" data-desconto="81.67" data-tipo="Casa">
+        <tr data-preco="16315.82" data-desconto="81.67" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="81.67" data-sort-preco="16315.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419948750/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 03">RUA ALICE FERREIRA COTRIM, N. 131, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419948750/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441994875021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419948750/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 03">RUA ALICE FERREIRA COTRIM, N. 131, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-81,7%</span></td>
           <td class="text-end">
@@ -453,11 +711,21 @@
           </td>
         </tr>
         
-        <tr data-preco="35571.54" data-desconto="79.32" data-tipo="Terreno">
+        <tr data-preco="35571.54" data-desconto="79.32" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="79.32" data-sort-preco="35571.54" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/terreno-area-424m-1444421039607/" class="fw-bold text-decoration-none text-dark d-block">Terreno (424 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONÁRIO SARGENTO FERNANDO FONTES, N. SN, LT 09 QD 22">RUA EXPEDICIONÁRIO SARGENTO FERNANDO FONTES, N. SN, LT 09 QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/terreno-area-424m-1444421039607/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144442103960721.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/terreno-area-424m-1444421039607/" class="fw-bold text-decoration-none text-dark d-block">Terreno (424 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONÁRIO SARGENTO FERNANDO FONTES, N. SN, LT 09 QD 22">RUA EXPEDICIONÁRIO SARGENTO FERNANDO FONTES, N. SN, LT 09 QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-79,3%</span></td>
           <td class="text-end">
@@ -472,11 +740,21 @@
           </td>
         </tr>
         
-        <tr data-preco="30497.89" data-desconto="76.90" data-tipo="Casa">
+        <tr data-preco="30497.89" data-desconto="76.90" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="76.90" data-sort-preco="30497.89" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8555503866086/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 28 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARINA XEREM, N. 29, CS 01, LT 16, QD 72">RUA CARINA XEREM, N. 29, CS 01, LT 16, QD 72</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8555503866086/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550386608621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8555503866086/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 28 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARINA XEREM, N. 29, CS 01, LT 16, QD 72">RUA CARINA XEREM, N. 29, CS 01, LT 16, QD 72</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-76,9%</span></td>
           <td class="text-end">
@@ -491,11 +769,21 @@
           </td>
         </tr>
         
-        <tr data-preco="27857.69" data-desconto="76.61" data-tipo="Casa">
+        <tr data-preco="27857.69" data-desconto="76.61" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="76.61" data-sort-preco="27857.69" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-56m-8444403886628/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO COELHO, N. SN, CS 13">ESTRADA DO COELHO, N. SN, CS 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-56m-8444403886628/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440388662821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-56m-8444403886628/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO COELHO, N. SN, CS 13">ESTRADA DO COELHO, N. SN, CS 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-76,6%</span></td>
           <td class="text-end">
@@ -510,11 +798,21 @@
           </td>
         </tr>
         
-        <tr data-preco="44313.95" data-desconto="75.74" data-tipo="Casa">
+        <tr data-preco="44313.95" data-desconto="75.74" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="75.74" data-sort-preco="44313.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-52m-8444421834391/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CANADA, N. 178, CS 03">RUA CANADA, N. 178, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-52m-8444421834391/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442183439121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-52m-8444421834391/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CANADA, N. 178, CS 03">RUA CANADA, N. 178, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-75,7%</span></td>
           <td class="text-end">
@@ -529,11 +827,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46889.14" data-desconto="74.38" data-tipo="Casa">
+        <tr data-preco="46889.14" data-desconto="74.38" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="74.38" data-sort-preco="46889.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-area-55m-8444423184840/" class="fw-bold text-decoration-none text-dark d-block">Casa (55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CANADA, N. 178, CS 02">RUA CANADA, N. 178, CS 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-area-55m-8444423184840/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442318484021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-area-55m-8444423184840/" class="fw-bold text-decoration-none text-dark d-block">Casa (55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CANADA, N. 178, CS 02">RUA CANADA, N. 178, CS 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-74,4%</span></td>
           <td class="text-end">
@@ -548,11 +856,21 @@
           </td>
         </tr>
         
-        <tr data-preco="23377.10" data-desconto="74.03" data-tipo="Casa">
+        <tr data-preco="23377.10" data-desconto="74.03" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="74.03" data-sort-preco="23377.10" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444421010836/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 04">RUA ALICE FERREIRA COTRIM, N. 131, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444421010836/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442101083621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444421010836/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 04">RUA ALICE FERREIRA COTRIM, N. 131, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-74,0%</span></td>
           <td class="text-end">
@@ -567,11 +885,21 @@
           </td>
         </tr>
         
-        <tr data-preco="38066.96" data-desconto="73.40" data-tipo="Casa">
+        <tr data-preco="38066.96" data-desconto="73.40" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="73.40" data-sort-preco="38066.96" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-39m-8444417287667/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICENCIA DA SILVA, N. 280, CS 07">RUA VICENCIA DA SILVA, N. 280, CS 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-39m-8444417287667/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441728766721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-39m-8444417287667/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICENCIA DA SILVA, N. 280, CS 07">RUA VICENCIA DA SILVA, N. 280, CS 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-73,4%</span></td>
           <td class="text-end">
@@ -586,11 +914,21 @@
           </td>
         </tr>
         
-        <tr data-preco="41906.10" data-desconto="72.07" data-tipo="Casa">
+        <tr data-preco="41906.10" data-desconto="72.07" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="72.07" data-sort-preco="41906.10" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-35m-8444419942840/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO ANTONIO DA ROCHA, N. 96, CS 02">RUA JOAO ANTONIO DA ROCHA, N. 96, CS 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-35m-8444419942840/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441994284021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-35m-8444419942840/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO ANTONIO DA ROCHA, N. 96, CS 02">RUA JOAO ANTONIO DA ROCHA, N. 96, CS 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-72,1%</span></td>
           <td class="text-end">
@@ -605,11 +943,21 @@
           </td>
         </tr>
         
-        <tr data-preco="47510.99" data-desconto="71.82" data-tipo="Casa">
+        <tr data-preco="47510.99" data-desconto="71.82" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="71.82" data-sort-preco="47510.99" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-72m-8444407849239/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARINA XEREM, N. 758, LT 35-A, CS 01">RUA CARINA XEREM, N. 758, LT 35-A, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-72m-8444407849239/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440784923921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-72m-8444407849239/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARINA XEREM, N. 758, LT 35-A, CS 01">RUA CARINA XEREM, N. 758, LT 35-A, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-71,8%</span></td>
           <td class="text-end">
@@ -624,11 +972,21 @@
           </td>
         </tr>
         
-        <tr data-preco="43638.22" data-desconto="69.27" data-tipo="Casa">
+        <tr data-preco="43638.22" data-desconto="69.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="69.27" data-sort-preco="43638.22" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-33m-8444428041478/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 33 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PINHEIRO CHAGAS, N. 725, Apto 0, CASA 04">RUA PINHEIRO CHAGAS, N. 725, Apto 0, CASA 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-33m-8444428041478/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442804147821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-33m-8444428041478/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 33 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PINHEIRO CHAGAS, N. 725, Apto 0, CASA 04">RUA PINHEIRO CHAGAS, N. 725, Apto 0, CASA 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-69,3%</span></td>
           <td class="text-end">
@@ -643,11 +1001,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68422.61" data-desconto="68.33" data-tipo="Casa">
+        <tr data-preco="68422.61" data-desconto="68.33" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="68.33" data-sort-preco="68422.61" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-67m-1444405209765/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 67 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA GONZAGA RAMOS, N. 55, 4">RUA GONZAGA RAMOS, N. 55, 4</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-67m-1444405209765/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440520976521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-67m-1444405209765/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 67 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA GONZAGA RAMOS, N. 55, 4">RUA GONZAGA RAMOS, N. 55, 4</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,3%</span></td>
           <td class="text-end">
@@ -662,11 +1030,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54960.21" data-desconto="66.70" data-tipo="Casa">
+        <tr data-preco="54960.21" data-desconto="66.70" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="66.70" data-sort-preco="54960.21" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-62m-8444420887483/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CANADA, N. 178, CS BASE">RUA CANADA, N. 178, CS BASE</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-62m-8444420887483/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442088748321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-62m-8444420887483/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CANADA, N. 178, CS BASE">RUA CANADA, N. 178, CS BASE</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-66,7%</span></td>
           <td class="text-end">
@@ -681,11 +1059,21 @@
           </td>
         </tr>
         
-        <tr data-preco="30116.46" data-desconto="65.96" data-tipo="Casa">
+        <tr data-preco="30116.46" data-desconto="65.96" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="65.96" data-sort-preco="30116.46" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419991876/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 07">RUA ALICE FERREIRA COTRIM, N. 131, CS 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419991876/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441999187621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419991876/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 07">RUA ALICE FERREIRA COTRIM, N. 131, CS 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-66,0%</span></td>
           <td class="text-end">
@@ -700,11 +1088,21 @@
           </td>
         </tr>
         
-        <tr data-preco="32998.30" data-desconto="63.34" data-tipo="Casa">
+        <tr data-preco="32998.30" data-desconto="63.34" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="63.34" data-sort-preco="32998.30" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420512412/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 08">RUA ALICE FERREIRA COTRIM, N. 131, CS 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420512412/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442051241221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420512412/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 08">RUA ALICE FERREIRA COTRIM, N. 131, CS 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-63,3%</span></td>
           <td class="text-end">
@@ -719,11 +1117,21 @@
           </td>
         </tr>
         
-        <tr data-preco="34831.54" data-desconto="63.34" data-tipo="Casa">
+        <tr data-preco="34831.54" data-desconto="63.34" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="63.34" data-sort-preco="34831.54" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420019872/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS BASE">RUA ALICE FERREIRA COTRIM, N. 131, CS BASE</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420019872/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442001987221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420019872/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS BASE">RUA ALICE FERREIRA COTRIM, N. 131, CS BASE</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-63,3%</span></td>
           <td class="text-end">
@@ -738,11 +1146,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59254.18" data-desconto="62.26" data-tipo="Apartamento">
+        <tr data-preco="59254.18" data-desconto="62.26" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="62.26" data-sort-preco="59254.18" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-61m-8444409814505/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 149, Apto 101, .">RUA ALICE FERREIRA COTRIM, N. 149, Apto 101, .</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-61m-8444409814505/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440981450521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-61m-8444409814505/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 149, Apto 101, .">RUA ALICE FERREIRA COTRIM, N. 149, Apto 101, .</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-62,3%</span></td>
           <td class="text-end">
@@ -757,11 +1175,21 @@
           </td>
         </tr>
         
-        <tr data-preco="47336.45" data-desconto="60.56" data-tipo="Casa">
+        <tr data-preco="47336.45" data-desconto="60.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="60.56" data-sort-preco="47336.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-35m-8444419908260/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO ANTONIO DA ROCHA, N. 96, CS 03">RUA JOAO ANTONIO DA ROCHA, N. 96, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-35m-8444419908260/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441990826021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-35m-8444419908260/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO ANTONIO DA ROCHA, N. 96, CS 03">RUA JOAO ANTONIO DA ROCHA, N. 96, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-60,6%</span></td>
           <td class="text-end">
@@ -776,11 +1204,21 @@
           </td>
         </tr>
         
-        <tr data-preco="44530.13" data-desconto="59.15" data-tipo="Casa">
+        <tr data-preco="44530.13" data-desconto="59.15" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.15" data-sort-preco="44530.13" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8444419026305/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 28 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO ANTONIO DA ROCHA, N. 96, CS 04, QD D, LT43">RUA JOAO ANTONIO DA ROCHA, N. 96, CS 04, QD D, LT43</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8444419026305/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441902630521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8444419026305/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 28 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO ANTONIO DA ROCHA, N. 96, CS 04, QD D, LT43">RUA JOAO ANTONIO DA ROCHA, N. 96, CS 04, QD D, LT43</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,1%</span></td>
           <td class="text-end">
@@ -795,11 +1233,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46727.29" data-desconto="59.02" data-tipo="Casa">
+        <tr data-preco="46727.29" data-desconto="59.02" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.02" data-sort-preco="46727.29" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-area-34m-8444429378506/" class="fw-bold text-decoration-none text-dark d-block">Casa (34 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PINHEIRO CHAGAS, N. 733, CS 01">RUA PINHEIRO CHAGAS, N. 733, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-area-34m-8444429378506/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442937850621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-area-34m-8444429378506/" class="fw-bold text-decoration-none text-dark d-block">Casa (34 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PINHEIRO CHAGAS, N. 733, CS 01">RUA PINHEIRO CHAGAS, N. 733, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,0%</span></td>
           <td class="text-end">
@@ -814,11 +1262,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70308.08" data-desconto="59.01" data-tipo="Casa">
+        <tr data-preco="70308.08" data-desconto="59.01" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.01" data-sort-preco="70308.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-area-72m-8444418394629/" class="fw-bold text-decoration-none text-dark d-block">Casa (72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARINA XEREM, N. 758, CS 08">RUA CARINA XEREM, N. 758, CS 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-area-72m-8444418394629/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441839462921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-area-72m-8444418394629/" class="fw-bold text-decoration-none text-dark d-block">Casa (72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARINA XEREM, N. 758, CS 08">RUA CARINA XEREM, N. 758, CS 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,0%</span></td>
           <td class="text-end">
@@ -833,11 +1291,21 @@
           </td>
         </tr>
         
-        <tr data-preco="51809.79" data-desconto="58.39" data-tipo="Casa">
+        <tr data-preco="51809.79" data-desconto="58.39" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="58.39" data-sort-preco="51809.79" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-56m-8444413370500/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MIGUEL SIMOES DE SOUZA, N. 187, CS 02">RUA MIGUEL SIMOES DE SOUZA, N. 187, CS 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-56m-8444413370500/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441337050021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-56m-8444413370500/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MIGUEL SIMOES DE SOUZA, N. 187, CS 02">RUA MIGUEL SIMOES DE SOUZA, N. 187, CS 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,4%</span></td>
           <td class="text-end">
@@ -852,11 +1320,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59087.60" data-desconto="58.10" data-tipo="Casa">
+        <tr data-preco="59087.60" data-desconto="58.10" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="58.10" data-sort-preco="59087.60" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-24m-8444430762616/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 24 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR LOPES DA CRUZ, N. 82, CS 08">RUA DOUTOR LOPES DA CRUZ, N. 82, CS 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-24m-8444430762616/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443076261621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-24m-8444430762616/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 24 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR LOPES DA CRUZ, N. 82, CS 08">RUA DOUTOR LOPES DA CRUZ, N. 82, CS 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,1%</span></td>
           <td class="text-end">
@@ -871,11 +1349,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99219.72" data-desconto="56.68" data-tipo="Casa">
+        <tr data-preco="99219.72" data-desconto="56.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="56.68" data-sort-preco="99219.72" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-65m-8444431373974/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 65 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 993, CS 02">ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 993, CS 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-65m-8444431373974/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443137397421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-65m-8444431373974/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 65 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 993, CS 02">ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 993, CS 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,7%</span></td>
           <td class="text-end">
@@ -890,11 +1378,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63483.66" data-desconto="56.22" data-tipo="Apartamento">
+        <tr data-preco="63483.66" data-desconto="56.22" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="56.22" data-sort-preco="63483.66" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-56m-8444408493209/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 149, Apto 202,">RUA ALICE FERREIRA COTRIM, N. 149, Apto 202,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-56m-8444408493209/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440849320921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-56m-8444408493209/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 149, Apto 202,">RUA ALICE FERREIRA COTRIM, N. 149, Apto 202,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,2%</span></td>
           <td class="text-end">
@@ -909,11 +1407,21 @@
           </td>
         </tr>
         
-        <tr data-preco="44586.88" data-desconto="56.12" data-tipo="Casa">
+        <tr data-preco="44586.88" data-desconto="56.12" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="56.12" data-sort-preco="44586.88" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-44m-8444401481663/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARLOS ALBERTO MONTEIRO, N. 73, CS 05">RUA CARLOS ALBERTO MONTEIRO, N. 73, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-44m-8444401481663/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440148166321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-44m-8444401481663/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARLOS ALBERTO MONTEIRO, N. 73, CS 05">RUA CARLOS ALBERTO MONTEIRO, N. 73, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,1%</span></td>
           <td class="text-end">
@@ -928,11 +1436,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58776.11" data-desconto="55.31" data-tipo="Casa">
+        <tr data-preco="58776.11" data-desconto="55.31" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="55.31" data-sort-preco="58776.11" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-55m-8444404987860/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO COELHO, N. 1545, CS 04">ESTRADA DO COELHO, N. 1545, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-55m-8444404987860/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440498786021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-55m-8444404987860/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO COELHO, N. 1545, CS 04">ESTRADA DO COELHO, N. 1545, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,3%</span></td>
           <td class="text-end">
@@ -947,11 +1465,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73790.69" data-desconto="54.73" data-tipo="Apartamento">
+        <tr data-preco="73790.69" data-desconto="54.73" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="54.73" data-sort-preco="73790.69" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-65m-8444408084040/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 65 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 149, Apto 203,">RUA ALICE FERREIRA COTRIM, N. 149, Apto 203,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-65m-8444408084040/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440808404021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-65m-8444408084040/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 65 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 149, Apto 203,">RUA ALICE FERREIRA COTRIM, N. 149, Apto 203,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,7%</span></td>
           <td class="text-end">
@@ -966,11 +1494,21 @@
           </td>
         </tr>
         
-        <tr data-preco="41247.87" data-desconto="54.17" data-tipo="Casa">
+        <tr data-preco="41247.87" data-desconto="54.17" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="54.17" data-sort-preco="41247.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419837931/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 09">RUA ALICE FERREIRA COTRIM, N. 131, CS 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419837931/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441983793121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444419837931/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 09">RUA ALICE FERREIRA COTRIM, N. 131, CS 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,2%</span></td>
           <td class="text-end">
@@ -985,11 +1523,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59702.44" data-desconto="53.99" data-tipo="Apartamento">
+        <tr data-preco="59702.44" data-desconto="53.99" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.99" data-sort-preco="59702.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-38m-8444426844360/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 38 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DINIZ RAFET, N. 340, Apto 406, .">RUA DINIZ RAFET, N. 340, Apto 406, .</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-38m-8444426844360/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442684436021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-38m-8444426844360/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 38 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DINIZ RAFET, N. 340, Apto 406, .">RUA DINIZ RAFET, N. 340, Apto 406, .</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,0%</span></td>
           <td class="text-end">
@@ -1004,11 +1552,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69829.33" data-desconto="53.45" data-tipo="Casa">
+        <tr data-preco="69829.33" data-desconto="53.45" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.45" data-sort-preco="69829.33" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8444418507997/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 28 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO ANTONIO DA ROCHA, N. 96, CS 06">RUA JOAO ANTONIO DA ROCHA, N. 96, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8444418507997/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441850799721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-28m-8444418507997/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 28 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO ANTONIO DA ROCHA, N. 96, CS 06">RUA JOAO ANTONIO DA ROCHA, N. 96, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,5%</span></td>
           <td class="text-end">
@@ -1023,11 +1581,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49510.07" data-desconto="53.39" data-tipo="Casa">
+        <tr data-preco="49510.07" data-desconto="53.39" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.39" data-sort-preco="49510.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-64m-8444408021463/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 64 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JORGE BATISTA FERREIRA, N. 286, .">RUA JORGE BATISTA FERREIRA, N. 286, .</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-64m-8444408021463/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440802146321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-64m-8444408021463/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 64 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JORGE BATISTA FERREIRA, N. 286, .">RUA JORGE BATISTA FERREIRA, N. 286, .</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,4%</span></td>
           <td class="text-end">
@@ -1042,11 +1610,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67210.62" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="67210.62" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="67210.62" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-52m-8444426349084/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DINIZ RAFET, N. 340, Apto 303,">RUA DINIZ RAFET, N. 340, Apto 303,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-52m-8444426349084/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442634908421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-52m-8444426349084/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DINIZ RAFET, N. 340, Apto 303,">RUA DINIZ RAFET, N. 340, Apto 303,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -1061,11 +1639,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46241.79" data-desconto="51.84" data-tipo="Casa">
+        <tr data-preco="46241.79" data-desconto="51.84" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.84" data-sort-preco="46241.79" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-30m-8555506566962/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO HIVIO DOMENICO NALIATO, N. 250, CS2">RUA EXPEDICIONARIO HIVIO DOMENICO NALIATO, N. 250, CS2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-30m-8555506566962/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855550656696221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-30m-8555506566962/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 30 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO HIVIO DOMENICO NALIATO, N. 250, CS2">RUA EXPEDICIONARIO HIVIO DOMENICO NALIATO, N. 250, CS2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,8%</span></td>
           <td class="text-end">
@@ -1080,11 +1668,21 @@
           </td>
         </tr>
         
-        <tr data-preco="34043.95" data-desconto="51.37" data-tipo="Casa">
+        <tr data-preco="34043.95" data-desconto="51.37" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.37" data-sort-preco="34043.95" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420078437/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 01">RUA ALICE FERREIRA COTRIM, N. 131, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420078437/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442007843721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420078437/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 131, CS 01">RUA ALICE FERREIRA COTRIM, N. 131, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,4%</span></td>
           <td class="text-end">
@@ -1099,11 +1697,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61287.01" data-desconto="51.36" data-tipo="Casa">
+        <tr data-preco="61287.01" data-desconto="51.36" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.36" data-sort-preco="61287.01" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-55m-8444404372431/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO COELHO, N. 1545, CS 07">ESTRADA DO COELHO, N. 1545, CS 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-55m-8444404372431/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440437243121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-55m-8444404372431/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO COELHO, N. 1545, CS 07">ESTRADA DO COELHO, N. 1545, CS 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,4%</span></td>
           <td class="text-end">
@@ -1118,11 +1726,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60418.76" data-desconto="51.28" data-tipo="Casa">
+        <tr data-preco="60418.76" data-desconto="51.28" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.28" data-sort-preco="60418.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-area-40m-8444416622616/" class="fw-bold text-decoration-none text-dark d-block">Casa (40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICENCIA DA SILVA, N. 280, CS 09, PARTE LT 18, QD 07-B">RUA VICENCIA DA SILVA, N. 280, CS 09, PARTE LT 18, QD 07-B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-area-40m-8444416622616/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441662261621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-area-40m-8444416622616/" class="fw-bold text-decoration-none text-dark d-block">Casa (40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICENCIA DA SILVA, N. 280, CS 09, PARTE LT 18, QD 07-B">RUA VICENCIA DA SILVA, N. 280, CS 09, PARTE LT 18, QD 07-B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,3%</span></td>
           <td class="text-end">
@@ -1137,11 +1755,21 @@
           </td>
         </tr>
         
-        <tr data-preco="53757.58" data-desconto="51.13" data-tipo="Casa">
+        <tr data-preco="53757.58" data-desconto="51.13" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.13" data-sort-preco="53757.58" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-64m-8444408157829/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 64 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JORGE BATISTA FERREIRA N 286 CS3, N. 286, CASA 03">RUA JORGE BATISTA FERREIRA N 286 CS3, N. 286, CASA 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-64m-8444408157829/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440815782921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-64m-8444408157829/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 64 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JORGE BATISTA FERREIRA N 286 CS3, N. 286, CASA 03">RUA JORGE BATISTA FERREIRA N 286 CS3, N. 286, CASA 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -1156,11 +1784,21 @@
           </td>
         </tr>
         
-        <tr data-preco="69913.34" data-desconto="51.11" data-tipo="Casa">
+        <tr data-preco="69913.34" data-desconto="51.11" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.11" data-sort-preco="69913.34" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-70m-8444429943947/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CASTRO BARBOSA, N. 15, CS BASE, LT 21, QD 22">RUA CASTRO BARBOSA, N. 15, CS BASE, LT 21, QD 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-70m-8444429943947/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442994394721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-70m-8444429943947/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CASTRO BARBOSA, N. 15, CS BASE, LT 21, QD 22">RUA CASTRO BARBOSA, N. 15, CS BASE, LT 21, QD 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -1175,11 +1813,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74313.48" data-desconto="51.11" data-tipo="Casa">
+        <tr data-preco="74313.48" data-desconto="51.11" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="51.11" data-sort-preco="74313.48" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-47m-8444431639737/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FRANCISCO NASCIMENTO, N. 126, CASA 09,">RUA FRANCISCO NASCIMENTO, N. 126, CASA 09,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-47m-8444431639737/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443163973721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-47m-8444431639737/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FRANCISCO NASCIMENTO, N. 126, CASA 09,">RUA FRANCISCO NASCIMENTO, N. 126, CASA 09,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,1%</span></td>
           <td class="text-end">
@@ -1194,11 +1842,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83679.44" data-desconto="50.49" data-tipo="Apartamento">
+        <tr data-preco="83679.44" data-desconto="50.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.49" data-sort-preco="83679.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-area-45m-8444427744980/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DINIZ RAFET, N. 340, Apto 104,">RUA DINIZ RAFET, N. 340, Apto 104,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-area-45m-8444427744980/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442774498021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-area-45m-8444427744980/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DINIZ RAFET, N. 340, Apto 104,">RUA DINIZ RAFET, N. 340, Apto 104,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -1213,11 +1871,21 @@
           </td>
         </tr>
         
-        <tr data-preco="39459.44" data-desconto="50.06" data-tipo="Casa">
+        <tr data-preco="39459.44" data-desconto="50.06" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.06" data-sort-preco="39459.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420452045/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALICE FERREIRA COTRIM, N. 131, LT 56, CS 06">RUA ALICE FERREIRA COTRIM, N. 131, LT 56, CS 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420452045/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442045204521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-22m-8444420452045/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 22 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALICE FERREIRA COTRIM, N. 131, LT 56, CS 06">RUA ALICE FERREIRA COTRIM, N. 131, LT 56, CS 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,1%</span></td>
           <td class="text-end">
@@ -1232,11 +1900,21 @@
           </td>
         </tr>
         
-        <tr data-preco="108679.53" data-desconto="49.46" data-tipo="Apartamento">
+        <tr data-preco="108679.53" data-desconto="49.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.46" data-sort-preco="108679.53" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-72m-8444428166106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLINTO GUEDES, N. 241, Apto 201,">RUA OLINTO GUEDES, N. 241, Apto 201,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-72m-8444428166106/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442816610621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-72m-8444428166106/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLINTO GUEDES, N. 241, Apto 201,">RUA OLINTO GUEDES, N. 241, Apto 201,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -1251,11 +1929,21 @@
           </td>
         </tr>
         
-        <tr data-preco="129768.28" data-desconto="48.92" data-tipo="Prédio">
+        <tr data-preco="129768.28" data-desconto="48.92" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="48.92" data-sort-preco="129768.28" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/predio-2-quartos-area-144m-8444410514072/" class="fw-bold text-decoration-none text-dark d-block">Prédio (2 qto(s) • 144 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DINIZ RAFET, N. 237,">RUA DINIZ RAFET, N. 237,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/predio-2-quartos-area-144m-8444410514072/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441051407221.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/predio-2-quartos-area-144m-8444410514072/" class="fw-bold text-decoration-none text-dark d-block">Prédio (2 qto(s) • 144 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DINIZ RAFET, N. 237,">RUA DINIZ RAFET, N. 237,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,9%</span></td>
           <td class="text-end">
@@ -1270,11 +1958,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68478.61" data-desconto="48.90" data-tipo="Casa">
+        <tr data-preco="68478.61" data-desconto="48.90" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.90" data-sort-preco="68478.61" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-63m-8444412517672/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 63 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MIGUEL SIMOES DE SOUZA, N. 187, QD 06, LT 10, LOT JARDIM GLORIA">RUA MIGUEL SIMOES DE SOUZA, N. 187, QD 06, LT 10, LOT JARDIM GLORIA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-63m-8444412517672/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441251767221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-63m-8444412517672/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 63 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MIGUEL SIMOES DE SOUZA, N. 187, QD 06, LT 10, LOT JARDIM GLORIA">RUA MIGUEL SIMOES DE SOUZA, N. 187, QD 06, LT 10, LOT JARDIM GLORIA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,9%</span></td>
           <td class="text-end">
@@ -1289,11 +1987,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81953.02" data-desconto="48.78" data-tipo="Casa">
+        <tr data-preco="81953.02" data-desconto="48.78" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.78" data-sort-preco="81953.02" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-72m-8444419272896/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARINA XEREM, N. 758, CS 05">RUA CARINA XEREM, N. 758, CS 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-72m-8444419272896/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441927289621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-72m-8444419272896/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARINA XEREM, N. 758, CS 05">RUA CARINA XEREM, N. 758, CS 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -1308,11 +2016,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92753.38" data-desconto="48.76" data-tipo="Casa">
+        <tr data-preco="92753.38" data-desconto="48.76" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.76" data-sort-preco="92753.38" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-62m-8444422404323/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CANADA, N. 178, CASA 01">RUA CANADA, N. 178, CASA 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-62m-8444422404323/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442240432321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-62m-8444422404323/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CANADA, N. 178, CASA 01">RUA CANADA, N. 178, CASA 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -1327,11 +2045,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79593.65" data-desconto="48.32" data-tipo="Casa">
+        <tr data-preco="79593.65" data-desconto="48.32" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.32" data-sort-preco="79593.65" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-48m-8444433126494/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FRANCISCO NASCIMENTO, N. 126, CASA 12">RUA FRANCISCO NASCIMENTO, N. 126, CASA 12</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-48m-8444433126494/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443312649421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-48m-8444433126494/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FRANCISCO NASCIMENTO, N. 126, CASA 12">RUA FRANCISCO NASCIMENTO, N. 126, CASA 12</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -1346,11 +2074,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62376.37" data-desconto="48.02" data-tipo="Casa">
+        <tr data-preco="62376.37" data-desconto="48.02" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.02" data-sort-preco="62376.37" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-34m-8444430388889/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 34 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PINHEIRO CHAGAS, N. 733, CS 05 LT 09 QD 73">RUA PINHEIRO CHAGAS, N. 733, CS 05 LT 09 QD 73</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-34m-8444430388889/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443038888921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-34m-8444430388889/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 34 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PINHEIRO CHAGAS, N. 733, CS 05 LT 09 QD 73">RUA PINHEIRO CHAGAS, N. 733, CS 05 LT 09 QD 73</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,0%</span></td>
           <td class="text-end">
@@ -1365,11 +2103,21 @@
           </td>
         </tr>
         
-        <tr data-preco="105025.59" data-desconto="48.01" data-tipo="Casa">
+        <tr data-preco="105025.59" data-desconto="48.01" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.01" data-sort-preco="105025.59" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-65m-8444430366745/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 65 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 993, CS 03">ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 993, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-65m-8444430366745/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443036674521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-65m-8444430366745/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 65 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 993, CS 03">ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 993, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,0%</span></td>
           <td class="text-end">
@@ -1384,11 +2132,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79378.59" data-desconto="47.09" data-tipo="Casa">
+        <tr data-preco="79378.59" data-desconto="47.09" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.09" data-sort-preco="79378.59" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-58m-1444409916733/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA VICENCIA DA SILVA, N. 252, CS 08">RUA VICENCIA DA SILVA, N. 252, CS 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-58m-1444409916733/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440991673321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-58m-1444409916733/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA VICENCIA DA SILVA, N. 252, CS 08">RUA VICENCIA DA SILVA, N. 252, CS 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,1%</span></td>
           <td class="text-end">
@@ -1403,11 +2161,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150068.98" data-desconto="46.79" data-tipo="Casa">
+        <tr data-preco="150068.98" data-desconto="46.79" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.79" data-sort-preco="150068.98" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-86m-8444401730728/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 86 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOSE ROBERTIERI, N. 314, CS 04">RUA JOSE ROBERTIERI, N. 314, CS 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-86m-8444401730728/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440173072821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-86m-8444401730728/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 86 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOSE ROBERTIERI, N. 314, CS 04">RUA JOSE ROBERTIERI, N. 314, CS 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,8%</span></td>
           <td class="text-end">
@@ -1422,11 +2190,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98577.83" data-desconto="46.28" data-tipo="Casa">
+        <tr data-preco="98577.83" data-desconto="46.28" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.28" data-sort-preco="98577.83" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-area-36m-8444431831727/" class="fw-bold text-decoration-none text-dark d-block">Casa (36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FRANCISCO RAFAELLI, N. 112, CS 03">RUA FRANCISCO RAFAELLI, N. 112, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-area-36m-8444431831727/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443183172721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-area-36m-8444431831727/" class="fw-bold text-decoration-none text-dark d-block">Casa (36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FRANCISCO RAFAELLI, N. 112, CS 03">RUA FRANCISCO RAFAELLI, N. 112, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,3%</span></td>
           <td class="text-end">
@@ -1441,11 +2219,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77019.38" data-desconto="45.69" data-tipo="Casa">
+        <tr data-preco="77019.38" data-desconto="45.69" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.69" data-sort-preco="77019.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-31m-8444415104956/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 31 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO PELOPIDAS PASSAMANI, N. 98, CS 03 LT 64">RUA EXPEDICIONARIO PELOPIDAS PASSAMANI, N. 98, CS 03 LT 64</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-31m-8444415104956/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441510495621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-31m-8444415104956/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 31 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO PELOPIDAS PASSAMANI, N. 98, CS 03 LT 64">RUA EXPEDICIONARIO PELOPIDAS PASSAMANI, N. 98, CS 03 LT 64</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,7%</span></td>
           <td class="text-end">
@@ -1460,11 +2248,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86622.02" data-desconto="44.83" data-tipo="Apartamento">
+        <tr data-preco="86622.02" data-desconto="44.83" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.83" data-sort-preco="86622.02" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-55m-8444436366194/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA FERNANDO QUEIROS, N. 240, Apto 201,">RUA FERNANDO QUEIROS, N. 240, Apto 201,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-55m-8444436366194/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443636619421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-55m-8444436366194/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA FERNANDO QUEIROS, N. 240, Apto 201,">RUA FERNANDO QUEIROS, N. 240, Apto 201,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -1479,11 +2277,21 @@
           </td>
         </tr>
         
-        <tr data-preco="99358.04" data-desconto="43.87" data-tipo="Casa">
+        <tr data-preco="99358.04" data-desconto="43.87" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.87" data-sort-preco="99358.04" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-51m-8444412962730/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 51 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA GONZAGA RAMOS, N. 308, CS 02 VG 03">RUA GONZAGA RAMOS, N. 308, CS 02 VG 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-51m-8444412962730/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441296273021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-51m-8444412962730/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 51 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA GONZAGA RAMOS, N. 308, CS 02 VG 03">RUA GONZAGA RAMOS, N. 308, CS 02 VG 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,9%</span></td>
           <td class="text-end">
@@ -1498,11 +2306,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72988.41" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="72988.41" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="72988.41" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-36m-8444420710435/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO FRANCISCO TAMBORIM, N. 331, CS 03 LT 14 QD 14">RUA EXPEDICIONARIO FRANCISCO TAMBORIM, N. 331, CS 03 LT 14 QD 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-36m-8444420710435/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442071043521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-36m-8444420710435/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO FRANCISCO TAMBORIM, N. 331, CS 03 LT 14 QD 14">RUA EXPEDICIONARIO FRANCISCO TAMBORIM, N. 331, CS 03 LT 14 QD 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1517,11 +2335,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86527.47" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="86527.47" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="86527.47" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-36m-8444420734199/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO FRANCISCO TAMBORIM, N. 331,">RUA EXPEDICIONARIO FRANCISCO TAMBORIM, N. 331,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-36m-8444420734199/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442073419921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-36m-8444420734199/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO FRANCISCO TAMBORIM, N. 331,">RUA EXPEDICIONARIO FRANCISCO TAMBORIM, N. 331,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1536,11 +2364,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="86648.52" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-area-49m-8444436102081/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (49 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENTO DE AZEVEDO, N. 135, Apto 308,">RUA BENTO DE AZEVEDO, N. 135, Apto 308,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-area-49m-8444436102081/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443610208121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-area-49m-8444436102081/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (49 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENTO DE AZEVEDO, N. 135, Apto 308,">RUA BENTO DE AZEVEDO, N. 135, Apto 308,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1555,11 +2393,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="88990.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-area-41m-8444428563652/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 1001, Apto 403,">ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 1001, Apto 403,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-area-41m-8444428563652/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442856365221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-area-41m-8444428563652/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 1001, Apto 403,">ESTRADA PASTOR EUCLYDES BENTO DO CARMO ESTEVES, N. 1001, Apto 403,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1574,11 +2422,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90066.78" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90066.78" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90066.78" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-45m-8444434206971/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 202,">RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 202,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-45m-8444434206971/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443420697121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-45m-8444434206971/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 202,">RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 202,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1593,11 +2451,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111651.71" data-desconto="41.24" data-tipo="Apartamento">
+        <tr data-preco="111651.71" data-desconto="41.24" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.24" data-sort-preco="111651.71" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-99m-1444418156231/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 99 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OLINTO GUEDES, N. 241, Apto 202">RUA OLINTO GUEDES, N. 241, Apto 202</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-99m-1444418156231/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441815623121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-99m-1444418156231/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 99 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OLINTO GUEDES, N. 241, Apto 202">RUA OLINTO GUEDES, N. 241, Apto 202</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,2%</span></td>
           <td class="text-end">
@@ -1612,11 +2480,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="93037.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-46m-8444434287688/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 102,">RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 102,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-46m-8444434287688/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443428768821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-1-quartos-area-46m-8444434287688/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 102,">RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 102,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1631,11 +2509,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87908.08" data-desconto="38.96" data-tipo="Casa">
+        <tr data-preco="87908.08" data-desconto="38.96" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="38.96" data-sort-preco="87908.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-area-48m-8444407604929/" class="fw-bold text-decoration-none text-dark d-block">Casa (48 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO CAPISTRANO DE ABREU, N. 670, CS 09">RUA JOAO CAPISTRANO DE ABREU, N. 670, CS 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-area-48m-8444407604929/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440760492921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-area-48m-8444407604929/" class="fw-bold text-decoration-none text-dark d-block">Casa (48 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO CAPISTRANO DE ABREU, N. 670, CS 09">RUA JOAO CAPISTRANO DE ABREU, N. 670, CS 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,0%</span></td>
           <td class="text-end">
@@ -1650,11 +2538,21 @@
           </td>
         </tr>
         
-        <tr data-preco="116443.31" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="116443.31" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="116443.31" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-72m-1444405910498/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 72 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CRISTIANO OTONI, N. 1182, Apto 202, BL 01">RUA CRISTIANO OTONI, N. 1182, Apto 202, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-72m-1444405910498/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440591049821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-72m-1444405910498/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 72 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CRISTIANO OTONI, N. 1182, Apto 202, BL 01">RUA CRISTIANO OTONI, N. 1182, Apto 202, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1669,11 +2567,21 @@
           </td>
         </tr>
         
-        <tr data-preco="119590.43" data-desconto="37.06" data-tipo="Casa">
+        <tr data-preco="119590.43" data-desconto="37.06" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="37.06" data-sort-preco="119590.43" data-sort-financiamento="1">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-69m-8444409476774/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 69 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA DO BANDEIRA, N. 286,">ESTRADA DO BANDEIRA, N. 286,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-69m-8444409476774/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440947677421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-69m-8444409476774/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 69 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA DO BANDEIRA, N. 286,">ESTRADA DO BANDEIRA, N. 286,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1688,11 +2596,21 @@
           </td>
         </tr>
         
-        <tr data-preco="188007.72" data-desconto="36.27" data-tipo="Casa">
+        <tr data-preco="188007.72" data-desconto="36.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="36.27" data-sort-preco="188007.72" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-area-341m-1444410949534/" class="fw-bold text-decoration-none text-dark d-block">Casa (341 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO ANTERO, N. 52,">RUA JOAO ANTERO, N. 52,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-area-341m-1444410949534/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441094953421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-area-341m-1444410949534/" class="fw-bold text-decoration-none text-dark d-block">Casa (341 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO ANTERO, N. 52,">RUA JOAO ANTERO, N. 52,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-36,3%</span></td>
           <td class="text-end">
@@ -1707,11 +2625,21 @@
           </td>
         </tr>
         
-        <tr data-preco="118824.84" data-desconto="7.89" data-tipo="Casa">
+        <tr data-preco="118824.84" data-desconto="7.89" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="7.89" data-sort-preco="118824.84" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-57m-8444431310093/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CANADA, N. 252, 2º DIST QD 73 LT 02">RUA CANADA, N. 252, 2º DIST QD 73 LT 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-57m-8444431310093/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443131009321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-1-quartos-area-57m-8444431310093/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CANADA, N. 252, 2º DIST QD 73 LT 02">RUA CANADA, N. 252, 2º DIST QD 73 LT 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-7,9%</span></td>
           <td class="text-end">
@@ -1726,11 +2654,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="83000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="83000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-39m-8444400976464/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARLOS ALBERTO MONTEIRO, N. 73,">RUA CARLOS ALBERTO MONTEIRO, N. 73,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-39m-8444400976464/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440097646421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/casa-2-quartos-area-39m-8444400976464/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARLOS ALBERTO MONTEIRO, N. 73,">RUA CARLOS ALBERTO MONTEIRO, N. 73,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1745,11 +2683,21 @@
           </td>
         </tr>
         
-        <tr data-preco="170772.86" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="170772.86" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="170772.86" data-sort-financiamento="0">
           <td>
-            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-44m-8444433581086/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 203,">RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 203,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-44m-8444433581086/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443358108621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/sao-goncalo/coelho/apartamento-2-quartos-area-44m-8444433581086/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 203,">RUA EXPEDICIONARIO JOEL DE FREITAS, N. 165, Apto 203,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1781,18 +2729,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1817,5 +2792,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em CUIABA - MT com até 57,8% de Desconto (43 imóveis)</title>
   <meta name="description" content="Veja 43 imóveis da Caixa em CUIABA/MT em 35 bairros. Preços a partir de R$ 68.199,69 e desconto médio de 29,3%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Mato Grosso (MT)", "item": "https://imoveisparaleilao.com.br/mt/"}, {"@type": "ListItem", "position": 3, "name": "CUIABA", "item": "https://imoveisparaleilao.com.br/mt/cuiaba/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MT</span>
           <span class="badge bg-success fs-6 px-2 py-1">-57,8% OFF</span>
         </div>
+        
+        <a href="/mt/cuiaba/jardim-novo-milenio/casa-area-32m-8444412142016/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441214201621.jpg" alt="Casa em JARDIM NOVO MILENIO, CUIABA/MT" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CUIABA / MT</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MT</span>
           <span class="badge bg-success fs-6 px-2 py-1">-54,2% OFF</span>
         </div>
+        
+        <a href="/mt/cuiaba/coxipo-da-ponte/casa-1-quartos-area-95m-1444421182876/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144442118287621.jpg" alt="Casa em COXIPO DA PONTE, CUIABA/MT" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CUIABA / MT</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Prédio • MT</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,2% OFF</span>
         </div>
+        
+        <a href="/mt/cuiaba/araes/predio-area-1170m-10210414/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001021041421.jpg" alt="Prédio em ARAES, CUIABA/MT" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CUIABA / MT</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • MT</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,2% OFF</span>
         </div>
+        
+        <a href="/mt/cuiaba/distrito-de-caxipo/terreno-area-14500m-1555527412290/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F155552741229021.jpg" alt="Terreno em DISTRITO DE CAXIPO, CUIABA/MT" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CUIABA / MT</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • MT</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,6% OFF</span>
         </div>
+        
+        <a href="/mt/cuiaba/despraiado/casa-area-112m-1444412137421/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441213742121.jpg" alt="Casa em DESPRAIADO, CUIABA/MT" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CUIABA / MT</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • MT</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/mt/cuiaba/residencial-santa-ines/apartamento-2-quartos-area-47m-8444434254810/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443425481021.jpg" alt="Apartamento em RESIDENCIAL SANTA INES, CUIABA/MT" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CUIABA / MT</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="CACHOEIRA DAS GARCAS" data-sort-total="5" data-sort-desconto="39.56" data-sort-preco="113871.50">
           <td class="fw-bold">
             <a href="/mt/cuiaba/cachoeira-das-garcas/" class="text-decoration-none text-dark">CACHOEIRA DAS GARCAS</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARA DOS PINHEIROS" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="216211.79">
           <td class="fw-bold">
             <a href="/mt/cuiaba/chacara-dos-pinheiros/" class="text-decoration-none text-dark">CHACARA DOS PINHEIROS</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COXIPO DA PONTE" data-sort-total="2" data-sort-desconto="54.21" data-sort-preco="143338.18">
           <td class="fw-bold">
             <a href="/mt/cuiaba/coxipo-da-ponte/" class="text-decoration-none text-dark">COXIPO DA PONTE</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM IMPERIAL" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/mt/cuiaba/jardim-imperial/" class="text-decoration-none text-dark">JARDIM IMPERIAL</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE OHARA" data-sort-total="2" data-sort-desconto="36.27" data-sort-preco="165701.72">
           <td class="fw-bold">
             <a href="/mt/cuiaba/parque-ohara/" class="text-decoration-none text-dark">PARQUE OHARA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ARAES" data-sort-total="1" data-sort-desconto="51.16" data-sort-preco="3350968.96">
           <td class="fw-bold">
             <a href="/mt/cuiaba/araes/" class="text-decoration-none text-dark">ARAES</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAPITAL" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/mt/cuiaba/capital/" class="text-decoration-none text-dark">CAPITAL</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CARUMBE" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="131762.14">
           <td class="fw-bold">
             <a href="/mt/cuiaba/carumbe/" class="text-decoration-none text-dark">CARUMBE</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARA DOS PINHEIRO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="185000.00">
           <td class="fw-bold">
             <a href="/mt/cuiaba/chacara-dos-pinheiro/" class="text-decoration-none text-dark">CHACARA DOS PINHEIRO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COND TUIUIU" data-sort-total="1" data-sort-desconto="41.07" data-sort-preco="138486.24">
           <td class="fw-bold">
             <a href="/mt/cuiaba/cond-tuiuiu/" class="text-decoration-none text-dark">COND TUIUIU</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COXIPO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="250000.00">
           <td class="fw-bold">
             <a href="/mt/cuiaba/coxipo/" class="text-decoration-none text-dark">COXIPO</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DESPRAIADO" data-sort-total="1" data-sort-desconto="42.65" data-sort-preco="324074.32">
           <td class="fw-bold">
             <a href="/mt/cuiaba/despraiado/" class="text-decoration-none text-dark">DESPRAIADO</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DISTRITO DE CAXIPO" data-sort-total="1" data-sort-desconto="44.24" data-sort-preco="1477772.53">
           <td class="fw-bold">
             <a href="/mt/cuiaba/distrito-de-caxipo/" class="text-decoration-none text-dark">DISTRITO DE CAXIPO</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DT COXIPÓ DA PONTE" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/mt/cuiaba/dt-coxipo-da-ponte/" class="text-decoration-none text-dark">DT COXIPÓ DA PONTE</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZ NOVA ESPERANÇA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="183691.35">
           <td class="fw-bold">
             <a href="/mt/cuiaba/faz-nova-esperanca/" class="text-decoration-none text-dark">FAZ NOVA ESPERANÇA</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DAS PALMEIRAS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="262369.84">
           <td class="fw-bold">
             <a href="/mt/cuiaba/jardim-das-palmeiras/" class="text-decoration-none text-dark">JARDIM DAS PALMEIRAS</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM IMPERIAL II" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="129344.49">
           <td class="fw-bold">
             <a href="/mt/cuiaba/jardim-imperial-ii/" class="text-decoration-none text-dark">JARDIM IMPERIAL II</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOVO MILENIO" data-sort-total="1" data-sort-desconto="57.82" data-sort-preco="77628.83">
           <td class="fw-bold">
             <a href="/mt/cuiaba/jardim-novo-milenio/" class="text-decoration-none text-dark">JARDIM NOVO MILENIO</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT. PQ. DAS NAÇÕES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="350000.00">
           <td class="fw-bold">
             <a href="/mt/cuiaba/lot-pq-das-nacoes/" class="text-decoration-none text-dark">LOT. PQ. DAS NAÇÕES</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO BOM JESUS" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="178448.00">
           <td class="fw-bold">
             <a href="/mt/cuiaba/loteamento-bom-jesus/" class="text-decoration-none text-dark">LOTEAMENTO BOM JESUS</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORADA DA SERRA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="210000.00">
           <td class="fw-bold">
             <a href="/mt/cuiaba/morada-da-serra/" class="text-decoration-none text-dark">MORADA DA SERRA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORADA DOS NOBRES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="1691007.35">
           <td class="fw-bold">
             <a href="/mt/cuiaba/morada-dos-nobres/" class="text-decoration-none text-dark">MORADA DOS NOBRES</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVO HORIZONTE" data-sort-total="1" data-sort-desconto="40.00" data-sort-preco="78104.48">
           <td class="fw-bold">
             <a href="/mt/cuiaba/novo-horizonte/" class="text-decoration-none text-dark">NOVO HORIZONTE</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OSMAR CABRAL" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="126926.84">
           <td class="fw-bold">
             <a href="/mt/cuiaba/osmar-cabral/" class="text-decoration-none text-dark">OSMAR CABRAL</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PAIAGUAS" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="94815.14">
           <td class="fw-bold">
             <a href="/mt/cuiaba/paiaguas/" class="text-decoration-none text-dark">PAIAGUAS</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PASCOAL RAMOS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="103455.98">
           <td class="fw-bold">
             <a href="/mt/cuiaba/pascoal-ramos/" class="text-decoration-none text-dark">PASCOAL RAMOS</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PQ RES UNIVERSITARIO" data-sort-total="1" data-sort-desconto="32.48" data-sort-preco="283625.74">
           <td class="fw-bold">
             <a href="/mt/cuiaba/pq-res-universitario/" class="text-decoration-none text-dark">PQ RES UNIVERSITARIO</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL ALTOS DO PARQUE II" data-sort-total="1" data-sort-desconto="37.87" data-sort-preco="176472.32">
           <td class="fw-bold">
             <a href="/mt/cuiaba/residencial-altos-do-parque-ii/" class="text-decoration-none text-dark">RESIDENCIAL ALTOS DO PARQUE II</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL COXIPO" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="101926.27">
           <td class="fw-bold">
             <a href="/mt/cuiaba/residencial-coxipo/" class="text-decoration-none text-dark">RESIDENCIAL COXIPO</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL JARDIM PAULICEIA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="140223.93">
           <td class="fw-bold">
             <a href="/mt/cuiaba/residencial-jardim-pauliceia/" class="text-decoration-none text-dark">RESIDENCIAL JARDIM PAULICEIA</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL SANTA INES" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="89575.84">
           <td class="fw-bold">
             <a href="/mt/cuiaba/residencial-santa-ines/" class="text-decoration-none text-dark">RESIDENCIAL SANTA INES</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL SAO CARLOS" data-sort-total="1" data-sort-desconto="40.18" data-sort-preco="68199.69">
           <td class="fw-bold">
             <a href="/mt/cuiaba/residencial-sao-carlos/" class="text-decoration-none text-dark">RESIDENCIAL SAO CARLOS</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIBEIRAO DO LIPA" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="173349.49">
           <td class="fw-bold">
             <a href="/mt/cuiaba/ribeirao-do-lipa/" class="text-decoration-none text-dark">RIBEIRAO DO LIPA</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA CRUZ II" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="433373.72">
           <td class="fw-bold">
             <a href="/mt/cuiaba/santa-cruz-ii/" class="text-decoration-none text-dark">SANTA CRUZ II</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOAO DEL REI" data-sort-total="1" data-sort-desconto="38.24" data-sort-preco="111168.79">
           <td class="fw-bold">
             <a href="/mt/cuiaba/sao-joao-del-rei/" class="text-decoration-none text-dark">SAO JOAO DEL REI</a>
           </td>
@@ -956,5 +1193,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

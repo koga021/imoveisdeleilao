@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em COTIA - SP com até 45,6% de Desconto (61 imóveis)</title>
   <meta name="description" content="Veja 61 imóveis da Caixa em COTIA/SP em 34 bairros. Preços a partir de R$ 92.845,28 e desconto médio de 18,2%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "COTIA", "item": "https://imoveisparaleilao.com.br/sp/cotia/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,6% OFF</span>
         </div>
+        
+        <a href="/sp/cotia/graca/apartamento-2-quartos-area-39m-8555537813767/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553781376721.jpg" alt="Apartamento em GRACA, COTIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">COTIA / SP</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,4% OFF</span>
         </div>
+        
+        <a href="/sp/cotia/jardim-petropolis/apartamento-2-quartos-area-39m-8555538401357/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553840135721.jpg" alt="Apartamento em JARDIM PETROPOLIS, COTIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">COTIA / SP</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,2% OFF</span>
         </div>
+        
+        <a href="/sp/cotia/pereiras/terreno-area-220m-1444419335130/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441933513021.jpg" alt="Terreno em PEREIRAS, COTIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">COTIA / SP</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,6% OFF</span>
         </div>
+        
+        <a href="/sp/cotia/jardim-petropolis/apartamento-2-quartos-area-45m-8555527013962/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552701396221.jpg" alt="Apartamento em JARDIM PETROPOLIS, COTIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">COTIA / SP</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,6% OFF</span>
         </div>
+        
+        <a href="/sp/cotia/jardim-isis/apartamento-2-quartos-area-44m-8555516678526/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551667852621.jpg" alt="Apartamento em JARDIM ISIS, COTIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">COTIA / SP</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,1% OFF</span>
         </div>
+        
+        <a href="/sp/cotia/centro-caucaia-do-alto/apartamento-2-quartos-area-67m-8787712953403/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771295340321.jpg" alt="Apartamento em CENTRO (CAUCAIA DO ALTO), COTIA/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">COTIA / SP</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="GRACA" data-sort-total="6" data-sort-desconto="45.61" data-sort-preco="100634.85">
           <td class="fw-bold">
             <a href="/sp/cotia/graca/" class="text-decoration-none text-dark">GRACA</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PETROPOLIS" data-sort-total="6" data-sort-desconto="44.37" data-sort-preco="109096.64">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-petropolis/" class="text-decoration-none text-dark">JARDIM PETROPOLIS</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAUCAIA DO ALTO" data-sort-total="4" data-sort-desconto="40.75" data-sort-preco="106667.03">
           <td class="fw-bold">
             <a href="/sp/cotia/caucaia-do-alto/" class="text-decoration-none text-dark">CAUCAIA DO ALTO</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECANTO VISTA ALEGRE" data-sort-total="4" data-sort-desconto="0.00" data-sort-preco="235000.00">
           <td class="fw-bold">
             <a href="/sp/cotia/recanto-vista-alegre/" class="text-decoration-none text-dark">RECANTO VISTA ALEGRE</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO (CAUCAIA DO ALTO)" data-sort-total="3" data-sort-desconto="41.07" data-sort-preco="129646.69">
           <td class="fw-bold">
             <a href="/sp/cotia/centro-caucaia-do-alto/" class="text-decoration-none text-dark">CENTRO (CAUCAIA DO ALTO)</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ISIS" data-sort-total="3" data-sort-desconto="42.59" data-sort-preco="121900.29">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-isis/" class="text-decoration-none text-dark">JARDIM ISIS</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OUTEIRO DE PASSARGADA" data-sort-total="3" data-sort-desconto="38.64" data-sort-preco="114759.60">
           <td class="fw-bold">
             <a href="/sp/cotia/outeiro-de-passargada/" class="text-decoration-none text-dark">OUTEIRO DE PASSARGADA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CAIAPIA" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="120795.07">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-caiapia/" class="text-decoration-none text-dark">JARDIM CAIAPIA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM RIO DAS PEDRAS" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="175000.00">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-rio-das-pedras/" class="text-decoration-none text-dark">JARDIM RIO DAS PEDRAS</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAGEADO" data-sort-total="2" data-sort-desconto="36.27" data-sort-preco="172074.86">
           <td class="fw-bold">
             <a href="/sp/cotia/lageado/" class="text-decoration-none text-dark">LAGEADO</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE TURIGUARA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="211232.69">
           <td class="fw-bold">
             <a href="/sp/cotia/parque-turiguara/" class="text-decoration-none text-dark">PARQUE TURIGUARA</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PEREIRAS" data-sort-total="2" data-sort-desconto="44.24" data-sort-preco="451696.50">
           <td class="fw-bold">
             <a href="/sp/cotia/pereiras/" class="text-decoration-none text-dark">PEREIRAS</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AGUA ESPRAIADA (CAUCAIA DO ALTO)" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="101333.68">
           <td class="fw-bold">
             <a href="/sp/cotia/agua-espraiada-caucaia-do-alto/" class="text-decoration-none text-dark">AGUA ESPRAIADA (CAUCAIA DO ALTO)</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARRO BRANCO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="356896.01">
           <td class="fw-bold">
             <a href="/sp/cotia/barro-branco/" class="text-decoration-none text-dark">BARRO BRANCO</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAPUTERA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="223491.14">
           <td class="fw-bold">
             <a href="/sp/cotia/caputera/" class="text-decoration-none text-dark">CAPUTERA</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DAS PEDRAS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="157540.41">
           <td class="fw-bold">
             <a href="/sp/cotia/das-pedras/" class="text-decoration-none text-dark">DAS PEDRAS</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GRANJA CLOTILDE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="1415000.00">
           <td class="fw-bold">
             <a href="/sp/cotia/granja-clotilde/" class="text-decoration-none text-dark">GRANJA CLOTILDE</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JABA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="139015.11">
           <td class="fw-bold">
             <a href="/sp/cotia/jaba/" class="text-decoration-none text-dark">JABA</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ARARUAMA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="111816.50">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-araruama/" class="text-decoration-none text-dark">JARDIM ARARUAMA</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CENTRAL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="245000.00">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-central/" class="text-decoration-none text-dark">JARDIM CENTRAL</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CLAUDIO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="120882.70">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-claudio/" class="text-decoration-none text-dark">JARDIM CLAUDIO</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DOS IPES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="232196.80">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-dos-ipes/" class="text-decoration-none text-dark">JARDIM DOS IPES</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PIONEIRO" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="156137.65">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-pioneiro/" class="text-decoration-none text-dark">JARDIM PIONEIRO</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PRETROPOLIS" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="113025.32">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-pretropolis/" class="text-decoration-none text-dark">JARDIM PRETROPOLIS</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ROSALINA" data-sort-total="1" data-sort-desconto="38.24" data-sort-preco="111786.40">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-rosalina/" class="text-decoration-none text-dark">JARDIM ROSALINA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SANDRA" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="151043.49">
           <td class="fw-bold">
             <a href="/sp/cotia/jardim-sandra/" class="text-decoration-none text-dark">JARDIM SANDRA</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT CHAVE DE DAVI" data-sort-total="1" data-sort-desconto="38.96" data-sort-preco="92845.28">
           <td class="fw-bold">
             <a href="/sp/cotia/lot-chave-de-davi/" class="text-decoration-none text-dark">LOT CHAVE DE DAVI</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARANHAO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="225000.00">
           <td class="fw-bold">
             <a href="/sp/cotia/maranhao/" class="text-decoration-none text-dark">MARANHAO</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NAKAMURA PARK" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="255000.00">
           <td class="fw-bold">
             <a href="/sp/cotia/nakamura-park/" class="text-decoration-none text-dark">NAKAMURA PARK</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE MIRANTE DA MATA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="357582.30">
           <td class="fw-bold">
             <a href="/sp/cotia/parque-mirante-da-mata/" class="text-decoration-none text-dark">PARQUE MIRANTE DA MATA</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RINCAO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="129948.90">
           <td class="fw-bold">
             <a href="/sp/cotia/parque-rincao/" class="text-decoration-none text-dark">PARQUE RINCAO</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SANTA RITA DE CASSIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="260000.00">
           <td class="fw-bold">
             <a href="/sp/cotia/parque-santa-rita-de-cassia/" class="text-decoration-none text-dark">PARQUE SANTA RITA DE CASSIA</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIO COTIA" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="210951.03">
           <td class="fw-bold">
             <a href="/sp/cotia/rio-cotia/" class="text-decoration-none text-dark">RIO COTIA</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TABOLEIRO VERDE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="231012.07">
           <td class="fw-bold">
             <a href="/sp/cotia/taboleiro-verde/" class="text-decoration-none text-dark">TABOLEIRO VERDE</a>
           </td>
@@ -942,5 +1179,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

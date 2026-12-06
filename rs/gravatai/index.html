@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em GRAVATAI - RS com até 74,9% de Desconto (72 imóveis)</title>
   <meta name="description" content="Veja 72 imóveis da Caixa em GRAVATAI/RS em 36 bairros. Preços a partir de R$ 53.340,16 e desconto médio de 17,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio Grande do Sul (RS)", "item": "https://imoveisparaleilao.com.br/rs/"}, {"@type": "ListItem", "position": 3, "name": "GRAVATAI", "item": "https://imoveisparaleilao.com.br/rs/gravatai/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • RS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,9% OFF</span>
         </div>
+        
+        <a href="/rs/gravatai/porteira-do-ipiranga-ipiranga/terreno-area-1080m-1444404302362/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440430236221.jpg" alt="Terreno em PORTEIRA DO IPIRANGA (IPIRANGA), GRAVATAI/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GRAVATAI / RS</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RS</span>
           <span class="badge bg-success fs-6 px-2 py-1">-56,3% OFF</span>
         </div>
+        
+        <a href="/rs/gravatai/jardim-do-cedro/casa-1-quartos-area-60m-8444416971521/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441697152121.jpg" alt="Casa em JARDIM DO CEDRO, GRAVATAI/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GRAVATAI / RS</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Galpão • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,6% OFF</span>
         </div>
+        
+        <a href="/rs/gravatai/neopolis/galpao-area-400m-10145864/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001014586421.jpg" alt="Galpão em NEOPOLIS, GRAVATAI/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GRAVATAI / RS</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-48,8% OFF</span>
         </div>
+        
+        <a href="/rs/gravatai/passo-das-pedras/apartamento-2-quartos-area-41m-8787700797304/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770079730421.jpg" alt="Apartamento em PASSO DAS PEDRAS, GRAVATAI/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GRAVATAI / RS</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-48,1% OFF</span>
         </div>
+        
+        <a href="/rs/gravatai/novo-mundo/casa-2-quartos-area-51m-8444416713107/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441671310721.jpg" alt="Casa em NOVO MUNDO, GRAVATAI/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GRAVATAI / RS</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,6% OFF</span>
         </div>
+        
+        <a href="/rs/gravatai/parque-dos-eucaliptos/casa-1-quartos-area-40m-8444427180415/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442718041521.jpg" alt="Casa em PARQUE DOS EUCALIPTOS, GRAVATAI/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GRAVATAI / RS</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="SANTA CRUZ" data-sort-total="9" data-sort-desconto="40.75" data-sort-preco="102518.87">
           <td class="fw-bold">
             <a href="/rs/gravatai/santa-cruz/" class="text-decoration-none text-dark">SANTA CRUZ</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DONA MERCEDES" data-sort-total="8" data-sort-desconto="38.24" data-sort-preco="101904.73">
           <td class="fw-bold">
             <a href="/rs/gravatai/dona-mercedes/" class="text-decoration-none text-dark">DONA MERCEDES</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NATAL" data-sort-total="4" data-sort-desconto="39.56" data-sort-preco="134784.21">
           <td class="fw-bold">
             <a href="/rs/gravatai/natal/" class="text-decoration-none text-dark">NATAL</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE IPIRANGA" data-sort-total="4" data-sort-desconto="41.46" data-sort-preco="90746.77">
           <td class="fw-bold">
             <a href="/rs/gravatai/parque-ipiranga/" class="text-decoration-none text-dark">PARQUE IPIRANGA</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JANSEN" data-sort-total="3" data-sort-desconto="0.00" data-sort-preco="225000.00">
           <td class="fw-bold">
             <a href="/rs/gravatai/jansen/" class="text-decoration-none text-dark">JANSEN</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO LUIZ" data-sort-total="3" data-sort-desconto="40.75" data-sort-preco="104889.24">
           <td class="fw-bold">
             <a href="/rs/gravatai/sao-luiz/" class="text-decoration-none text-dark">SAO LUIZ</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TOM JOBIM" data-sort-total="3" data-sort-desconto="0.00" data-sort-preco="200000.00">
           <td class="fw-bold">
             <a href="/rs/gravatai/tom-jobim/" class="text-decoration-none text-dark">TOM JOBIM</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO VILA RICA" data-sort-total="2" data-sort-desconto="36.27" data-sort-preco="155000.00">
           <td class="fw-bold">
             <a href="/rs/gravatai/loteamento-vila-rica/" class="text-decoration-none text-dark">LOTEAMENTO VILA RICA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MONTE BELO" data-sort-total="2" data-sort-desconto="36.27" data-sort-preco="198204.75">
           <td class="fw-bold">
             <a href="/rs/gravatai/monte-belo/" class="text-decoration-none text-dark">MONTE BELO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORADA GAUCHA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="191662.10">
           <td class="fw-bold">
             <a href="/rs/gravatai/morada-gaucha/" class="text-decoration-none text-dark">MORADA GAUCHA</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NEOPOLIS" data-sort-total="2" data-sort-desconto="49.61" data-sort-preco="180000.00">
           <td class="fw-bold">
             <a href="/rs/gravatai/neopolis/" class="text-decoration-none text-dark">NEOPOLIS</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DA MATRIZ" data-sort-total="2" data-sort-desconto="40.75" data-sort-preco="100444.78">
           <td class="fw-bold">
             <a href="/rs/gravatai/parque-da-matriz/" class="text-decoration-none text-dark">PARQUE DA MATRIZ</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DOS ANJOS" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="225000.00">
           <td class="fw-bold">
             <a href="/rs/gravatai/parque-dos-anjos/" class="text-decoration-none text-dark">PARQUE DOS ANJOS</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE OLINDA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="211364.50">
           <td class="fw-bold">
             <a href="/rs/gravatai/parque-olinda/" class="text-decoration-none text-dark">PARQUE OLINDA</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PASSO DAS PEDRAS" data-sort-total="2" data-sort-desconto="48.77" data-sort-preco="117860.63">
           <td class="fw-bold">
             <a href="/rs/gravatai/passo-das-pedras/" class="text-decoration-none text-dark">PASSO DAS PEDRAS</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA FE" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="113025.32">
           <td class="fw-bold">
             <a href="/rs/gravatai/santa-fe/" class="text-decoration-none text-dark">SANTA FE</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARNABE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="170000.00">
           <td class="fw-bold">
             <a href="/rs/gravatai/barnabe/" class="text-decoration-none text-dark">BARNABE</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOM SUCESSO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="395000.00">
           <td class="fw-bold">
             <a href="/rs/gravatai/bom-sucesso/" class="text-decoration-none text-dark">BOM SUCESSO</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="375000.00">
           <td class="fw-bold">
             <a href="/rs/gravatai/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GRAVATAI" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="156137.65">
           <td class="fw-bold">
             <a href="/rs/gravatai/gravatai/" class="text-decoration-none text-dark">GRAVATAI</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DO CEDRO" data-sort-total="1" data-sort-desconto="56.28" data-sort-preco="53340.16">
           <td class="fw-bold">
             <a href="/rs/gravatai/jardim-do-cedro/" class="text-decoration-none text-dark">JARDIM DO CEDRO</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MATO ALTO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="140828.35">
           <td class="fw-bold">
             <a href="/rs/gravatai/mato-alto/" class="text-decoration-none text-dark">MATO ALTO</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORADA DO VALE II" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="350553.16">
           <td class="fw-bold">
             <a href="/rs/gravatai/morada-do-vale-ii/" class="text-decoration-none text-dark">MORADA DO VALE II</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORADAS DO SOBRADO" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="207571.23">
           <td class="fw-bold">
             <a href="/rs/gravatai/moradas-do-sobrado/" class="text-decoration-none text-dark">MORADAS DO SOBRADO</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVO MUNDO" data-sort-total="1" data-sort-desconto="48.15" data-sort-preco="81407.68">
           <td class="fw-bold">
             <a href="/rs/gravatai/novo-mundo/" class="text-decoration-none text-dark">NOVO MUNDO</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ORICO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="131762.14">
           <td class="fw-bold">
             <a href="/rs/gravatai/orico/" class="text-decoration-none text-dark">ORICO</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DOS EUCALIPTOS" data-sort-total="1" data-sort-desconto="45.61" data-sort-preco="119673.87">
           <td class="fw-bold">
             <a href="/rs/gravatai/parque-dos-eucaliptos/" class="text-decoration-none text-dark">PARQUE DOS EUCALIPTOS</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ITACOLOMI" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="90161.30">
           <td class="fw-bold">
             <a href="/rs/gravatai/parque-itacolomi/" class="text-decoration-none text-dark">PARQUE ITACOLOMI</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ITALIA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="135993.04">
           <td class="fw-bold">
             <a href="/rs/gravatai/parque-italia/" class="text-decoration-none text-dark">PARQUE ITALIA</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTEIRA DO IPIRANGA (IPIRANGA)" data-sort-total="1" data-sort-desconto="74.93" data-sort-preco="86736.21">
           <td class="fw-bold">
             <a href="/rs/gravatai/porteira-do-ipiranga-ipiranga/" class="text-decoration-none text-dark">PORTEIRA DO IPIRANGA (IPIRANGA)</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAGRADA FAMILIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="433015.13">
           <td class="fw-bold">
             <a href="/rs/gravatai/sagrada-familia/" class="text-decoration-none text-dark">SAGRADA FAMILIA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JERONIMO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="196724.98">
           <td class="fw-bold">
             <a href="/rs/gravatai/sao-jeronimo/" class="text-decoration-none text-dark">SAO JERONIMO</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JUDAS TADEU" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="238476.54">
           <td class="fw-bold">
             <a href="/rs/gravatai/sao-judas-tadeu/" class="text-decoration-none text-dark">SAO JUDAS TADEU</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO VICENTE" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="218594.70">
           <td class="fw-bold">
             <a href="/rs/gravatai/sao-vicente/" class="text-decoration-none text-dark">SAO VICENTE</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SITIO GAUCHO" data-sort-total="1" data-sort-desconto="38.96" data-sort-preco="92791.87">
           <td class="fw-bold">
             <a href="/rs/gravatai/sitio-gaucho/" class="text-decoration-none text-dark">SITIO GAUCHO</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VERA CRUZ" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="129948.90">
           <td class="fw-bold">
             <a href="/rs/gravatai/vera-cruz/" class="text-decoration-none text-dark">VERA CRUZ</a>
           </td>
@@ -970,5 +1207,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

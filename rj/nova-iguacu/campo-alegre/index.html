@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro CAMPO ALEGRE, NOVA IGUACU/RJ - Até 65,3% OFF</title>
   <meta name="description" content="Lista completa com 46 imóveis da Caixa no bairro CAMPO ALEGRE em NOVA IGUACU/RJ. Preços a partir de R$ 47.851,72 e descontos de até 65,3%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "NOVA IGUACU", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/"}, {"@type": "ListItem", "position": 4, "name": "CAMPO ALEGRE", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/campo-alegre/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-65,3% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555525832575/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552583257521.jpg" alt="Casa em CAMPO ALEGRE, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-63,2% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555516864397/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551686439721.jpg" alt="Casa em CAMPO ALEGRE, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-62,5% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535801150/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553580115021.jpg" alt="Casa em CAMPO ALEGRE, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-62,3% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555538321922/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553832192221.jpg" alt="Casa em CAMPO ALEGRE, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-61,3% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555530809225/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553080922521.jpg" alt="Casa em CAMPO ALEGRE, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-58,6% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555536296351/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553629635121.jpg" alt="Casa em CAMPO ALEGRE, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em CAMPO ALEGRE (46)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em CAMPO ALEGRE
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">46</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,57 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (46)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (43)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (2)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Terreno">Terreno (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="78925.17" data-desconto="65.34" data-tipo="Casa">
+        <tr data-preco="78925.17" data-desconto="65.34" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="65.34" data-sort-preco="78925.17" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555525832575/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 81, TIPO C, LT 18">RUA DOUTOR SERGIO AROUCA, N. SN, CS 81, TIPO C, LT 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555525832575/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552583257521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555525832575/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 81, TIPO C, LT 18">RUA DOUTOR SERGIO AROUCA, N. SN, CS 81, TIPO C, LT 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-65,3%</span></td>
           <td class="text-end">
@@ -453,11 +710,21 @@
           </td>
         </tr>
         
-        <tr data-preco="47851.72" data-desconto="63.20" data-tipo="Casa">
+        <tr data-preco="47851.72" data-desconto="63.20" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="63.20" data-sort-preco="47851.72" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555516864397/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 55, TIPO C, LT 03">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 55, TIPO C, LT 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555516864397/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551686439721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555516864397/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 55, TIPO C, LT 03">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 55, TIPO C, LT 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-63,2%</span></td>
           <td class="text-end">
@@ -472,11 +739,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70533.54" data-desconto="62.45" data-tipo="Casa">
+        <tr data-preco="70533.54" data-desconto="62.45" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="62.45" data-sort-preco="70533.54" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535801150/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 90, TIPO C, LT 19">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 90, TIPO C, LT 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535801150/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553580115021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535801150/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 90, TIPO C, LT 19">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 90, TIPO C, LT 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-62,5%</span></td>
           <td class="text-end">
@@ -491,11 +768,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64814.76" data-desconto="62.32" data-tipo="Casa">
+        <tr data-preco="64814.76" data-desconto="62.32" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="62.32" data-sort-preco="64814.76" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555538321922/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. 0, LT 5 CS 19">RUA DOUTOR ALBERT SABIN, N. 0, LT 5 CS 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555538321922/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553832192221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555538321922/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. 0, LT 5 CS 19">RUA DOUTOR ALBERT SABIN, N. 0, LT 5 CS 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-62,3%</span></td>
           <td class="text-end">
@@ -510,11 +797,21 @@
           </td>
         </tr>
         
-        <tr data-preco="48611.07" data-desconto="61.29" data-tipo="Casa">
+        <tr data-preco="48611.07" data-desconto="61.29" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="61.29" data-sort-preco="48611.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555530809225/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 113, TIPO C, LT 06">RUA DOUTOR SERGIO AROUCA, N. SN, CS 113, TIPO C, LT 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555530809225/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553080922521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555530809225/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 113, TIPO C, LT 06">RUA DOUTOR SERGIO AROUCA, N. SN, CS 113, TIPO C, LT 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,3%</span></td>
           <td class="text-end">
@@ -529,11 +826,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56360.92" data-desconto="58.56" data-tipo="Casa">
+        <tr data-preco="56360.92" data-desconto="58.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="58.56" data-sort-preco="56360.92" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555536296351/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 30, TIPO C, LT 04">RUA DOUTOR SERGIO AROUCA, N. SN, CS 30, TIPO C, LT 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555536296351/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553629635121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555536296351/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 30, TIPO C, LT 04">RUA DOUTOR SERGIO AROUCA, N. SN, CS 30, TIPO C, LT 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -548,11 +855,21 @@
           </td>
         </tr>
         
-        <tr data-preco="56775.34" data-desconto="58.56" data-tipo="Casa">
+        <tr data-preco="56775.34" data-desconto="58.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="58.56" data-sort-preco="56775.34" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555526919020/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CS 55, TIPO B, LT 11">RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CS 55, TIPO B, LT 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555526919020/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552691902021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555526919020/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CS 55, TIPO B, LT 11">RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CS 55, TIPO B, LT 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -567,11 +884,21 @@
           </td>
         </tr>
         
-        <tr data-preco="50998.57" data-desconto="52.34" data-tipo="Casa">
+        <tr data-preco="50998.57" data-desconto="52.34" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.34" data-sort-preco="50998.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534765982/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 86, TIPO C, LT 17">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 86, TIPO C, LT 17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534765982/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553476598221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534765982/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 86, TIPO C, LT 17">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 86, TIPO C, LT 17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,3%</span></td>
           <td class="text-end">
@@ -586,11 +913,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89126.03" data-desconto="50.49" data-tipo="Casa">
+        <tr data-preco="89126.03" data-desconto="50.49" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.49" data-sort-preco="89126.03" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533398358/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 57, TIPO B, LT 14">RUA DOUTOR SERGIO AROUCA, N. SN, CS 57, TIPO B, LT 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533398358/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553339835821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533398358/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 57, TIPO B, LT 14">RUA DOUTOR SERGIO AROUCA, N. SN, CS 57, TIPO B, LT 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -605,11 +942,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61035.80" data-desconto="49.32" data-tipo="Casa">
+        <tr data-preco="61035.80" data-desconto="49.32" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.32" data-sort-preco="61035.80" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555523289564/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 34, TIPO A, LT 08">RUA DOUTOR SERGIO AROUCA, N. SN, CS 34, TIPO A, LT 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555523289564/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552328956421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555523289564/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 34, TIPO A, LT 08">RUA DOUTOR SERGIO AROUCA, N. SN, CS 34, TIPO A, LT 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,3%</span></td>
           <td class="text-end">
@@ -624,11 +971,21 @@
           </td>
         </tr>
         
-        <tr data-preco="102178.09" data-desconto="45.61" data-tipo="Casa">
+        <tr data-preco="102178.09" data-desconto="45.61" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.61" data-sort-preco="102178.09" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555536612237/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 119, TIPO C, LT 19">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 119, TIPO C, LT 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555536612237/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553661223721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555536612237/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 119, TIPO C, LT 19">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 119, TIPO C, LT 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,6%</span></td>
           <td class="text-end">
@@ -643,11 +1000,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81716.89" data-desconto="45.53" data-tipo="Casa">
+        <tr data-preco="81716.89" data-desconto="45.53" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.53" data-sort-preco="81716.89" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555536497462/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 63, TIPO B, LT 18">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 63, TIPO B, LT 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555536497462/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553649746221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555536497462/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 63, TIPO B, LT 18">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 63, TIPO B, LT 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -662,11 +1029,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63396.10" data-desconto="45.35" data-tipo="Casa">
+        <tr data-preco="63396.10" data-desconto="45.35" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.35" data-sort-preco="63396.10" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555525914822/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 44">RUA DOUTOR ALBERT SABIN, N. SN, CS 44</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555525914822/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552591482221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555525914822/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 44">RUA DOUTOR ALBERT SABIN, N. SN, CS 44</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,4%</span></td>
           <td class="text-end">
@@ -681,11 +1058,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92547.00" data-desconto="44.83" data-tipo="Casa">
+        <tr data-preco="92547.00" data-desconto="44.83" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.83" data-sort-preco="92547.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555533402487/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 39, TIPO C, LT 12">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 39, TIPO C, LT 12</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555533402487/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553340248721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555533402487/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 39, TIPO C, LT 12">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 39, TIPO C, LT 12</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -700,11 +1087,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62114.02" data-desconto="42.86" data-tipo="Casa">
+        <tr data-preco="62114.02" data-desconto="42.86" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.86" data-sort-preco="62114.02" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555520691558/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR JOHAAN HEINRICH PESTALOZZI, N. SN, CASA68 TIPOA">RUA DOUTOR JOHAAN HEINRICH PESTALOZZI, N. SN, CASA68 TIPOA</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555520691558/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552069155821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555520691558/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR JOHAAN HEINRICH PESTALOZZI, N. SN, CASA68 TIPOA">RUA DOUTOR JOHAAN HEINRICH PESTALOZZI, N. SN, CASA68 TIPOA</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -719,11 +1116,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62285.44" data-desconto="42.86" data-tipo="Casa">
+        <tr data-preco="62285.44" data-desconto="42.86" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.86" data-sort-preco="62285.44" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-54m-8555533576981/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CASA 18">RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CASA 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-54m-8555533576981/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553357698121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-54m-8555533576981/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CASA 18">RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CASA 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -738,11 +1145,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65348.57" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="65348.57" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="65348.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535094631/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, 11 TIPO B">RUA DOUTOR ALBERT SABIN, N. SN, 11 TIPO B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535094631/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553509463121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535094631/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, 11 TIPO B">RUA DOUTOR ALBERT SABIN, N. SN, 11 TIPO B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -757,11 +1174,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65348.57" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="65348.57" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="65348.57" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/apartamento-2-quartos-area-46m-8787701627429/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA CABUCUQUEIMADOS, N. 757, Apto 102, BL 01">ESTRADA CABUCUQUEIMADOS, N. 757, Apto 102, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/apartamento-2-quartos-area-46m-8787701627429/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770162742921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/apartamento-2-quartos-area-46m-8787701627429/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA CABUCUQUEIMADOS, N. 757, Apto 102, BL 01">ESTRADA CABUCUQUEIMADOS, N. 757, Apto 102, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -776,11 +1203,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71080.90" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="71080.90" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="71080.90" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535730996/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 70, TIPO C, LT 19">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 70, TIPO C, LT 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535730996/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553573099621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535730996/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 70, TIPO C, LT 19">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, CS 70, TIPO C, LT 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -795,11 +1232,21 @@
           </td>
         </tr>
         
-        <tr data-preco="109096.64" data-desconto="42.59" data-tipo="Casa">
+        <tr data-preco="109096.64" data-desconto="42.59" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.59" data-sort-preco="109096.64" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531295799/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA PROJETADA C, N. 290, CASA 68, LOTE 16">RUA PROJETADA C, N. 290, CASA 68, LOTE 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531295799/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553129579921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531295799/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA PROJETADA C, N. 290, CASA 68, LOTE 16">RUA PROJETADA C, N. 290, CASA 68, LOTE 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,6%</span></td>
           <td class="text-end">
@@ -814,11 +1261,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74726.23" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="74726.23" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="74726.23" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555530637793/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 08 TIPO C LT 16">RUA DOUTOR SERGIO AROUCA, N. SN, CS 08 TIPO C LT 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555530637793/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553063779321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555530637793/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 08 TIPO C LT 16">RUA DOUTOR SERGIO AROUCA, N. SN, CS 08 TIPO C LT 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -833,11 +1290,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74726.23" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="74726.23" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="74726.23" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555534109538/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, LT 17 CS 95 TP C">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, LT 17 CS 95 TP C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555534109538/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553410953821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555534109538/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, LT 17 CS 95 TP C">RUA DOUTOR ALBERT SABIN (ANTIGA RUA PROJETADA A), N. SN, LT 17 CS 95 TP C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -852,11 +1319,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78781.14" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="78781.14" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="78781.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534490339/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 35 LT 17 GLB R2">RUA DOUTOR ALBERT SABIN, N. SN, CS 35 LT 17 GLB R2</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534490339/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553449033921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534490339/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 35 LT 17 GLB R2">RUA DOUTOR ALBERT SABIN, N. SN, CS 35 LT 17 GLB R2</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -871,11 +1348,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79411.52" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="79411.52" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="79411.52" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/apartamento-2-quartos-area-45m-8555522200250/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, Apto 405, BL 03">RUA DOUTOR SERGIO AROUCA, N. SN, Apto 405, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/apartamento-2-quartos-area-45m-8555522200250/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552220025021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/apartamento-2-quartos-area-45m-8555522200250/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, Apto 405, BL 03">RUA DOUTOR SERGIO AROUCA, N. SN, Apto 405, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -890,11 +1377,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534665333/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. 67, CS 67">RUA DOUTOR SERGIO AROUCA, N. 67, CS 67</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534665333/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553466533321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534665333/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. 67, CS 67">RUA DOUTOR SERGIO AROUCA, N. 67, CS 67</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -909,11 +1406,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83721.21" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="83721.21" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="83721.21" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-area-58m-8555523198070/" class="fw-bold text-decoration-none text-dark d-block">Casa (58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA MATO GROSSO, N. SN, CASA 41 TIPO B">ESTRADA MATO GROSSO, N. SN, CASA 41 TIPO B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-area-58m-8555523198070/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552319807021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-area-58m-8555523198070/" class="fw-bold text-decoration-none text-dark d-block">Casa (58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA MATO GROSSO, N. SN, CASA 41 TIPO B">ESTRADA MATO GROSSO, N. SN, CASA 41 TIPO B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -928,11 +1435,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="84306.67" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="84306.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533624200/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 58 TIPO C">RUA DOUTOR ALBERT SABIN, N. SN, CS 58 TIPO C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533624200/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553362420021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533624200/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 58 TIPO C">RUA DOUTOR ALBERT SABIN, N. SN, CS 58 TIPO C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -947,11 +1464,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531366629/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 22 TIPO B LT 20">RUA DOUTOR SERGIO AROUCA, N. SN, CS 22 TIPO B LT 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531366629/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553136662921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531366629/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 22 TIPO B LT 20">RUA DOUTOR SERGIO AROUCA, N. SN, CS 22 TIPO B LT 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -966,11 +1493,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88725.68" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="88725.68" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="88725.68" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555533398200/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 93 LT 12">RUA DOUTOR ALBERT SABIN, N. SN, CS 93 LT 12</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555533398200/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553339820021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555533398200/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 93 LT 12">RUA DOUTOR ALBERT SABIN, N. SN, CS 93 LT 12</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -985,11 +1522,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89575.84" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="89575.84" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="89575.84" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555532555530/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 44">RUA DOUTOR SERGIO AROUCA, N. SN, CS 44</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555532555530/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553255553021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555532555530/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 44">RUA DOUTOR SERGIO AROUCA, N. SN, CS 44</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1004,11 +1551,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="93037.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555532275562/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 14, TIPO B, LT 16">RUA DOUTOR SERGIO AROUCA, N. SN, CS 14, TIPO B, LT 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555532275562/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553227556221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555532275562/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 14, TIPO B, LT 16">RUA DOUTOR SERGIO AROUCA, N. SN, CS 14, TIPO B, LT 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1023,11 +1580,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107852.22" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="107852.22" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="107852.22" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555518626701/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 53 TIPO B LT 02">RUA DOUTOR SERGIO AROUCA, N. SN, CS 53 TIPO B LT 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555518626701/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551862670121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555518626701/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CS 53 TIPO B LT 02">RUA DOUTOR SERGIO AROUCA, N. SN, CS 53 TIPO B LT 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1042,11 +1609,21 @@
           </td>
         </tr>
         
-        <tr data-preco="136380.81" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="136380.81" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="136380.81" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555524892310/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CS 37">RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CS 37</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555524892310/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552489231021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555524892310/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CS 37">RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CS 37</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1061,11 +1638,21 @@
           </td>
         </tr>
         
-        <tr data-preco="794621.71" data-desconto="36.27" data-tipo="Terreno">
+        <tr data-preco="794621.71" data-desconto="36.27" data-tipo="Terreno" data-sort-tipo="Terreno" data-sort-desconto="36.27" data-sort-preco="794621.71" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/terreno-area-2782m-10289426/" class="fw-bold text-decoration-none text-dark d-block">Terreno (2782 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="ESTRADA MATO GROSSO, N. 00, ÁREA B">ESTRADA MATO GROSSO, N. 00, ÁREA B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/terreno-area-2782m-10289426/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001028942621.jpg" alt="Terreno" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/terreno-area-2782m-10289426/" class="fw-bold text-decoration-none text-dark d-block">Terreno (2782 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="ESTRADA MATO GROSSO, N. 00, ÁREA B">ESTRADA MATO GROSSO, N. 00, ÁREA B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-36,3%</span></td>
           <td class="text-end">
@@ -1080,11 +1667,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77168.65" data-desconto="35.70" data-tipo="Casa">
+        <tr data-preco="77168.65" data-desconto="35.70" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="35.70" data-sort-preco="77168.65" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555526267952/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO SABIN ANTIGA RUA PROJETADA A, N. SN, LT 03 CS 36 TP C">RUA DOUTOR SERGIO SABIN ANTIGA RUA PROJETADA A, N. SN, LT 03 CS 36 TP C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555526267952/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552626795221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-60m-8555526267952/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO SABIN ANTIGA RUA PROJETADA A, N. SN, LT 03 CS 36 TP C">RUA DOUTOR SERGIO SABIN ANTIGA RUA PROJETADA A, N. SN, LT 03 CS 36 TP C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-35,7%</span></td>
           <td class="text-end">
@@ -1099,11 +1696,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100411.97" data-desconto="13.44" data-tipo="Casa">
+        <tr data-preco="100411.97" data-desconto="13.44" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="13.44" data-sort-preco="100411.97" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534384350/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 21 LT 17 TIPO C">RUA DOUTOR ALBERT SABIN, N. SN, CS 21 LT 17 TIPO C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534384350/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553438435021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534384350/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CS 21 LT 17 TIPO C">RUA DOUTOR ALBERT SABIN, N. SN, CS 21 LT 17 TIPO C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-13,4%</span></td>
           <td class="text-end">
@@ -1118,11 +1725,21 @@
           </td>
         </tr>
         
-        <tr data-preco="126191.98" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="126191.98" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="126191.98" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535730279/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, CS72 LT18 TIPOC">RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, CS72 LT18 TIPOC</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535730279/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553573027921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555535730279/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, CS72 LT18 TIPOC">RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, CS72 LT18 TIPOC</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1137,11 +1754,21 @@
           </td>
         </tr>
         
-        <tr data-preco="127754.60" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="127754.60" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="127754.60" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555524029353/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CASA 14 TIPO A">RUA DOUTOR ALBERT SABIN, N. SN, CASA 14 TIPO A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555524029353/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552402935321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8555524029353/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CASA 14 TIPO A">RUA DOUTOR ALBERT SABIN, N. SN, CASA 14 TIPO A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1156,11 +1783,21 @@
           </td>
         </tr>
         
-        <tr data-preco="129000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="129000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="129000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555524425755/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CASA 69 TIPO B LT 7">RUA DOUTOR ALBERT SABIN, N. SN, CASA 69 TIPO B LT 7</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555524425755/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552442575521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555524425755/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CASA 69 TIPO B LT 7">RUA DOUTOR ALBERT SABIN, N. SN, CASA 69 TIPO B LT 7</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1175,11 +1812,21 @@
           </td>
         </tr>
         
-        <tr data-preco="130280.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="130280.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="130280.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555526132054/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, 54 LT05">RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, 54 LT05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555526132054/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552613205421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555526132054/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, 54 LT05">RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, 54 LT05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1194,11 +1841,21 @@
           </td>
         </tr>
         
-        <tr data-preco="136737.36" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="136737.36" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="136737.36" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531366998/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. S/N, CS 18 TIPO C">RUA DOUTOR SERGIO AROUCA, N. S/N, CS 18 TIPO C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531366998/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553136699821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555531366998/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. S/N, CS 18 TIPO C">RUA DOUTOR SERGIO AROUCA, N. S/N, CS 18 TIPO C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1213,11 +1870,21 @@
           </td>
         </tr>
         
-        <tr data-preco="152000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="152000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="152000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533010910/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CASA 44 TIPO B LT 20">RUA DOUTOR SERGIO AROUCA, N. SN, CASA 44 TIPO B LT 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533010910/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553301091021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555533010910/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA, N. SN, CASA 44 TIPO B LT 20">RUA DOUTOR SERGIO AROUCA, N. SN, CASA 44 TIPO B LT 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1232,11 +1899,21 @@
           </td>
         </tr>
         
-        <tr data-preco="154000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="154000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="154000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534612795/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, CS101 TIPOC LT17">RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, CS101 TIPOC LT17</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534612795/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553461279521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555534612795/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, CS101 TIPOC LT17">RUA DOUTOR ALBERT SABIN ANTIGA RUA PROJETADA A, N. SN, CS101 TIPOC LT17</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1251,11 +1928,21 @@
           </td>
         </tr>
         
-        <tr data-preco="160000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="160000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="160000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555534159900/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CASA 75 TIPO C LT 5">RUA DOUTOR ALBERT SABIN, N. SN, CASA 75 TIPO C LT 5</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555534159900/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553415990021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-57m-8555534159900/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR ALBERT SABIN, N. SN, CASA 75 TIPO C LT 5">RUA DOUTOR ALBERT SABIN, N. SN, CASA 75 TIPO C LT 5</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1270,11 +1957,21 @@
           </td>
         </tr>
         
-        <tr data-preco="162666.92" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="162666.92" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="162666.92" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8444438722940/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CASA 28 TIPO A LT 9">RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CASA 28 TIPO A LT 9</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8444438722940/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443872294021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-55m-8444438722940/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CASA 28 TIPO A LT 9">RUA DOUTOR JOHANN HEINRICH PESTALOZZI, N. SN, CASA 28 TIPO A LT 9</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1289,11 +1986,21 @@
           </td>
         </tr>
         
-        <tr data-preco="177000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="177000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="177000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555528753323/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DOUTOR SERGIO AROUCA ANTIGA RUA PROJETADA C, N. SN, CS 36 LT 02">RUA DOUTOR SERGIO AROUCA ANTIGA RUA PROJETADA C, N. SN, CS 36 LT 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555528753323/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855552875332321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/campo-alegre/casa-2-quartos-area-58m-8555528753323/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DOUTOR SERGIO AROUCA ANTIGA RUA PROJETADA C, N. SN, CS 36 LT 02">RUA DOUTOR SERGIO AROUCA ANTIGA RUA PROJETADA C, N. SN, CS 36 LT 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1325,18 +2032,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1361,5 +2095,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

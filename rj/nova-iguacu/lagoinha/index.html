@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro LAGOINHA, NOVA IGUACU/RJ - Até 73,0% OFF</title>
   <meta name="description" content="Lista completa com 71 imóveis da Caixa no bairro LAGOINHA em NOVA IGUACU/RJ. Preços a partir de R$ 40.229,85 e descontos de até 73,0%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "NOVA IGUACU", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/"}, {"@type": "ListItem", "position": 4, "name": "LAGOINHA", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/lagoinha/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-73,0% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-53m-8444425571018/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442557101821.jpg" alt="Casa em LAGOINHA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-72,1% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444420975196/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442097519621.jpg" alt="Casa em LAGOINHA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-65,4% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423875370/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442387537021.jpg" alt="Casa em LAGOINHA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-63,2% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/lagoinha/apartamento-area-46m-8444427870055/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442787005521.jpg" alt="Apartamento em LAGOINHA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-61,2% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444427307229/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442730722921.jpg" alt="Casa em LAGOINHA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-61,0% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444427822689/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442782268921.jpg" alt="Apartamento em LAGOINHA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em LAGOINHA (71)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em LAGOINHA
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">71</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,58 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (71)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (45)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (22)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Prédio">Prédio (3)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Outros">Outros (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="42728.79" data-desconto="73.05" data-tipo="Casa">
+        <tr data-preco="42728.79" data-desconto="73.05" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="73.05" data-sort-preco="42728.79" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-53m-8444425571018/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALEX PEREIRA DA SILVA, N. 82, LT 30, QD G, DA RUA Mª DE JESUS P DA S">RUA ALEX PEREIRA DA SILVA, N. 82, LT 30, QD G, DA RUA Mª DE JESUS P DA S</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-53m-8444425571018/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442557101821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-53m-8444425571018/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALEX PEREIRA DA SILVA, N. 82, LT 30, QD G, DA RUA Mª DE JESUS P DA S">RUA ALEX PEREIRA DA SILVA, N. 82, LT 30, QD G, DA RUA Mª DE JESUS P DA S</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-73,0%</span></td>
           <td class="text-end">
@@ -453,11 +711,21 @@
           </td>
         </tr>
         
-        <tr data-preco="40229.85" data-desconto="72.07" data-tipo="Casa">
+        <tr data-preco="40229.85" data-desconto="72.07" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="72.07" data-sort-preco="40229.85" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444420975196/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALEXANDRE PEREIRA DA SILVA, N. 12, LT 09, QD J">RUA ALEXANDRE PEREIRA DA SILVA, N. 12, LT 09, QD J</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444420975196/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442097519621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444420975196/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALEXANDRE PEREIRA DA SILVA, N. 12, LT 09, QD J">RUA ALEXANDRE PEREIRA DA SILVA, N. 12, LT 09, QD J</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-72,1%</span></td>
           <td class="text-end">
@@ -472,11 +740,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49106.64" data-desconto="65.42" data-tipo="Casa">
+        <tr data-preco="49106.64" data-desconto="65.42" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="65.42" data-sort-preco="49106.64" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423875370/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 415, LT 04, QD O">RUA ALESSANDRO PEREIRA DA SILVA, N. 415, LT 04, QD O</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423875370/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442387537021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423875370/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 415, LT 04, QD O">RUA ALESSANDRO PEREIRA DA SILVA, N. 415, LT 04, QD O</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-65,4%</span></td>
           <td class="text-end">
@@ -491,11 +769,21 @@
           </td>
         </tr>
         
-        <tr data-preco="48955.99" data-desconto="63.20" data-tipo="Apartamento">
+        <tr data-preco="48955.99" data-desconto="63.20" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="63.20" data-sort-preco="48955.99" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-area-46m-8444427870055/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 102, LT 24, QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 102, LT 24, QD N</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-area-46m-8444427870055/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442787005521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-area-46m-8444427870055/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 102, LT 24, QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 102, LT 24, QD N</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-63,2%</span></td>
           <td class="text-end">
@@ -510,11 +798,21 @@
           </td>
         </tr>
         
-        <tr data-preco="43511.67" data-desconto="61.16" data-tipo="Casa">
+        <tr data-preco="43511.67" data-desconto="61.16" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="61.16" data-sort-preco="43511.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444427307229/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 412, CS 02, LT 25, QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 412, CS 02, LT 25, QD N</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444427307229/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442730722921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444427307229/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 412, CS 02, LT 25, QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 412, CS 02, LT 25, QD N</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,2%</span></td>
           <td class="text-end">
@@ -529,11 +827,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54651.80" data-desconto="60.97" data-tipo="Apartamento">
+        <tr data-preco="54651.80" data-desconto="60.97" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="60.97" data-sort-preco="54651.80" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444427822689/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 49, Apto 101, QD D, LT 05">RUA ALESSANDRO PEREIRA DA SILVA, N. 49, Apto 101, QD D, LT 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444427822689/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442782268921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444427822689/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 49, Apto 101, QD D, LT 05">RUA ALESSANDRO PEREIRA DA SILVA, N. 49, Apto 101, QD D, LT 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,0%</span></td>
           <td class="text-end">
@@ -548,11 +856,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65591.04" data-desconto="59.57" data-tipo="Casa">
+        <tr data-preco="65591.04" data-desconto="59.57" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.57" data-sort-preco="65591.04" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-55m-8444414817541/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SEIS, N. 65, LT 16 QD 04">RUA SEIS, N. 65, LT 16 QD 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-55m-8444414817541/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441481754121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-55m-8444414817541/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SEIS, N. 65, LT 16 QD 04">RUA SEIS, N. 65, LT 16 QD 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,6%</span></td>
           <td class="text-end">
@@ -567,11 +885,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61182.90" data-desconto="58.10" data-tipo="Apartamento">
+        <tr data-preco="61182.90" data-desconto="58.10" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.10" data-sort-preco="61182.90" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444432134949/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 29, Apto 102, LT 03, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 29, Apto 102, LT 03, QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444432134949/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443213494921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444432134949/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 29, Apto 102, LT 03, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 29, Apto 102, LT 03, QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,1%</span></td>
           <td class="text-end">
@@ -586,11 +914,21 @@
           </td>
         </tr>
         
-        <tr data-preco="67905.55" data-desconto="57.56" data-tipo="Casa">
+        <tr data-preco="67905.55" data-desconto="57.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="57.56" data-sort-preco="67905.55" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444429627492/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, CS 02, LT 26, QD G">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, CS 02, LT 26, QD G</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444429627492/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442962749221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444429627492/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, CS 02, LT 26, QD G">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, CS 02, LT 26, QD G</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,6%</span></td>
           <td class="text-end">
@@ -605,11 +943,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72149.64" data-desconto="57.56" data-tipo="Casa">
+        <tr data-preco="72149.64" data-desconto="57.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="57.56" data-sort-preco="72149.64" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444429531584/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, CS 01, LT 26, QD G">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, CS 01, LT 26, QD G</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444429531584/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442953158421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444429531584/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, CS 01, LT 26, QD G">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, CS 01, LT 26, QD G</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,6%</span></td>
           <td class="text-end">
@@ -624,11 +972,21 @@
           </td>
         </tr>
         
-        <tr data-preco="57466.04" data-desconto="55.80" data-tipo="Casa">
+        <tr data-preco="57466.04" data-desconto="55.80" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="55.80" data-sort-preco="57466.04" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423123697/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 111, LT 12, QD C">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 111, LT 12, QD C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423123697/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442312369721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423123697/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 111, LT 12, QD C">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 111, LT 12, QD C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -643,11 +1001,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58792.18" data-desconto="55.80" data-tipo="Casa">
+        <tr data-preco="58792.18" data-desconto="55.80" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="55.80" data-sort-preco="58792.18" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444429060603/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 18, LT 04 QD A">RUA NILSON SOARES DA SILVA, N. 18, LT 04 QD A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444429060603/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442906060321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444429060603/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 18, LT 04 QD A">RUA NILSON SOARES DA SILVA, N. 18, LT 04 QD A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -662,11 +1030,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59676.27" data-desconto="55.80" data-tipo="Prédio">
+        <tr data-preco="59676.27" data-desconto="55.80" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="55.80" data-sort-preco="59676.27" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-40m-8444427917620/" class="fw-bold text-decoration-none text-dark d-block">Prédio (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 133, LT 10, QD H">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 133, LT 10, QD H</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-40m-8444427917620/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442791762021.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-40m-8444427917620/" class="fw-bold text-decoration-none text-dark d-block">Prédio (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 133, LT 10, QD H">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 133, LT 10, QD H</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -681,11 +1059,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58668.54" data-desconto="54.88" data-tipo="Casa">
+        <tr data-preco="58668.54" data-desconto="54.88" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="54.88" data-sort-preco="58668.54" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-36m-8444430411511/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALEX PEREIRA DA SILVA, N. 146, CS 03, LT 30, QD H DA RUA ALESSANDRO P">RUA ALEX PEREIRA DA SILVA, N. 146, CS 03, LT 30, QD H DA RUA ALESSANDRO P</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-36m-8444430411511/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443041151121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-36m-8444430411511/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALEX PEREIRA DA SILVA, N. 146, CS 03, LT 30, QD H DA RUA ALESSANDRO P">RUA ALEX PEREIRA DA SILVA, N. 146, CS 03, LT 30, QD H DA RUA ALESSANDRO P</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,9%</span></td>
           <td class="text-end">
@@ -700,11 +1088,21 @@
           </td>
         </tr>
         
-        <tr data-preco="51850.35" data-desconto="54.52" data-tipo="Casa">
+        <tr data-preco="51850.35" data-desconto="54.52" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="54.52" data-sort-preco="51850.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444425291708/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 119, CS 13, LT 13, QD C">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 119, CS 13, LT 13, QD C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444425291708/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442529170821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444425291708/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 119, CS 13, LT 13, QD C">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 119, CS 13, LT 13, QD C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,5%</span></td>
           <td class="text-end">
@@ -719,11 +1117,21 @@
           </td>
         </tr>
         
-        <tr data-preco="53669.67" data-desconto="54.52" data-tipo="Casa">
+        <tr data-preco="53669.67" data-desconto="54.52" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="54.52" data-sort-preco="53669.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444420184008/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OITO, N. 140, QD D LT 16 UN 01">RUA OITO, N. 140, QD D LT 16 UN 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444420184008/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442018400821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444420184008/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OITO, N. 140, QD D LT 16 UN 01">RUA OITO, N. 140, QD D LT 16 UN 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,5%</span></td>
           <td class="text-end">
@@ -738,11 +1146,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58894.43" data-desconto="53.99" data-tipo="Apartamento">
+        <tr data-preco="58894.43" data-desconto="53.99" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.99" data-sort-preco="58894.43" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428076239/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 101, LT 24, QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 101, LT 24, QD N</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428076239/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442807623921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428076239/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 101, LT 24, QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 101, LT 24, QD N</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,0%</span></td>
           <td class="text-end">
@@ -757,11 +1175,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63495.55" data-desconto="53.99" data-tipo="Apartamento">
+        <tr data-preco="63495.55" data-desconto="53.99" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="53.99" data-sort-preco="63495.55" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444426486995/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 412, Apto 102, LT 25, QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 412, Apto 102, LT 25, QD N</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444426486995/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442648699521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444426486995/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 412, Apto 102, LT 25, QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 412, Apto 102, LT 25, QD N</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,0%</span></td>
           <td class="text-end">
@@ -776,11 +1204,21 @@
           </td>
         </tr>
         
-        <tr data-preco="50004.48" data-desconto="53.70" data-tipo="Casa">
+        <tr data-preco="50004.48" data-desconto="53.70" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.70" data-sort-preco="50004.48" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423302699/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 88, LT 20, QD C">RUA ALESSANDRO PEREIRA DA SILVA, N. 88, LT 20, QD C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423302699/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442330269921.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423302699/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 88, LT 20, QD C">RUA ALESSANDRO PEREIRA DA SILVA, N. 88, LT 20, QD C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,7%</span></td>
           <td class="text-end">
@@ -795,11 +1233,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64475.85" data-desconto="53.04" data-tipo="Casa">
+        <tr data-preco="64475.85" data-desconto="53.04" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="53.04" data-sort-preco="64475.85" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423732340/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 114, LT 13, QD B">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 114, LT 13, QD B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423732340/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442373234021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423732340/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 114, LT 13, QD B">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 114, LT 13, QD B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-53,0%</span></td>
           <td class="text-end">
@@ -814,11 +1262,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68865.69" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="68865.69" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="68865.69" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-39m-8444429438916/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 119, Apto 101, LT 12, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 119, Apto 101, LT 12, QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-39m-8444429438916/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442943891621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-39m-8444429438916/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 119, Apto 101, LT 12, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 119, Apto 101, LT 12, QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -833,11 +1291,21 @@
           </td>
         </tr>
         
-        <tr data-preco="49336.90" data-desconto="52.11" data-tipo="Casa">
+        <tr data-preco="49336.90" data-desconto="52.11" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="52.11" data-sort-preco="49336.90" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-39m-8444412812534/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SETE, N. 74, CS 02, LT 27, QD 08">RUA SETE, N. 74, CS 02, LT 27, QD 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-39m-8444412812534/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441281253421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-39m-8444412812534/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SETE, N. 74, CS 02, LT 27, QD 08">RUA SETE, N. 74, CS 02, LT 27, QD 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,1%</span></td>
           <td class="text-end">
@@ -852,11 +1320,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72917.38" data-desconto="50.74" data-tipo="Prédio">
+        <tr data-preco="72917.38" data-desconto="50.74" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="50.74" data-sort-preco="72917.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-46m-8444423831519/" class="fw-bold text-decoration-none text-dark d-block">Prédio (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALEXANDRE PEREIRA DA SILVA, N. 18, LT 10, QD J">RUA ALEXANDRE PEREIRA DA SILVA, N. 18, LT 10, QD J</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-46m-8444423831519/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442383151921.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-46m-8444423831519/" class="fw-bold text-decoration-none text-dark d-block">Prédio (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALEXANDRE PEREIRA DA SILVA, N. 18, LT 10, QD J">RUA ALEXANDRE PEREIRA DA SILVA, N. 18, LT 10, QD J</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,7%</span></td>
           <td class="text-end">
@@ -871,11 +1349,21 @@
           </td>
         </tr>
         
-        <tr data-preco="63433.91" data-desconto="50.27" data-tipo="Outros">
+        <tr data-preco="63433.91" data-desconto="50.27" data-tipo="Outros" data-sort-tipo="Outros" data-sort-desconto="50.27" data-sort-preco="63433.91" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/outros-2-quartos-area-36m-8444430089059/" class="fw-bold text-decoration-none text-dark d-block">Outros (2 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 178, CS 02, LT 01, QD I">RUA ALESSANDRO PEREIRA DA SILVA, N. 178, CS 02, LT 01, QD I</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/outros-2-quartos-area-36m-8444430089059/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443008905921.jpg" alt="Outros" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/outros-2-quartos-area-36m-8444430089059/" class="fw-bold text-decoration-none text-dark d-block">Outros (2 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 178, CS 02, LT 01, QD I">RUA ALESSANDRO PEREIRA DA SILVA, N. 178, CS 02, LT 01, QD I</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,3%</span></td>
           <td class="text-end">
@@ -890,11 +1378,21 @@
           </td>
         </tr>
         
-        <tr data-preco="59707.10" data-desconto="48.09" data-tipo="Casa">
+        <tr data-preco="59707.10" data-desconto="48.09" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.09" data-sort-preco="59707.10" data-sort-financiamento="1">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-36m-8444433482932/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 138, CS 01, LT 16, QD C">RUA ALESSANDRO PEREIRA DA SILVA, N. 138, CS 01, LT 16, QD C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-36m-8444433482932/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443348293221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-36m-8444433482932/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 138, CS 01, LT 16, QD C">RUA ALESSANDRO PEREIRA DA SILVA, N. 138, CS 01, LT 16, QD C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -909,11 +1407,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62876.91" data-desconto="46.72" data-tipo="Casa">
+        <tr data-preco="62876.91" data-desconto="46.72" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.72" data-sort-preco="62876.91" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444427978085/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 151, PARTE LT 31, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 151, PARTE LT 31, QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444427978085/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442797808521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444427978085/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 151, PARTE LT 31, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 151, PARTE LT 31, QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -928,11 +1436,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84497.29" data-desconto="46.67" data-tipo="Casa">
+        <tr data-preco="84497.29" data-desconto="46.67" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="46.67" data-sort-preco="84497.29" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444428199187/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 141, LT 30, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 141, LT 30, QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444428199187/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442819918721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444428199187/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 141, LT 30, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 141, LT 30, QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,7%</span></td>
           <td class="text-end">
@@ -947,11 +1465,21 @@
           </td>
         </tr>
         
-        <tr data-preco="65893.14" data-desconto="45.55" data-tipo="Casa">
+        <tr data-preco="65893.14" data-desconto="45.55" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="45.55" data-sort-preco="65893.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444425467318/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 437, LT 13, QD N">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 437, LT 13, QD N</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444425467318/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442546731821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444425467318/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 437, LT 13, QD N">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 437, LT 13, QD N</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -966,11 +1494,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81934.80" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="81934.80" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="81934.80" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444430662344/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, Apto 102, LT 26, QD G">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, Apto 102, LT 26, QD G</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444430662344/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443066234421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444430662344/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, Apto 102, LT 26, QD G">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 198, Apto 102, LT 26, QD G</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -985,11 +1523,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87725.48" data-desconto="44.83" data-tipo="Apartamento">
+        <tr data-preco="87725.48" data-desconto="44.83" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.83" data-sort-preco="87725.48" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444431373206/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 39, Apto 101, LT 04, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 39, Apto 101, LT 04, QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444431373206/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443137320621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444431373206/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 39, Apto 101, LT 04, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 39, Apto 101, LT 04, QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -1004,11 +1552,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90544.24" data-desconto="43.71" data-tipo="Casa">
+        <tr data-preco="90544.24" data-desconto="43.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.71" data-sort-preco="90544.24" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-42m-8444432699270/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 11, CS 04, LT 01, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 11, CS 04, LT 01, QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-42m-8444432699270/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443269927021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-42m-8444432699270/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 11, CS 04, LT 01, QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 11, CS 04, LT 01, QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1023,11 +1581,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103022.56" data-desconto="43.71" data-tipo="Casa">
+        <tr data-preco="103022.56" data-desconto="43.71" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.71" data-sort-preco="103022.56" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444435248350/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 12, CASA 02">RUA NILSON SOARES DA SILVA, N. 12, CASA 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444435248350/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443524835021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444435248350/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 12, CASA 02">RUA NILSON SOARES DA SILVA, N. 12, CASA 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1042,11 +1610,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76811.61" data-desconto="43.53" data-tipo="Casa">
+        <tr data-preco="76811.61" data-desconto="43.53" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.53" data-sort-preco="76811.61" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444429631295/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OITO, N. 158, LT 37 QD D">RUA OITO, N. 158, LT 37 QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444429631295/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442963129521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444429631295/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OITO, N. 158, LT 37 QD D">RUA OITO, N. 158, LT 37 QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,5%</span></td>
           <td class="text-end">
@@ -1061,11 +1639,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="68787.97" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="68787.97" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444416349812/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SEIS, N. 144, PAV 01, QD E, LT15">RUA SEIS, N. 144, PAV 01, QD E, LT15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444416349812/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441634981221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444416349812/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SEIS, N. 144, PAV 01, QD E, LT15">RUA SEIS, N. 144, PAV 01, QD E, LT15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1080,11 +1668,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Casa">
+        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.68" data-sort-preco="71654.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444420650270/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 50, CS 03 QD M">RUA NILSON SOARES DA SILVA, N. 50, CS 03 QD M</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444420650270/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442065027021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444420650270/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 50, CS 03 QD M">RUA NILSON SOARES DA SILVA, N. 50, CS 03 QD M</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1099,11 +1697,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Prédio">
+        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Prédio" data-sort-tipo="Prédio" data-sort-desconto="42.68" data-sort-preco="71654.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-40m-8444426407602/" class="fw-bold text-decoration-none text-dark d-block">Prédio (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 286, H21">RUA ALESSANDRO PEREIRA DA SILVA, N. 286, H21</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-40m-8444426407602/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442640760221.jpg" alt="Prédio" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/predio-1-quartos-area-40m-8444426407602/" class="fw-bold text-decoration-none text-dark d-block">Prédio (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 286, H21">RUA ALESSANDRO PEREIRA DA SILVA, N. 286, H21</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1118,11 +1726,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="71654.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444426481993/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 412, Apto 103,">RUA ALESSANDRO PEREIRA DA SILVA, N. 412, Apto 103,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444426481993/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442648199321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444426481993/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 412, Apto 103,">RUA ALESSANDRO PEREIRA DA SILVA, N. 412, Apto 103,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1137,11 +1755,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="71654.14" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="71654.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444429905468/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 79, Apto 103, LT 08 QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 79, Apto 103, LT 08 QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444429905468/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442990546821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444429905468/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 79, Apto 103, LT 08 QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 79, Apto 103, LT 08 QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1156,11 +1784,21 @@
           </td>
         </tr>
         
-        <tr data-preco="54418.27" data-desconto="42.11" data-tipo="Casa">
+        <tr data-preco="54418.27" data-desconto="42.11" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.11" data-sort-preco="54418.27" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444436676991/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 38 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 375, CASA 01 LT 09 QD M">RUA NILSON SOARES DA SILVA, N. 375, CASA 01 LT 09 QD M</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444436676991/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443667699121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444436676991/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 38 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 375, CASA 01 LT 09 QD M">RUA NILSON SOARES DA SILVA, N. 375, CASA 01 LT 09 QD M</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1175,11 +1813,21 @@
           </td>
         </tr>
         
-        <tr data-preco="75884.78" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="75884.78" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="75884.78" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444422703037/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 107, PREDIO 107">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 107, PREDIO 107</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444422703037/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442270303721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444422703037/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 107, PREDIO 107">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 107, PREDIO 107</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1194,11 +1842,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76464.05" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="76464.05" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="76464.05" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444433020866/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 99, LT 10 QD D CS 03">RUA ALESSANDRO PEREIRA DA SILVA, N. 99, LT 10 QD D CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444433020866/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443302086621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444433020866/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 99, LT 10 QD D CS 03">RUA ALESSANDRO PEREIRA DA SILVA, N. 99, LT 10 QD D CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1213,11 +1871,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="78201.87" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428568506/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 69, Apto 102, QD D LT 07">RUA ALESSANDRO PEREIRA DA SILVA, N. 69, Apto 102, QD D LT 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428568506/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442856850621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428568506/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 69, Apto 102, QD D LT 07">RUA ALESSANDRO PEREIRA DA SILVA, N. 69, Apto 102, QD D LT 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1232,11 +1900,21 @@
           </td>
         </tr>
         
-        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="81964.82" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="81964.82" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444435242351/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 38 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OITO, N. 454, CASA 1">RUA OITO, N. 454, CASA 1</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444435242351/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443524235121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444435242351/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 38 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OITO, N. 454, CASA 1">RUA OITO, N. 454, CASA 1</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1251,11 +1929,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84723.32" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="84723.32" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="84723.32" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444433145987/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 38 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OITO, N. 444, LT 27 QD O CS 01">RUA OITO, N. 444, LT 27 QD O CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444433145987/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443314598721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444433145987/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 38 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OITO, N. 444, LT 27 QD O CS 01">RUA OITO, N. 444, LT 27 QD O CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1270,11 +1958,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444422702138/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 411, PAV 01">RUA ALESSANDRO PEREIRA DA SILVA, N. 411, PAV 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444422702138/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442270213821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444422702138/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 411, PAV 01">RUA ALESSANDRO PEREIRA DA SILVA, N. 411, PAV 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1289,11 +1987,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444423463137/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 215, QD G, LT 099">RUA NILSON SOARES DA SILVA, N. 215, QD G, LT 099</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444423463137/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442346313721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444423463137/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 215, QD G, LT 099">RUA NILSON SOARES DA SILVA, N. 215, QD G, LT 099</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1308,11 +2016,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444429776463/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 24, LOTE 04 QUADRA A">RUA NILSON SOARES DA SILVA, N. 24, LOTE 04 QUADRA A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444429776463/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442977646321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444429776463/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 24, LOTE 04 QUADRA A">RUA NILSON SOARES DA SILVA, N. 24, LOTE 04 QUADRA A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1327,11 +2045,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444435568478/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 12, CS 01 LT 03 QD A">RUA NILSON SOARES DA SILVA, N. 12, CS 01 LT 03 QD A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444435568478/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443556847821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-41m-8444435568478/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 12, CS 01 LT 03 QD A">RUA NILSON SOARES DA SILVA, N. 12, CS 01 LT 03 QD A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1346,11 +2074,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444436184207/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 38 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 375, CASA 02 LOTE 09 QUADRA M">RUA NILSON SOARES DA SILVA, N. 375, CASA 02 LOTE 09 QUADRA M</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444436184207/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443618420721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-38m-8444436184207/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 38 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 375, CASA 02 LOTE 09 QUADRA M">RUA NILSON SOARES DA SILVA, N. 375, CASA 02 LOTE 09 QUADRA M</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1365,11 +2103,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-43m-8444433365553/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OITO, N. 444, Apto 102, PAV SUPERIOR">RUA OITO, N. 444, Apto 102, PAV SUPERIOR</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-43m-8444433365553/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443336555321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-43m-8444433365553/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OITO, N. 444, Apto 102, PAV SUPERIOR">RUA OITO, N. 444, Apto 102, PAV SUPERIOR</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1384,11 +2132,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="88990.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-36m-8444433370280/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 138, Apto 101, QD C LT 16">RUA ALESSANDRO PEREIRA DA SILVA, N. 138, Apto 101, QD C LT 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-36m-8444433370280/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443337028021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-36m-8444433370280/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 138, Apto 101, QD C LT 16">RUA ALESSANDRO PEREIRA DA SILVA, N. 138, Apto 101, QD C LT 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1403,11 +2161,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89575.84" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="89575.84" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="89575.84" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-46m-8444434277747/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 145, Apto 101, LT 04 QD G">RUA NILSON SOARES DA SILVA, N. 145, Apto 101, LT 04 QD G</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-46m-8444434277747/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443427774721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-46m-8444434277747/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 145, Apto 101, LT 04 QD G">RUA NILSON SOARES DA SILVA, N. 145, Apto 101, LT 04 QD G</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1422,11 +2190,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Casa">
+        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="40.75" data-sort-preco="93037.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444419822381/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 101, LT 11 QD C">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 101, LT 11 QD C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444419822381/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441982238121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444419822381/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 101, LT 11 QD C">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 101, LT 11 QD C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1441,11 +2219,21 @@
           </td>
         </tr>
         
-        <tr data-preco="107812.75" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="107812.75" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="107812.75" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444431568570/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 56, Apto 102, LT 19 QD B">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 56, Apto 102, LT 19 QD B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444431568570/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443156857021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444431568570/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 56, Apto 102, LT 19 QD B">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 56, Apto 102, LT 19 QD B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1460,11 +2248,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98820.00" data-desconto="40.00" data-tipo="Apartamento">
+        <tr data-preco="98820.00" data-desconto="40.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.00" data-sort-preco="98820.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444432095048/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 334, Apto 102, LT 30 QD M">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 334, Apto 102, LT 30 QD M</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444432095048/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443209504821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444432095048/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 334, Apto 102, LT 30 QD M">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 334, Apto 102, LT 30 QD M</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,0%</span></td>
           <td class="text-end">
@@ -1479,11 +2277,21 @@
           </td>
         </tr>
         
-        <tr data-preco="121023.58" data-desconto="39.56" data-tipo="Casa">
+        <tr data-preco="121023.58" data-desconto="39.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="39.56" data-sort-preco="121023.58" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-58m-8444412219183/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 80, CASA 07">RUA NILSON SOARES DA SILVA, N. 80, CASA 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-58m-8444412219183/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441221918321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-58m-8444412219183/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 80, CASA 07">RUA NILSON SOARES DA SILVA, N. 80, CASA 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1498,11 +2306,21 @@
           </td>
         </tr>
         
-        <tr data-preco="140382.94" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="140382.94" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="140382.94" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-41m-8444435419880/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 138, Apto 103,">RUA ALESSANDRO PEREIRA DA SILVA, N. 138, Apto 103,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-41m-8444435419880/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443541988021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-41m-8444435419880/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 138, Apto 103,">RUA ALESSANDRO PEREIRA DA SILVA, N. 138, Apto 103,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1517,11 +2335,21 @@
           </td>
         </tr>
         
-        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="147000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-39m-8444429464208/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 119, Apto 102, LT 12 QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 119, Apto 102, LT 12 QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-39m-8444429464208/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442946420821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-39m-8444429464208/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 119, Apto 102, LT 12 QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 119, Apto 102, LT 12 QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1536,11 +2364,21 @@
           </td>
         </tr>
         
-        <tr data-preco="151307.45" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="151307.45" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="151307.45" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423668960/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 419, LT 04 QD O">RUA ALESSANDRO PEREIRA DA SILVA, N. 419, LT 04 QD O</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423668960/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442366896021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423668960/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 419, LT 04 QD O">RUA ALESSANDRO PEREIRA DA SILVA, N. 419, LT 04 QD O</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1555,11 +2393,21 @@
           </td>
         </tr>
         
-        <tr data-preco="159900.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="159900.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="159900.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428086340/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 103, LT 24 QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 103, LT 24 QD N</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428086340/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442808634021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-46m-8444428086340/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 103, LT 24 QD N">RUA ALESSANDRO PEREIRA DA SILVA, N. 422, Apto 103, LT 24 QD N</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1574,11 +2422,21 @@
           </td>
         </tr>
         
-        <tr data-preco="160842.38" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="160842.38" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="160842.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423080602/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 128,">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 128,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423080602/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442308060221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444423080602/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 128,">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 128,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1593,11 +2451,21 @@
           </td>
         </tr>
         
-        <tr data-preco="171827.23" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="171827.23" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="171827.23" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-38m-8444432948563/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 38 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OITO, N. 444, Apto 101, LT 27 QD O">RUA OITO, N. 444, Apto 101, LT 27 QD O</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-38m-8444432948563/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443294856321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-38m-8444432948563/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 38 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OITO, N. 444, Apto 101, LT 27 QD O">RUA OITO, N. 444, Apto 101, LT 27 QD O</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1612,11 +2480,21 @@
           </td>
         </tr>
         
-        <tr data-preco="172300.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="172300.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="172300.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-40m-8444426025297/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 95, CS03 LT13 QDO">RUA ALESSANDRO PEREIRA DA SILVA, N. 95, CS03 LT13 QDO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-40m-8444426025297/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442602529721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-40m-8444426025297/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 95, CS03 LT13 QDO">RUA ALESSANDRO PEREIRA DA SILVA, N. 95, CS03 LT13 QDO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1631,11 +2509,21 @@
           </td>
         </tr>
         
-        <tr data-preco="173266.77" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="173266.77" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="173266.77" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444428377956/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 46, Apto 102, LT 20 QD B">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 46, Apto 102, LT 20 QD B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444428377956/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442837795621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-2-quartos-area-40m-8444428377956/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA MARIA DE JESUS PEREIRA DA SILVA, N. 46, Apto 102, LT 20 QD B">RUA MARIA DE JESUS PEREIRA DA SILVA, N. 46, Apto 102, LT 20 QD B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1650,11 +2538,21 @@
           </td>
         </tr>
         
-        <tr data-preco="173849.59" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="173849.59" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="173849.59" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444428105158/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 49, CS 02 LT 05 QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 49, CS 02 LT 05 QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444428105158/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442810515821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-46m-8444428105158/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 46 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 49, CS 02 LT 05 QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 49, CS 02 LT 05 QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1669,11 +2567,21 @@
           </td>
         </tr>
         
-        <tr data-preco="174220.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="174220.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="174220.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-39m-8444414897723/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SETE, N. 20, LT 02 E 03 QD F">RUA SETE, N. 20, LT 02 E 03 QD F</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-39m-8444414897723/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441489772321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-39m-8444414897723/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SETE, N. 20, LT 02 E 03 QD F">RUA SETE, N. 20, LT 02 E 03 QD F</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1688,11 +2596,21 @@
           </td>
         </tr>
         
-        <tr data-preco="175474.27" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="175474.27" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="175474.27" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-43m-8444434943283/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA OITO, N. 454, CS 03 LOTE 26 QUADRA O">RUA OITO, N. 454, CS 03 LOTE 26 QUADRA O</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-43m-8444434943283/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443494328321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-43m-8444434943283/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA OITO, N. 454, CS 03 LOTE 26 QUADRA O">RUA OITO, N. 454, CS 03 LOTE 26 QUADRA O</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1707,11 +2625,21 @@
           </td>
         </tr>
         
-        <tr data-preco="177867.38" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="177867.38" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="177867.38" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-35m-8444439271658/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 35 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA NILSON SOARES DA SILVA, N. 50, Apto 101, PARTE LT 04 QD E">RUA NILSON SOARES DA SILVA, N. 50, Apto 101, PARTE LT 04 QD E</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-35m-8444439271658/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443927165821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/apartamento-1-quartos-area-35m-8444439271658/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 35 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA NILSON SOARES DA SILVA, N. 50, Apto 101, PARTE LT 04 QD E">RUA NILSON SOARES DA SILVA, N. 50, Apto 101, PARTE LT 04 QD E</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1726,11 +2654,21 @@
           </td>
         </tr>
         
-        <tr data-preco="180640.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="180640.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="180640.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423860012/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 38, LT 25 QD C">RUA ALESSANDRO PEREIRA DA SILVA, N. 38, LT 25 QD C</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423860012/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442386001221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-40m-8444423860012/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 38, LT 25 QD C">RUA ALESSANDRO PEREIRA DA SILVA, N. 38, LT 25 QD C</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1745,11 +2683,21 @@
           </td>
         </tr>
         
-        <tr data-preco="198300.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="198300.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="198300.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-53m-8444423786254/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALEX PEREIRA DA SILVA, N. 14, CS 01">RUA ALEX PEREIRA DA SILVA, N. 14, CS 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-53m-8444423786254/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442378625421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-2-quartos-area-53m-8444423786254/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALEX PEREIRA DA SILVA, N. 14, CS 01">RUA ALEX PEREIRA DA SILVA, N. 14, CS 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1764,11 +2712,21 @@
           </td>
         </tr>
         
-        <tr data-preco="241491.53" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="241491.53" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="241491.53" data-sort-financiamento="0">
           <td>
-            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444428168508/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 145, CASA LT 30 QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 145, CASA LT 30 QD D</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444428168508/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442816850821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/nova-iguacu/lagoinha/casa-1-quartos-area-45m-8444428168508/" class="fw-bold text-decoration-none text-dark d-block">Casa (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ALESSANDRO PEREIRA DA SILVA, N. 145, CASA LT 30 QD D">RUA ALESSANDRO PEREIRA DA SILVA, N. 145, CASA LT 30 QD D</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1800,18 +2758,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1836,5 +2821,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em CIDADE OCIDENTAL - GO com até 84,8% de Desconto (624 imóveis)</title>
   <meta name="description" content="Veja 624 imóveis da Caixa em CIDADE OCIDENTAL/GO em 48 bairros. Preços a partir de R$ 13.422,61 e desconto médio de 43,2%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "CIDADE OCIDENTAL", "item": "https://imoveisparaleilao.com.br/go/cidade-ocidental/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-84,8% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-napolis-a/apartamento-2-quartos-area-52m-8787702627813/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770262781321.jpg" alt="Apartamento em PARQUE NAPOLIS A, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,2% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/mansoes-recreio-estrela-d-alva-i/apartamento-2-quartos-area-48m-8444419695355/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441969535521.jpg" alt="Apartamento em MANSOES RECREIO ESTRELA D&#x27;ALVA I, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-76,0% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/parque-napolis-a/apartamento-2-quartos-area-48m-8444416985905/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441698590521.jpg" alt="Apartamento em PARQUE NAPOLIS A, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-75,4% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/mansoes-recreio-estrela-d-alva-i/apartamento-2-quartos-area-53m-8444429097850/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442909785022.jpg" alt="Apartamento em MANSOES RECREIO ESTRELA D&#x27;ALVA I, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,9% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/res-gabriel/apartamento-2-quartos-area-52m-8444421930927/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442193092721.jpg" alt="Apartamento em RES GABRIEL, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-74,3% OFF</span>
         </div>
+        
+        <a href="/go/cidade-ocidental/mansoes-recreio-estrela-d-alva-i/apartamento-2-quartos-area-52m-8444421950553/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442195055321.jpg" alt="Apartamento em MANSOES RECREIO ESTRELA D&#x27;ALVA I, CIDADE OCIDENTAL/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CIDADE OCIDENTAL / GO</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="MANSOES RECREIO MOSSORO" data-sort-total="231" data-sort-desconto="69.08" data-sort-preco="37734.08">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/mansoes-recreio-mossoro/" class="text-decoration-none text-dark">MANSOES RECREIO MOSSORO</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE NAPOLIS A" data-sort-total="96" data-sort-desconto="84.85" data-sort-preco="13422.61">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-napolis-a/" class="text-decoration-none text-dark">PARQUE NAPOLIS A</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE NAPOLIS B" data-sort-total="45" data-sort-desconto="74.11" data-sort-preco="26676.80">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-napolis-b/" class="text-decoration-none text-dark">PARQUE NAPOLIS B</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE NOVA FRIBURGO B" data-sort-total="43" data-sort-desconto="73.71" data-sort-preco="30484.06">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-nova-friburgo-b/" class="text-decoration-none text-dark">PARQUE NOVA FRIBURGO B</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ARAGUARI" data-sort-total="34" data-sort-desconto="68.88" data-sort-preco="39902.08">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-araguari/" class="text-decoration-none text-dark">PARQUE ARAGUARI</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES RECREIO ESTRELA D&#x27;ALVA III" data-sort-total="27" data-sort-desconto="61.75" data-sort-preco="37717.85">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/mansoes-recreio-estrela-d-alva-iii/" class="text-decoration-none text-dark">MANSOES RECREIO ESTRELA D&#x27;ALVA III</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECREIO MOSSORO" data-sort-total="20" data-sort-desconto="59.02" data-sort-preco="49022.67">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/recreio-mossoro/" class="text-decoration-none text-dark">RECREIO MOSSORO</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES RECREIO ESTRELA D&#x27;ALVA I" data-sort-total="14" data-sort-desconto="76.16" data-sort-preco="26232.86">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/mansoes-recreio-estrela-d-alva-i/" class="text-decoration-none text-dark">MANSOES RECREIO ESTRELA D&#x27;ALVA I</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OCIDENTAL PARQUE" data-sort-total="14" data-sort-desconto="58.10" data-sort-preco="58187.78">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/ocidental-parque/" class="text-decoration-none text-dark">OCIDENTAL PARQUE</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE NOVA FRIBURGO A" data-sort-total="14" data-sort-desconto="54.53" data-sort-preco="60991.41">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-nova-friburgo-a/" class="text-decoration-none text-dark">PARQUE NOVA FRIBURGO A</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ARAGUARI A" data-sort-total="12" data-sort-desconto="58.59" data-sort-preco="38723.22">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-araguari-a/" class="text-decoration-none text-dark">PARQUE ARAGUARI A</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT RECREIO MOSSORO" data-sort-total="9" data-sort-desconto="50.27" data-sort-preco="63654.69">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/lot-recreio-mossoro/" class="text-decoration-none text-dark">LOT RECREIO MOSSORO</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE NOVA FRIBURGO" data-sort-total="8" data-sort-desconto="55.80" data-sort-preco="57466.04">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-nova-friburgo/" class="text-decoration-none text-dark">PARQUE NOVA FRIBURGO</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES SULESTE" data-sort-total="6" data-sort-desconto="46.92" data-sort-preco="74726.23">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/mansoes-suleste/" class="text-decoration-none text-dark">MANSOES SULESTE</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="3" data-sort-desconto="33.51" data-sort-preco="80460.35">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PQ ARAGUARI A" data-sort-total="3" data-sort-desconto="49.72" data-sort-preco="74313.48">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/lot-pq-araguari-a/" class="text-decoration-none text-dark">LOT PQ ARAGUARI A</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="REC MOSSORO" data-sort-total="3" data-sort-desconto="42.86" data-sort-preco="62856.87">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/rec-mossoro/" class="text-decoration-none text-dark">REC MOSSORO</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARA SAIA VELHA B" data-sort-total="2" data-sort-desconto="49.32" data-sort-preco="64371.72">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/chacara-saia-velha-b/" class="text-decoration-none text-dark">CHACARA SAIA VELHA B</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COLINA VERDE" data-sort-total="2" data-sort-desconto="45.53" data-sort-preco="72988.41">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/colina-verde/" class="text-decoration-none text-dark">COLINA VERDE</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DOM BOSCO" data-sort-total="2" data-sort-desconto="59.02" data-sort-preco="49186.62">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/dom-bosco/" class="text-decoration-none text-dark">DOM BOSCO</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JD. ABC DE BRASÍLIA" data-sort-total="2" data-sort-desconto="51.66" data-sort-preco="66237.90">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/jd-abc-de-brasilia/" class="text-decoration-none text-dark">JD. ABC DE BRASÍLIA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT MANSOES DE RECR" data-sort-total="2" data-sort-desconto="53.07" data-sort-preco="46937.23">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/lot-mansoes-de-recr/" class="text-decoration-none text-dark">LOT MANSOES DE RECR</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PQ NAPOLIS-GB A" data-sort-total="2" data-sort-desconto="42.68" data-sort-preco="67641.51">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/lot-pq-napolis-gb-a/" class="text-decoration-none text-dark">LOT PQ NAPOLIS-GB A</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="M.REC.ESTR.DALVA I" data-sort-total="2" data-sort-desconto="42.08" data-sort-preco="78201.87">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/m-rec-estr-dalva-i/" class="text-decoration-none text-dark">M.REC.ESTR.DALVA I</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE NAPOLIS" data-sort-total="2" data-sort-desconto="42.08" data-sort-preco="78201.87">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-napolis/" class="text-decoration-none text-dark">PARQUE NAPOLIS</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECERIO MOSSORO" data-sort-total="2" data-sort-desconto="48.41" data-sort-preco="64488.72">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/recerio-mossoro/" class="text-decoration-none text-dark">RECERIO MOSSORO</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RES GABRIEL" data-sort-total="2" data-sort-desconto="74.86" data-sort-preco="37013.34">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/res-gabriel/" class="text-decoration-none text-dark">RES GABRIEL</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL E COMERCIAL DAMHA" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="81964.82">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/residencial-e-comercial-damha/" class="text-decoration-none text-dark">RESIDENCIAL E COMERCIAL DAMHA</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CH. SAIA VELLHA - B" data-sort-total="1" data-sort-desconto="55.80" data-sort-preco="60560.36">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/ch-saia-vellha-b/" class="text-decoration-none text-dark">CH. SAIA VELLHA - B</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE OCIDENTAL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="152000.00">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/cidade-ocidental/" class="text-decoration-none text-dark">CIDADE OCIDENTAL</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ABC DE BRASIL" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="97778.11">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/jardim-abc-de-brasil/" class="text-decoration-none text-dark">JARDIM ABC DE BRASIL</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DOM BOSCO" data-sort-total="1" data-sort-desconto="50.82" data-sort-preco="60499.55">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/jardim-dom-bosco/" class="text-decoration-none text-dark">JARDIM DOM BOSCO</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOT PQ NOVA FRIBURGO" data-sort-total="1" data-sort-desconto="50.82" data-sort-preco="61483.28">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/lot-pq-nova-friburgo/" class="text-decoration-none text-dark">LOT PQ NOVA FRIBURGO</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MAN REC ESTRELA DALV" data-sort-total="1" data-sort-desconto="42.08" data-sort-preco="78201.87">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/man-rec-estrela-dalv/" class="text-decoration-none text-dark">MAN REC ESTRELA DALV</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES DE RECREIO" data-sort-total="1" data-sort-desconto="42.68" data-sort-preco="65348.57">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/mansoes-de-recreio/" class="text-decoration-none text-dark">MANSOES DE RECREIO</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES ESTRELA DAL" data-sort-total="1" data-sort-desconto="43.34" data-sort-preco="61760.93">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/mansoes-estrela-dal/" class="text-decoration-none text-dark">MANSOES ESTRELA DAL</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANSOES RECREIO ESTR" data-sort-total="1" data-sort-desconto="61.16" data-sort-preco="39626.70">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/mansoes-recreio-estr/" class="text-decoration-none text-dark">MANSOES RECREIO ESTR</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NÁPOLES GLEBA B" data-sort-total="1" data-sort-desconto="52.34" data-sort-preco="52905.06">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/napoles-gleba-b/" class="text-decoration-none text-dark">NÁPOLES GLEBA B</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS AMERICAS" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="93629.95">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-das-americas/" class="text-decoration-none text-dark">PARQUE DAS AMERICAS</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE N POLIS" data-sort-total="1" data-sort-desconto="56.28" data-sort-preco="52465.73">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-n-polis/" class="text-decoration-none text-dark">PARQUE N POLIS</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE NÁPOLES II" data-sort-total="1" data-sort-desconto="42.11" data-sort-preco="56733.94">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/parque-napoles-ii/" class="text-decoration-none text-dark">PARQUE NÁPOLES II</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PQ ARAGUARI A" data-sort-total="1" data-sort-desconto="58.56" data-sort-preco="56775.34">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/pq-araguari-a/" class="text-decoration-none text-dark">PQ ARAGUARI A</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PQ NAPOLES GB B" data-sort-total="1" data-sort-desconto="16.78" data-sort-preco="92791.97">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/pq-napoles-gb-b/" class="text-decoration-none text-dark">PQ NAPOLES GB B</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PQ NAPOLIS GLEBA A" data-sort-total="1" data-sort-desconto="64.09" data-sort-preco="46691.15">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/pq-napolis-gleba-a/" class="text-decoration-none text-dark">PQ NAPOLIS GLEBA A</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PQ NAPOLIS GLEBA B" data-sort-total="1" data-sort-desconto="50.82" data-sort-preco="56564.62">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/pq-napolis-gleba-b/" class="text-decoration-none text-dark">PQ NAPOLIS GLEBA B</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PQ NOVA FRIBURGO" data-sort-total="1" data-sort-desconto="19.97" data-sort-preco="88035.47">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/pq-nova-friburgo/" class="text-decoration-none text-dark">PQ NOVA FRIBURGO</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECREIO MOSSO" data-sort-total="1" data-sort-desconto="45.85" data-sort-preco="82045.31">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/recreio-mosso/" class="text-decoration-none text-dark">RECREIO MOSSO</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO MATEUS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="110500.00">
           <td class="fw-bold">
             <a href="/go/cidade-ocidental/sao-mateus/" class="text-decoration-none text-dark">SAO MATEUS</a>
           </td>
@@ -1138,5 +1375,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

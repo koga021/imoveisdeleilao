@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em RIBEIRAO PRETO - SP com até 59,6% de Desconto (408 imóveis)</title>
   <meta name="description" content="Veja 408 imóveis da Caixa em RIBEIRAO PRETO/SP em 92 bairros. Preços a partir de R$ 62.856,87 e desconto médio de 25,0%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "RIBEIRAO PRETO", "item": "https://imoveisparaleilao.com.br/sp/ribeirao-preto/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-success fs-6 px-2 py-1">-59,6% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/conjunto-habitacional-jardim-das-palmeir/apartamento-2-quartos-area-47m-8555533516407/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553351640721.jpg" alt="Apartamento em CONJUNTO HABITACIONAL JARDIM DAS PALMEIR, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,2% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/centro/apartamento-4-quartos-area-487m-1444416333470/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441633347021.jpg" alt="Apartamento em CENTRO, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,9% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/vila-abranches/apartamento-2-quartos-area-42m-8787708806876/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770880687621.jpg" alt="Apartamento em VILA ABRANCHES, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,5% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/jardim-javari/apartamento-2-quartos-area-43m-8444429179104/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442917910421.jpg" alt="Apartamento em JARDIM JAVARI, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,7% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/jardim-heitor-rigon/apartamento-2-quartos-area-46m-8555538415080/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553841508021.jpg" alt="Apartamento em JARDIM HEITOR RIGON, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,6% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/jardim-diva-tarla-de-carvalho/apartamento-2-quartos-area-43m-8555538413568/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553841356821.jpg" alt="Apartamento em JARDIM DIVA TARLA DE CARVALHO, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="JARDIM OURO BRANCO" data-sort-total="36" data-sort-desconto="49.63" data-sort-preco="74291.77">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-ouro-branco/" class="text-decoration-none text-dark">JARDIM OURO BRANCO</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESERVA REAL" data-sort-total="30" data-sort-desconto="47.12" data-sort-preco="79915.69">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/reserva-real/" class="text-decoration-none text-dark">RESERVA REAL</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VALENTINA FIGUEIREDO" data-sort-total="28" data-sort-desconto="46.67" data-sort-preco="79939.69">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/valentina-figueiredo/" class="text-decoration-none text-dark">VALENTINA FIGUEIREDO</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESERVA MACAUBA" data-sort-total="26" data-sort-desconto="46.57" data-sort-preco="90746.77">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/reserva-macauba/" class="text-decoration-none text-dark">RESERVA MACAUBA</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM HEITOR RIGON" data-sort-total="20" data-sort-desconto="49.72" data-sort-preco="68787.97">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-heitor-rigon/" class="text-decoration-none text-dark">JARDIM HEITOR RIGON</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS PEDRO CORREA DE CARVALHO" data-sort-total="18" data-sort-desconto="45.61" data-sort-preco="90746.77">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/chacaras-pedro-correa-de-carvalho/" class="text-decoration-none text-dark">CHACARAS PEDRO CORREA DE CARVALHO</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="IPIRANGA" data-sort-total="17" data-sort-desconto="44.10" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/ipiranga/" class="text-decoration-none text-dark">IPIRANGA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DIVA TARLA DE CARVALHO" data-sort-total="13" data-sort-desconto="49.63" data-sort-preco="78326.19">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-diva-tarla-de-carvalho/" class="text-decoration-none text-dark">JARDIM DIVA TARLA DE CARVALHO</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL PARQUE DOS SERVIDORES" data-sort-total="13" data-sort-desconto="40.75" data-sort-preco="98133.67">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/residencial-parque-dos-servidores/" class="text-decoration-none text-dark">RESIDENCIAL PARQUE DOS SERVIDORES</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="QUINTINO FACCI II" data-sort-total="11" data-sort-desconto="42.59" data-sort-preco="106225.67">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/quintino-facci-ii/" class="text-decoration-none text-dark">QUINTINO FACCI II</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL DAS AMERICAS" data-sort-total="10" data-sort-desconto="41.07" data-sort-preco="79765.34">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/residencial-das-americas/" class="text-decoration-none text-dark">RESIDENCIAL DAS AMERICAS</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA VIRGINIA" data-sort-total="10" data-sort-desconto="44.25" data-sort-preco="91570.92">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/vila-virginia/" class="text-decoration-none text-dark">VILA VIRGINIA</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS BONACORSI" data-sort-total="9" data-sort-desconto="43.71" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/chacaras-bonacorsi/" class="text-decoration-none text-dark">CHACARAS BONACORSI</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RESIDENCIAL CANDIDO PORTINARI" data-sort-total="9" data-sort-desconto="3.19" data-sort-preco="177480.06">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parque-residencial-candido-portinari/" class="text-decoration-none text-dark">PARQUE RESIDENCIAL CANDIDO PORTINARI</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JAVARI" data-sort-total="8" data-sort-desconto="50.49" data-sort-preco="62856.87">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-javari/" class="text-decoration-none text-dark">JARDIM JAVARI</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PLANALTO VERDE" data-sort-total="7" data-sort-desconto="41.46" data-sort-preco="89022.07">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/planalto-verde/" class="text-decoration-none text-dark">PLANALTO VERDE</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM FLORESTAN FERNANDES" data-sort-total="6" data-sort-desconto="45.19" data-sort-preco="86765.62">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-florestan-fernandes/" class="text-decoration-none text-dark">JARDIM FLORESTAN FERNANDES</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM REGATAS" data-sort-total="6" data-sort-desconto="39.56" data-sort-preco="116047.39">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-regatas/" class="text-decoration-none text-dark">JARDIM REGATAS</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SAO SEBASTIAO" data-sort-total="5" data-sort-desconto="45.19" data-sort-preco="87429.92">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parque-sao-sebastiao/" class="text-decoration-none text-dark">PARQUE SAO SEBASTIAO</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA ABRANCHES" data-sort-total="5" data-sort-desconto="50.90" data-sort-preco="95753.52">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/vila-abranches/" class="text-decoration-none text-dark">VILA ABRANCHES</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPOS ELISEOS" data-sort-total="4" data-sort-desconto="41.46" data-sort-preco="87819.45">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/campos-eliseos/" class="text-decoration-none text-dark">CAMPOS ELISEOS</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONJUNTO HABITACIONAL SILVIO PASSALACQUA" data-sort-total="4" data-sort-desconto="41.46" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/conjunto-habitacional-silvio-passalacqua/" class="text-decoration-none text-dark">CONJUNTO HABITACIONAL SILVIO PASSALACQUA</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JOSE SAMPAIO JUNIOR" data-sort-total="4" data-sort-desconto="40.75" data-sort-preco="97778.11">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-jose-sampaio-junior/" class="text-decoration-none text-dark">JARDIM JOSE SAMPAIO JUNIOR</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ALTO DO IPIRANGA" data-sort-total="3" data-sort-desconto="38.42" data-sort-preco="118158.32">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/alto-do-ipiranga/" class="text-decoration-none text-dark">ALTO DO IPIRANGA</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BONFIM PAULISTA" data-sort-total="3" data-sort-desconto="39.56" data-sort-preco="114838.57">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/bonfim-paulista/" class="text-decoration-none text-dark">BONFIM PAULISTA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="3" data-sort-desconto="51.16" data-sort-preco="88404.91">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CITY RIBEIRAO" data-sort-total="3" data-sort-desconto="40.00" data-sort-preco="240000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/city-ribeirao/" class="text-decoration-none text-dark">CITY RIBEIRAO</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JOSE WILSON TONI" data-sort-total="3" data-sort-desconto="0.00" data-sort-preco="150000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-jose-wilson-toni/" class="text-decoration-none text-dark">JARDIM JOSE WILSON TONI</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DOS LAGOS" data-sort-total="3" data-sort-desconto="41.46" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parque-dos-lagos/" class="text-decoration-none text-dark">PARQUE DOS LAGOS</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DOS PINUS" data-sort-total="3" data-sort-desconto="42.59" data-sort-preco="89283.11">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parque-dos-pinus/" class="text-decoration-none text-dark">PARQUE DOS PINUS</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECREIO ANHANGUERA" data-sort-total="3" data-sort-desconto="40.75" data-sort-preco="100741.08">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/recreio-anhanguera/" class="text-decoration-none text-dark">RECREIO ANHANGUERA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECREIO DAS ACACIAS" data-sort-total="3" data-sort-desconto="42.59" data-sort-preco="126322.42">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/recreio-das-acacias/" class="text-decoration-none text-dark">RECREIO DAS ACACIAS</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESERVA OURO BRANCO" data-sort-total="3" data-sort-desconto="42.86" data-sort-preco="63082.32">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/reserva-ouro-branco/" class="text-decoration-none text-dark">RESERVA OURO BRANCO</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL JEQUITIBA" data-sort-total="3" data-sort-desconto="41.46" data-sort-preco="89575.84">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/residencial-jequitiba/" class="text-decoration-none text-dark">RESIDENCIAL JEQUITIBA</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA IRIA" data-sort-total="3" data-sort-desconto="39.56" data-sort-preco="129948.90">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/santa-iria/" class="text-decoration-none text-dark">SANTA IRIA</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ADELINO SIMIONI" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="119590.43">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/adelino-simioni/" class="text-decoration-none text-dark">ADELINO SIMIONI</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AREA RURAL DE RIBEIRAO PRETO" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="118465.05">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/area-rural-de-ribeirao-preto/" class="text-decoration-none text-dark">AREA RURAL DE RIBEIRAO PRETO</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONJUNTO HABITACIONAL JARDIM DAS PALMEIR" data-sort-total="2" data-sort-desconto="59.57" data-sort-preco="84921.68">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/conjunto-habitacional-jardim-das-palmeir/" class="text-decoration-none text-dark">CONJUNTO HABITACIONAL JARDIM DAS PALMEIR</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DOM BERNARDO JOSE MIELLE" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="230000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/dom-bernardo-jose-mielle/" class="text-decoration-none text-dark">DOM BERNARDO JOSE MIELLE</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM INTERLAGOS" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="83797.96">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-interlagos/" class="text-decoration-none text-dark">JARDIM INTERLAGOS</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ITAU" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="90161.30">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-itau/" class="text-decoration-none text-dark">JARDIM ITAU</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM MARCHESI" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="89839.73">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-marchesi/" class="text-decoration-none text-dark">JARDIM MARCHESI</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO SANTA MARTA" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="121487.11">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/loteamento-santa-marta/" class="text-decoration-none text-dark">LOTEAMENTO SANTA MARTA</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA ALIANCA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="270000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/nova-alianca/" class="text-decoration-none text-dark">NOVA ALIANCA</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS GAIVOTAS" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="159199.17">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parque-das-gaivotas/" class="text-decoration-none text-dark">PARQUE DAS GAIVOTAS</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS OLIVEIRAS II" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="275794.10">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parque-das-oliveiras-ii/" class="text-decoration-none text-dark">PARQUE DAS OLIVEIRAS II</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE INDUSTRIAL LAGOINHA" data-sort-total="2" data-sort-desconto="36.27" data-sort-preco="154548.72">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parque-industrial-lagoinha/" class="text-decoration-none text-dark">PARQUE INDUSTRIAL LAGOINHA</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE RIBEIRAO PRETO" data-sort-total="2" data-sort-desconto="38.96" data-sort-preco="92791.87">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parque-ribeirao-preto/" class="text-decoration-none text-dark">PARQUE RIBEIRAO PRETO</a>
           </td>
@@ -1104,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECANTO DAS PALMEIRAS" data-sort-total="2" data-sort-desconto="40.75" data-sort-preco="103704.06">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/recanto-das-palmeiras/" class="text-decoration-none text-dark">RECANTO DAS PALMEIRAS</a>
           </td>
@@ -1118,7 +1355,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESERVA IMPERIAL" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="120882.70">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/reserva-imperial/" class="text-decoration-none text-dark">RESERVA IMPERIAL</a>
           </td>
@@ -1132,7 +1369,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESERVA SAO JOSE" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="120882.70">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/reserva-sao-jose/" class="text-decoration-none text-dark">RESERVA SAO JOSE</a>
           </td>
@@ -1146,7 +1383,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COMQUISTA HORIZONTE" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="120882.70">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/comquista-horizonte/" class="text-decoration-none text-dark">COMQUISTA HORIZONTE</a>
           </td>
@@ -1160,7 +1397,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CON LAR EST UNIDOS I" data-sort-total="1" data-sort-desconto="26.84" data-sort-preco="137558.22">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/con-lar-est-unidos-i/" class="text-decoration-none text-dark">CON LAR EST UNIDOS I</a>
           </td>
@@ -1174,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONDOMINIO LAR EGITO" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="108444.81">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/condominio-lar-egito/" class="text-decoration-none text-dark">CONDOMINIO LAR EGITO</a>
           </td>
@@ -1188,7 +1425,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONDOMINIO UIRAPURU" data-sort-total="1" data-sort-desconto="38.96" data-sort-preco="93402.34">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/condominio-uirapuru/" class="text-decoration-none text-dark">CONDOMINIO UIRAPURU</a>
           </td>
@@ -1202,7 +1439,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONQUISTA HORIZONTE" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/conquista-horizonte/" class="text-decoration-none text-dark">CONQUISTA HORIZONTE</a>
           </td>
@@ -1216,7 +1453,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FLORESTAN FERNANDES" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="152744.61">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/florestan-fernandes/" class="text-decoration-none text-dark">FLORESTAN FERNANDES</a>
           </td>
@@ -1230,7 +1467,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ANHANGUERA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="232514.84">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-anhanguera/" class="text-decoration-none text-dark">JARDIM ANHANGUERA</a>
           </td>
@@ -1244,7 +1481,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM BOTANICO" data-sort-total="1" data-sort-desconto="25.64" data-sort-preco="145003.22">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-botanico/" class="text-decoration-none text-dark">JARDIM BOTANICO</a>
           </td>
@@ -1258,7 +1495,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CRISTO REDENTOR" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="175000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-cristo-redentor/" class="text-decoration-none text-dark">JARDIM CRISTO REDENTOR</a>
           </td>
@@ -1272,7 +1509,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CYBELLI" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="208000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-cybelli/" class="text-decoration-none text-dark">JARDIM CYBELLI</a>
           </td>
@@ -1286,7 +1523,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DAS PALMEIRAS" data-sort-total="1" data-sort-desconto="45.19" data-sort-preco="93185.49">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-das-palmeiras/" class="text-decoration-none text-dark">JARDIM DAS PALMEIRAS</a>
           </td>
@@ -1300,7 +1537,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM IRAJA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="2400000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-iraja/" class="text-decoration-none text-dark">JARDIM IRAJA</a>
           </td>
@@ -1314,7 +1551,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JANDAIA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="198998.96">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-jandaia/" class="text-decoration-none text-dark">JARDIM JANDAIA</a>
           </td>
@@ -1328,7 +1565,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JOAO PONTIN" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="262873.70">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-joao-pontin/" class="text-decoration-none text-dark">JARDIM JOAO PONTIN</a>
           </td>
@@ -1342,7 +1579,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JOAO ROSSI" data-sort-total="1" data-sort-desconto="46.16" data-sort-preco="62994.97">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-joao-rossi/" class="text-decoration-none text-dark">JARDIM JOAO ROSSI</a>
           </td>
@@ -1356,7 +1593,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM JOVINO CAMPOS" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="126926.84">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-jovino-campos/" class="text-decoration-none text-dark">JARDIM JOVINO CAMPOS</a>
           </td>
@@ -1370,7 +1607,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM MARIA GORETTI" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="193471.36">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-maria-goretti/" class="text-decoration-none text-dark">JARDIM MARIA GORETTI</a>
           </td>
@@ -1384,7 +1621,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PAIVA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="165159.55">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-paiva/" class="text-decoration-none text-dark">JARDIM PAIVA</a>
           </td>
@@ -1398,7 +1635,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PALMA TRAVASSOS" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="102518.87">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-palma-travassos/" class="text-decoration-none text-dark">JARDIM PALMA TRAVASSOS</a>
           </td>
@@ -1412,7 +1649,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PAULISTANO" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-paulistano/" class="text-decoration-none text-dark">JARDIM PAULISTANO</a>
           </td>
@@ -1426,7 +1663,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PEDRA BRANCA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="171445.26">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-pedra-branca/" class="text-decoration-none text-dark">JARDIM PEDRA BRANCA</a>
           </td>
@@ -1440,7 +1677,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PIRATININGA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="265405.09">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-piratininga/" class="text-decoration-none text-dark">JARDIM PIRATININGA</a>
           </td>
@@ -1454,7 +1691,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SALGADO FILHO" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="90161.30">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-salgado-filho/" class="text-decoration-none text-dark">JARDIM SALGADO FILHO</a>
           </td>
@@ -1468,7 +1705,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ZARA" data-sort-total="1" data-sort-desconto="45.19" data-sort-preco="98667.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/jardim-zara/" class="text-decoration-none text-dark">JARDIM ZARA</a>
           </td>
@@ -1482,7 +1719,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAR FLORENÇA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="101926.27">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/lar-florenca/" class="text-decoration-none text-dark">LAR FLORENÇA</a>
           </td>
@@ -1496,7 +1733,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAR SUECIA" data-sort-total="1" data-sort-desconto="24.92" data-sort-preco="101098.04">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/lar-suecia/" class="text-decoration-none text-dark">LAR SUECIA</a>
           </td>
@@ -1510,7 +1747,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO RESERVA DAS PALMEIRAS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="184845.20">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/loteamento-reserva-das-palmeiras/" class="text-decoration-none text-dark">LOTEAMENTO RESERVA DAS PALMEIRAS</a>
           </td>
@@ -1524,7 +1761,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQ ROMENIA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="97778.11">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/parq-romenia/" class="text-decoration-none text-dark">PARQ ROMENIA</a>
           </td>
@@ -1538,7 +1775,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRESIDENTE DUTRA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="199442.13">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/presidente-dutra/" class="text-decoration-none text-dark">PRESIDENTE DUTRA</a>
           </td>
@@ -1552,7 +1789,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECANTO DAS PALMEIRA" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="81964.82">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/recanto-das-palmeira/" class="text-decoration-none text-dark">RECANTO DAS PALMEIRA</a>
           </td>
@@ -1566,7 +1803,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="REMANSO DO LAGO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="136295.24">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/remanso-do-lago/" class="text-decoration-none text-dark">REMANSO DO LAGO</a>
           </td>
@@ -1580,7 +1817,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL JOAO JOSE SAID SOBRINHO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="235000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/residencial-joao-jose-said-sobrinho/" class="text-decoration-none text-dark">RESIDENCIAL JOAO JOSE SAID SOBRINHO</a>
           </td>
@@ -1594,7 +1831,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL PALADIO" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="88642.76">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/residencial-paladio/" class="text-decoration-none text-dark">RESIDENCIAL PALADIO</a>
           </td>
@@ -1608,7 +1845,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIBEIRANIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="1013221.62">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/ribeirania/" class="text-decoration-none text-dark">RIBEIRANIA</a>
           </td>
@@ -1622,7 +1859,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIBEIRAO PRETO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="194006.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/ribeirao-preto/" class="text-decoration-none text-dark">RIBEIRAO PRETO</a>
           </td>
@@ -1636,7 +1873,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SUMAREZINHO" data-sort-total="1" data-sort-desconto="40.00" data-sort-preco="224400.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/sumarezinho/" class="text-decoration-none text-dark">SUMAREZINHO</a>
           </td>
@@ -1650,7 +1887,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA ALBERTINA" data-sort-total="1" data-sort-desconto="25.59" data-sort-preco="193478.14">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/vila-albertina/" class="text-decoration-none text-dark">VILA ALBERTINA</a>
           </td>
@@ -1664,7 +1901,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA AMELIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="220000.00">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/vila-amelia/" class="text-decoration-none text-dark">VILA AMELIA</a>
           </td>
@@ -1678,7 +1915,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA GUIOMAR" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="216484.69">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/vila-guiomar/" class="text-decoration-none text-dark">VILA GUIOMAR</a>
           </td>
@@ -1692,7 +1929,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA RECREIO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="134809.48">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/vila-recreio/" class="text-decoration-none text-dark">VILA RECREIO</a>
           </td>
@@ -1706,7 +1943,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VITTA RECANTA DA MAT" data-sort-total="1" data-sort-desconto="43.71" data-sort-preco="94578.09">
           <td class="fw-bold">
             <a href="/sp/ribeirao-preto/vitta-recanta-da-mat/" class="text-decoration-none text-dark">VITTA RECANTA DA MAT</a>
           </td>
@@ -1754,5 +1991,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

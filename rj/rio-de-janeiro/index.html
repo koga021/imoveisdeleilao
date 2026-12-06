@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em RIO DE JANEIRO - RJ com até 90,0% de Desconto (3.638 imóveis)</title>
   <meta name="description" content="Veja 3.638 imóveis da Caixa em RIO DE JANEIRO/RJ em 121 bairros. Preços a partir de R$ 16.190,56 e desconto médio de 35,8%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "RIO DE JANEIRO", "item": "https://imoveisparaleilao.com.br/rj/rio-de-janeiro/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-90,0% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cavalcanti/apartamento-2-quartos-area-51m-8283470003560/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F828347000356021.jpg" alt="Apartamento em CAVALCANTI, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-87,0% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/bangu/apartamento-2-quartos-area-47m-8444422934470/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442293447021.jpg" alt="Apartamento em BANGU, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-85,4% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/freguesia-jacarepagua/terreno-area-1811m-1444407953909/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440795390921.jpg" alt="Terreno em FREGUESIA (JACAREPAGUA), RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-84,3% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/cidade-de-deus/apartamento-2-quartos-area-50m-8444402412770/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440241277021.jpg" alt="Apartamento em CIDADE DE DEUS, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-83,6% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/bangu/apartamento-2-quartos-area-47m-8444429304804/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442930480421.jpg" alt="Apartamento em BANGU, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-82,9% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/turiacu/apartamento-2-quartos-area-49m-8054270002882/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F805427000288221.jpg" alt="Apartamento em TURIACU, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="SANTA CRUZ" data-sort-total="988" data-sort-desconto="64.09" data-sort-preco="44949.31">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/santa-cruz/" class="text-decoration-none text-dark">SANTA CRUZ</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPO GRANDE" data-sort-total="443" data-sort-desconto="64.72" data-sort-preco="54324.44">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/campo-grande/" class="text-decoration-none text-dark">CAMPO GRANDE</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GUARATIBA" data-sort-total="307" data-sort-desconto="64.09" data-sort-preco="49205.29">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/guaratiba/" class="text-decoration-none text-dark">GUARATIBA</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COSMOS" data-sort-total="179" data-sort-desconto="60.39" data-sort-preco="55949.79">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/cosmos/" class="text-decoration-none text-dark">COSMOS</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PAVUNA" data-sort-total="117" data-sort-desconto="80.94" data-sort-preco="21799.70">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/pavuna/" class="text-decoration-none text-dark">PAVUNA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BRAS DE PINA" data-sort-total="110" data-sort-desconto="82.17" data-sort-preco="24613.44">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/bras-de-pina/" class="text-decoration-none text-dark">BRAS DE PINA</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANCHIETA" data-sort-total="107" data-sort-desconto="62.45" data-sort-preco="50282.78">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/anchieta/" class="text-decoration-none text-dark">ANCHIETA</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BANGU" data-sort-total="107" data-sort-desconto="87.05" data-sort-preco="16190.56">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/bangu/" class="text-decoration-none text-dark">BANGU</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TAQUARA" data-sort-total="82" data-sort-desconto="48.77" data-sort-preco="92637.35">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/taquara/" class="text-decoration-none text-dark">TAQUARA</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BONSUCESSO" data-sort-total="58" data-sort-desconto="51.58" data-sort-preco="51331.85">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/bonsucesso/" class="text-decoration-none text-dark">BONSUCESSO</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="INHOAIBA" data-sort-total="56" data-sort-desconto="61.88" data-sort-preco="38511.07">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/inhoaiba/" class="text-decoration-none text-dark">INHOAIBA</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JACAREPAGUA" data-sort-total="55" data-sort-desconto="57.56" data-sort-preco="72149.64">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/jacarepagua/" class="text-decoration-none text-dark">JACAREPAGUA</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="INHAUMA" data-sort-total="45" data-sort-desconto="48.30" data-sort-preco="80973.91">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/inhauma/" class="text-decoration-none text-dark">INHAUMA</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MADUREIRA" data-sort-total="43" data-sort-desconto="72.67" data-sort-preco="49638.68">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/madureira/" class="text-decoration-none text-dark">MADUREIRA</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTISSIMO" data-sort-total="43" data-sort-desconto="51.11" data-sort-preco="67135.80">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/santissimo/" class="text-decoration-none text-dark">SANTISSIMO</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PACIENCIA" data-sort-total="39" data-sort-desconto="51.66" data-sort-preco="64277.95">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/paciencia/" class="text-decoration-none text-dark">PACIENCIA</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TOMAS COELHO" data-sort-total="38" data-sort-desconto="51.91" data-sort-preco="71251.48">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/tomas-coelho/" class="text-decoration-none text-dark">TOMAS COELHO</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CORDOVIL" data-sort-total="36" data-sort-desconto="76.65" data-sort-preco="24917.31">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/cordovil/" class="text-decoration-none text-dark">CORDOVIL</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENGENHO NOVO" data-sort-total="34" data-sort-desconto="63.84" data-sort-preco="46177.00">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/engenho-novo/" class="text-decoration-none text-dark">ENGENHO NOVO</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PECHINCHA" data-sort-total="33" data-sort-desconto="50.49" data-sort-preco="77358.66">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/pechincha/" class="text-decoration-none text-dark">PECHINCHA</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE COLUMBIA" data-sort-total="31" data-sort-desconto="48.01" data-sort-preco="86648.52">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/parque-columbia/" class="text-decoration-none text-dark">PARQUE COLUMBIA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRACA SECA" data-sort-total="30" data-sort-desconto="80.73" data-sort-preco="25141.56">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/praca-seca/" class="text-decoration-none text-dark">PRACA SECA</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREGUESIA (JACAREPAGUA)" data-sort-total="29" data-sort-desconto="85.41" data-sort-preco="88928.85">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freguesia-jacarepagua/" class="text-decoration-none text-dark">FREGUESIA (JACAREPAGUA)</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GUADALUPE" data-sort-total="28" data-sort-desconto="66.86" data-sort-preco="23922.78">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/guadalupe/" class="text-decoration-none text-dark">GUADALUPE</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MANGUINHOS" data-sort-total="27" data-sort-desconto="0.00" data-sort-preco="228029.59">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/manguinhos/" class="text-decoration-none text-dark">MANGUINHOS</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GARDENIA AZUL" data-sort-total="26" data-sort-desconto="48.15" data-sort-preco="86059.54">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/gardenia-azul/" class="text-decoration-none text-dark">GARDENIA AZUL</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AGUA SANTA" data-sort-total="24" data-sort-desconto="64.09" data-sort-preco="48846.13">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/agua-santa/" class="text-decoration-none text-dark">AGUA SANTA</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CACHAMBI" data-sort-total="24" data-sort-desconto="49.78" data-sort-preco="85383.52">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/cachambi/" class="text-decoration-none text-dark">CACHAMBI</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAVALCANTI" data-sort-total="21" data-sort-desconto="90.00" data-sort-preco="18895.10">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/cavalcanti/" class="text-decoration-none text-dark">CAVALCANTI</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VARGEM PEQUENA" data-sort-total="19" data-sort-desconto="45.61" data-sort-preco="112529.78">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vargem-pequena/" class="text-decoration-none text-dark">VARGEM PEQUENA</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ROCHA MIRANDA" data-sort-total="18" data-sort-desconto="46.01" data-sort-preco="65868.38">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/rocha-miranda/" class="text-decoration-none text-dark">ROCHA MIRANDA</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CASCADURA" data-sort-total="17" data-sort-desconto="57.82" data-sort-preco="53268.90">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/cascadura/" class="text-decoration-none text-dark">CASCADURA</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PENHA CIRCULAR" data-sort-total="17" data-sort-desconto="67.89" data-sort-preco="36969.54">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/penha-circular/" class="text-decoration-none text-dark">PENHA CIRCULAR</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PIEDADE" data-sort-total="17" data-sort-desconto="70.81" data-sort-preco="47591.17">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/piedade/" class="text-decoration-none text-dark">PIEDADE</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RAMOS" data-sort-total="16" data-sort-desconto="64.22" data-sort-preco="34708.87">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/ramos/" class="text-decoration-none text-dark">RAMOS</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITANHANGA" data-sort-total="15" data-sort-desconto="47.66" data-sort-preco="91601.76">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/itanhanga/" class="text-decoration-none text-dark">ITANHANGA</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TURIACU" data-sort-total="15" data-sort-desconto="82.86" data-sort-preco="20660.73">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/turiacu/" class="text-decoration-none text-dark">TURIACU</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COLEGIO" data-sort-total="12" data-sort-desconto="45.12" data-sort-preco="112796.86">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/colegio/" class="text-decoration-none text-dark">COLEGIO</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="HONORIO GURGEL" data-sort-total="12" data-sort-desconto="57.56" data-sort-preco="64113.33">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/honorio-gurgel/" class="text-decoration-none text-dark">HONORIO GURGEL</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="IRAJA" data-sort-total="12" data-sort-desconto="49.78" data-sort-preco="90406.07">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/iraja/" class="text-decoration-none text-dark">IRAJA</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="11" data-sort-desconto="61.00" data-sort-preco="103138.46">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CURICICA" data-sort-total="11" data-sort-desconto="46.43" data-sort-preco="139299.27">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/curicica/" class="text-decoration-none text-dark">CURICICA</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DEL CASTILHO" data-sort-total="11" data-sort-desconto="48.32" data-sort-preco="78201.87">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/del-castilho/" class="text-decoration-none text-dark">DEL CASTILHO</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENGENHO DE DENTRO" data-sort-total="11" data-sort-desconto="49.46" data-sort-preco="107895.59">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/engenho-de-dentro/" class="text-decoration-none text-dark">ENGENHO DE DENTRO</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA ISABEL" data-sort-total="11" data-sort-desconto="66.57" data-sort-preco="57969.10">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vila-isabel/" class="text-decoration-none text-dark">VILA ISABEL</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENCANTADO" data-sort-total="10" data-sort-desconto="54.21" data-sort-preco="101855.46">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/encantado/" class="text-decoration-none text-dark">ENCANTADO</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECREIO DOS BANDEIRANTES" data-sort-total="10" data-sort-desconto="66.57" data-sort-preco="162260.69">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/recreio-dos-bandeirantes/" class="text-decoration-none text-dark">RECREIO DOS BANDEIRANTES</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SENADOR CAMARA" data-sort-total="10" data-sort-desconto="63.22" data-sort-preco="37029.14">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/senador-camara/" class="text-decoration-none text-dark">SENADOR CAMARA</a>
           </td>
@@ -1104,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENGENHEIRO LEAL" data-sort-total="9" data-sort-desconto="57.56" data-sort-preco="67397.26">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/engenheiro-leal/" class="text-decoration-none text-dark">ENGENHEIRO LEAL</a>
           </td>
@@ -1118,7 +1355,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LINS DE VASCONCELOS" data-sort-total="9" data-sort-desconto="55.94" data-sort-preco="55525.97">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/lins-de-vasconcelos/" class="text-decoration-none text-dark">LINS DE VASCONCELOS</a>
           </td>
@@ -1132,7 +1369,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PENHA" data-sort-total="9" data-sort-desconto="71.52" data-sort-preco="44024.20">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/penha/" class="text-decoration-none text-dark">PENHA</a>
           </td>
@@ -1146,7 +1383,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREG DE GUARATIBA" data-sort-total="8" data-sort-desconto="39.90" data-sort-preco="106989.67">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freg-de-guaratiba/" class="text-decoration-none text-dark">FREG DE GUARATIBA</a>
           </td>
@@ -1160,7 +1397,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MEIER" data-sort-total="8" data-sort-desconto="60.83" data-sort-preco="46080.24">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/meier/" class="text-decoration-none text-dark">MEIER</a>
           </td>
@@ -1174,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARADA DE LUCAS" data-sort-total="8" data-sort-desconto="81.00" data-sort-preco="19195.26">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/parada-de-lucas/" class="text-decoration-none text-dark">PARADA DE LUCAS</a>
           </td>
@@ -1188,7 +1425,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARRA DA TIJUCA" data-sort-total="7" data-sort-desconto="45.05" data-sort-preco="164861.81">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/barra-da-tijuca/" class="text-decoration-none text-dark">BARRA DA TIJUCA</a>
           </td>
@@ -1202,7 +1439,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COELHO NETO" data-sort-total="7" data-sort-desconto="73.73" data-sort-preco="25223.41">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/coelho-neto/" class="text-decoration-none text-dark">COELHO NETO</a>
           </td>
@@ -1216,7 +1453,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="REALENGO" data-sort-total="7" data-sort-desconto="58.23" data-sort-preco="57940.61">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/realengo/" class="text-decoration-none text-dark">REALENGO</a>
           </td>
@@ -1230,7 +1467,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA KOSMOS" data-sort-total="6" data-sort-desconto="76.65" data-sort-preco="60957.52">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vila-kosmos/" class="text-decoration-none text-dark">VILA KOSMOS</a>
           </td>
@@ -1244,7 +1481,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE DE DEUS" data-sort-total="5" data-sort-desconto="84.28" data-sort-preco="20441.37">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/cidade-de-deus/" class="text-decoration-none text-dark">CIDADE DE DEUS</a>
           </td>
@@ -1258,7 +1495,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENGENHO DA RAINHA" data-sort-total="5" data-sort-desconto="59.14" data-sort-preco="60068.68">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/engenho-da-rainha/" class="text-decoration-none text-dark">ENGENHO DA RAINHA</a>
           </td>
@@ -1272,7 +1509,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OLARIA" data-sort-total="5" data-sort-desconto="63.84" data-sort-preco="72324.99">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/olaria/" class="text-decoration-none text-dark">OLARIA</a>
           </td>
@@ -1286,7 +1523,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PILARES" data-sort-total="5" data-sort-desconto="45.14" data-sort-preco="74073.08">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/pilares/" class="text-decoration-none text-dark">PILARES</a>
           </td>
@@ -1300,7 +1537,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO FRANCISCO XAVIER" data-sort-total="5" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/sao-francisco-xavier/" class="text-decoration-none text-dark">SAO FRANCISCO XAVIER</a>
           </td>
@@ -1314,7 +1551,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TODOS OS SANTOS" data-sort-total="5" data-sort-desconto="47.27" data-sort-preco="112329.76">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/todos-os-santos/" class="text-decoration-none text-dark">TODOS OS SANTOS</a>
           </td>
@@ -1328,7 +1565,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VAZ LOBO" data-sort-total="5" data-sort-desconto="53.32" data-sort-preco="42861.19">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vaz-lobo/" class="text-decoration-none text-dark">VAZ LOBO</a>
           </td>
@@ -1342,7 +1579,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BENTO RIBEIRO" data-sort-total="4" data-sort-desconto="48.10" data-sort-preco="102000.00">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/bento-ribeiro/" class="text-decoration-none text-dark">BENTO RIBEIRO</a>
           </td>
@@ -1356,7 +1593,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARECHAL HERMES" data-sort-total="4" data-sort-desconto="42.88" data-sort-preco="103089.52">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/marechal-hermes/" class="text-decoration-none text-dark">MARECHAL HERMES</a>
           </td>
@@ -1370,7 +1607,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PADRE MIGUEL" data-sort-total="4" data-sort-desconto="45.19" data-sort-preco="87704.00">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/padre-miguel/" class="text-decoration-none text-dark">PADRE MIGUEL</a>
           </td>
@@ -1384,7 +1621,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="QUINTINO BOCAIUVA" data-sort-total="4" data-sort-desconto="51.16" data-sort-preco="95724.08">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/quintino-bocaiuva/" class="text-decoration-none text-dark">QUINTINO BOCAIUVA</a>
           </td>
@@ -1398,7 +1635,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIACHUELO" data-sort-total="4" data-sort-desconto="48.10" data-sort-preco="66495.04">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/riachuelo/" class="text-decoration-none text-dark">RIACHUELO</a>
           </td>
@@ -1412,7 +1649,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTO CRISTO" data-sort-total="4" data-sort-desconto="36.27" data-sort-preco="163686.79">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/santo-cristo/" class="text-decoration-none text-dark">SANTO CRISTO</a>
           </td>
@@ -1426,7 +1663,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO CRISTOVAO" data-sort-total="4" data-sort-desconto="39.56" data-sort-preco="131762.14">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/sao-cristovao/" class="text-decoration-none text-dark">SAO CRISTOVAO</a>
           </td>
@@ -1440,7 +1677,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VARGEM GRANDE" data-sort-total="4" data-sort-desconto="36.27" data-sort-preco="152955.43">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vargem-grande/" class="text-decoration-none text-dark">VARGEM GRANDE</a>
           </td>
@@ -1454,7 +1691,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VISTA ALEGRE" data-sort-total="4" data-sort-desconto="37.06" data-sort-preco="116443.31">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vista-alegre/" class="text-decoration-none text-dark">VISTA ALEGRE</a>
           </td>
@@ -1468,7 +1705,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BANCARIOS" data-sort-total="3" data-sort-desconto="37.06" data-sort-preco="121478.70">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/bancarios/" class="text-decoration-none text-dark">BANCARIOS</a>
           </td>
@@ -1482,7 +1719,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BENFICA" data-sort-total="3" data-sort-desconto="56.22" data-sort-preco="61294.56">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/benfica/" class="text-decoration-none text-dark">BENFICA</a>
           </td>
@@ -1496,7 +1733,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JACARE" data-sort-total="3" data-sort-desconto="54.28" data-sort-preco="51940.45">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/jacare/" class="text-decoration-none text-dark">JACARE</a>
           </td>
@@ -1510,7 +1747,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA TERESA" data-sort-total="3" data-sort-desconto="44.24" data-sort-preco="284401.50">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/santa-teresa/" class="text-decoration-none text-dark">SANTA TERESA</a>
           </td>
@@ -1524,7 +1761,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SENADOR VASCONCELOS" data-sort-total="3" data-sort-desconto="48.93" data-sort-preco="75596.63">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/senador-vasconcelos/" class="text-decoration-none text-dark">SENADOR VASCONCELOS</a>
           </td>
@@ -1538,7 +1775,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TAUA" data-sort-total="3" data-sort-desconto="51.16" data-sort-preco="146655.63">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/taua/" class="text-decoration-none text-dark">TAUA</a>
           </td>
@@ -1552,7 +1789,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VICENTE DE CARVALHO" data-sort-total="3" data-sort-desconto="49.06" data-sort-preco="99352.34">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vicente-de-carvalho/" class="text-decoration-none text-dark">VICENTE DE CARVALHO</a>
           </td>
@@ -1566,7 +1803,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA DA PENHA" data-sort-total="3" data-sort-desconto="38.24" data-sort-preco="99721.31">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vila-da-penha/" class="text-decoration-none text-dark">VILA DA PENHA</a>
           </td>
@@ -1580,7 +1817,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANDARAI" data-sort-total="2" data-sort-desconto="44.28" data-sort-preco="67983.24">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/andarai/" class="text-decoration-none text-dark">ANDARAI</a>
           </td>
@@ -1594,7 +1831,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FRE DE CAMPO GRANDE" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="162765.23">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/fre-de-campo-grande/" class="text-decoration-none text-dark">FRE DE CAMPO GRANDE</a>
           </td>
@@ -1608,7 +1845,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREG DE CAMPO GRANDE" data-sort-total="2" data-sort-desconto="42.86" data-sort-preco="64571.15">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freg-de-campo-grande/" class="text-decoration-none text-dark">FREG DE CAMPO GRANDE</a>
           </td>
@@ -1622,7 +1859,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREG DO ENGENHO NOVO" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="382153.09">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freg-do-engenho-novo/" class="text-decoration-none text-dark">FREG DO ENGENHO NOVO</a>
           </td>
@@ -1636,7 +1873,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREGUESIA (ILHA DO GOVERNADOR)" data-sort-total="2" data-sort-desconto="46.30" data-sort-preco="69975.31">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freguesia-ilha-do-governador/" class="text-decoration-none text-dark">FREGUESIA (ILHA DO GOVERNADOR)</a>
           </td>
@@ -1650,7 +1887,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GLORIA" data-sort-total="2" data-sort-desconto="37.87" data-sort-preco="531591.82">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/gloria/" class="text-decoration-none text-dark">GLORIA</a>
           </td>
@@ -1664,7 +1901,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="HIGIENOPOLIS" data-sort-total="2" data-sort-desconto="40.75" data-sort-preco="103111.46">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/higienopolis/" class="text-decoration-none text-dark">HIGIENOPOLIS</a>
           </td>
@@ -1678,7 +1915,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM GUANABARA" data-sort-total="2" data-sort-desconto="34.62" data-sort-preco="106583.08">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/jardim-guanabara/" class="text-decoration-none text-dark">JARDIM GUANABARA</a>
           </td>
@@ -1692,7 +1929,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ROCHA" data-sort-total="2" data-sort-desconto="46.58" data-sort-preco="116352.83">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/rocha/" class="text-decoration-none text-dark">ROCHA</a>
           </td>
@@ -1706,7 +1943,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TANQUE" data-sort-total="2" data-sort-desconto="40.47" data-sort-preco="223060.01">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/tanque/" class="text-decoration-none text-dark">TANQUE</a>
           </td>
@@ -1720,7 +1957,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TIJUCA" data-sort-total="2" data-sort-desconto="38.95" data-sort-preco="162419.41">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/tijuca/" class="text-decoration-none text-dark">TIJUCA</a>
           </td>
@@ -1734,7 +1971,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ABOLICAO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="223060.01">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/abolicao/" class="text-decoration-none text-dark">ABOLICAO</a>
           </td>
@@ -1748,7 +1985,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ANIL" data-sort-total="1" data-sort-desconto="63.79" data-sort-preco="807616.90">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/anil/" class="text-decoration-none text-dark">ANIL</a>
           </td>
@@ -1762,7 +1999,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BARROS FILHO" data-sort-total="1" data-sort-desconto="39.41" data-sort-preco="46898.24">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/barros-filho/" class="text-decoration-none text-dark">BARROS FILHO</a>
           </td>
@@ -1776,7 +2013,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPINHO" data-sort-total="1" data-sort-desconto="38.64" data-sort-preco="127647.04">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/campinho/" class="text-decoration-none text-dark">CAMPINHO</a>
           </td>
@@ -1790,7 +2027,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CATUMBI" data-sort-total="1" data-sort-desconto="47.46" data-sort-preco="126119.00">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/catumbi/" class="text-decoration-none text-dark">CATUMBI</a>
           </td>
@@ -1804,7 +2041,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COCOTA" data-sort-total="1" data-sort-desconto="51.05" data-sort-preco="110158.71">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/cocota/" class="text-decoration-none text-dark">COCOTA</a>
           </td>
@@ -1818,7 +2055,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COPACABANA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="503798.50">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/copacabana/" class="text-decoration-none text-dark">COPACABANA</a>
           </td>
@@ -1832,7 +2069,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COSTA BARROS" data-sort-total="1" data-sort-desconto="71.04" data-sort-preco="22009.80">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/costa-barros/" class="text-decoration-none text-dark">COSTA BARROS</a>
           </td>
@@ -1846,7 +2083,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DEODORO" data-sort-total="1" data-sort-desconto="55.45" data-sort-preco="60144.82">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/deodoro/" class="text-decoration-none text-dark">DEODORO</a>
           </td>
@@ -1860,7 +2097,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FEG ENGENHO NOVO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="260464.13">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/feg-engenho-novo/" class="text-decoration-none text-dark">FEG ENGENHO NOVO</a>
           </td>
@@ -1874,7 +2111,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREG DE JACAREPAGUA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="106667.03">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freg-de-jacarepagua/" class="text-decoration-none text-dark">FREG DE JACAREPAGUA</a>
           </td>
@@ -1888,7 +2125,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREG JACAREPAGUA" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="92444.76">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freg-jacarepagua/" class="text-decoration-none text-dark">FREG JACAREPAGUA</a>
           </td>
@@ -1902,7 +2139,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREG N SRA DA AJUDA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="262267.50">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freg-n-sra-da-ajuda/" class="text-decoration-none text-dark">FREG N SRA DA AJUDA</a>
           </td>
@@ -1916,7 +2153,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREGUESIA DE SANTA C" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="154672.56">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freguesia-de-santa-c/" class="text-decoration-none text-dark">FREGUESIA DE SANTA C</a>
           </td>
@@ -1930,7 +2167,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FREGUESIA GUARATIBA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="201940.00">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/freguesia-guaratiba/" class="text-decoration-none text-dark">FREGUESIA GUARATIBA</a>
           </td>
@@ -1944,7 +2181,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GAMBOA" data-sort-total="1" data-sort-desconto="39.46" data-sort-preco="332996.72">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/gamboa/" class="text-decoration-none text-dark">GAMBOA</a>
           </td>
@@ -1958,7 +2195,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GRAJAU" data-sort-total="1" data-sort-desconto="3.91" data-sort-preco="345928.76">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/grajau/" class="text-decoration-none text-dark">GRAJAU</a>
           </td>
@@ -1972,7 +2209,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM AMERICA" data-sort-total="1" data-sort-desconto="34.84" data-sort-preco="175948.61">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/jardim-america/" class="text-decoration-none text-dark">JARDIM AMERICA</a>
           </td>
@@ -1986,7 +2223,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM CARIOCA" data-sort-total="1" data-sort-desconto="47.27" data-sort-preco="100200.25">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/jardim-carioca/" class="text-decoration-none text-dark">JARDIM CARIOCA</a>
           </td>
@@ -2000,7 +2237,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SULACAP" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="234531.66">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/jardim-sulacap/" class="text-decoration-none text-dark">JARDIM SULACAP</a>
           </td>
@@ -2014,7 +2251,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ANCHIETA" data-sort-total="1" data-sort-desconto="58.72" data-sort-preco="36406.83">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/parque-anchieta/" class="text-decoration-none text-dark">PARQUE ANCHIETA</a>
           </td>
@@ -2028,7 +2265,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRACA DA BANDEIRA" data-sort-total="1" data-sort-desconto="45.05" data-sort-preco="783643.14">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/praca-da-bandeira/" class="text-decoration-none text-dark">PRACA DA BANDEIRA</a>
           </td>
@@ -2042,7 +2279,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RICARDO DE ALBUQUERQUE" data-sort-total="1" data-sort-desconto="39.41" data-sort-preco="47261.79">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/ricardo-de-albuquerque/" class="text-decoration-none text-dark">RICARDO DE ALBUQUERQUE</a>
           </td>
@@ -2056,7 +2293,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIO COMPRIDO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="435000.00">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/rio-comprido/" class="text-decoration-none text-dark">RIO COMPRIDO</a>
           </td>
@@ -2070,7 +2307,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAMPAIO" data-sort-total="1" data-sort-desconto="44.37" data-sort-preco="144640.60">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/sampaio/" class="text-decoration-none text-dark">SAMPAIO</a>
           </td>
@@ -2084,7 +2321,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO CONRADO" data-sort-total="1" data-sort-desconto="63.37" data-sort-preco="424470.25">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/sao-conrado/" class="text-decoration-none text-dark">SAO CONRADO</a>
           </td>
@@ -2098,7 +2335,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SEPETIBA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="446787.50">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/sepetiba/" class="text-decoration-none text-dark">SEPETIBA</a>
           </td>
@@ -2112,7 +2349,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA VALQUEIRE" data-sort-total="1" data-sort-desconto="51.16" data-sort-preco="760074.00">
           <td class="fw-bold">
             <a href="/rj/rio-de-janeiro/vila-valqueire/" class="text-decoration-none text-dark">VILA VALQUEIRE</a>
           </td>
@@ -2160,5 +2397,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

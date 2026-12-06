@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro BONSUCESSO, RIO DE JANEIRO/RJ - Até 51,6% OFF</title>
   <meta name="description" content="Lista completa com 58 imóveis da Caixa no bairro BONSUCESSO em RIO DE JANEIRO/RJ. Preços a partir de R$ 51.331,85 e descontos de até 51,6%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "RIO DE JANEIRO", "item": "https://imoveisparaleilao.com.br/rj/rio-de-janeiro/"}, {"@type": "ListItem", "position": 4, "name": "BONSUCESSO", "item": "https://imoveisparaleilao.com.br/rj/rio-de-janeiro/bonsucesso/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-51,6% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-36m-8444412295157/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441229515721.jpg" alt="Apartamento em BONSUCESSO, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-50,5% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-45m-8555537584482/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553758448221.jpg" alt="Apartamento em BONSUCESSO, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,5% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787701853208/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770185320821.jpg" alt="Apartamento em BONSUCESSO, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,6% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787709330409/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770933040921.jpg" alt="Apartamento em BONSUCESSO, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Comercial • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,7% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/bonsucesso/comercial-1-quartos-area-41m-1444406388140/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440638814021.jpg" alt="Comercial em BONSUCESSO, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RJ</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-45,6% OFF</span>
         </div>
+        
+        <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787700887192/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770088719221.jpg" alt="Apartamento em BONSUCESSO, RIO DE JANEIRO/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIO DE JANEIRO / RJ</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em BONSUCESSO (58)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em BONSUCESSO
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">58</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (58)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (57)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Comercial">Comercial (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="51331.85" data-desconto="51.58" data-tipo="Apartamento">
+        <tr data-preco="51331.85" data-desconto="51.58" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="51.58" data-sort-preco="51331.85" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-36m-8444412295157/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 36 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TANGARA, N. 418, Apto 301,">RUA TANGARA, N. 418, Apto 301,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-36m-8444412295157/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441229515721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-36m-8444412295157/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 36 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TANGARA, N. 418, Apto 301,">RUA TANGARA, N. 418, Apto 301,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-51,6%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89126.03" data-desconto="50.49" data-tipo="Apartamento">
+        <tr data-preco="89126.03" data-desconto="50.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.49" data-sort-preco="89126.03" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-45m-8555537584482/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1465, Apto 504, BL 06">AVENIDA ITAOCA, N. 1465, Apto 504, BL 06</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-45m-8555537584482/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553758448221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-45m-8555537584482/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1465, Apto 504, BL 06">AVENIDA ITAOCA, N. 1465, Apto 504, BL 06</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92605.07" data-desconto="49.46" data-tipo="Apartamento">
+        <tr data-preco="92605.07" data-desconto="49.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.46" data-sort-preco="92605.07" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787701853208/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1465, Apto 502, BL 16">AVENIDA ITAOCA, N. 1465, Apto 502, BL 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787701853208/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770185320821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787701853208/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1465, Apto 502, BL 16">AVENIDA ITAOCA, N. 1465, Apto 502, BL 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104202.36" data-desconto="46.57" data-tipo="Apartamento">
+        <tr data-preco="104202.36" data-desconto="46.57" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.57" data-sort-preco="104202.36" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787709330409/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 504, BL 10">RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 504, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787709330409/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770933040921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787709330409/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 504, BL 10">RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 504, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,6%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78317.43" data-desconto="45.69" data-tipo="Comercial">
+        <tr data-preco="78317.43" data-desconto="45.69" data-tipo="Comercial" data-sort-tipo="Comercial" data-sort-desconto="45.69" data-sort-preco="78317.43" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/comercial-1-quartos-area-41m-1444406388140/" class="fw-bold text-decoration-none text-dark d-block">Comercial (1 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA DONA ISABEL, N. 584, UN 404">RUA DONA ISABEL, N. 584, UN 404</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/comercial-1-quartos-area-41m-1444406388140/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440638814021.jpg" alt="Comercial" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/comercial-1-quartos-area-41m-1444406388140/" class="fw-bold text-decoration-none text-dark d-block">Comercial (1 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA DONA ISABEL, N. 584, UN 404">RUA DONA ISABEL, N. 584, UN 404</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,7%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100634.85" data-desconto="45.61" data-tipo="Apartamento">
+        <tr data-preco="100634.85" data-desconto="45.61" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.61" data-sort-preco="100634.85" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787700887192/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1465, Apto 502, BL 09">AVENIDA ITAOCA, N. 1465, Apto 502, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787700887192/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770088719221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787700887192/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1465, Apto 502, BL 09">AVENIDA ITAOCA, N. 1465, Apto 502, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,6%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96474.40" data-desconto="45.19" data-tipo="Apartamento">
+        <tr data-preco="96474.40" data-desconto="45.19" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.19" data-sort-preco="96474.40" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-8787701907073/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1465, Apto 301, BL 18">AVENIDA ITAOCA, N. 1465, Apto 301, BL 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-8787701907073/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770190707321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-8787701907073/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1465, Apto 301, BL 18">AVENIDA ITAOCA, N. 1465, Apto 301, BL 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,2%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83740.05" data-desconto="44.55" data-tipo="Apartamento">
+        <tr data-preco="83740.05" data-desconto="44.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.55" data-sort-preco="83740.05" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-45m-8444411160762/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOANA FONTOURA, N. 57, Apto 101,">RUA JOANA FONTOURA, N. 57, Apto 101,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-45m-8444411160762/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441116076221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-45m-8444411160762/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOANA FONTOURA, N. 57, Apto 101,">RUA JOANA FONTOURA, N. 57, Apto 101,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,5%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="134361.12" data-desconto="41.07" data-tipo="Apartamento">
+        <tr data-preco="134361.12" data-desconto="41.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.07" data-sort-preco="134361.12" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-39m-8787714855450/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1112, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1112, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-39m-8787714855450/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485545021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-39m-8787714855450/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1112, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1112, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="135539.73" data-desconto="41.07" data-tipo="Apartamento">
+        <tr data-preco="135539.73" data-desconto="41.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.07" data-sort-preco="135539.73" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714851640/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1003, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1003, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714851640/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485164021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714851640/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1003, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1003, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="135539.73" data-desconto="41.07" data-tipo="Apartamento">
+        <tr data-preco="135539.73" data-desconto="41.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.07" data-sort-preco="135539.73" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714980653/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 103, BL 01">AVENIDA ITAOCA, N. 1064, Apto 103, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714980653/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771498065321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714980653/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 103, BL 01">AVENIDA ITAOCA, N. 1064, Apto 103, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="137236.92" data-desconto="41.07" data-tipo="Apartamento">
+        <tr data-preco="137236.92" data-desconto="41.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.07" data-sort-preco="137236.92" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787714981480/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1103, BL 03">AVENIDA ITAOCA, N. 1064, Apto 1103, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787714981480/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771498148021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787714981480/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1103, BL 03">AVENIDA ITAOCA, N. 1064, Apto 1103, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="138486.24" data-desconto="41.07" data-tipo="Apartamento">
+        <tr data-preco="138486.24" data-desconto="41.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.07" data-sort-preco="138486.24" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714859080/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 305, BL 01">AVENIDA ITAOCA, N. 1064, Apto 305, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714859080/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485908021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714859080/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 305, BL 01">AVENIDA ITAOCA, N. 1064, Apto 305, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,1%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="108444.81" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="108444.81" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="108444.81" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8555537500386/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1465, Apto 502, BL 08">AVENIDA ITAOCA, N. 1465, Apto 502, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8555537500386/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553750038621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8555537500386/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1465, Apto 502, BL 08">AVENIDA ITAOCA, N. 1465, Apto 502, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="143279.25" data-desconto="40.31" data-tipo="Apartamento">
+        <tr data-preco="143279.25" data-desconto="40.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.31" data-sort-preco="143279.25" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717400224/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 611, BL 02">AVENIDA ITAOCA, N. 1064, Apto 611, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717400224/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771740022421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717400224/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 611, BL 02">AVENIDA ITAOCA, N. 1064, Apto 611, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,3%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="143876.24" data-desconto="40.31" data-tipo="Apartamento">
+        <tr data-preco="143876.24" data-desconto="40.31" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.31" data-sort-preco="143876.24" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-60m-8787714853961/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 704, BL 01">AVENIDA ITAOCA, N. 1064, Apto 704, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-60m-8787714853961/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485396121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-60m-8787714853961/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 704, BL 01">AVENIDA ITAOCA, N. 1064, Apto 704, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,3%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="116651.81" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="116651.81" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="116651.81" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787709091404/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 205, BL 02">RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 205, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787709091404/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770909140421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787709091404/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 205, BL 02">RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 205, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="123904.77" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="123904.77" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="123904.77" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787701284556/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1465, Apto 503, BL 13">AVENIDA ITAOCA, N. 1465, Apto 503, BL 13</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787701284556/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770128455621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-44m-8787701284556/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1465, Apto 503, BL 13">AVENIDA ITAOCA, N. 1465, Apto 503, BL 13</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="126849.83" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="126849.83" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="126849.83" data-sort-financiamento="1">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714859994/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1201, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1201, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714859994/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485999421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714859994/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1201, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1201, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="131157.73" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="131157.73" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="131157.73" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714860542/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1512, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1512, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714860542/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771486054221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714860542/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1512, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1512, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="131157.73" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="131157.73" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="131157.73" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714879154/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 906, BL 03">AVENIDA ITAOCA, N. 1064, Apto 906, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714879154/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771487915421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714879154/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 906, BL 03">AVENIDA ITAOCA, N. 1064, Apto 906, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="131157.73" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="131157.73" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="131157.73" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714988050/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 207, BL 03">AVENIDA ITAOCA, N. 1064, Apto 207, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714988050/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771498805021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714988050/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 207, BL 03">AVENIDA ITAOCA, N. 1064, Apto 207, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="132970.97" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787710651469/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 505, BL 09">RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 505, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787710651469/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771065146921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787710651469/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 505, BL 09">RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 505, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="132970.97" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="132970.97" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714859501/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1001, BL 03">AVENIDA ITAOCA, N. 1064, Apto 1001, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714859501/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485950121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714859501/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1001, BL 03">AVENIDA ITAOCA, N. 1064, Apto 1001, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="134179.80" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="134179.80" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="134179.80" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787715363046/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 210, BL 02">AVENIDA ITAOCA, N. 1064, Apto 210, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787715363046/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771536304621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787715363046/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 210, BL 02">AVENIDA ITAOCA, N. 1064, Apto 210, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="140828.35" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="140828.35" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="140828.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714858483/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 404, BL 01">AVENIDA ITAOCA, N. 1064, Apto 404, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714858483/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485848321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-8787714858483/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 404, BL 01">AVENIDA ITAOCA, N. 1064, Apto 404, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="140828.35" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="140828.35" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="140828.35" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787714905368/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1410, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1410, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787714905368/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771490536821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-1-quartos-area-37m-8787714905368/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (1 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1410, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1410, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="142037.17" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="142037.17" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="142037.17" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787717189302/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1001, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1001, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787717189302/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771718930221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787717189302/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1001, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1001, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="144503.86" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="144503.86" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="144503.86" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-8787711026088/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 464, Apto 612, BL 01">AVENIDA ITAOCA, N. 464, Apto 612, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-8787711026088/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771102608821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-8787711026088/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 464, Apto 612, BL 01">AVENIDA ITAOCA, N. 464, Apto 612, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="146953.08" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="146953.08" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="146953.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-45m-8787714625632/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 464, Apto 401, BL 01">AVENIDA ITAOCA, N. 464, Apto 401, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-45m-8787714625632/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771462563221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-45m-8787714625632/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 464, Apto 401, BL 01">AVENIDA ITAOCA, N. 464, Apto 401, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="146953.08" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="146953.08" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="146953.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787715135272/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 111, BL 01">AVENIDA ITAOCA, N. 1064, Apto 111, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787715135272/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771513527221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787715135272/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 111, BL 01">AVENIDA ITAOCA, N. 1064, Apto 111, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="146953.08" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="146953.08" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="146953.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717350987/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 602, BL 02">AVENIDA ITAOCA, N. 1064, Apto 602, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717350987/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771735098721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717350987/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 602, BL 02">AVENIDA ITAOCA, N. 1064, Apto 602, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="149402.30" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="149402.30" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="149402.30" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714857312/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1005, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1005, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714857312/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485731221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-39m-8787714857312/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1005, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1005, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="149402.30" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="149402.30" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="149402.30" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-40m-8787715541777/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1007, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1007, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-40m-8787715541777/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771554177721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-40m-8787715541777/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1007, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1007, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="151851.52" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="151851.52" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="151851.52" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714855166/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 505, BL 02">AVENIDA ITAOCA, N. 1064, Apto 505, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714855166/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485516621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714855166/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 505, BL 02">AVENIDA ITAOCA, N. 1064, Apto 505, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="151851.52" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="151851.52" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="151851.52" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787715294656/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 105, BL 02">AVENIDA ITAOCA, N. 1064, Apto 105, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787715294656/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771529465621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787715294656/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 105, BL 02">AVENIDA ITAOCA, N. 1064, Apto 105, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="153076.13" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="153076.13" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="153076.13" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717540590/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1307, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1307, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717540590/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771754059021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717540590/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1307, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1307, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="154300.73" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="154300.73" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="154300.73" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717158873/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1007, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1007, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717158873/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771715887321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787717158873/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1007, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1007, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="155525.34" data-desconto="38.77" data-tipo="Apartamento">
+        <tr data-preco="155525.34" data-desconto="38.77" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.77" data-sort-preco="155525.34" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-41m-8787719521045/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1605, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1605, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-41m-8787719521045/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771952104521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-41m-8787719521045/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1605, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1605, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="126419.67" data-desconto="38.64" data-tipo="Apartamento">
+        <tr data-preco="126419.67" data-desconto="38.64" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="38.64" data-sort-preco="126419.67" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701989012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 508, BL 03">AVENIDA ITAOCA, N. 1064, Apto 508, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701989012/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770198901221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701989012/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 508, BL 03">AVENIDA ITAOCA, N. 1064, Apto 508, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,6%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="118331.58" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="118331.58" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="118331.58" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-1787700656087/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 407, BL 07">RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 407, BL 07</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-1787700656087/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770065608721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-1787700656087/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 407, BL 07">RUA ENGENHEIRO ARTUR MOURA, N. 456, Apto 407, BL 07</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="125286.71" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="125286.71" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="125286.71" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701991858/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 302, BL 01">AVENIDA ITAOCA, N. 1064, Apto 302, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701991858/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770199185821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701991858/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 302, BL 01">AVENIDA ITAOCA, N. 1064, Apto 302, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1232,11 +1898,21 @@
           </td>
         </tr>
         
-        <tr data-preco="127143.51" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="127143.51" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="127143.51" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-1787701070884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 464, Apto 901, BL 03">AVENIDA ITAOCA, N. 464, Apto 901, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-1787701070884/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770107088421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-43m-1787701070884/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 464, Apto 901, BL 03">AVENIDA ITAOCA, N. 464, Apto 901, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1251,11 +1927,21 @@
           </td>
         </tr>
         
-        <tr data-preco="136584.86" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="136584.86" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="136584.86" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701927971/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1301, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1301, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701927971/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770192797121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701927971/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1301, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1301, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1270,11 +1956,21 @@
           </td>
         </tr>
         
-        <tr data-preco="142879.09" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="142879.09" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="142879.09" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-1787700968348/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 464, Apto 1505, BL 03">AVENIDA ITAOCA, N. 464, Apto 1505, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-1787700968348/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770096834821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-1787700968348/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 464, Apto 1505, BL 03">AVENIDA ITAOCA, N. 464, Apto 1505, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1289,11 +1985,21 @@
           </td>
         </tr>
         
-        <tr data-preco="144767.36" data-desconto="37.06" data-tipo="Apartamento">
+        <tr data-preco="144767.36" data-desconto="37.06" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="37.06" data-sort-preco="144767.36" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-1787701928315/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1403, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1403, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-1787701928315/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770192831521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-37m-1787701928315/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 37 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1403, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1403, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-37,1%</span></td>
           <td class="text-end">
@@ -1308,11 +2014,21 @@
           </td>
         </tr>
         
-        <tr data-preco="158691.26" data-desconto="36.27" data-tipo="Apartamento">
+        <tr data-preco="158691.26" data-desconto="36.27" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="36.27" data-sort-preco="158691.26" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701930069/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1106, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1106, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701930069/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770193006921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-1787701930069/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1106, BL 02">AVENIDA ITAOCA, N. 1064, Apto 1106, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-36,3%</span></td>
           <td class="text-end">
@@ -1327,11 +2043,21 @@
           </td>
         </tr>
         
-        <tr data-preco="203036.66" data-desconto="3.07" data-tipo="Apartamento">
+        <tr data-preco="203036.66" data-desconto="3.07" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="3.07" data-sort-preco="203036.66" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787711388427/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 464, Apto 1304, BL 03">AVENIDA ITAOCA, N. 464, Apto 1304, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787711388427/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771138842721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-40m-8787711388427/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 464, Apto 1304, BL 03">AVENIDA ITAOCA, N. 464, Apto 1304, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-3,1%</span></td>
           <td class="text-end">
@@ -1346,11 +2072,21 @@
           </td>
         </tr>
         
-        <tr data-preco="224184.08" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="224184.08" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="224184.08" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-41m-1787701041213/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 464, Apto 306, LT 01 BL 02">AVENIDA ITAOCA, N. 464, Apto 306, LT 01 BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-41m-1787701041213/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770104121321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-41m-1787701041213/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 464, Apto 306, LT 01 BL 02">AVENIDA ITAOCA, N. 464, Apto 306, LT 01 BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1365,11 +2101,21 @@
           </td>
         </tr>
         
-        <tr data-preco="259595.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="259595.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="259595.00" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-38m-8787717061411/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 38 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 211, BL 01">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 211, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-38m-8787717061411/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771706141121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-38m-8787717061411/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 38 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 211, BL 01">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 211, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1384,11 +2130,21 @@
           </td>
         </tr>
         
-        <tr data-preco="263415.97" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="263415.97" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="263415.97" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714853406/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1311, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1311, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714853406/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771485340621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787714853406/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1311, BL 01">AVENIDA ITAOCA, N. 1064, Apto 1311, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1403,11 +2159,21 @@
           </td>
         </tr>
         
-        <tr data-preco="264528.72" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="264528.72" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="264528.72" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787715111241/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 507, BL 01">AVENIDA ITAOCA, N. 1064, Apto 507, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787715111241/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771511124121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-39m-8787715111241/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 39 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 507, BL 01">AVENIDA ITAOCA, N. 1064, Apto 507, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1422,11 +2188,21 @@
           </td>
         </tr>
         
-        <tr data-preco="310501.25" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="310501.25" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="310501.25" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-40m-8787719636691/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (40 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA ITAOCA, N. 1064, Apto 1402, BL 03">AVENIDA ITAOCA, N. 1064, Apto 1402, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-40m-8787719636691/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771963669121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-area-40m-8787719636691/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (40 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA ITAOCA, N. 1064, Apto 1402, BL 03">AVENIDA ITAOCA, N. 1064, Apto 1402, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1441,11 +2217,21 @@
           </td>
         </tr>
         
-        <tr data-preco="316989.94" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="316989.94" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="316989.94" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-66m-1444420060734/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 66 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA CARDOSO DE MORAES, N. 105, Apto 402,">RUA CARDOSO DE MORAES, N. 105, Apto 402,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-66m-1444420060734/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144442006073421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-66m-1444420060734/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 66 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA CARDOSO DE MORAES, N. 105, Apto 402,">RUA CARDOSO DE MORAES, N. 105, Apto 402,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1460,11 +2246,21 @@
           </td>
         </tr>
         
-        <tr data-preco="327979.25" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="327979.25" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="327979.25" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702307101/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1014, BL 01">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1014, BL 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702307101/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770230710121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702307101/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1014, BL 01">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1014, BL 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1479,11 +2275,21 @@
           </td>
         </tr>
         
-        <tr data-preco="328378.47" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="328378.47" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="328378.47" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702329288/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1107, BL 02">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1107, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702329288/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770232928821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702329288/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1107, BL 02">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1107, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1498,11 +2304,21 @@
           </td>
         </tr>
         
-        <tr data-preco="336131.16" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="336131.16" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="336131.16" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702531834/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1307, BL 02">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1307, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702531834/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770253183421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-47m-1787702531834/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1307, BL 02">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 1307, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1517,11 +2333,21 @@
           </td>
         </tr>
         
-        <tr data-preco="353611.63" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="353611.63" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="353611.63" data-sort-financiamento="0">
           <td>
-            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-54m-1787702308981/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 105, BL 02 LT 01">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 105, BL 02 LT 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-54m-1787702308981/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F178770230898121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rj/rio-de-janeiro/bonsucesso/apartamento-2-quartos-area-54m-1787702308981/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 105, BL 02 LT 01">AVENIDA DOS DEMOCRATICOS, N. 1913, Apto 105, BL 02 LT 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1553,18 +2379,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1589,5 +2442,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

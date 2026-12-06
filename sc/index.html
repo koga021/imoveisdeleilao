@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em Santa Catarina (SC) com até 79,8% de Desconto (187 imóveis)</title>
   <meta name="description" content="Confira 187 imóveis da Caixa em Santa Catarina (SC) distribuídos em 58 cidades. Preços a partir de R$ 47.111,31 e descontos de até 79,8%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Santa Catarina (SC)", "item": "https://imoveisparaleilao.com.br/sc/"}]}</script>
@@ -179,6 +334,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SC</span>
           <span class="badge bg-success fs-6 px-2 py-1">-79,8% OFF</span>
         </div>
+        
+        <a href="/sc/araquari/itinga/apartamento-area-49m-8444420114506/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442011450621.jpg" alt="Apartamento em ITINGA, ARAQUARI/SC" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ARAQUARI / SC</div>
@@ -216,6 +382,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SC</span>
           <span class="badge bg-success fs-6 px-2 py-1">-60,3% OFF</span>
         </div>
+        
+        <a href="/sc/mafra/vila-ferroviaria/casa-area-70m-1444419619510/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144441961951021.jpg" alt="Casa em VILA FERROVIARIA, MAFRA/SC" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">MAFRA / SC</div>
@@ -253,6 +430,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Galpão • SC</span>
           <span class="badge bg-success fs-6 px-2 py-1">-55,6% OFF</span>
         </div>
+        
+        <a href="/sc/joinville/zona-industrial-norte/galpao-area-2048m-10193940/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001019394021.jpg" alt="Galpão em ZONA INDUSTRIAL NORTE, JOINVILLE/SC" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">JOINVILLE / SC</div>
@@ -290,6 +478,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SC</span>
           <span class="badge bg-success fs-6 px-2 py-1">-54,2% OFF</span>
         </div>
+        
+        <a href="/sc/xanxere/lot-bem-morar-ii/casa-2-quartos-area-49m-8444417043210/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441704321021.jpg" alt="Casa em LOT BEM MORAR II, XANXERE/SC" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">XANXERE / SC</div>
@@ -327,6 +526,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • SC</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,6% OFF</span>
         </div>
+        
+        <a href="/sc/cocal-do-sul/centro/terreno-area-600m-10003975/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001000397521.jpg" alt="Terreno em CENTRO, COCAL DO SUL/SC" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">COCAL DO SUL / SC</div>
@@ -364,6 +574,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • SC</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-49,6% OFF</span>
         </div>
+        
+        <a href="/sc/sao-joao-batista/jd-sao-paulo/casa-2-quartos-area-199m-10003047/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001000304721.jpg" alt="Casa em Jd Sao Paulo, SAO JOAO BATISTA/SC" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO JOAO BATISTA / SC</div>
@@ -412,20 +633,40 @@
             <p class="text-muted small mb-0">Clique na cidade desejada para explorar os bairros e imóveis disponíveis.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Cidade</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center d-none d-sm-table-cell">Bairros</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Cidade">
+                      <span>Cidade</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-sm-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="bairros" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Bairros">
+                      <span>Bairros</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="PALHOCA" data-sort-total="19" data-sort-bairros="6" data-sort-desconto="40.00" data-sort-preco="138000.00">
           <td class="fw-bold">
             <a href="/sc/palhoca/" class="text-decoration-none text-dark">PALHOCA</a>
           </td>
@@ -440,7 +681,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JOINVILLE" data-sort-total="18" data-sort-bairros="9" data-sort-desconto="55.61" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/sc/joinville/" class="text-decoration-none text-dark">JOINVILLE</a>
           </td>
@@ -455,7 +696,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOSE" data-sort-total="18" data-sort-bairros="6" data-sort-desconto="41.62" data-sort-preco="145971.08">
           <td class="fw-bold">
             <a href="/sc/sao-jose/" class="text-decoration-none text-dark">SAO JOSE</a>
           </td>
@@ -470,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BLUMENAU" data-sort-total="13" data-sort-bairros="7" data-sort-desconto="40.00" data-sort-preco="144000.00">
           <td class="fw-bold">
             <a href="/sc/blumenau/" class="text-decoration-none text-dark">BLUMENAU</a>
           </td>
@@ -485,7 +726,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CRICIUMA" data-sort-total="13" data-sort-bairros="9" data-sort-desconto="42.08" data-sort-preco="78201.87">
           <td class="fw-bold">
             <a href="/sc/criciuma/" class="text-decoration-none text-dark">CRICIUMA</a>
           </td>
@@ -500,7 +741,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ARARANGUA" data-sort-total="6" data-sort-bairros="6" data-sort-desconto="39.56" data-sort-preco="126926.84">
           <td class="fw-bold">
             <a href="/sc/ararangua/" class="text-decoration-none text-dark">ARARANGUA</a>
           </td>
@@ -515,7 +756,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BIGUACU" data-sort-total="6" data-sort-bairros="6" data-sort-desconto="40.00" data-sort-preco="120000.00">
           <td class="fw-bold">
             <a href="/sc/biguacu/" class="text-decoration-none text-dark">BIGUACU</a>
           </td>
@@ -530,7 +771,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ICARA" data-sort-total="6" data-sort-bairros="6" data-sort-desconto="41.46" data-sort-preco="88990.38">
           <td class="fw-bold">
             <a href="/sc/icara/" class="text-decoration-none text-dark">ICARA</a>
           </td>
@@ -545,7 +786,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TUBARAO" data-sort-total="6" data-sort-bairros="5" data-sort-desconto="40.00" data-sort-preco="116360.93">
           <td class="fw-bold">
             <a href="/sc/tubarao/" class="text-decoration-none text-dark">TUBARAO</a>
           </td>
@@ -560,7 +801,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHAPECO" data-sort-total="5" data-sort-bairros="5" data-sort-desconto="16.85" data-sort-preco="191267.66">
           <td class="fw-bold">
             <a href="/sc/chapeco/" class="text-decoration-none text-dark">CHAPECO</a>
           </td>
@@ -575,7 +816,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FLORIANOPOLIS" data-sort-total="5" data-sort-bairros="5" data-sort-desconto="40.00" data-sort-preco="310500.00">
           <td class="fw-bold">
             <a href="/sc/florianopolis/" class="text-decoration-none text-dark">FLORIANOPOLIS</a>
           </td>
@@ -590,7 +831,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ARAQUARI" data-sort-total="4" data-sort-bairros="1" data-sort-desconto="79.79" data-sort-preco="47111.31">
           <td class="fw-bold">
             <a href="/sc/araquari/" class="text-decoration-none text-dark">ARAQUARI</a>
           </td>
@@ -605,7 +846,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARAGUA DO SUL" data-sort-total="4" data-sort-bairros="3" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/sc/jaragua-do-sul/" class="text-decoration-none text-dark">JARAGUA DO SUL</a>
           </td>
@@ -620,7 +861,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAGES" data-sort-total="4" data-sort-bairros="3" data-sort-desconto="42.68" data-sort-preco="71654.14">
           <td class="fw-bold">
             <a href="/sc/lages/" class="text-decoration-none text-dark">LAGES</a>
           </td>
@@ -635,7 +876,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BRUSQUE" data-sort-total="3" data-sort-bairros="3" data-sort-desconto="42.65" data-sort-preco="214306.58">
           <td class="fw-bold">
             <a href="/sc/brusque/" class="text-decoration-none text-dark">BRUSQUE</a>
           </td>
@@ -650,7 +891,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="INDAIAL" data-sort-total="3" data-sort-bairros="2" data-sort-desconto="0.00" data-sort-preco="245000.00">
           <td class="fw-bold">
             <a href="/sc/indaial/" class="text-decoration-none text-dark">INDAIAL</a>
           </td>
@@ -665,7 +906,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MAFRA" data-sort-total="3" data-sort-bairros="3" data-sort-desconto="60.32" data-sort-preco="426656.26">
           <td class="fw-bold">
             <a href="/sc/mafra/" class="text-decoration-none text-dark">MAFRA</a>
           </td>
@@ -680,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOAO BATISTA" data-sort-total="3" data-sort-bairros="2" data-sort-desconto="49.63" data-sort-preco="143414.75">
           <td class="fw-bold">
             <a href="/sc/sao-joao-batista/" class="text-decoration-none text-dark">SAO JOAO BATISTA</a>
           </td>
@@ -695,7 +936,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BALNEARIO CAMBORIU" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="36.27" data-sort-preco="2444100.34">
           <td class="fw-bold">
             <a href="/sc/balneario-camboriu/" class="text-decoration-none text-dark">BALNEARIO CAMBORIU</a>
           </td>
@@ -710,7 +951,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CURITIBANOS" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="47.12" data-sort-preco="108416.67">
           <td class="fw-bold">
             <a href="/sc/curitibanos/" class="text-decoration-none text-dark">CURITIBANOS</a>
           </td>
@@ -725,7 +966,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITAJAI" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="40.00" data-sort-preco="225328.06">
           <td class="fw-bold">
             <a href="/sc/itajai/" class="text-decoration-none text-dark">ITAJAI</a>
           </td>
@@ -740,7 +981,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITAPEMA" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="38.95" data-sort-preco="1831797.90">
           <td class="fw-bold">
             <a href="/sc/itapema/" class="text-decoration-none text-dark">ITAPEMA</a>
           </td>
@@ -755,7 +996,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAGUNA" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="36.27" data-sort-preco="258048.56">
           <td class="fw-bold">
             <a href="/sc/laguna/" class="text-decoration-none text-dark">LAGUNA</a>
           </td>
@@ -770,7 +1011,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PASSO DE TORRES" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="0.00" data-sort-preco="290000.00">
           <td class="fw-bold">
             <a href="/sc/passo-de-torres/" class="text-decoration-none text-dark">PASSO DE TORRES</a>
           </td>
@@ -785,7 +1026,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TIJUCAS" data-sort-total="2" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="327000.00">
           <td class="fw-bold">
             <a href="/sc/tijucas/" class="text-decoration-none text-dark">TIJUCAS</a>
           </td>
@@ -800,7 +1041,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="XANXERE" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="54.21" data-sort-preco="315985.14">
           <td class="fw-bold">
             <a href="/sc/xanxere/" class="text-decoration-none text-dark">XANXERE</a>
           </td>
@@ -815,7 +1056,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ARMAZEM" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="365000.00">
           <td class="fw-bold">
             <a href="/sc/armazem/" class="text-decoration-none text-dark">ARMAZEM</a>
           </td>
@@ -830,7 +1071,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BALNEARIO ARROIO DO SILVA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="38.96" data-sort-preco="91570.92">
           <td class="fw-bold">
             <a href="/sc/balneario-arroio-do-silva/" class="text-decoration-none text-dark">BALNEARIO ARROIO DO SILVA</a>
           </td>
@@ -845,7 +1086,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BALNEARIO RINCAO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="39.56" data-sort-preco="117860.63">
           <td class="fw-bold">
             <a href="/sc/balneario-rincao/" class="text-decoration-none text-dark">BALNEARIO RINCAO</a>
           </td>
@@ -860,7 +1101,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BOM JESUS DO OESTE" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="37.87" data-sort-preco="493998.24">
           <td class="fw-bold">
             <a href="/sc/bom-jesus-do-oeste/" class="text-decoration-none text-dark">BOM JESUS DO OESTE</a>
           </td>
@@ -875,7 +1116,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BRACO DO TROMBUDO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="367989.28">
           <td class="fw-bold">
             <a href="/sc/braco-do-trombudo/" class="text-decoration-none text-dark">BRACO DO TROMBUDO</a>
           </td>
@@ -890,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CACADOR" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="750000.00">
           <td class="fw-bold">
             <a href="/sc/cacador/" class="text-decoration-none text-dark">CACADOR</a>
           </td>
@@ -905,7 +1146,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPOS NOVOS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="38.77" data-sort-preco="175119.09">
           <td class="fw-bold">
             <a href="/sc/campos-novos/" class="text-decoration-none text-dark">CAMPOS NOVOS</a>
           </td>
@@ -920,7 +1161,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAPIVARI DE BAIXO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="42.68" data-sort-preco="65921.81">
           <td class="fw-bold">
             <a href="/sc/capivari-de-baixo/" class="text-decoration-none text-dark">CAPIVARI DE BAIXO</a>
           </td>
@@ -935,7 +1176,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COCAL DO SUL" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="49.63" data-sort-preco="188902.24">
           <td class="fw-bold">
             <a href="/sc/cocal-do-sul/" class="text-decoration-none text-dark">COCAL DO SUL</a>
           </td>
@@ -950,7 +1191,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONCORDIA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="840000.00">
           <td class="fw-bold">
             <a href="/sc/concordia/" class="text-decoration-none text-dark">CONCORDIA</a>
           </td>
@@ -965,7 +1206,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CORONEL FREITAS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="318657.15">
           <td class="fw-bold">
             <a href="/sc/coronel-freitas/" class="text-decoration-none text-dark">CORONEL FREITAS</a>
           </td>
@@ -980,7 +1221,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CUNHATAI" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="550000.00">
           <td class="fw-bold">
             <a href="/sc/cunhatai/" class="text-decoration-none text-dark">CUNHATAI</a>
           </td>
@@ -995,7 +1236,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FORQUILHINHA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="165000.00">
           <td class="fw-bold">
             <a href="/sc/forquilhinha/" class="text-decoration-none text-dark">FORQUILHINHA</a>
           </td>
@@ -1010,7 +1251,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GARUVA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="190000.00">
           <td class="fw-bold">
             <a href="/sc/garuva/" class="text-decoration-none text-dark">GARUVA</a>
           </td>
@@ -1025,7 +1266,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="GUARAMIRIM" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="224334.63">
           <td class="fw-bold">
             <a href="/sc/guaramirim/" class="text-decoration-none text-dark">GUARAMIRIM</a>
           </td>
@@ -1040,7 +1281,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="HERVAL D&#x27;OESTE" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="223060.01">
           <td class="fw-bold">
             <a href="/sc/herval-d-oeste/" class="text-decoration-none text-dark">HERVAL D&#x27;OESTE</a>
           </td>
@@ -1055,7 +1296,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITUPORANGA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="38.64" data-sort-preco="135011.30">
           <td class="fw-bold">
             <a href="/sc/ituporanga/" class="text-decoration-none text-dark">ITUPORANGA</a>
           </td>
@@ -1070,7 +1311,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LUZERNA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="195000.00">
           <td class="fw-bold">
             <a href="/sc/luzerna/" class="text-decoration-none text-dark">LUZERNA</a>
           </td>
@@ -1085,7 +1326,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARAVILHA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="456000.00">
           <td class="fw-bold">
             <a href="/sc/maravilha/" class="text-decoration-none text-dark">MARAVILHA</a>
           </td>
@@ -1100,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORRO DA FUMACA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="38.64" data-sort-preco="114759.60">
           <td class="fw-bold">
             <a href="/sc/morro-da-fumaca/" class="text-decoration-none text-dark">MORRO DA FUMACA</a>
           </td>
@@ -1115,7 +1356,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NAVEGANTES" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="884000.00">
           <td class="fw-bold">
             <a href="/sc/navegantes/" class="text-decoration-none text-dark">NAVEGANTES</a>
           </td>
@@ -1130,7 +1371,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="NOVA VENEZA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="42.68" data-sort-preco="65260.80">
           <td class="fw-bold">
             <a href="/sc/nova-veneza/" class="text-decoration-none text-dark">NOVA VENEZA</a>
           </td>
@@ -1145,7 +1386,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTO BELO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="460000.00">
           <td class="fw-bold">
             <a href="/sc/porto-belo/" class="text-decoration-none text-dark">PORTO BELO</a>
           </td>
@@ -1160,7 +1401,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRESIDENTE GETULIO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="172074.86">
           <td class="fw-bold">
             <a href="/sc/presidente-getulio/" class="text-decoration-none text-dark">PRESIDENTE GETULIO</a>
           </td>
@@ -1175,7 +1416,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="QUILOMBO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="400000.00">
           <td class="fw-bold">
             <a href="/sc/quilombo/" class="text-decoration-none text-dark">QUILOMBO</a>
           </td>
@@ -1190,7 +1431,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIO DO OESTE" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="40.31" data-sort-preco="167159.12">
           <td class="fw-bold">
             <a href="/sc/rio-do-oeste/" class="text-decoration-none text-dark">RIO DO OESTE</a>
           </td>
@@ -1205,7 +1446,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO CRISTOVAO DO SUL" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="41.05" data-sort-preco="383185.22">
           <td class="fw-bold">
             <a href="/sc/sao-cristovao-do-sul/" class="text-decoration-none text-dark">SAO CRISTOVAO DO SUL</a>
           </td>
@@ -1220,7 +1461,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO FRANCISCO DO SUL" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="37.87" data-sort-preco="950713.60">
           <td class="fw-bold">
             <a href="/sc/sao-francisco-do-sul/" class="text-decoration-none text-dark">SAO FRANCISCO DO SUL</a>
           </td>
@@ -1235,7 +1476,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOSE DO CEDRO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="234595.39">
           <td class="fw-bold">
             <a href="/sc/sao-jose-do-cedro/" class="text-decoration-none text-dark">SAO JOSE DO CEDRO</a>
           </td>
@@ -1250,7 +1491,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SCHROEDER" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="400000.00">
           <td class="fw-bold">
             <a href="/sc/schroeder/" class="text-decoration-none text-dark">SCHROEDER</a>
           </td>
@@ -1265,7 +1506,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SEARA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="387487.09">
           <td class="fw-bold">
             <a href="/sc/seara/" class="text-decoration-none text-dark">SEARA</a>
           </td>
@@ -1280,7 +1521,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SOMBRIO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="168574.59">
           <td class="fw-bold">
             <a href="/sc/sombrio/" class="text-decoration-none text-dark">SOMBRIO</a>
           </td>
@@ -1329,5 +1570,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

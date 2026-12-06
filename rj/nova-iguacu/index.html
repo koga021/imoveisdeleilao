@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em NOVA IGUACU - RJ com até 81,6% de Desconto (1.163 imóveis)</title>
   <meta name="description" content="Veja 1.163 imóveis da Caixa em NOVA IGUACU/RJ em 62 bairros. Preços a partir de R$ 19.256,34 e desconto médio de 39,0%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio de Janeiro (RJ)", "item": "https://imoveisparaleilao.com.br/rj/"}, {"@type": "ListItem", "position": 3, "name": "NOVA IGUACU", "item": "https://imoveisparaleilao.com.br/rj/nova-iguacu/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-81,6% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ipiranga/casa-1-quartos-area-34m-8444425045685/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442504568521.jpg" alt="Casa em IPIRANGA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-81,1% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ipiranga/casa-1-quartos-area-48m-8444416086765/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441608676521.jpg" alt="Casa em IPIRANGA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-80,5% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ipiranga/casa-1-quartos-area-35m-8444422893790/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442289379021.jpg" alt="Casa em IPIRANGA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-80,5% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ipiranga/casa-1-quartos-area-33m-8444423480899/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442348089921.jpg" alt="Casa em IPIRANGA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-80,2% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ipiranga/casa-1-quartos-area-33m-8444418899380/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441889938021.jpg" alt="Casa em IPIRANGA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RJ</span>
           <span class="badge bg-success fs-6 px-2 py-1">-79,2% OFF</span>
         </div>
+        
+        <a href="/rj/nova-iguacu/ipiranga/casa-1-quartos-area-28m-8444411890086/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441189008621.jpg" alt="Casa em IPIRANGA, NOVA IGUACU/RJ" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">NOVA IGUACU / RJ</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="CABUCU" data-sort-total="294" data-sort-desconto="76.36" data-sort-preco="19256.34">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/cabucu/" class="text-decoration-none text-dark">CABUCU</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="IPIRANGA" data-sort-total="209" data-sort-desconto="81.60" data-sort-preco="23373.72">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/ipiranga/" class="text-decoration-none text-dark">IPIRANGA</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PONTO CHIC" data-sort-total="74" data-sort-desconto="69.27" data-sort-preco="47633.26">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/ponto-chic/" class="text-decoration-none text-dark">PONTO CHIC</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CERAMICA" data-sort-total="71" data-sort-desconto="70.04" data-sort-preco="50482.88">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/ceramica/" class="text-decoration-none text-dark">CERAMICA</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LAGOINHA" data-sort-total="71" data-sort-desconto="73.05" data-sort-preco="40229.85">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/lagoinha/" class="text-decoration-none text-dark">LAGOINHA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MARAPICU" data-sort-total="64" data-sort-desconto="78.86" data-sort-preco="30183.92">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/marapicu/" class="text-decoration-none text-dark">MARAPICU</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PALMARES" data-sort-total="49" data-sort-desconto="72.83" data-sort-preco="35838.39">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/jardim-palmares/" class="text-decoration-none text-dark">JARDIM PALMARES</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PALHADA" data-sort-total="49" data-sort-desconto="68.88" data-sort-preco="47483.63">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/palhada/" class="text-decoration-none text-dark">PALHADA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPO ALEGRE" data-sort-total="46" data-sort-desconto="65.34" data-sort-preco="47851.72">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/campo-alegre/" class="text-decoration-none text-dark">CAMPO ALEGRE</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOVA ERA" data-sort-total="44" data-sort-desconto="66.05" data-sort-preco="61269.13">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/jardim-nova-era/" class="text-decoration-none text-dark">JARDIM NOVA ERA</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FIGUEIRAS" data-sort-total="23" data-sort-desconto="54.73" data-sort-preco="72432.59">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/figueiras/" class="text-decoration-none text-dark">FIGUEIRAS</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ALVORADA" data-sort-total="19" data-sort-desconto="43.68" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/jardim-alvorada/" class="text-decoration-none text-dark">JARDIM ALVORADA</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COMENDADOR SOARES" data-sort-total="18" data-sort-desconto="50.49" data-sort-preco="71080.90">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/comendador-soares/" class="text-decoration-none text-dark">COMENDADOR SOARES</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VALVERDE" data-sort-total="12" data-sort-desconto="63.22" data-sort-preco="43123.17">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/valverde/" class="text-decoration-none text-dark">VALVERDE</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="10" data-sort-desconto="51.16" data-sort-preco="90161.30">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA RITA" data-sort-total="9" data-sort-desconto="57.94" data-sort-preco="57211.72">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/santa-rita/" class="text-decoration-none text-dark">SANTA RITA</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM GUANDU" data-sort-total="8" data-sort-desconto="74.74" data-sort-preco="36635.55">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/jardim-guandu/" class="text-decoration-none text-dark">JARDIM GUANDU</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENGENHO PEQUENO" data-sort-total="7" data-sort-desconto="60.39" data-sort-preco="71300.83">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/engenho-pequeno/" class="text-decoration-none text-dark">ENGENHO PEQUENO</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ROSARIO" data-sort-total="6" data-sort-desconto="41.07" data-sort-preco="118331.58">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/parque-rosario/" class="text-decoration-none text-dark">PARQUE ROSARIO</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ADRIANOPOLIS" data-sort-total="5" data-sort-desconto="54.73" data-sort-preco="69228.62">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/adrianopolis/" class="text-decoration-none text-dark">ADRIANOPOLIS</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE ALVORADA" data-sort-total="5" data-sort-desconto="47.51" data-sort-preco="69290.78">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/parque-alvorada/" class="text-decoration-none text-dark">PARQUE ALVORADA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RODILANDIA" data-sort-total="5" data-sort-desconto="67.66" data-sort-preco="58229.77">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/rodilandia/" class="text-decoration-none text-dark">RODILANDIA</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE BOA VISTA" data-sort-total="4" data-sort-desconto="51.66" data-sort-preco="61403.02">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/parque-boa-vista/" class="text-decoration-none text-dark">PARQUE BOA VISTA</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TRES CORACOES" data-sort-total="4" data-sort-desconto="42.92" data-sort-preco="79915.69">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/tres-coracoes/" class="text-decoration-none text-dark">TRES CORACOES</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA RORAIMA" data-sort-total="4" data-sort-desconto="55.31" data-sort-preco="62679.45">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-roraima/" class="text-decoration-none text-dark">VILA RORAIMA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="1 DIST" data-sort-total="3" data-sort-desconto="42.23" data-sort-preco="104000.35">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/1-dist/" class="text-decoration-none text-dark">1 DIST</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="AUSTIN" data-sort-total="3" data-sort-desconto="40.75" data-sort-preco="94815.14">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/austin/" class="text-decoration-none text-dark">AUSTIN</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DA POSSE" data-sort-total="3" data-sort-desconto="41.46" data-sort-preco="88990.38">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/jardim-da-posse/" class="text-decoration-none text-dark">JARDIM DA POSSE</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RIACHAO" data-sort-total="3" data-sort-desconto="55.80" data-sort-preco="57466.04">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/riachao/" class="text-decoration-none text-dark">RIACHAO</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SANTA MARIA" data-sort-total="2" data-sort-desconto="51.91" data-sort-preco="76219.21">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/jardim-santa-maria/" class="text-decoration-none text-dark">JARDIM SANTA MARIA</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM TROPICAL" data-sort-total="2" data-sort-desconto="40.00" data-sort-preco="252973.70">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/jardim-tropical/" class="text-decoration-none text-dark">JARDIM TROPICAL</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MIGUEL COUTO" data-sort-total="2" data-sort-desconto="65.34" data-sort-preco="69323.82">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/miguel-couto/" class="text-decoration-none text-dark">MIGUEL COUTO</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE MARAPICU II" data-sort-total="2" data-sort-desconto="42.08" data-sort-preco="74146.96">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/parque-marapicu-ii/" class="text-decoration-none text-dark">PARQUE MARAPICU II</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRADOS VERDES" data-sort-total="2" data-sort-desconto="75.98" data-sort-preco="55494.06">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/prados-verdes/" class="text-decoration-none text-dark">PRADOS VERDES</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PRATA" data-sort-total="2" data-sort-desconto="43.68" data-sort-preco="107852.22">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/prata/" class="text-decoration-none text-dark">PRATA</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA DE CAVA" data-sort-total="2" data-sort-desconto="52.51" data-sort-preco="67365.84">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-de-cava/" class="text-decoration-none text-dark">VILA DE CAVA</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MARTINS" data-sort-total="2" data-sort-desconto="53.17" data-sort-preco="93667.19">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-martins/" class="text-decoration-none text-dark">VILA MARTINS</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="3 SUBDISTRITO" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="85477.60">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/3-subdistrito/" class="text-decoration-none text-dark">3 SUBDISTRITO</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BAIRRO IBERIA" data-sort-total="1" data-sort-desconto="42.75" data-sort-preco="112796.86">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/bairro-iberia/" class="text-decoration-none text-dark">BAIRRO IBERIA</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAIOABA" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="84163.30">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/caioaba/" class="text-decoration-none text-dark">CAIOABA</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE JARDIM PARQUE ESTORIL" data-sort-total="1" data-sort-desconto="49.23" data-sort-preco="86318.68">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/cidade-jardim-parque-estoril/" class="text-decoration-none text-dark">CIDADE JARDIM PARQUE ESTORIL</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CRUZEIRO DO SUL" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="154867.37">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/cruzeiro-do-sul/" class="text-decoration-none text-dark">CRUZEIRO DO SUL</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="DA LUZ" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="153076.13">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/da-luz/" class="text-decoration-none text-dark">DA LUZ</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ENGENHEIRO ROCHA FREIRE" data-sort-total="1" data-sort-desconto="42.92" data-sort-preco="86071.36">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/engenheiro-rocha-freire/" class="text-decoration-none text-dark">ENGENHEIRO ROCHA FREIRE</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FLORESTA" data-sort-total="1" data-sort-desconto="64.71" data-sort-preco="39575.52">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/floresta/" class="text-decoration-none text-dark">FLORESTA</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM IGUACU" data-sort-total="1" data-sort-desconto="60.57" data-sort-preco="51269.70">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/jardim-iguacu/" class="text-decoration-none text-dark">JARDIM IGUACU</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MOQUETA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="283000.00">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/moqueta/" class="text-decoration-none text-dark">MOQUETA</a>
           </td>
@@ -1090,7 +1327,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="N S APARECIDA" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="83135.75">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/n-s-aparecida/" class="text-decoration-none text-dark">N S APARECIDA</a>
           </td>
@@ -1104,7 +1341,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="OURO PRETO" data-sort-total="1" data-sort-desconto="43.87" data-sort-preco="92814.94">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/ouro-preto/" class="text-decoration-none text-dark">OURO PRETO</a>
           </td>
@@ -1118,7 +1355,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE SAUDADE" data-sort-total="1" data-sort-desconto="45.85" data-sort-preco="78417.45">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/parque-saudade/" class="text-decoration-none text-dark">PARQUE SAUDADE</a>
           </td>
@@ -1132,7 +1369,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RECREIO PACO DA MARAMBAIA" data-sort-total="1" data-sort-desconto="43.52" data-sort-preco="236088.22">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/recreio-paco-da-marambaia/" class="text-decoration-none text-dark">RECREIO PACO DA MARAMBAIA</a>
           </td>
@@ -1146,7 +1383,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO BENEDITO" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="112936.25">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/sao-benedito/" class="text-decoration-none text-dark">SAO BENEDITO</a>
           </td>
@@ -1160,7 +1397,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TINGUAZINHO" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="103783.56">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/tinguazinho/" class="text-decoration-none text-dark">TINGUAZINHO</a>
           </td>
@@ -1174,7 +1411,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VIGA" data-sort-total="1" data-sort-desconto="53.30" data-sort-preco="65693.29">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/viga/" class="text-decoration-none text-dark">VIGA</a>
           </td>
@@ -1188,7 +1425,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA AVELINA" data-sort-total="1" data-sort-desconto="42.23" data-sort-preco="92444.76">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-avelina/" class="text-decoration-none text-dark">VILA AVELINA</a>
           </td>
@@ -1202,7 +1439,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA CATIA" data-sort-total="1" data-sort-desconto="41.07" data-sort-preco="111967.60">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-catia/" class="text-decoration-none text-dark">VILA CATIA</a>
           </td>
@@ -1216,7 +1453,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA ELIANE" data-sort-total="1" data-sort-desconto="55.31" data-sort-preco="63920.76">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-eliane/" class="text-decoration-none text-dark">VILA ELIANE</a>
           </td>
@@ -1230,7 +1467,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA GUIMARAES" data-sort-total="1" data-sort-desconto="41.07" data-sort-preco="110199.68">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-guimaraes/" class="text-decoration-none text-dark">VILA GUIMARAES</a>
           </td>
@@ -1244,7 +1481,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA IRACEMA" data-sort-total="1" data-sort-desconto="61.60" data-sort-preco="60684.34">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-iracema/" class="text-decoration-none text-dark">VILA IRACEMA</a>
           </td>
@@ -1258,7 +1495,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA NOVA" data-sort-total="1" data-sort-desconto="54.80" data-sort-preco="91762.33">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-nova/" class="text-decoration-none text-dark">VILA NOVA</a>
           </td>
@@ -1272,7 +1509,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA SANTO ANTONIO" data-sort-total="1" data-sort-desconto="39.58" data-sort-preco="83391.04">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-santo-antonio/" class="text-decoration-none text-dark">VILA SANTO ANTONIO</a>
           </td>
@@ -1286,7 +1523,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA TRES CORACOES" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="98963.30">
           <td class="fw-bold">
             <a href="/rj/nova-iguacu/vila-tres-coracoes/" class="text-decoration-none text-dark">VILA TRES CORACOES</a>
           </td>
@@ -1334,5 +1571,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

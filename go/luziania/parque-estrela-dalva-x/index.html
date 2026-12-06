@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro PARQUE ESTRELA DALVA X, LUZIANIA/GO - Até 68,9% OFF</title>
   <meta name="description" content="Lista completa com 62 imóveis da Caixa no bairro PARQUE ESTRELA DALVA X em LUZIANIA/GO. Preços a partir de R$ 34.809,33 e descontos de até 68,9%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "LUZIANIA", "item": "https://imoveisparaleilao.com.br/go/luziania/"}, {"@type": "ListItem", "position": 4, "name": "PARQUE ESTRELA DALVA X", "item": "https://imoveisparaleilao.com.br/go/luziania/parque-estrela-dalva-x/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-68,9% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8555511195004/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551119500421.jpg" alt="Casa em PARQUE ESTRELA DALVA X, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-68,3% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-53m-8444401865186/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440186518621.jpg" alt="Casa em PARQUE ESTRELA DALVA X, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-61,9% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-60m-8444414701098/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441470109821.jpg" alt="Casa em PARQUE ESTRELA DALVA X, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-61,8% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-55m-8444400824133/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440082413321.jpg" alt="Casa em PARQUE ESTRELA DALVA X, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-59,1% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444415555460/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441555546021.jpg" alt="Casa em PARQUE ESTRELA DALVA X, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-58,6% OFF</span>
         </div>
+        
+        <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444400585520/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440058552021.jpg" alt="Casa em PARQUE ESTRELA DALVA X, LUZIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">LUZIANIA / GO</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em PARQUE ESTRELA DALVA X (62)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em PARQUE ESTRELA DALVA X
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">62</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (62)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (40)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (22)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="34809.33" data-desconto="68.93" data-tipo="Casa">
+        <tr data-preco="34809.33" data-desconto="68.93" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="68.93" data-sort-preco="34809.33" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8555511195004/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 370, N. 1, CS 01 QD 569 LT 18">RUA 370, N. 1, CS 01 QD 569 LT 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8555511195004/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551119500421.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8555511195004/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 370, N. 1, CS 01 QD 569 LT 18">RUA 370, N. 1, CS 01 QD 569 LT 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,9%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="36721.48" data-desconto="68.35" data-tipo="Casa">
+        <tr data-preco="36721.48" data-desconto="68.35" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="68.35" data-sort-preco="36721.48" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-53m-8444401865186/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 432, N. SN, CASA 01 - LT 17 - QD 594">RUA 432, N. SN, CASA 01 - LT 17 - QD 594</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-53m-8444401865186/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440186518621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-53m-8444401865186/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 53 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 432, N. SN, CASA 01 - LT 17 - QD 594">RUA 432, N. SN, CASA 01 - LT 17 - QD 594</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-68,3%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="43857.43" data-desconto="61.87" data-tipo="Casa">
+        <tr data-preco="43857.43" data-desconto="61.87" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="61.87" data-sort-preco="43857.43" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-60m-8444414701098/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 461, N. SN, CS 02 R 321 LT 02">QUADRA 461, N. SN, CS 02 R 321 LT 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-60m-8444414701098/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441470109821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-60m-8444414701098/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 461, N. SN, CS 02 R 321 LT 02">QUADRA 461, N. SN, CS 02 R 321 LT 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,9%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="46290.08" data-desconto="61.75" data-tipo="Casa">
+        <tr data-preco="46290.08" data-desconto="61.75" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="61.75" data-sort-preco="46290.08" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-55m-8444400824133/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 357, N. SN, CS 01 QD 522 LT 03">RUA 357, N. SN, CS 01 QD 522 LT 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-55m-8444400824133/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440082413321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-55m-8444400824133/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 357, N. SN, CS 01 QD 522 LT 03">RUA 357, N. SN, CS 01 QD 522 LT 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-61,8%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="48215.94" data-desconto="59.14" data-tipo="Casa">
+        <tr data-preco="48215.94" data-desconto="59.14" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="59.14" data-sort-preco="48215.94" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444415555460/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 541, N. SN, CS 04 LT 09 RUA 360">QUADRA 541, N. SN, CS 04 LT 09 RUA 360</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444415555460/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441555546021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444415555460/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 541, N. SN, CS 04 LT 09 RUA 360">QUADRA 541, N. SN, CS 04 LT 09 RUA 360</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-59,1%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="41415.21" data-desconto="58.59" data-tipo="Casa">
+        <tr data-preco="41415.21" data-desconto="58.59" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="58.59" data-sort-preco="41415.21" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444400585520/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 293, N. SN, CS 02, LT 12, QD 482">RUA 293, N. SN, CS 02, LT 12, QD 482</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444400585520/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440058552021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444400585520/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 293, N. SN, CS 02, LT 12, QD 482">RUA 293, N. SN, CS 02, LT 12, QD 482</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55532.09" data-desconto="58.56" data-tipo="Apartamento">
+        <tr data-preco="55532.09" data-desconto="58.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="58.56" data-sort-preco="55532.09" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444431318027/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 356, N. SN, Apto 03, LT 18 QD 525">RUA 356, N. SN, Apto 03, LT 18 QD 525</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444431318027/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443131802721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444431318027/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 356, N. SN, Apto 03, LT 18 QD 525">RUA 356, N. SN, Apto 03, LT 18 QD 525</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="55946.50" data-desconto="58.56" data-tipo="Casa">
+        <tr data-preco="55946.50" data-desconto="58.56" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="58.56" data-sort-preco="55946.50" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-55m-8444400190886/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 262, N. SN, LT 07 QD 520 CS 02">RUA 262, N. SN, LT 07 QD 520 CS 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-55m-8444400190886/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440019088621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-55m-8444400190886/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 262, N. SN, LT 07 QD 520 CS 02">RUA 262, N. SN, LT 07 QD 520 CS 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,6%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="47821.88" data-desconto="58.42" data-tipo="Casa">
+        <tr data-preco="47821.88" data-desconto="58.42" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="58.42" data-sort-preco="47821.88" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-62m-8444401433855/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 543, N. SN, CS B LT 03 VAGA 02">QUADRA 543, N. SN, CS B LT 03 VAGA 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-62m-8444401433855/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440143385521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-62m-8444401433855/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 543, N. SN, CS B LT 03 VAGA 02">QUADRA 543, N. SN, CS B LT 03 VAGA 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-58,4%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="74908.31" data-desconto="57.56" data-tipo="Apartamento">
+        <tr data-preco="74908.31" data-desconto="57.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="57.56" data-sort-preco="74908.31" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444429222476/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 269, N. SN, Apto 102, LT 09, QD 524">RUA 269, N. SN, Apto 102, LT 09, QD 524</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444429222476/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442922247621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444429222476/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 269, N. SN, Apto 102, LT 09, QD 524">RUA 269, N. SN, Apto 102, LT 09, QD 524</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-57,6%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="50279.66" data-desconto="56.28" data-tipo="Casa">
+        <tr data-preco="50279.66" data-desconto="56.28" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="56.28" data-sort-preco="50279.66" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8555519304368/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 490, N. SN, CASA 02, LT 17, RUA 297">QUADRA 490, N. SN, CASA 02, LT 17, RUA 297</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8555519304368/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551930436821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8555519304368/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 490, N. SN, CASA 02, LT 17, RUA 297">QUADRA 490, N. SN, CASA 02, LT 17, RUA 297</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-56,3%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="58792.18" data-desconto="55.80" data-tipo="Apartamento">
+        <tr data-preco="58792.18" data-desconto="55.80" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="55.80" data-sort-preco="58792.18" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444430678992/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 544, N. SN, Apto 102, PAV 01 LT 02 RUA 359">QUADRA 544, N. SN, Apto 102, PAV 01 LT 02 RUA 359</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444430678992/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443067899221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444430678992/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 544, N. SN, Apto 102, PAV 01 LT 02 RUA 359">QUADRA 544, N. SN, Apto 102, PAV 01 LT 02 RUA 359</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-55,8%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71074.48" data-desconto="54.73" data-tipo="Apartamento">
+        <tr data-preco="71074.48" data-desconto="54.73" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="54.73" data-sort-preco="71074.48" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429098325/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 545, N. S/N, Apto 03, LT 02 QD 545 TERREO VG3">QUADRA QUADRA 545, N. S/N, Apto 03, LT 02 QD 545 TERREO VG3</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429098325/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442909832521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429098325/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 545, N. S/N, Apto 03, LT 02 QD 545 TERREO VG3">QUADRA QUADRA 545, N. S/N, Apto 03, LT 02 QD 545 TERREO VG3</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,7%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72432.59" data-desconto="54.73" data-tipo="Apartamento">
+        <tr data-preco="72432.59" data-desconto="54.73" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="54.73" data-sort-preco="72432.59" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444429466251/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 269, N. SN, Apto 02, LT 11 QD 524">RUA 269, N. SN, Apto 02, LT 11 QD 524</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444429466251/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442946625121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444429466251/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 269, N. SN, Apto 02, LT 11 QD 524">RUA 269, N. SN, Apto 02, LT 11 QD 524</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-54,7%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70290.49" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="70290.49" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="70290.49" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444429594551/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 269, N. SN, Apto 101, LT 15, QD 524">RUA 269, N. SN, Apto 101, LT 15, QD 524</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444429594551/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442959455121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444429594551/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 269, N. SN, Apto 101, LT 15, QD 524">RUA 269, N. SN, Apto 101, LT 15, QD 524</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72570.18" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="72570.18" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="72570.18" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-59m-8444428176233/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 523, N. SN, Apto 102, LT 14 RUA 268 PAV T">QUADRA 523, N. SN, Apto 102, LT 14 RUA 268 PAV T</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-59m-8444428176233/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442817623321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-59m-8444428176233/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 523, N. SN, Apto 102, LT 14 RUA 268 PAV T">QUADRA 523, N. SN, Apto 102, LT 14 RUA 268 PAV T</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73140.11" data-desconto="52.51" data-tipo="Apartamento">
+        <tr data-preco="73140.11" data-desconto="52.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="52.51" data-sort-preco="73140.11" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429845015/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 269, N. SN, Apto 01, LT17 QD524">RUA 269, N. SN, Apto 01, LT17 QD524</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429845015/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442984501521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429845015/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 269, N. SN, Apto 01, LT17 QD524">RUA 269, N. SN, Apto 01, LT17 QD524</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-52,5%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="80708.57" data-desconto="50.49" data-tipo="Apartamento">
+        <tr data-preco="80708.57" data-desconto="50.49" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="50.49" data-sort-preco="80708.57" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444428779477/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 521, N. SN, Apto 101, PAV01 LT03 RUA 128">QUADRA 521, N. SN, Apto 101, PAV01 LT03 RUA 128</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444428779477/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442877947721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444428779477/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 521, N. SN, Apto 101, PAV01 LT03 RUA 128">QUADRA 521, N. SN, Apto 101, PAV01 LT03 RUA 128</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,5%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64897.94" data-desconto="50.27" data-tipo="Casa">
+        <tr data-preco="64897.94" data-desconto="50.27" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="50.27" data-sort-preco="64897.94" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-62m-8444403360022/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 120, N. S/N, CS 01, LT 15, QD 544">RUA 120, N. S/N, CS 01, LT 15, QD 544</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-62m-8444403360022/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440336002221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-62m-8444403360022/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 62 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 120, N. S/N, CS 01, LT 15, QD 544">RUA 120, N. S/N, CS 01, LT 15, QD 544</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-50,3%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="60663.50" data-desconto="49.45" data-tipo="Apartamento">
+        <tr data-preco="60663.50" data-desconto="49.45" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="49.45" data-sort-preco="60663.50" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444429157143/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 269, N. SN, Apto 103, LT 07, QD 524">RUA 269, N. SN, Apto 103, LT 07, QD 524</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444429157143/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442915714321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444429157143/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 269, N. SN, Apto 103, LT 07, QD 524">RUA 269, N. SN, Apto 103, LT 07, QD 524</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="62180.10" data-desconto="49.45" data-tipo="Casa">
+        <tr data-preco="62180.10" data-desconto="49.45" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="49.45" data-sort-preco="62180.10" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-52m-8555517453196/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 473 LOTE 19 RUA 335, N. SN, CS 03">QUADRA 473 LOTE 19 RUA 335, N. SN, CS 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-52m-8555517453196/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F855551745319621.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-52m-8555517453196/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 473 LOTE 19 RUA 335, N. SN, CS 03">QUADRA 473 LOTE 19 RUA 335, N. SN, CS 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-49,5%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="64911.76" data-desconto="48.89" data-tipo="Casa">
+        <tr data-preco="64911.76" data-desconto="48.89" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.89" data-sort-preco="64911.76" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-61m-8444403879788/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 197, N. SN, CS 01, LT 17, QD 416">RUA 197, N. SN, CS 01, LT 17, QD 416</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-61m-8444403879788/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440387978821.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-61m-8444403879788/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 197, N. SN, CS 01, LT 17, QD 416">RUA 197, N. SN, CS 01, LT 17, QD 416</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,9%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="76944.47" data-desconto="48.78" data-tipo="Casa">
+        <tr data-preco="76944.47" data-desconto="48.78" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.78" data-sort-preco="76944.47" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-70m-8444401640311/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 120, N. SN, CASA 01, LT 02 QD 520">RUA 120, N. SN, CASA 01, LT 02 QD 520</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-70m-8444401640311/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440164031121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-70m-8444401640311/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 70 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 120, N. SN, CASA 01, LT 02 QD 520">RUA 120, N. SN, CASA 01, LT 02 QD 520</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,8%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95044.02" data-desconto="48.63" data-tipo="Apartamento">
+        <tr data-preco="95044.02" data-desconto="48.63" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.63" data-sort-preco="95044.02" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-55m-8444431805033/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 453, N. SN, Apto 103, LT 05 PAV 01 VG 103">QUADRA 453, N. SN, Apto 103, LT 05 PAV 01 VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-55m-8444431805033/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443180503321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-55m-8444431805033/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 55 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 453, N. SN, Apto 103, LT 05 PAV 01 VG 103">QUADRA 453, N. SN, Apto 103, LT 05 PAV 01 VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,6%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="72357.86" data-desconto="48.32" data-tipo="Apartamento">
+        <tr data-preco="72357.86" data-desconto="48.32" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.32" data-sort-preco="72357.86" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444428498451/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 521 LOTE 07 RUA 128, N. SN, Apto 101,">QUADRA 521 LOTE 07 RUA 128, N. SN, Apto 101,</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444428498451/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442849845121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444428498451/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 521 LOTE 07 RUA 128, N. SN, Apto 101,">QUADRA 521 LOTE 07 RUA 128, N. SN, Apto 101,</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="57957.25" data-desconto="48.26" data-tipo="Apartamento">
+        <tr data-preco="57957.25" data-desconto="48.26" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="48.26" data-sort-preco="57957.25" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444432192051/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 546 (RUA 310), N. SN, Apto 102, VG 102 LT 16 RUA 310">QUADRA 546 (RUA 310), N. SN, Apto 102, VG 102 LT 16 RUA 310</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444432192051/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443219205121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444432192051/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 546 (RUA 310), N. SN, Apto 102, VG 102 LT 16 RUA 310">QUADRA 546 (RUA 310), N. SN, Apto 102, VG 102 LT 16 RUA 310</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,3%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="44416.51" data-desconto="48.06" data-tipo="Casa">
+        <tr data-preco="44416.51" data-desconto="48.06" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="48.06" data-sort-preco="44416.51" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8444409867862/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 563, N. .SN, CS 01 VG 01 LT 14 RUA 416">QUADRA 563, N. .SN, CS 01 VG 01 LT 14 RUA 416</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8444409867862/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440986786221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8444409867862/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 563, N. .SN, CS 01 VG 01 LT 14 RUA 416">QUADRA 563, N. .SN, CS 01 VG 01 LT 14 RUA 416</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-48,1%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71390.50" data-desconto="47.51" data-tipo="Apartamento">
+        <tr data-preco="71390.50" data-desconto="47.51" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.51" data-sort-preco="71390.50" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444432947672/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 525, N. SN, Apto 103, LT 20, R 356, VG 103">QUADRA QUADRA 525, N. SN, Apto 103, LT 20, R 356, VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444432947672/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443294767221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444432947672/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 525, N. SN, Apto 103, LT 20, R 356, VG 103">QUADRA QUADRA 525, N. SN, Apto 103, LT 20, R 356, VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71915.43" data-desconto="47.51" data-tipo="Casa">
+        <tr data-preco="71915.43" data-desconto="47.51" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="47.51" data-sort-preco="71915.43" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8444403782571/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 359, N. SN, QD 545, LT 09">RUA 359, N. SN, QD 545, LT 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8444403782571/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440378257121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-56m-8444403782571/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 359, N. SN, QD 545, LT 09">RUA 359, N. SN, QD 545, LT 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,5%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="70193.42" data-desconto="46.42" data-tipo="Apartamento">
+        <tr data-preco="70193.42" data-desconto="46.42" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.42" data-sort-preco="70193.42" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-6m-8444433344351/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 6 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QD 539 LT 15, N. SN, Apto 103, RUA 268">QD 539 LT 15, N. SN, Apto 103, RUA 268</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-6m-8444433344351/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443334435121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-6m-8444433344351/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 6 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QD 539 LT 15, N. SN, Apto 103, RUA 268">QD 539 LT 15, N. SN, Apto 103, RUA 268</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,4%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86013.70" data-desconto="46.25" data-tipo="Apartamento">
+        <tr data-preco="86013.70" data-desconto="46.25" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="46.25" data-sort-preco="86013.70" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429552875/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 524, N. SN, Apto 01, RUA 269">QUADRA 524, N. SN, Apto 01, RUA 269</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429552875/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442955287521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429552875/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 524, N. SN, Apto 01, RUA 269">QUADRA 524, N. SN, Apto 01, RUA 269</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-46,2%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68071.43" data-desconto="45.55" data-tipo="Apartamento">
+        <tr data-preco="68071.43" data-desconto="45.55" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.55" data-sort-preco="68071.43" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-52m-8444433964503/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 275, N. S/N, Apto 301, LT 07A QD 431">RUA 275, N. S/N, Apto 301, LT 07A QD 431</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-52m-8444433964503/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443396450321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-52m-8444433964503/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 275, N. S/N, Apto 301, LT 07A QD 431">RUA 275, N. S/N, Apto 301, LT 07A QD 431</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78992.99" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="78992.99" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="78992.99" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444433563614/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 542, N. SN, Apto 103, LT 18 PAV 01 VG 103">QUADRA 542, N. SN, Apto 103, LT 18 PAV 01 VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444433563614/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443356361421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444433563614/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 542, N. SN, Apto 103, LT 18 PAV 01 VG 103">QUADRA 542, N. SN, Apto 103, LT 18 PAV 01 VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82261.67" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="82261.67" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="82261.67" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444430092793/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 524 (RUA 269), N. SN, Apto 103, LT 17 VG 103">QUADRA 524 (RUA 269), N. SN, Apto 103, LT 17 VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444430092793/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443009279321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444430092793/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 524 (RUA 269), N. SN, Apto 103, LT 17 VG 103">QUADRA 524 (RUA 269), N. SN, Apto 103, LT 17 VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82806.45" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="82806.45" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="82806.45" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-67m-8444434773337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 67 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 545 (FRENTE COM A RUA 112), N. SN, Apto 01, LT 08 VG 01">QUADRA 545 (FRENTE COM A RUA 112), N. SN, Apto 01, LT 08 VG 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-67m-8444434773337/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443477333721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-67m-8444434773337/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 67 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 545 (FRENTE COM A RUA 112), N. SN, Apto 01, LT 08 VG 01">QUADRA 545 (FRENTE COM A RUA 112), N. SN, Apto 01, LT 08 VG 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84440.79" data-desconto="45.53" data-tipo="Apartamento">
+        <tr data-preco="84440.79" data-desconto="45.53" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="45.53" data-sort-preco="84440.79" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434506754/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 330, N. SN, Apto 1, QD 438, LT 05">RUA 330, N. SN, Apto 1, QD 438, LT 05</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434506754/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443450675421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434506754/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 330, N. SN, Apto 1, QD 438, LT 05">RUA 330, N. SN, Apto 1, QD 438, LT 05</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,5%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="71540.22" data-desconto="44.97" data-tipo="Casa">
+        <tr data-preco="71540.22" data-desconto="44.97" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.97" data-sort-preco="71540.22" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-58m-8444431200395/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 489, N. SN, CS 01, RUA 347">QUADRA 489, N. SN, CS 01, RUA 347</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-58m-8444431200395/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443120039521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-58m-8444431200395/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 489, N. SN, CS 01, RUA 347">QUADRA 489, N. SN, CS 01, RUA 347</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-45,0%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86070.28" data-desconto="44.83" data-tipo="Apartamento">
+        <tr data-preco="86070.28" data-desconto="44.83" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.83" data-sort-preco="86070.28" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444429306203/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 269, N. SN, Apto 101, LT 09, QD 524">RUA 269, N. SN, Apto 101, LT 09, QD 524</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444429306203/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442930620321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444429306203/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 269, N. SN, Apto 101, LT 09, QD 524">RUA 269, N. SN, Apto 101, LT 09, QD 524</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="89932.41" data-desconto="44.83" data-tipo="Apartamento">
+        <tr data-preco="89932.41" data-desconto="44.83" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.83" data-sort-preco="89932.41" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444428753036/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 521, N. SN, Apto 102, LT 03 RUA 128">QUADRA 521, N. SN, Apto 102, LT 03 RUA 128</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444428753036/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442875303621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444428753036/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 521, N. SN, Apto 102, LT 03 RUA 128">QUADRA 521, N. SN, Apto 102, LT 03 RUA 128</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,8%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82135.96" data-desconto="44.13" data-tipo="Apartamento">
+        <tr data-preco="82135.96" data-desconto="44.13" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="44.13" data-sort-preco="82135.96" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444435205987/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QD 427, N. SN, Apto 102, LT 08 RUA 162">QD 427, N. SN, Apto 102, LT 08 RUA 162</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444435205987/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443520598721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-60m-8444435205987/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QD 427, N. SN, Apto 102, LT 08 RUA 162">QD 427, N. SN, Apto 102, LT 08 RUA 162</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="83253.45" data-desconto="44.13" data-tipo="Casa">
+        <tr data-preco="83253.45" data-desconto="44.13" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.13" data-sort-preco="83253.45" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-84m-8444426372507/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 84 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 556, N. SN, CASA 01, LOTE 03 RUA 310">QUADRA 556, N. SN, CASA 01, LOTE 03 RUA 310</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-84m-8444426372507/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442637250721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-84m-8444426372507/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 84 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 556, N. SN, CASA 01, LOTE 03 RUA 310">QUADRA 556, N. SN, CASA 01, LOTE 03 RUA 310</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,1%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="104202.36" data-desconto="43.68" data-tipo="Casa">
+        <tr data-preco="104202.36" data-desconto="43.68" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="43.68" data-sort-preco="104202.36" data-sort-financiamento="1">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-87m-8444422342867/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 87 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 517, N. SN, CS 02 LT 17 RUA 353">QUADRA 517, N. SN, CS 02 LT 17 RUA 353</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-87m-8444422342867/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442234286721.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-87m-8444422342867/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 87 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 517, N. SN, CS 02 LT 17 RUA 353">QUADRA 517, N. SN, CS 02 LT 17 RUA 353</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -1232,11 +1898,21 @@
           </td>
         </tr>
         
-        <tr data-preco="61999.73" data-desconto="42.86" data-tipo="Casa">
+        <tr data-preco="61999.73" data-desconto="42.86" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.86" data-sort-preco="61999.73" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444430370025/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 541, N. SN, CASA 05 LT 09 RUA 360">QUADRA 541, N. SN, CASA 05 LT 09 RUA 360</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444430370025/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443037002521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444430370025/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 541, N. SN, CASA 05 LT 09 RUA 360">QUADRA 541, N. SN, CASA 05 LT 09 RUA 360</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -1251,11 +1927,21 @@
           </td>
         </tr>
         
-        <tr data-preco="68042.77" data-desconto="42.68" data-tipo="Apartamento">
+        <tr data-preco="68042.77" data-desconto="42.68" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.68" data-sort-preco="68042.77" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444438407408/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 527 RUA 307, N. SN, Apto 01, LT 15">QUADRA 527 RUA 307, N. SN, Apto 01, LT 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444438407408/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443840740821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444438407408/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 527 RUA 307, N. SN, Apto 01, LT 15">QUADRA 527 RUA 307, N. SN, Apto 01, LT 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,7%</span></td>
           <td class="text-end">
@@ -1270,11 +1956,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95333.65" data-desconto="42.23" data-tipo="Casa">
+        <tr data-preco="95333.65" data-desconto="42.23" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.23" data-sort-preco="95333.65" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-60m-8444401646492/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 571, N. LT 08, CS 01 VG 01">QUADRA 571, N. LT 08, CS 01 VG 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-60m-8444401646492/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440164649221.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-60m-8444401646492/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 60 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 571, N. LT 08, CS 01 VG 01">QUADRA 571, N. LT 08, CS 01 VG 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -1289,11 +1985,21 @@
           </td>
         </tr>
         
-        <tr data-preco="52102.60" data-desconto="42.11" data-tipo="Apartamento">
+        <tr data-preco="52102.60" data-desconto="42.11" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.11" data-sort-preco="52102.60" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444432859919/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 590, N. SN, Apto 03, LT 16 RUA 434 VG 03">QUADRA 590, N. SN, Apto 03, LT 16 RUA 434 VG 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444432859919/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443285991921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444432859919/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 590, N. SN, Apto 03, LT 16 RUA 434 VG 03">QUADRA 590, N. SN, Apto 03, LT 16 RUA 434 VG 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1308,11 +2014,21 @@
           </td>
         </tr>
         
-        <tr data-preco="73567.68" data-desconto="42.08" data-tipo="Casa">
+        <tr data-preco="73567.68" data-desconto="42.08" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="42.08" data-sort-preco="73567.68" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-57m-8444400916003/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 327, N. SN, CS 02 LT 14 QD 446">RUA 327, N. SN, CS 02 LT 14 QD 446</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-57m-8444400916003/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844440091600321.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-57m-8444400916003/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 327, N. SN, CS 02 LT 14 QD 446">RUA 327, N. SN, CS 02 LT 14 QD 446</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1327,11 +2043,21 @@
           </td>
         </tr>
         
-        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="78201.87" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="78201.87" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429474467/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QD 437, N. SN, Apto 102, LT 4, RUA 330">QD 437, N. SN, Apto 102, LT 4, RUA 330</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429474467/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442947446721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444429474467/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QD 437, N. SN, Apto 102, LT 4, RUA 330">QD 437, N. SN, Apto 102, LT 4, RUA 330</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -1346,11 +2072,21 @@
           </td>
         </tr>
         
-        <tr data-preco="82550.28" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="82550.28" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="82550.28" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436392110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 334, N. SN, Apto 103, PAV 1 LT 18 QD 438">RUA 334, N. SN, Apto 103, PAV 1 LT 18 QD 438</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436392110/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443639211021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436392110/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 334, N. SN, Apto 103, PAV 1 LT 18 QD 438">RUA 334, N. SN, Apto 103, PAV 1 LT 18 QD 438</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1365,11 +2101,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86472.89" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="86472.89" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="86472.89" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-58m-8444426247214/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 128, N. SN, Apto 102, PAV 2 QD 521 LT 15">RUA 128, N. SN, Apto 102, PAV 2 QD 521 LT 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-58m-8444426247214/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844442624721421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-58m-8444426247214/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 58 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 128, N. SN, Apto 102, PAV 2 QD 521 LT 15">RUA 128, N. SN, Apto 102, PAV 2 QD 521 LT 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1384,11 +2130,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="86648.52" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444432064266/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 269, N. SN, Apto 03, QUADRA 542 LT 20">RUA 269, N. SN, Apto 03, QUADRA 542 LT 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444432064266/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443206426621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444432064266/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 269, N. SN, Apto 03, QUADRA 542 LT 20">RUA 269, N. SN, Apto 03, QUADRA 542 LT 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1403,11 +2159,21 @@
           </td>
         </tr>
         
-        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="88990.38" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="88990.38" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444430823283/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 545, N. SN, Apto 02, TERREO">QUADRA 545, N. SN, Apto 02, TERREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444430823283/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443082328321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444430823283/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 545, N. SN, Apto 02, TERREO">QUADRA 545, N. SN, Apto 02, TERREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1422,11 +2188,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90161.30" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90161.30" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90161.30" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-64m-8444430609630/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 64 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA QUADRA 438, N. SN, Apto 103, 1º PV LT19 RUA 330 VG 103">QUADRA QUADRA 438, N. SN, Apto 103, 1º PV LT19 RUA 330 VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-64m-8444430609630/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443060963021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-64m-8444430609630/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 64 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA QUADRA 438, N. SN, Apto 103, 1º PV LT19 RUA 330 VG 103">QUADRA QUADRA 438, N. SN, Apto 103, 1º PV LT19 RUA 330 VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -1441,11 +2217,21 @@
           </td>
         </tr>
         
-        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="93037.35" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="93037.35" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-59m-8444434843610/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 459, N. SN, Apto 102, LT05 PAV 01">QUADRA 459, N. SN, Apto 102, LT05 PAV 01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-59m-8444434843610/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443484361021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-59m-8444434843610/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 59 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 459, N. SN, Apto 102, LT05 PAV 01">QUADRA 459, N. SN, Apto 102, LT05 PAV 01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1460,11 +2246,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434593797/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA 356, N. SN, Apto 103, BOX 103 LT 07 QD 526">RUA 356, N. SN, Apto 103, BOX 103 LT 07 QD 526</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434593797/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443459379721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434593797/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA 356, N. SN, Apto 103, BOX 103 LT 07 QD 526">RUA 356, N. SN, Apto 103, BOX 103 LT 07 QD 526</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1479,11 +2275,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95704.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="95704.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="95704.03" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436175240/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 438, N. SN, Apto AP 10, LT 16 QD 438">QUADRA 438, N. SN, Apto AP 10, LT 16 QD 438</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436175240/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443617524021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436175240/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 438, N. SN, Apto AP 10, LT 16 QD 438">QUADRA 438, N. SN, Apto AP 10, LT 16 QD 438</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1498,11 +2304,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95704.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="95704.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="95704.03" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436195675/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 438 RUA 334, N. SN, Apto 103, PAV 01 LT 14 VG 103">QUADRA 438 RUA 334, N. SN, Apto 103, PAV 01 LT 14 VG 103</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436195675/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443619567521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444436195675/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 438 RUA 334, N. SN, Apto 103, PAV 01 LT 14 VG 103">QUADRA 438 RUA 334, N. SN, Apto 103, PAV 01 LT 14 VG 103</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1517,11 +2333,21 @@
           </td>
         </tr>
         
-        <tr data-preco="95704.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="95704.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="95704.03" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444437421350/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 527, N. SN, Apto AP 10, QD 527 LT 11">QUADRA 527, N. SN, Apto AP 10, QD 527 LT 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444437421350/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443742135021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444437421350/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 527, N. SN, Apto AP 10, QD 527 LT 11">QUADRA 527, N. SN, Apto AP 10, QD 527 LT 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1536,11 +2362,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103704.06" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444435919254/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 438, N. LT 16, Apto 102, VG 102">QUADRA 438, N. LT 16, Apto 102, VG 102</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444435919254/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443591925421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-61m-8444435919254/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 61 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 438, N. LT 16, Apto 102, VG 102">QUADRA 438, N. LT 16, Apto 102, VG 102</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -1555,11 +2391,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111816.50" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434314090/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 527, N. SN, Apto 103, VG 03 TERREO RUA 307">QUADRA 527, N. SN, Apto 103, VG 03 TERREO RUA 307</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434314090/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443431409021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-57m-8444434314090/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 57 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 527, N. SN, Apto 103, VG 03 TERREO RUA 307">QUADRA 527, N. SN, Apto 103, VG 03 TERREO RUA 307</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -1574,11 +2420,21 @@
           </td>
         </tr>
         
-        <tr data-preco="122717.44" data-desconto="17.09" data-tipo="Apartamento">
+        <tr data-preco="122717.44" data-desconto="17.09" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="17.09" data-sort-preco="122717.44" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444433703394/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 544, N. SN, Apto 01, LT 04 RUA 359">QUADRA 544, N. SN, Apto 01, LT 04 RUA 359</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444433703394/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443370339421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/apartamento-2-quartos-area-56m-8444433703394/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 56 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 544, N. SN, Apto 01, LT 04 RUA 359">QUADRA 544, N. SN, Apto 01, LT 04 RUA 359</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-17,1%</span></td>
           <td class="text-end">
@@ -1593,11 +2449,21 @@
           </td>
         </tr>
         
-        <tr data-preco="125000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="125000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="125000.00" data-sort-financiamento="0">
           <td>
-            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444416589805/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="QUADRA 541, N. SN, LT 09 RUA 360 CS 02">QUADRA 541, N. SN, LT 09 RUA 360 CS 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444416589805/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844441658980521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/go/luziania/parque-estrela-dalva-x/casa-2-quartos-area-54m-8444416589805/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 54 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="QUADRA 541, N. SN, LT 09 RUA 360 CS 02">QUADRA 541, N. SN, LT 09 RUA 360 CS 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1629,18 +2495,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1665,5 +2558,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

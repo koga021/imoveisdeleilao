@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em CAMPINAS - SP com até 42,6% de Desconto (71 imóveis)</title>
   <meta name="description" content="Veja 71 imóveis da Caixa em CAMPINAS/SP em 36 bairros. Preços a partir de R$ 104.992,75 e desconto médio de 13,5%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "CAMPINAS", "item": "https://imoveisparaleilao.com.br/sp/campinas/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Sala • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,6% OFF</span>
         </div>
+        
+        <a href="/sp/campinas/loteamento-center-santa-genebra/sala-area-53m-1444404476727/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440447672721.jpg" alt="Sala em LOTEAMENTO CENTER SANTA GENEBRA, CAMPINAS/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPINAS / SP</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,5% OFF</span>
         </div>
+        
+        <a href="/sp/campinas/cidade-satelite-iris/terreno-area-1001m-1444407733364/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440773336421.jpg" alt="Terreno em CIDADE SATELITE IRIS, CAMPINAS/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPINAS / SP</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-40,0% OFF</span>
         </div>
+        
+        <a href="/sp/campinas/jardim-rossin/apartamento-1-quartos-area-39m-8787713511145/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771351114521.jpg" alt="Apartamento em JARDIM ROSSIN, CAMPINAS/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPINAS / SP</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-39,6% OFF</span>
         </div>
+        
+        <a href="/sp/campinas/jardim-novo-maracana/apartamento-2-quartos-area-47m-8555539951628/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553995162821.jpg" alt="Apartamento em JARDIM NOVO MARACANA, CAMPINAS/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPINAS / SP</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-39,6% OFF</span>
         </div>
+        
+        <a href="/sp/campinas/jardim-nova-abolicao/apartamento-2-quartos-area-41m-8787714742922/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771474292221.jpg" alt="Apartamento em JARDIM NOVA ABOLICAO, CAMPINAS/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPINAS / SP</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-39,6% OFF</span>
         </div>
+        
+        <a href="/sp/campinas/jardim-rossin/apartamento-2-quartos-area-39m-8787714719440/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771471944021.jpg" alt="Apartamento em JARDIM ROSSIN, CAMPINAS/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CAMPINAS / SP</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="JARDIM ROSSIN" data-sort-total="11" data-sort-desconto="40.00" data-sort-preco="114838.57">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-rossin/" class="text-decoration-none text-dark">JARDIM ROSSIN</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL COSMOS" data-sort-total="4" data-sort-desconto="0.00" data-sort-preco="245000.00">
           <td class="fw-bold">
             <a href="/sp/campinas/residencial-cosmos/" class="text-decoration-none text-dark">RESIDENCIAL COSMOS</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA PALACIOS" data-sort-total="4" data-sort-desconto="38.77" data-sort-preco="191039.00">
           <td class="fw-bold">
             <a href="/sp/campinas/vila-palacios/" class="text-decoration-none text-dark">VILA PALACIOS</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DO LAGO CONTINUACAO" data-sort-total="3" data-sort-desconto="39.56" data-sort-preco="131157.73">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-do-lago-continuacao/" class="text-decoration-none text-dark">JARDIM DO LAGO CONTINUACAO</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOVO MARACANA" data-sort-total="3" data-sort-desconto="39.56" data-sort-preco="111830.21">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-novo-maracana/" class="text-decoration-none text-dark">JARDIM NOVO MARACANA</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL FAZENDA LAGOA" data-sort-total="3" data-sort-desconto="0.00" data-sort-preco="206000.00">
           <td class="fw-bold">
             <a href="/sp/campinas/residencial-fazenda-lagoa/" class="text-decoration-none text-dark">RESIDENCIAL FAZENDA LAGOA</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL NOVO TEMPO" data-sort-total="3" data-sort-desconto="36.27" data-sort-preco="153592.75">
           <td class="fw-bold">
             <a href="/sp/campinas/residencial-novo-tempo/" class="text-decoration-none text-dark">RESIDENCIAL NOVO TEMPO</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL PARQUE DA FAZENDA" data-sort-total="3" data-sort-desconto="0.00" data-sort-preco="240637.02">
           <td class="fw-bold">
             <a href="/sp/campinas/residencial-parque-da-fazenda/" class="text-decoration-none text-dark">RESIDENCIAL PARQUE DA FAZENDA</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CAMPINAS" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="155000.00">
           <td class="fw-bold">
             <a href="/sp/campinas/campinas/" class="text-decoration-none text-dark">CAMPINAS</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE SATELITE IRIS" data-sort-total="2" data-sort-desconto="40.47" data-sort-preco="104992.75">
           <td class="fw-bold">
             <a href="/sp/campinas/cidade-satelite-iris/" class="text-decoration-none text-dark">CIDADE SATELITE IRIS</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DO LAGO" data-sort-total="2" data-sort-desconto="19.85" data-sort-preco="166727.27">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-do-lago/" class="text-decoration-none text-dark">JARDIM DO LAGO</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOVA ABOLICAO" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="113327.53">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-nova-abolicao/" class="text-decoration-none text-dark">JARDIM NOVA ABOLICAO</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOVA EUROPA" data-sort-total="2" data-sort-desconto="36.27" data-sort-preco="232876.90">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-nova-europa/" class="text-decoration-none text-dark">JARDIM NOVA EUROPA</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAO GABRIEL" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="302652.96">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-sao-gabriel/" class="text-decoration-none text-dark">JARDIM SAO GABRIEL</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS CONSTELACOES" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="123248.16">
           <td class="fw-bold">
             <a href="/sp/campinas/parque-das-constelacoes/" class="text-decoration-none text-dark">PARQUE DAS CONSTELACOES</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL MORADAS DO VALLE" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="191000.00">
           <td class="fw-bold">
             <a href="/sp/campinas/residencial-moradas-do-valle/" class="text-decoration-none text-dark">RESIDENCIAL MORADAS DO VALLE</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA SATURNIA" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="294789.50">
           <td class="fw-bold">
             <a href="/sp/campinas/vila-saturnia/" class="text-decoration-none text-dark">VILA SATURNIA</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CENTRO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="277883.69">
           <td class="fw-bold">
             <a href="/sp/campinas/centro/" class="text-decoration-none text-dark">CENTRO</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARA DA BARRA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="1235000.00">
           <td class="fw-bold">
             <a href="/sp/campinas/chacara-da-barra/" class="text-decoration-none text-dark">CHACARA DA BARRA</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CIDADE UNIVERSITARIA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="708000.00">
           <td class="fw-bold">
             <a href="/sp/campinas/cidade-universitaria/" class="text-decoration-none text-dark">CIDADE UNIVERSITARIA</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="COND ANTARES" data-sort-total="1" data-sort-desconto="16.83" data-sort-preco="156009.43">
           <td class="fw-bold">
             <a href="/sp/campinas/cond-antares/" class="text-decoration-none text-dark">COND ANTARES</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FUNDACAO DA CASA POPULAR" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="302000.00">
           <td class="fw-bold">
             <a href="/sp/campinas/fundacao-da-casa-popular/" class="text-decoration-none text-dark">FUNDACAO DA CASA POPULAR</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM BOTANICO (SOUSAS)" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="280418.29">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-botanico-sousas/" class="text-decoration-none text-dark">JARDIM BOTANICO (SOUSAS)</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM DAS CEREJEIRAS" data-sort-total="1" data-sort-desconto="12.28" data-sort-preco="289486.84">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-das-cerejeiras/" class="text-decoration-none text-dark">JARDIM DAS CEREJEIRAS</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOEMIA" data-sort-total="1" data-sort-desconto="1.98" data-sort-preco="183310.08">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-noemia/" class="text-decoration-none text-dark">JARDIM NOEMIA</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM PARANAPANEMA" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="254925.72">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-paranapanema/" class="text-decoration-none text-dark">JARDIM PARANAPANEMA</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAN DIEGO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="428328.73">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-san-diego/" class="text-decoration-none text-dark">JARDIM SAN DIEGO</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAO PEDRO DE VIRACOPOS" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="124509.18">
           <td class="fw-bold">
             <a href="/sp/campinas/jardim-sao-pedro-de-viracopos/" class="text-decoration-none text-dark">JARDIM SAO PEDRO DE VIRACOPOS</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO CENTER SANTA GENEBRA" data-sort-total="1" data-sort-desconto="42.65" data-sort-preco="287938.60">
           <td class="fw-bold">
             <a href="/sp/campinas/loteamento-center-santa-genebra/" class="text-decoration-none text-dark">LOTEAMENTO CENTER SANTA GENEBRA</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO RESIDENCIAL PARQUE DOS CANTOS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="288335.61">
           <td class="fw-bold">
             <a href="/sp/campinas/loteamento-residencial-parque-dos-cantos/" class="text-decoration-none text-dark">LOTEAMENTO RESIDENCIAL PARQUE DOS CANTOS</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS CACHOEIRAS" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="146105.50">
           <td class="fw-bold">
             <a href="/sp/campinas/parque-das-cachoeiras/" class="text-decoration-none text-dark">PARQUE DAS CACHOEIRAS</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE INDUSTRIAL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="310000.00">
           <td class="fw-bold">
             <a href="/sp/campinas/parque-industrial/" class="text-decoration-none text-dark">PARQUE INDUSTRIAL</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RES VILLA GARDEN" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="291686.46">
           <td class="fw-bold">
             <a href="/sp/campinas/res-villa-garden/" class="text-decoration-none text-dark">RES VILLA GARDEN</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL SIRIUS" data-sort-total="1" data-sort-desconto="0.11" data-sort-preco="129857.19">
           <td class="fw-bold">
             <a href="/sp/campinas/residencial-sirius/" class="text-decoration-none text-dark">RESIDENCIAL SIRIUS</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SWISS PARK" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="2841672.56">
           <td class="fw-bold">
             <a href="/sp/campinas/swiss-park/" class="text-decoration-none text-dark">SWISS PARK</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MARIETA" data-sort-total="1" data-sort-desconto="37.06" data-sort-preco="127143.51">
           <td class="fw-bold">
             <a href="/sp/campinas/vila-marieta/" class="text-decoration-none text-dark">VILA MARIETA</a>
           </td>
@@ -970,5 +1207,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

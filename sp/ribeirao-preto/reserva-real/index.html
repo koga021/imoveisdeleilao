@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro RESERVA REAL, RIBEIRAO PRETO/SP - Até 47,1% OFF</title>
   <meta name="description" content="Lista completa com 30 imóveis da Caixa no bairro RESERVA REAL em RIBEIRAO PRETO/SP. Preços a partir de R$ 79.915,69 e descontos de até 47,1%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "São Paulo (SP)", "item": "https://imoveisparaleilao.com.br/sp/"}, {"@type": "ListItem", "position": 3, "name": "RIBEIRAO PRETO", "item": "https://imoveisparaleilao.com.br/sp/ribeirao-preto/"}, {"@type": "ListItem", "position": 4, "name": "RESERVA REAL", "item": "https://imoveisparaleilao.com.br/sp/ribeirao-preto/reserva-real/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-47,1% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787710182973/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771018297321.jpg" alt="Apartamento em RESERVA REAL, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-43,7% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787709002410/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770900241021.jpg" alt="Apartamento em RESERVA REAL, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,9% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703044773/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770304477321.jpg" alt="Apartamento em RESERVA REAL, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,2% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787701958590/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770195859021.jpg" alt="Apartamento em RESERVA REAL, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703721546/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770372154621.jpg" alt="Apartamento em RESERVA REAL, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • SP</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787705946170/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770594617021.jpg" alt="Apartamento em RESERVA REAL, RIBEIRAO PRETO/SP" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">RIBEIRAO PRETO / SP</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em RESERVA REAL (30)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em RESERVA REAL
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">30</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (30)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (23)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (7)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="111060.98" data-desconto="47.12" data-tipo="Apartamento">
+        <tr data-preco="111060.98" data-desconto="47.12" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="47.12" data-sort-preco="111060.98" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787710182973/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 303, BL 08, VG 43">RUA ANTENOR DE SOUZA, N. 605, Apto 303, BL 08, VG 43</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787710182973/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771018297321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787710182973/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 303, BL 08, VG 43">RUA ANTENOR DE SOUZA, N. 605, Apto 303, BL 08, VG 43</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-47,1%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="92889.20" data-desconto="43.71" data-tipo="Apartamento">
+        <tr data-preco="92889.20" data-desconto="43.71" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="43.71" data-sort-preco="92889.20" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787709002410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 402, BL 02">RUA ANTENOR DE SOUZA, N. 605, Apto 402, BL 02</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787709002410/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770900241021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787709002410/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 402, BL 02">RUA ANTENOR DE SOUZA, N. 605, Apto 402, BL 02</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-43,7%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="79915.69" data-desconto="42.92" data-tipo="Apartamento">
+        <tr data-preco="79915.69" data-desconto="42.92" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.92" data-sort-preco="79915.69" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703044773/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 401, BL 50">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 401, BL 50</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703044773/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770304477321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703044773/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 401, BL 50">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 401, BL 50</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,9%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento">
+        <tr data-preco="94755.87" data-desconto="42.23" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.23" data-sort-preco="94755.87" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787701958590/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 101, BL 08">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 101, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787701958590/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770195859021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787701958590/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 101, BL 08">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 101, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,2%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="84892.14" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="84892.14" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703721546/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 202, BL 65 VG 1171">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 202, BL 65 VG 1171</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703721546/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770372154621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703721546/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 202, BL 65 VG 1171">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 202, BL 65 VG 1171</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787705946170/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO FRANCISCO, N. 655, Apto AP 10, BL 8">RUA BENEDITO FRANCISCO, N. 655, Apto AP 10, BL 8</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787705946170/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770594617021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787705946170/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO FRANCISCO, N. 655, Apto AP 10, BL 8">RUA BENEDITO FRANCISCO, N. 655, Apto AP 10, BL 8</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90746.77" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787702999320/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 204, BL 60 BOX 1001">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 204, BL 60 BOX 1001</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787702999320/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770299932021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787702999320/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 204, BL 60 BOX 1001">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 204, BL 60 BOX 1001</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90746.77" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787708054602/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 301, 3 PAV BL 27">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 301, 3 PAV BL 27</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787708054602/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770805460221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787708054602/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 301, 3 PAV BL 27">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 301, 3 PAV BL 27</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="96000.33" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="96000.33" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="96000.33" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787713106763/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 404, BL 16">RUA ANTENOR DE SOUZA, N. 605, Apto 404, BL 16</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787713106763/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771310676321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787713106763/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 404, BL 16">RUA ANTENOR DE SOUZA, N. 605, Apto 404, BL 16</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="97778.11" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="97778.11" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="97778.11" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706666490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 202, 2 PAV BL 19">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 202, 2 PAV BL 19</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706666490/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770666649021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706666490/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 202, 2 PAV BL 19">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 202, 2 PAV BL 19</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="98963.30" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="98963.30" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="98963.30" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703000369/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 404, BL 51 VG 848">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 404, BL 51 VG 848</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703000369/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770300036921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703000369/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 404, BL 51 VG 848">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 404, BL 51 VG 848</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703171287/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 403, BL 35 BOX 600">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 403, BL 35 BOX 600</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703171287/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770317128721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703171287/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 403, BL 35 BOX 600">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 403, BL 35 BOX 600</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787705476557/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 101, BLOCO 37 1º PAVIMENTO TERREO">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 101, BLOCO 37 1º PAVIMENTO TERREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787705476557/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770547655721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787705476557/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 101, BLOCO 37 1º PAVIMENTO TERREO">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 101, BLOCO 37 1º PAVIMENTO TERREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="100741.08" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="100741.08" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706322219/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 103, BLOCO 78">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 103, BLOCO 78</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706322219/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770632221921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706322219/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 103, BLOCO 78">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 103, BLOCO 78</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103704.06" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787712697059/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 302, QD 3 LT 1 BL 13 VG 90">RUA ANTENOR DE SOUZA, N. 605, Apto 302, QD 3 LT 1 BL 13 VG 90</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787712697059/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771269705921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787712697059/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 302, QD 3 LT 1 BL 13 VG 90">RUA ANTENOR DE SOUZA, N. 605, Apto 302, QD 3 LT 1 BL 13 VG 90</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103704.06" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-45m-8787714245066/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 203, BL 03">RUA ANTENOR DE SOUZA, N. 605, Apto 203, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-45m-8787714245066/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771424506621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-45m-8787714245066/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 203, BL 03">RUA ANTENOR DE SOUZA, N. 605, Apto 203, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787703678497/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO FRANCISCO, N. 655, Apto 404, BL 09">RUA BENEDITO FRANCISCO, N. 655, Apto 404, BL 09</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787703678497/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770367849721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787703678497/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO FRANCISCO, N. 655, Apto 404, BL 09">RUA BENEDITO FRANCISCO, N. 655, Apto 404, BL 09</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="123904.77" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="123904.77" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="123904.77" data-sort-financiamento="1">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787708116799/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 302, BL 29 BOX 438">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 302, BL 29 BOX 438</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787708116799/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770811679921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787708116799/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 302, BL 29 BOX 438">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 302, BL 29 BOX 438</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="159199.17" data-desconto="38.77" data-tipo="Casa">
+        <tr data-preco="159199.17" data-desconto="38.77" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="38.77" data-sort-preco="159199.17" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787717118065/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 22">RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787717118065/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771711806521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787717118065/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 22">RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-38,8%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111085.79" data-desconto="31.85" data-tipo="Apartamento">
+        <tr data-preco="111085.79" data-desconto="31.85" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="31.85" data-sort-preco="111085.79" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787703458292/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA BENEDITO FRANCISCO, N. 655, Apto 404, BL 08">RUA BENEDITO FRANCISCO, N. 655, Apto 404, BL 08</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787703458292/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770345829221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-41m-8787703458292/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA BENEDITO FRANCISCO, N. 655, Apto 404, BL 08">RUA BENEDITO FRANCISCO, N. 655, Apto 404, BL 08</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-31,9%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="202729.37" data-desconto="8.93" data-tipo="Casa">
+        <tr data-preco="202729.37" data-desconto="8.93" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="8.93" data-sort-preco="202729.37" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787715689480/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 50">RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 50</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787715689480/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771568948021.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787715689480/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 50">RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 50</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-8,9%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="174000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="174000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="174000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703572265/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 404, BL 14">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 404, BL 14</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703572265/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770357226521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787703572265/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 404, BL 14">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 404, BL 14</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="174000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="174000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="174000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706566541/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 103, BL 11">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 103, BL 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706566541/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770656654121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-42m-8787706566541/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 103, BL 11">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 103, BL 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="175750.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="175750.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="175750.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-area-42m-8787705834216/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (42 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 204, 2º PV BL 39 VG 622">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 204, 2º PV BL 39 VG 622</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-area-42m-8787705834216/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770583421621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-area-42m-8787705834216/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (42 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 204, 2º PV BL 39 VG 622">RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 204, 2º PV BL 39 VG 622</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="191938.56" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="191938.56" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="191938.56" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-45m-8787712804521/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 402, BL 03">RUA ANTENOR DE SOUZA, N. 605, Apto 402, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-45m-8787712804521/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771280452121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/apartamento-2-quartos-area-45m-8787712804521/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 45 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA ANTENOR DE SOUZA, N. 605, Apto 402, BL 03">RUA ANTENOR DE SOUZA, N. 605, Apto 402, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="258000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="258000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="258000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787715900971/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 75">RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 75</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787715900971/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771590097121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787715900971/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 75">RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 75</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="258000.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="258000.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="258000.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787716990435/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 29">RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 29</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787716990435/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771699043521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787716990435/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 29">RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 29</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="276799.53" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="276799.53" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="276799.53" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787717547675/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 104">RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 104</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787717547675/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771754767521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787717547675/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 104">RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 104</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="283650.16" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="283650.16" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="283650.16" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787723069461/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 44 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 110">RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 110</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787723069461/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772306946121.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-44m-8787723069461/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 44 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 110">RUA JOAO E GUIOMAR SOEIRA, N. 405, CS 110</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="308700.00" data-desconto="0.00" data-tipo="Casa">
+        <tr data-preco="308700.00" data-desconto="0.00" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="0.00" data-sort-preco="308700.00" data-sort-financiamento="0">
           <td>
-            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787718368685/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 161">RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 161</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787718368685/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771836868521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/sp/ribeirao-preto/reserva-real/casa-2-quartos-area-47m-8787718368685/" class="fw-bold text-decoration-none text-dark d-block">Casa (2 qto(s) • 47 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 161">RUA JOAO E GUIOMAR SOEIRA, N. 405, CASA 161</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1021,18 +1567,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1057,5 +1630,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

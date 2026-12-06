@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em GOIANIA - GO com até 57,2% de Desconto (127 imóveis)</title>
   <meta name="description" content="Veja 127 imóveis da Caixa em GOIANIA/GO em 47 bairros. Preços a partir de R$ 78.781,14 e desconto médio de 25,0%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Goiás (GO)", "item": "https://imoveisparaleilao.com.br/go/"}, {"@type": "ListItem", "position": 3, "name": "GOIANIA", "item": "https://imoveisparaleilao.com.br/go/goiania/"}]}</script>
@@ -187,6 +342,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • GO</span>
           <span class="badge bg-success fs-6 px-2 py-1">-57,2% OFF</span>
         </div>
+        
+        <a href="/go/goiania/setor-maria-rosa/terreno-area-4280m-1444406341047/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440634104721.jpg" alt="Terreno em SETOR MARIA ROSA, GOIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOIANIA / GO</div>
@@ -224,6 +390,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-46,0% OFF</span>
         </div>
+        
+        <a href="/go/goiania/setor-orientville/terreno-area-2613m-10195443/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001019544321.jpg" alt="Terreno em SETOR ORIENTVILLE, GOIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOIANIA / GO</div>
@@ -261,6 +438,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,1% OFF</span>
         </div>
+        
+        <a href="/go/goiania/residencial-jardins-do-cerrado-6/apartamento-2-quartos-area-54m-8555533578542/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F855553357854221.jpg" alt="Apartamento em RESIDENCIAL JARDINS DO CERRADO 6, GOIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOIANIA / GO</div>
@@ -298,6 +486,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,6% OFF</span>
         </div>
+        
+        <a href="/go/goiania/fazenda-sao-domingos/apartamento-2-quartos-area-39m-8787717532368/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771753236821.jpg" alt="Apartamento em FAZENDA SAO DOMINGOS, GOIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOIANIA / GO</div>
@@ -335,6 +534,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,6% OFF</span>
         </div>
+        
+        <a href="/go/goiania/parque-balneario/apartamento-2-quartos-area-43m-8787705221028/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770522102821.jpg" alt="Apartamento em PARQUE BALNEARIO, GOIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOIANIA / GO</div>
@@ -372,6 +582,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • GO</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,1% OFF</span>
         </div>
+        
+        <a href="/go/goiania/residencial-jardins-do-cerrado-7/apartamento-2-quartos-area-42m-8444432729330/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443272933021.jpg" alt="Apartamento em RESIDENCIAL JARDINS DO CERRADO 7, GOIANIA/GO" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">GOIANIA / GO</div>
@@ -420,19 +641,35 @@
             <p class="text-muted small mb-0">Selecione o bairro para listar todos os imóveis disponíveis na região.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Bairro</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Bairro">
+                      <span>Bairro</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL FLORES DO CERRADO" data-sort-total="44" data-sort-desconto="40.75" data-sort-preco="96519.29">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-flores-do-cerrado/" class="text-decoration-none text-dark">RESIDENCIAL FLORES DO CERRADO</a>
           </td>
@@ -446,7 +683,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL JARDINS DO CERRADO 7" data-sort-total="9" data-sort-desconto="42.08" data-sort-preco="78781.14">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-jardins-do-cerrado-7/" class="text-decoration-none text-dark">RESIDENCIAL JARDINS DO CERRADO 7</a>
           </td>
@@ -460,7 +697,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL PORTO DOURADO" data-sort-total="7" data-sort-desconto="39.56" data-sort-preco="124695.19">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-porto-dourado/" class="text-decoration-none text-dark">RESIDENCIAL PORTO DOURADO</a>
           </td>
@@ -474,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA SAO DOMINGOS" data-sort-total="5" data-sort-desconto="42.59" data-sort-preco="120580.49">
           <td class="fw-bold">
             <a href="/go/goiania/fazenda-sao-domingos/" class="text-decoration-none text-dark">FAZENDA SAO DOMINGOS</a>
           </td>
@@ -488,7 +725,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL JARDINS DO CERRADO 6" data-sort-total="4" data-sort-desconto="44.13" data-sort-preco="81577.21">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-jardins-do-cerrado-6/" class="text-decoration-none text-dark">RESIDENCIAL JARDINS DO CERRADO 6</a>
           </td>
@@ -502,7 +739,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHACARAS SANTA RITA" data-sort-total="3" data-sort-desconto="39.56" data-sort-preco="120882.70">
           <td class="fw-bold">
             <a href="/go/goiania/chacaras-santa-rita/" class="text-decoration-none text-dark">CHACARAS SANTA RITA</a>
           </td>
@@ -516,7 +753,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MOINHO DOS VENTOS" data-sort-total="3" data-sort-desconto="31.32" data-sort-preco="142184.69">
           <td class="fw-bold">
             <a href="/go/goiania/moinho-dos-ventos/" class="text-decoration-none text-dark">MOINHO DOS VENTOS</a>
           </td>
@@ -530,7 +767,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE BALNEARIO" data-sort-total="3" data-sort-desconto="42.59" data-sort-preco="121154.68">
           <td class="fw-bold">
             <a href="/go/goiania/parque-balneario/" class="text-decoration-none text-dark">PARQUE BALNEARIO</a>
           </td>
@@ -544,7 +781,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL FREI GALVAO" data-sort-total="3" data-sort-desconto="39.56" data-sort-preco="111635.17">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-frei-galvao/" class="text-decoration-none text-dark">RESIDENCIAL FREI GALVAO</a>
           </td>
@@ -558,7 +795,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA DOURADOS - CONDOMINIO SONHO DOUR" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="118465.05">
           <td class="fw-bold">
             <a href="/go/goiania/fazenda-dourados-condominio-sonho-dour/" class="text-decoration-none text-dark">FAZENDA DOURADOS - CONDOMINIO SONHO DOUR</a>
           </td>
@@ -572,7 +809,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA QUEBRA ANZOL - RESIDENCIAL PORTA" data-sort-total="2" data-sort-desconto="40.75" data-sort-preco="105481.84">
           <td class="fw-bold">
             <a href="/go/goiania/fazenda-quebra-anzol-residencial-porta/" class="text-decoration-none text-dark">FAZENDA QUEBRA ANZOL - RESIDENCIAL PORTA</a>
           </td>
@@ -586,7 +823,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA SANTA RITA" data-sort-total="2" data-sort-desconto="40.75" data-sort-preco="97778.11">
           <td class="fw-bold">
             <a href="/go/goiania/fazenda-santa-rita/" class="text-decoration-none text-dark">FAZENDA SANTA RITA</a>
           </td>
@@ -600,7 +837,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM SAO JOSE" data-sort-total="2" data-sort-desconto="38.77" data-sort-preco="153076.13">
           <td class="fw-bold">
             <a href="/go/goiania/jardim-sao-jose/" class="text-decoration-none text-dark">JARDIM SAO JOSE</a>
           </td>
@@ -614,7 +851,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL BETHEL" data-sort-total="2" data-sort-desconto="39.56" data-sort-preco="114234.15">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-bethel/" class="text-decoration-none text-dark">RESIDENCIAL BETHEL</a>
           </td>
@@ -628,7 +865,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL JARDINS DO CERRADO 10" data-sort-total="2" data-sort-desconto="41.46" data-sort-preco="88634.03">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-jardins-do-cerrado-10/" class="text-decoration-none text-dark">RESIDENCIAL JARDINS DO CERRADO 10</a>
           </td>
@@ -642,7 +879,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL ORLANDO MORAIS" data-sort-total="2" data-sort-desconto="22.02" data-sort-preco="202771.94">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-orlando-morais/" class="text-decoration-none text-dark">RESIDENCIAL ORLANDO MORAIS</a>
           </td>
@@ -656,7 +893,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR OESTE" data-sort-total="2" data-sort-desconto="0.00" data-sort-preco="816974.38">
           <td class="fw-bold">
             <a href="/go/goiania/setor-oeste/" class="text-decoration-none text-dark">SETOR OESTE</a>
           </td>
@@ -670,7 +907,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CONJUNTO VERA CRUZ" data-sort-total="1" data-sort-desconto="41.46" data-sort-preco="81964.82">
           <td class="fw-bold">
             <a href="/go/goiania/conjunto-vera-cruz/" class="text-decoration-none text-dark">CONJUNTO VERA CRUZ</a>
           </td>
@@ -684,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA CAVEIRAS" data-sort-total="1" data-sort-desconto="40.75" data-sort-preco="103704.06">
           <td class="fw-bold">
             <a href="/go/goiania/fazenda-caveiras/" class="text-decoration-none text-dark">FAZENDA CAVEIRAS</a>
           </td>
@@ -698,7 +935,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FAZENDA DOURADOS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="263830.51">
           <td class="fw-bold">
             <a href="/go/goiania/fazenda-dourados/" class="text-decoration-none text-dark">FAZENDA DOURADOS</a>
           </td>
@@ -712,7 +949,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="FLORESTA" data-sort-total="1" data-sort-desconto="40.00" data-sort-preco="172200.00">
           <td class="fw-bold">
             <a href="/go/goiania/floresta/" class="text-decoration-none text-dark">FLORESTA</a>
           </td>
@@ -726,7 +963,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM ATLANTICO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="870000.00">
           <td class="fw-bold">
             <a href="/go/goiania/jardim-atlantico/" class="text-decoration-none text-dark">JARDIM ATLANTICO</a>
           </td>
@@ -740,7 +977,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM FONTE NOVA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="583660.13">
           <td class="fw-bold">
             <a href="/go/goiania/jardim-fonte-nova/" class="text-decoration-none text-dark">JARDIM FONTE NOVA</a>
           </td>
@@ -754,7 +991,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="JARDIM NOVO MUNDO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="267890.98">
           <td class="fw-bold">
             <a href="/go/goiania/jardim-novo-mundo/" class="text-decoration-none text-dark">JARDIM NOVO MUNDO</a>
           </td>
@@ -768,7 +1005,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO AGUA AZUL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="185879.47">
           <td class="fw-bold">
             <a href="/go/goiania/loteamento-agua-azul/" class="text-decoration-none text-dark">LOTEAMENTO AGUA AZUL</a>
           </td>
@@ -782,7 +1019,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="LOTEAMENTO GRANDE RETIRO" data-sort-total="1" data-sort-desconto="8.51" data-sort-preco="341935.52">
           <td class="fw-bold">
             <a href="/go/goiania/loteamento-grande-retiro/" class="text-decoration-none text-dark">LOTEAMENTO GRANDE RETIRO</a>
           </td>
@@ -796,7 +1033,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARQUE DAS LARANJEIRAS" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="590000.00">
           <td class="fw-bold">
             <a href="/go/goiania/parque-das-laranjeiras/" class="text-decoration-none text-dark">PARQUE DAS LARANJEIRAS</a>
           </td>
@@ -810,7 +1047,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL ALFA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="159199.17">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-alfa/" class="text-decoration-none text-dark">RESIDENCIAL ALFA</a>
           </td>
@@ -824,7 +1061,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL ALICE BARBOSA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="533322.13">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-alice-barbosa/" class="text-decoration-none text-dark">RESIDENCIAL ALICE BARBOSA</a>
           </td>
@@ -838,7 +1075,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL FLORIDA" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="146953.08">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-florida/" class="text-decoration-none text-dark">RESIDENCIAL FLORIDA</a>
           </td>
@@ -852,7 +1089,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL ITAIPU" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="261088.55">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-itaipu/" class="text-decoration-none text-dark">RESIDENCIAL ITAIPU</a>
           </td>
@@ -866,7 +1103,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL ITAMARACA" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="120882.70">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-itamaraca/" class="text-decoration-none text-dark">RESIDENCIAL ITAMARACA</a>
           </td>
@@ -880,7 +1117,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL PONTA NEGRA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="150109.72">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-ponta-negra/" class="text-decoration-none text-dark">RESIDENCIAL PONTA NEGRA</a>
           </td>
@@ -894,7 +1131,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL PORTO MARANATA - FAZENDA DOU" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="139619.52">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-porto-maranata-fazenda-dou/" class="text-decoration-none text-dark">RESIDENCIAL PORTO MARANATA - FAZENDA DOU</a>
           </td>
@@ -908,7 +1145,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL TEMPO NOVO" data-sort-total="1" data-sort-desconto="1.18" data-sort-preco="164053.25">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-tempo-novo/" class="text-decoration-none text-dark">RESIDENCIAL TEMPO NOVO</a>
           </td>
@@ -922,7 +1159,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL TUZIMOTO" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="183691.35">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-tuzimoto/" class="text-decoration-none text-dark">RESIDENCIAL TUZIMOTO</a>
           </td>
@@ -936,7 +1173,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RESIDENCIAL VEREDA DOS BURITIS" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="153076.13">
           <td class="fw-bold">
             <a href="/go/goiania/residencial-vereda-dos-buritis/" class="text-decoration-none text-dark">RESIDENCIAL VEREDA DOS BURITIS</a>
           </td>
@@ -950,7 +1187,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR BUENO" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="385575.15">
           <td class="fw-bold">
             <a href="/go/goiania/setor-bueno/" class="text-decoration-none text-dark">SETOR BUENO</a>
           </td>
@@ -964,7 +1201,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR CENTRAL" data-sort-total="1" data-sort-desconto="36.27" data-sort-preco="219873.43">
           <td class="fw-bold">
             <a href="/go/goiania/setor-central/" class="text-decoration-none text-dark">SETOR CENTRAL</a>
           </td>
@@ -978,7 +1215,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR ESTRELA DALVA" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="259000.00">
           <td class="fw-bold">
             <a href="/go/goiania/setor-estrela-dalva/" class="text-decoration-none text-dark">SETOR ESTRELA DALVA</a>
           </td>
@@ -992,7 +1229,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR FAICALVILLE" data-sort-total="1" data-sort-desconto="38.77" data-sort-preco="186752.87">
           <td class="fw-bold">
             <a href="/go/goiania/setor-faicalville/" class="text-decoration-none text-dark">SETOR FAICALVILLE</a>
           </td>
@@ -1006,7 +1243,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR MARIA ROSA" data-sort-total="1" data-sort-desconto="57.19" data-sort-preco="266143.78">
           <td class="fw-bold">
             <a href="/go/goiania/setor-maria-rosa/" class="text-decoration-none text-dark">SETOR MARIA ROSA</a>
           </td>
@@ -1020,7 +1257,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR ORIENTVILLE" data-sort-total="1" data-sort-desconto="46.00" data-sort-preco="518489.26">
           <td class="fw-bold">
             <a href="/go/goiania/setor-orientville/" class="text-decoration-none text-dark">SETOR ORIENTVILLE</a>
           </td>
@@ -1034,7 +1271,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SETOR PERIM CONTINUACAO" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="219089.66">
           <td class="fw-bold">
             <a href="/go/goiania/setor-perim-continuacao/" class="text-decoration-none text-dark">SETOR PERIM CONTINUACAO</a>
           </td>
@@ -1048,7 +1285,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA JARAGUA" data-sort-total="1" data-sort-desconto="40.00" data-sort-preco="230794.27">
           <td class="fw-bold">
             <a href="/go/goiania/vila-jaragua/" class="text-decoration-none text-dark">VILA JARAGUA</a>
           </td>
@@ -1062,7 +1299,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VILA MUTIRAO I" data-sort-total="1" data-sort-desconto="39.56" data-sort-preco="125718.01">
           <td class="fw-bold">
             <a href="/go/goiania/vila-mutirao-i/" class="text-decoration-none text-dark">VILA MUTIRAO I</a>
           </td>
@@ -1076,7 +1313,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ÁGUA AZUL" data-sort-total="1" data-sort-desconto="0.00" data-sort-preco="178883.20">
           <td class="fw-bold">
             <a href="/go/goiania/agua-azul/" class="text-decoration-none text-dark">ÁGUA AZUL</a>
           </td>
@@ -1124,5 +1361,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

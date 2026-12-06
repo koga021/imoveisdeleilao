@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa no Bairro SANTOS DUMONT, SAO LEOPOLDO/RS - Até 44,2% OFF</title>
   <meta name="description" content="Lista completa com 46 imóveis da Caixa no bairro SANTOS DUMONT em SAO LEOPOLDO/RS. Preços a partir de R$ 77.622,60 e descontos de até 44,2%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Rio Grande do Sul (RS)", "item": "https://imoveisparaleilao.com.br/rs/"}, {"@type": "ListItem", "position": 3, "name": "SAO LEOPOLDO", "item": "https://imoveisparaleilao.com.br/rs/sao-leopoldo/"}, {"@type": "ListItem", "position": 4, "name": "SANTOS DUMONT", "item": "https://imoveisparaleilao.com.br/rs/sao-leopoldo/santos-dumont/"}]}</script>
@@ -178,6 +333,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Casa • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-44,2% OFF</span>
         </div>
+        
+        <a href="/rs/sao-leopoldo/santos-dumont/casa-area-300m-1444405139775/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440513977521.jpg" alt="Casa em SANTOS DUMONT, SAO LEOPOLDO/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LEOPOLDO / RS</div>
@@ -215,6 +381,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-42,1% OFF</span>
         </div>
+        
+        <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787707236065/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770723606521.jpg" alt="Apartamento em SANTOS DUMONT, SAO LEOPOLDO/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LEOPOLDO / RS</div>
@@ -252,6 +429,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8444439117675/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443911767521.jpg" alt="Apartamento em SANTOS DUMONT, SAO LEOPOLDO/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LEOPOLDO / RS</div>
@@ -289,6 +477,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700743379/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770074337921.jpg" alt="Apartamento em SANTOS DUMONT, SAO LEOPOLDO/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LEOPOLDO / RS</div>
@@ -326,6 +525,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787701173169/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770117316921.jpg" alt="Apartamento em SANTOS DUMONT, SAO LEOPOLDO/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LEOPOLDO / RS</div>
@@ -363,6 +573,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Apartamento • RS</span>
           <span class="badge bg-primary fs-6 px-2 py-1">-41,5% OFF</span>
         </div>
+        
+        <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716546632/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771654663221.jpg" alt="Apartamento em SANTOS DUMONT, SAO LEOPOLDO/RS" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">SAO LEOPOLDO / RS</div>
@@ -403,13 +624,16 @@
     <!-- /ADSENSE: MEIO_CONTEUDO -->
     
 
-      <!-- Tabela Completa de Imóveis do Bairro com Ordenação Rápida -->
+      <!-- Tabela Completa de Imóveis do Bairro com Filtro por Tipo e Ordenação -->
       <section class="mb-4">
         <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
           <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="h5 fw-bold mb-1">Todos os Imóveis em SANTOS DUMONT (46)</h2>
-              <p class="text-muted small mb-0">Clique em qualquer imóvel para abrir a ficha completa e o histórico de preços.</p>
+              <h2 class="h5 fw-bold mb-1">
+                Todos os Imóveis em SANTOS DUMONT
+                <span class="badge bg-secondary-subtle text-secondary-emphasis ms-1" id="contador-imoveis-bairro">46</span>
+              </h2>
+              <p class="text-muted small mb-0">Filtre por tipo de imóvel ou clique nos ícones das colunas para ordenar.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
               <label for="ordenar-imoveis" class="small text-muted fw-semibold text-nowrap">Ordenar por:</label>
@@ -421,24 +645,56 @@
               </select>
             </div>
           </div>
+          <div class="px-4 py-3 bg-light border-bottom d-flex flex-wrap align-items-center gap-2" id="filtros-tipo-bairro">
+            <span class="small fw-semibold text-muted me-1">Filtrar por tipo:</span>
+            <button type="button" class="btn btn-sm btn-primary rounded-pill fw-semibold filtro-tipo-btn active" data-filtro-tipo="TODOS">Todos (46)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Apartamento">Apartamento (45)</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill fw-semibold filtro-tipo-btn" data-filtro-tipo="Casa">Casa (1)</button>
+          </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro">
+            <table class="table table-hover align-middle mb-0" id="tabela-imoveis-bairro" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Imóvel / Endereço</th>
-                  <th class="text-center">Desconto</th>
-                  <th class="text-end">Preço / Avaliação</th>
-                  <th class="text-center d-none d-md-table-cell">Financiamento</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="tipo" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Tipo de Imóvel">
+                      <span>Imóvel / Endereço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Desconto">
+                      <span>Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Preço">
+                      <span>Preço / Avaliação</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-md-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="financiamento" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Financiamento">
+                      <span>Financiamento</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Detalhes</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr data-preco="317860.50" data-desconto="44.24" data-tipo="Casa">
+        <tr data-preco="317860.50" data-desconto="44.24" data-tipo="Casa" data-sort-tipo="Casa" data-sort-desconto="44.24" data-sort-preco="317860.50" data-sort-financiamento="1">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/casa-area-300m-1444405139775/" class="fw-bold text-decoration-none text-dark d-block">Casa (300 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA SAO SIMAO, N. 178, LT 18 QD 286">RUA SAO SIMAO, N. 178, LT 18 QD 286</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/casa-area-300m-1444405139775/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440513977521.jpg" alt="Casa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/casa-area-300m-1444405139775/" class="fw-bold text-decoration-none text-dark d-block">Casa (300 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA SAO SIMAO, N. 178, LT 18 QD 286">RUA SAO SIMAO, N. 178, LT 18 QD 286</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-44,2%</span></td>
           <td class="text-end">
@@ -453,11 +709,21 @@
           </td>
         </tr>
         
-        <tr data-preco="77622.60" data-desconto="42.08" data-tipo="Apartamento">
+        <tr data-preco="77622.60" data-desconto="42.08" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="42.08" data-sort-preco="77622.60" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787707236065/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 402, BL 17 PAV 04">RUA RICARDO JOAO MERKER, N. 44, Apto 402, BL 17 PAV 04</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787707236065/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770723606521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787707236065/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 402, BL 17 PAV 04">RUA RICARDO JOAO MERKER, N. 44, Apto 402, BL 17 PAV 04</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-42,1%</span></td>
           <td class="text-end">
@@ -472,11 +738,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="86648.52" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8444439117675/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 301, BL 27">RUA RICARDO JOAO MERKER, N. 44, Apto 301, BL 27</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8444439117675/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443911767521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8444439117675/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 301, BL 27">RUA RICARDO JOAO MERKER, N. 44, Apto 301, BL 27</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -491,11 +767,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="86648.52" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700743379/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 104, BL 021">RUA RICARDO JOAO MERKER, N. 44, Apto 104, BL 021</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700743379/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770074337921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700743379/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 104, BL 021">RUA RICARDO JOAO MERKER, N. 44, Apto 104, BL 021</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -510,11 +796,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="86648.52" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="86648.52" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787701173169/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto AP 30, BL 10">RUA RICARDO JOAO MERKER, N. 44, Apto AP 30, BL 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787701173169/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770117316921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787701173169/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto AP 30, BL 10">RUA RICARDO JOAO MERKER, N. 44, Apto AP 30, BL 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -529,11 +825,21 @@
           </td>
         </tr>
         
-        <tr data-preco="86941.26" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="86941.26" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="86941.26" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716546632/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 104, BL 11 VG 120">AVENIDA LIONS SCHARLAU, N. 131, Apto 104, BL 11 VG 120</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716546632/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771654663221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716546632/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 104, BL 11 VG 120">AVENIDA LIONS SCHARLAU, N. 131, Apto 104, BL 11 VG 120</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -548,11 +854,21 @@
           </td>
         </tr>
         
-        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="87819.45" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="87819.45" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700463937/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto AP 50, BL 4">RUA RICARDO JOAO MERKER, N. 44, Apto AP 50, BL 4</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700463937/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770046393721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700463937/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto AP 50, BL 4">RUA RICARDO JOAO MERKER, N. 44, Apto AP 50, BL 4</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -567,11 +883,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90161.30" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90161.30" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90161.30" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716835413/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 403, BL 11">AVENIDA LIONS SCHARLAU, N. 131, Apto 403, BL 11</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716835413/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771683541321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716835413/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 403, BL 11">AVENIDA LIONS SCHARLAU, N. 131, Apto 403, BL 11</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -586,11 +912,21 @@
           </td>
         </tr>
         
-        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Apartamento">
+        <tr data-preco="90746.77" data-desconto="41.46" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="41.46" data-sort-preco="90746.77" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787710932476/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 302, BL 35">RUA RICARDO JOAO MERKER, N. 44, Apto 302, BL 35</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787710932476/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771093247621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787710932476/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 302, BL 35">RUA RICARDO JOAO MERKER, N. 44, Apto 302, BL 35</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-41,5%</span></td>
           <td class="text-end">
@@ -605,11 +941,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94222.54" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94222.54" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94222.54" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719448348/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 304, BL 05 VG 100">AVENIDA LIONS SCHARLAU, N. 131, Apto 304, BL 05 VG 100</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719448348/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771944834821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719448348/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 304, BL 05 VG 100">AVENIDA LIONS SCHARLAU, N. 131, Apto 304, BL 05 VG 100</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -624,11 +970,21 @@
           </td>
         </tr>
         
-        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="94815.14" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="94815.14" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717090624/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto AP 50, BL 20">AVENIDA LIONS SCHARLAU, N. 131, Apto AP 50, BL 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717090624/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771709062421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717090624/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto AP 50, BL 20">AVENIDA LIONS SCHARLAU, N. 131, Apto AP 50, BL 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -643,11 +999,21 @@
           </td>
         </tr>
         
-        <tr data-preco="97778.11" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="97778.11" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="97778.11" data-sort-financiamento="1">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787714527606/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 343, Apto 503, BL 3 5° PAV VAGA 59">AVENIDA LIONS SCHARLAU, N. 343, Apto 503, BL 3 5° PAV VAGA 59</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787714527606/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771452760621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787714527606/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 343, Apto 503, BL 3 5° PAV VAGA 59">AVENIDA LIONS SCHARLAU, N. 343, Apto 503, BL 3 5° PAV VAGA 59</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -662,11 +1028,21 @@
           </td>
         </tr>
         
-        <tr data-preco="101333.68" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="101333.68" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="101333.68" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716440788/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 203, BLOCO 08 VAGA 350">AVENIDA LIONS SCHARLAU, N. 131, Apto 203, BLOCO 08 VAGA 350</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716440788/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771644078821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716440788/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 203, BLOCO 08 VAGA 350">AVENIDA LIONS SCHARLAU, N. 131, Apto 203, BLOCO 08 VAGA 350</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -681,11 +1057,21 @@
           </td>
         </tr>
         
-        <tr data-preco="101926.27" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="101926.27" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="101926.27" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719205950/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 404, BLOCO 03 VAGA 83">AVENIDA LIONS SCHARLAU, N. 131, Apto 404, BLOCO 03 VAGA 83</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719205950/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771920595021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719205950/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 404, BLOCO 03 VAGA 83">AVENIDA LIONS SCHARLAU, N. 131, Apto 404, BLOCO 03 VAGA 83</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -700,11 +1086,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103704.06" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700552816/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 204, BL 03">RUA RICARDO JOAO MERKER, N. 44, Apto 204, BL 03</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700552816/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770055281621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787700552816/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 204, BL 03">RUA RICARDO JOAO MERKER, N. 44, Apto 204, BL 03</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Direta Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -719,11 +1115,21 @@
           </td>
         </tr>
         
-        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="103704.06" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="103704.06" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720419283/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 201, BL 17 VG 205">AVENIDA LIONS SCHARLAU, N. 131, Apto 201, BL 17 VG 205</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720419283/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772041928321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720419283/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 201, BL 17 VG 205">AVENIDA LIONS SCHARLAU, N. 131, Apto 201, BL 17 VG 205</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -738,11 +1144,21 @@
           </td>
         </tr>
         
-        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento">
+        <tr data-preco="106667.03" data-desconto="40.75" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="40.75" data-sort-preco="106667.03" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719201512/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 403, BL 20 VG 296">AVENIDA LIONS SCHARLAU, N. 131, Apto 403, BL 20 VG 296</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719201512/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771920151221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719201512/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 403, BL 20 VG 296">AVENIDA LIONS SCHARLAU, N. 131, Apto 403, BL 20 VG 296</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Licitação Aberta</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-40,8%</span></td>
           <td class="text-end">
@@ -757,11 +1173,21 @@
           </td>
         </tr>
         
-        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento">
+        <tr data-preco="111816.50" data-desconto="39.56" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="39.56" data-sort-preco="111816.50" data-sort-financiamento="1">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787713971324/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 504, BLOCO 10">AVENIDA LIONS SCHARLAU, N. 131, Apto 504, BLOCO 10</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787713971324/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771397132421.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787713971324/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 504, BLOCO 10">AVENIDA LIONS SCHARLAU, N. 131, Apto 504, BLOCO 10</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Venda Online</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-39,6%</span></td>
           <td class="text-end">
@@ -776,11 +1202,21 @@
           </td>
         </tr>
         
-        <tr data-preco="141470.94" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="141470.94" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="141470.94" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8444434805808/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 204, BL 32">RUA RICARDO JOAO MERKER, N. 44, Apto 204, BL 32</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8444434805808/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443480580821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8444434805808/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 204, BL 32">RUA RICARDO JOAO MERKER, N. 44, Apto 204, BL 32</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -795,11 +1231,21 @@
           </td>
         </tr>
         
-        <tr data-preco="145525.53" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="145525.53" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="145525.53" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787705873939/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 301, QD 2918 BL 26">RUA RICARDO JOAO MERKER, N. 44, Apto 301, QD 2918 BL 26</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787705873939/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770587393921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787705873939/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 301, QD 2918 BL 26">RUA RICARDO JOAO MERKER, N. 44, Apto 301, QD 2918 BL 26</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -814,11 +1260,21 @@
           </td>
         </tr>
         
-        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="147000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787706792002/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 502, BL 33">RUA RICARDO JOAO MERKER, N. 44, Apto 502, BL 33</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787706792002/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770679200221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787706792002/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 502, BL 33">RUA RICARDO JOAO MERKER, N. 44, Apto 502, BL 33</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -833,11 +1289,21 @@
           </td>
         </tr>
         
-        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="147000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787708238231/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 301, BL 31">RUA RICARDO JOAO MERKER, N. 44, Apto 301, BL 31</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787708238231/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770823823121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787708238231/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 301, BL 31">RUA RICARDO JOAO MERKER, N. 44, Apto 301, BL 31</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -852,11 +1318,21 @@
           </td>
         </tr>
         
-        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="147000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787708750560/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 303, BL 25 QD 2918 SETOR B ZONA 20">RUA RICARDO JOAO MERKER, N. 44, Apto 303, BL 25 QD 2918 SETOR B ZONA 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787708750560/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770875056021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787708750560/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 303, BL 25 QD 2918 SETOR B ZONA 20">RUA RICARDO JOAO MERKER, N. 44, Apto 303, BL 25 QD 2918 SETOR B ZONA 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -871,11 +1347,21 @@
           </td>
         </tr>
         
-        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="147000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="147000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787710205787/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 304, BL 34">RUA RICARDO JOAO MERKER, N. 44, Apto 304, BL 34</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787710205787/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771020578721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787710205787/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 304, BL 34">RUA RICARDO JOAO MERKER, N. 44, Apto 304, BL 34</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -890,11 +1376,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="150000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="150000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787704198502/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 403, BL 22">RUA RICARDO JOAO MERKER, N. 44, Apto 403, BL 22</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787704198502/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770419850221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787704198502/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 403, BL 22">RUA RICARDO JOAO MERKER, N. 44, Apto 403, BL 22</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -909,11 +1405,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="150000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="150000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787706994411/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 103, BL 38 TERREO">RUA RICARDO JOAO MERKER, N. 44, Apto 103, BL 38 TERREO</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787706994411/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770699441121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787706994411/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 103, BL 38 TERREO">RUA RICARDO JOAO MERKER, N. 44, Apto 103, BL 38 TERREO</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -928,11 +1434,21 @@
           </td>
         </tr>
         
-        <tr data-preco="150000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="150000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="150000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787709501068/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 503, BL 36">RUA RICARDO JOAO MERKER, N. 44, Apto 503, BL 36</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787709501068/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770950106821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787709501068/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 503, BL 36">RUA RICARDO JOAO MERKER, N. 44, Apto 503, BL 36</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -947,11 +1463,21 @@
           </td>
         </tr>
         
-        <tr data-preco="152000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="152000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="152000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787707576621/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 203, BL 39 QD 2918 SETOR B ZONA 20">RUA RICARDO JOAO MERKER, N. 44, Apto 203, BL 39 QD 2918 SETOR B ZONA 20</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787707576621/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770757662121.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787707576621/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 203, BL 39 QD 2918 SETOR B ZONA 20">RUA RICARDO JOAO MERKER, N. 44, Apto 203, BL 39 QD 2918 SETOR B ZONA 20</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -966,11 +1492,21 @@
           </td>
         </tr>
         
-        <tr data-preco="155000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="155000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="155000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787702726323/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 402, 402 15">RUA RICARDO JOAO MERKER, N. 44, Apto 402, 402 15</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787702726323/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770272632321.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787702726323/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 402, 402 15">RUA RICARDO JOAO MERKER, N. 44, Apto 402, 402 15</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -985,11 +1521,21 @@
           </td>
         </tr>
         
-        <tr data-preco="168000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="168000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="168000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-43m-8444433189747/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOME DE SOUZA, N. 36, Apto 34, BL 18 ZONA 20 SETOR B">RUA TOME DE SOUZA, N. 36, Apto 34, BL 18 ZONA 20 SETOR B</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-43m-8444433189747/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443318974721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-43m-8444433189747/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 43 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOME DE SOUZA, N. 36, Apto 34, BL 18 ZONA 20 SETOR B">RUA TOME DE SOUZA, N. 36, Apto 34, BL 18 ZONA 20 SETOR B</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1004,11 +1550,21 @@
           </td>
         </tr>
         
-        <tr data-preco="180000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="180000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="180000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787705372646/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 501, QD 2918 BL 18">RUA RICARDO JOAO MERKER, N. 44, Apto 501, QD 2918 BL 18</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787705372646/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770537264621.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787705372646/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 501, QD 2918 BL 18">RUA RICARDO JOAO MERKER, N. 44, Apto 501, QD 2918 BL 18</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1023,11 +1579,21 @@
           </td>
         </tr>
         
-        <tr data-preco="181432.92" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="181432.92" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="181432.92" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716442810/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 404, BL 16 4º PV VG 376">AVENIDA LIONS SCHARLAU, N. 131, Apto 404, BL 16 4º PV VG 376</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716442810/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771644281021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787716442810/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 404, BL 16 4º PV VG 376">AVENIDA LIONS SCHARLAU, N. 131, Apto 404, BL 16 4º PV VG 376</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1042,11 +1608,21 @@
           </td>
         </tr>
         
-        <tr data-preco="182000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="182000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="182000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787702952587/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 402, BL 04 QD 2918">RUA RICARDO JOAO MERKER, N. 44, Apto 402, BL 04 QD 2918</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787702952587/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770295258721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787702952587/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 402, BL 04 QD 2918">RUA RICARDO JOAO MERKER, N. 44, Apto 402, BL 04 QD 2918</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1061,11 +1637,21 @@
           </td>
         </tr>
         
-        <tr data-preco="186067.51" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="186067.51" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="186067.51" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787715301539/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 355, Apto 201, QD 2918 A BL 09 ZONA 20 SETOR B VG 329">AVENIDA LIONS SCHARLAU, N. 355, Apto 201, QD 2918 A BL 09 ZONA 20 SETOR B VG 329</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787715301539/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771530153921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787715301539/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 355, Apto 201, QD 2918 A BL 09 ZONA 20 SETOR B VG 329">AVENIDA LIONS SCHARLAU, N. 355, Apto 201, QD 2918 A BL 09 ZONA 20 SETOR B VG 329</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1080,11 +1666,21 @@
           </td>
         </tr>
         
-        <tr data-preco="187000.00" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="187000.00" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="187000.00" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787707381839/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 203, BL 31">RUA RICARDO JOAO MERKER, N. 44, Apto 203, BL 31</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787707381839/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878770738183921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787707381839/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA RICARDO JOAO MERKER, N. 44, Apto 203, BL 31">RUA RICARDO JOAO MERKER, N. 44, Apto 203, BL 31</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1099,11 +1695,21 @@
           </td>
         </tr>
         
-        <tr data-preco="192478.76" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="192478.76" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="192478.76" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717114060/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 501, BL21 VAGA 181">AVENIDA LIONS SCHARLAU, N. 131, Apto 501, BL21 VAGA 181</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717114060/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771711406021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717114060/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 501, BL21 VAGA 181">AVENIDA LIONS SCHARLAU, N. 131, Apto 501, BL21 VAGA 181</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1118,11 +1724,21 @@
           </td>
         </tr>
         
-        <tr data-preco="193745.65" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="193745.65" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="193745.65" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787718854652/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 503, BL3 VG86">AVENIDA LIONS SCHARLAU, N. 131, Apto 503, BL3 VG86</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787718854652/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771885465221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787718854652/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 503, BL3 VG86">AVENIDA LIONS SCHARLAU, N. 131, Apto 503, BL3 VG86</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1137,11 +1753,21 @@
           </td>
         </tr>
         
-        <tr data-preco="194340.09" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="194340.09" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="194340.09" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717803817/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 502, BL 02 5º PV VG 75">AVENIDA LIONS SCHARLAU, N. 131, Apto 502, BL 02 5º PV VG 75</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717803817/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771780381721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787717803817/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 502, BL 02 5º PV VG 75">AVENIDA LIONS SCHARLAU, N. 131, Apto 502, BL 02 5º PV VG 75</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1156,11 +1782,21 @@
           </td>
         </tr>
         
-        <tr data-preco="197680.99" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="197680.99" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="197680.99" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-3-quartos-area-52m-8444433658119/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 52 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="RUA TOME DE SOUZA, N. 36, Apto 33, BL01">RUA TOME DE SOUZA, N. 36, Apto 33, BL01</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-3-quartos-area-52m-8444433658119/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F844443365811921.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-3-quartos-area-52m-8444433658119/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (3 qto(s) • 52 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="RUA TOME DE SOUZA, N. 36, Apto 33, BL01">RUA TOME DE SOUZA, N. 36, Apto 33, BL01</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1175,11 +1811,21 @@
           </td>
         </tr>
         
-        <tr data-preco="203071.91" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="203071.91" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="203071.91" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787719104657/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 355, Apto 404, BL 06 4º PV VG 112">AVENIDA LIONS SCHARLAU, N. 355, Apto 404, BL 06 4º PV VG 112</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787719104657/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771910465721.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-area-41m-8787719104657/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 355, Apto 404, BL 06 4º PV VG 112">AVENIDA LIONS SCHARLAU, N. 355, Apto 404, BL 06 4º PV VG 112</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1194,11 +1840,21 @@
           </td>
         </tr>
         
-        <tr data-preco="203104.88" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="203104.88" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="203104.88" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719551122/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 303, BL 05 VG 99">AVENIDA LIONS SCHARLAU, N. 131, Apto 303, BL 05 VG 99</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719551122/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771955112221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719551122/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 303, BL 05 VG 99">AVENIDA LIONS SCHARLAU, N. 131, Apto 303, BL 05 VG 99</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1213,11 +1869,21 @@
           </td>
         </tr>
         
-        <tr data-preco="206826.91" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="206826.91" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="206826.91" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719013228/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 302, BL 03 QD 2918A">AVENIDA LIONS SCHARLAU, N. 131, Apto 302, BL 03 QD 2918A</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719013228/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878771901322821.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787719013228/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 302, BL 03 QD 2918A">AVENIDA LIONS SCHARLAU, N. 131, Apto 302, BL 03 QD 2918A</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1232,11 +1898,21 @@
           </td>
         </tr>
         
-        <tr data-preco="210552.79" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="210552.79" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="210552.79" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787725155845/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 204, BL 06 VG 24">AVENIDA LIONS SCHARLAU, N. 131, Apto 204, BL 06 VG 24</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787725155845/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772515584521.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787725155845/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 204, BL 06 VG 24">AVENIDA LIONS SCHARLAU, N. 131, Apto 204, BL 06 VG 24</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1251,11 +1927,21 @@
           </td>
         </tr>
         
-        <tr data-preco="212299.15" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="212299.15" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="212299.15" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787722977860/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 202, BL 10 VG 307">AVENIDA LIONS SCHARLAU, N. 131, Apto 202, BL 10 VG 307</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787722977860/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772297786021.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787722977860/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 202, BL 10 VG 307">AVENIDA LIONS SCHARLAU, N. 131, Apto 202, BL 10 VG 307</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1270,11 +1956,21 @@
           </td>
         </tr>
         
-        <tr data-preco="214930.13" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="214930.13" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="214930.13" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720697232/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 304, BL 20 VAGA DESCOBERTA GARAGEM N° 293">AVENIDA LIONS SCHARLAU, N. 131, Apto 304, BL 20 VAGA DESCOBERTA GARAGEM N° 293</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720697232/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772069723221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720697232/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 304, BL 20 VAGA DESCOBERTA GARAGEM N° 293">AVENIDA LIONS SCHARLAU, N. 131, Apto 304, BL 20 VAGA DESCOBERTA GARAGEM N° 293</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1289,11 +1985,21 @@
           </td>
         </tr>
         
-        <tr data-preco="214954.23" data-desconto="0.00" data-tipo="Apartamento">
+        <tr data-preco="214954.23" data-desconto="0.00" data-tipo="Apartamento" data-sort-tipo="Apartamento" data-sort-desconto="0.00" data-sort-preco="214954.23" data-sort-financiamento="0">
           <td>
-            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720257402/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
-            <span class="text-muted extra-small d-block text-truncate" style="max-width: 320px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 202, BL 19 VG 190">AVENIDA LIONS SCHARLAU, N. 131, Apto 202, BL 19 VG 190</span>
-            <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+              
+            <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720257402/" class="thumb-tabela text-decoration-none">
+              <img src="https://venda-imoveis.caixa.gov.br/fotos/F878772025740221.jpg" alt="Apartamento" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                   onerror="this.style.display='none';this.parentElement.innerHTML='🏠';">
+            </a>
+            
+              <div class="min-w-0">
+                <a href="/rs/sao-leopoldo/santos-dumont/apartamento-2-quartos-area-41m-8787720257402/" class="fw-bold text-decoration-none text-dark d-block">Apartamento (2 qto(s) • 41 m²)</a>
+                <span class="text-muted extra-small d-block text-truncate" style="max-width: 280px;" title="AVENIDA LIONS SCHARLAU, N. 131, Apto 202, BL 19 VG 190">AVENIDA LIONS SCHARLAU, N. 131, Apto 202, BL 19 VG 190</span>
+                <span class="badge bg-light text-dark border extra-small mt-1">Leilão SFI - Edital Único</span>
+              </div>
+            </div>
           </td>
           <td class="text-center"><span class="badge bg-success fs-6">-0,0%</span></td>
           <td class="text-end">
@@ -1325,18 +2031,45 @@
       (function() {
         const select = document.getElementById('ordenar-imoveis');
         const tbody = document.querySelector('#tabela-imoveis-bairro tbody');
-        if (!select || !tbody) return;
-        select.addEventListener('change', function() {
-          const rows = Array.from(tbody.querySelectorAll('tr'));
-          const criterio = select.value;
-          rows.sort(function(a, b) {
-            if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
-            if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
-            if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '');
-            return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+        const botoesFiltro = document.querySelectorAll('#filtros-tipo-bairro .filtro-tipo-btn');
+        const contador = document.getElementById('contador-imoveis-bairro');
+        if (!tbody) return;
+
+        if (botoesFiltro.length) {
+          botoesFiltro.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              const tipoAlvo = btn.dataset.filtroTipo;
+              botoesFiltro.forEach(function(b) {
+                b.classList.remove('btn-primary', 'active');
+                b.classList.add('btn-outline-secondary');
+              });
+              btn.classList.remove('btn-outline-secondary');
+              btn.classList.add('btn-primary', 'active');
+
+              let visiveis = 0;
+              tbody.querySelectorAll('tr').forEach(function(row) {
+                const exibir = tipoAlvo === 'TODOS' || row.dataset.tipo === tipoAlvo;
+                row.classList.toggle('d-none', !exibir);
+                if (exibir) visiveis++;
+              });
+              if (contador) contador.textContent = visiveis.toLocaleString('pt-BR');
+            });
           });
-          rows.forEach(function(r) { tbody.appendChild(r); });
-        });
+        }
+
+        if (select) {
+          select.addEventListener('change', function() {
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const criterio = select.value;
+            rows.sort(function(a, b) {
+              if (criterio === 'menor_preco') return parseFloat(a.dataset.preco) - parseFloat(b.dataset.preco);
+              if (criterio === 'maior_preco') return parseFloat(b.dataset.preco) - parseFloat(a.dataset.preco);
+              if (criterio === 'tipo') return (a.dataset.tipo || '').localeCompare(b.dataset.tipo || '', 'pt-BR', { sensitivity: 'base' });
+              return parseFloat(b.dataset.desconto) - parseFloat(a.dataset.desconto);
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        }
       })();
     </script>
     
@@ -1361,5 +2094,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

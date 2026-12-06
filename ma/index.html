@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Imóveis da Caixa em Maranhão (MA) com até 82,5% de Desconto (182 imóveis)</title>
   <meta name="description" content="Confira 182 imóveis da Caixa em Maranhão (MA) distribuídos em 30 cidades. Preços a partir de R$ 24.926,87 e descontos de até 82,5%.">
   <meta name="robots" content="index, follow">
@@ -82,6 +85,158 @@
     .progress-thin {
       height: 10px;
       border-radius: 5px;
+    }
+    .btn-sort {
+      background: transparent;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      margin: -0.15rem -0.25rem;
+      font: inherit;
+      font-weight: 700;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-sort:hover {
+      color: var(--cor-primaria);
+      background-color: rgba(13, 71, 161, 0.08);
+    }
+    .btn-sort.sort-active {
+      color: var(--cor-primaria);
+    }
+    .btn-sort .sort-icon {
+      font-size: 0.85em;
+      opacity: 0.55;
+      line-height: 1;
+    }
+    .btn-sort.sort-active .sort-icon {
+      opacity: 1;
+    }
+    /* Fotos responsivas Mobile-First (padroniza proporções diferentes sem distorcer) */
+    .card-foto-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background-color: #e2e8f0;
+      overflow: hidden;
+    }
+    .card-foto-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .card-imovel:hover .card-foto-wrapper img {
+      transform: scale(1.03);
+    }
+    .card-foto-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+      color: #64748b;
+      font-size: 0.85rem;
+      font-weight: 600;
+      gap: 0.2rem;
+    }
+    .card-foto-badge-count {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+    }
+    .thumb-tabela {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1.1rem;
+    }
+    .thumb-tabela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .galeria-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 460px;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .galeria-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .galeria-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.75rem 1rem;
+      background: #f8fafc;
+      -webkit-overflow-scrolling: touch;
+    }
+    .galeria-thumb-btn {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      width: 72px;
+      height: 54px;
+      flex-shrink: 0;
+      background: #e2e8f0;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .galeria-thumb-btn:hover,
+    .galeria-thumb-btn.active {
+      opacity: 1;
+      border-color: var(--cor-primaria);
+    }
+    .galeria-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .thumb-tabela {
+        width: 64px;
+        height: 64px;
+      }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imoveisparaleilao.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Maranhão (MA)", "item": "https://imoveisparaleilao.com.br/ma/"}]}</script>
@@ -179,6 +334,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • MA</span>
           <span class="badge bg-success fs-6 px-2 py-1">-82,5% OFF</span>
         </div>
+        
+        <a href="/ma/acailandia/centro/terreno-area-3880m-1444405622751/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F144440562275121.jpg" alt="Terreno em CENTRO, ACAILANDIA/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ACAILANDIA / MA</div>
@@ -216,6 +382,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • MA</span>
           <span class="badge bg-success fs-6 px-2 py-1">-69,4% OFF</span>
         </div>
+        
+        <a href="/ma/viana/picarreira/terreno-area-31416m-1555527937040/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F155552793704021.jpg" alt="Terreno em PICARREIRA, VIANA/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 2 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">VIANA / MA</div>
@@ -253,6 +430,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • MA</span>
           <span class="badge bg-success fs-6 px-2 py-1">-68,2% OFF</span>
         </div>
+        
+        <a href="/ma/chapadinha/parque-moises-amorim/terreno-area-500m-10211340/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001021134021.jpg" alt="Terreno em PARQUE MOISÉS AMORIM, CHAPADINHA/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CHAPADINHA / MA</div>
@@ -290,6 +478,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • MA</span>
           <span class="badge bg-success fs-6 px-2 py-1">-66,4% OFF</span>
         </div>
+        
+        <a href="/ma/pinheiro/pacas/terreno-area-3852m-10211058/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001021105821.jpg" alt="Terreno em PACAS, PINHEIRO/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          <span class="card-foto-badge-count">📷 3 fotos</span>
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">PINHEIRO / MA</div>
@@ -327,6 +526,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Terreno • MA</span>
           <span class="badge bg-success fs-6 px-2 py-1">-65,8% OFF</span>
         </div>
+        
+        <a href="/ma/chapadinha/parque-moises-amorim/terreno-area-500m-10211333/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001021133321.jpg" alt="Terreno em PARQUE MOISÉS AMORIM, CHAPADINHA/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">CHAPADINHA / MA</div>
@@ -364,6 +574,17 @@
           <span class="fw-semibold small text-uppercase tracking-wide">Comercial • MA</span>
           <span class="badge bg-success fs-6 px-2 py-1">-54,2% OFF</span>
         </div>
+        
+        <a href="/ma/acailandia/nao-informado/comercial-area-140m-10214479/" class="card-foto-wrapper d-block text-decoration-none">
+          <img src="https://venda-imoveis.caixa.gov.br/fotos/F000001021447921.jpg" alt="Comercial em ., ACAILANDIA/MA" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.style.display='none';this.nextElementSibling.classList.remove('d-none');">
+          <div class="card-foto-fallback d-none">
+            <span>📷</span>
+            <span>Foto indisponível</span>
+          </div>
+          
+        </a>
+        
         <div class="card-body d-flex flex-column p-3">
           <div class="mb-2">
             <div class="text-muted extra-small text-uppercase fw-semibold">ACAILANDIA / MA</div>
@@ -412,20 +633,40 @@
             <p class="text-muted small mb-0">Clique na cidade desejada para explorar os bairros e imóveis disponíveis.</p>
           </div>
           <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
+            <table class="table table-hover align-middle mb-0" data-sortable="true">
               <thead class="table-light small text-uppercase">
                 <tr>
-                  <th>Cidade</th>
-                  <th class="text-center">Imóveis</th>
-                  <th class="text-center d-none d-sm-table-cell">Bairros</th>
-                  <th class="text-center">Maior Desconto</th>
-                  <th class="text-end">Menor Preço</th>
+                  <th>
+                    <button type="button" class="btn-sort" data-sort-key="nome" data-sort-type="text" data-sort-default="asc" aria-label="Ordenar por Cidade">
+                      <span>Cidade</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="total" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Imóveis">
+                      <span>Imóveis</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center d-none d-sm-table-cell">
+                    <button type="button" class="btn-sort" data-sort-key="bairros" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por quantidade de Bairros">
+                      <span>Bairros</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-center">
+                    <button type="button" class="btn-sort" data-sort-key="desconto" data-sort-type="number" data-sort-default="desc" aria-label="Ordenar por Maior Desconto">
+                      <span>Maior Desconto</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
+                  <th class="text-end">
+                    <button type="button" class="btn-sort" data-sort-key="preco" data-sort-type="number" data-sort-default="asc" aria-label="Ordenar por Menor Preço">
+                      <span>Menor Preço</span><span class="sort-icon" aria-hidden="true">⇅</span>
+                    </button>
+                  </th>
                   <th class="text-end">Ação</th>
                 </tr>
               </thead>
               <tbody>
                 
-        <tr>
+        <tr data-sort-nome="TIMON" data-sort-total="68" data-sort-bairros="25" data-sort-desconto="47.72" data-sort-preco="28755.07">
           <td class="fw-bold">
             <a href="/ma/timon/" class="text-decoration-none text-dark">TIMON</a>
           </td>
@@ -440,7 +681,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO JOSE DE RIBAMAR" data-sort-total="23" data-sort-bairros="13" data-sort-desconto="42.68" data-sort-preco="70507.67">
           <td class="fw-bold">
             <a href="/ma/sao-jose-de-ribamar/" class="text-decoration-none text-dark">SAO JOSE DE RIBAMAR</a>
           </td>
@@ -455,7 +696,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SAO LUIS" data-sort-total="21" data-sort-bairros="17" data-sort-desconto="51.52" data-sort-preco="66421.37">
           <td class="fw-bold">
             <a href="/ma/sao-luis/" class="text-decoration-none text-dark">SAO LUIS</a>
           </td>
@@ -470,7 +711,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ACAILANDIA" data-sort-total="7" data-sort-bairros="5" data-sort-desconto="82.49" data-sort-preco="113571.47">
           <td class="fw-bold">
             <a href="/ma/acailandia/" class="text-decoration-none text-dark">ACAILANDIA</a>
           </td>
@@ -485,7 +726,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CHAPADINHA" data-sort-total="7" data-sort-bairros="2" data-sort-desconto="68.24" data-sort-preco="36234.25">
           <td class="fw-bold">
             <a href="/ma/chapadinha/" class="text-decoration-none text-dark">CHAPADINHA</a>
           </td>
@@ -500,7 +741,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="CURURUPU" data-sort-total="6" data-sort-bairros="2" data-sort-desconto="47.66" data-sort-preco="68444.03">
           <td class="fw-bold">
             <a href="/ma/cururupu/" class="text-decoration-none text-dark">CURURUPU</a>
           </td>
@@ -515,7 +756,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PACO DO LUMIAR" data-sort-total="6" data-sort-bairros="6" data-sort-desconto="46.58" data-sort-preco="65348.57">
           <td class="fw-bold">
             <a href="/ma/paco-do-lumiar/" class="text-decoration-none text-dark">PACO DO LUMIAR</a>
           </td>
@@ -530,7 +771,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="HUMBERTO DE CAMPOS" data-sort-total="5" data-sort-bairros="1" data-sort-desconto="52.73" data-sort-preco="72273.40">
           <td class="fw-bold">
             <a href="/ma/humberto-de-campos/" class="text-decoration-none text-dark">HUMBERTO DE CAMPOS</a>
           </td>
@@ -545,7 +786,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BACABAL" data-sort-total="4" data-sort-bairros="4" data-sort-desconto="50.37" data-sort-preco="24926.87">
           <td class="fw-bold">
             <a href="/ma/bacabal/" class="text-decoration-none text-dark">BACABAL</a>
           </td>
@@ -560,7 +801,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="IMPERATRIZ" data-sort-total="4" data-sort-bairros="4" data-sort-desconto="38.24" data-sort-preco="111168.79">
           <td class="fw-bold">
             <a href="/ma/imperatriz/" class="text-decoration-none text-dark">IMPERATRIZ</a>
           </td>
@@ -575,7 +816,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BALSAS" data-sort-total="3" data-sort-bairros="3" data-sort-desconto="36.27" data-sort-preco="278825.01">
           <td class="fw-bold">
             <a href="/ma/balsas/" class="text-decoration-none text-dark">BALSAS</a>
           </td>
@@ -590,7 +831,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA INES" data-sort-total="3" data-sort-bairros="3" data-sort-desconto="46.59" data-sort-preco="77453.74">
           <td class="fw-bold">
             <a href="/ma/santa-ines/" class="text-decoration-none text-dark">SANTA INES</a>
           </td>
@@ -605,7 +846,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="VIANA" data-sort-total="3" data-sort-bairros="3" data-sort-desconto="69.36" data-sort-preco="161366.58">
           <td class="fw-bold">
             <a href="/ma/viana/" class="text-decoration-none text-dark">VIANA</a>
           </td>
@@ -620,7 +861,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BACABEIRA" data-sort-total="2" data-sort-bairros="1" data-sort-desconto="42.68" data-sort-preco="69934.44">
           <td class="fw-bold">
             <a href="/ma/bacabeira/" class="text-decoration-none text-dark">BACABEIRA</a>
           </td>
@@ -635,7 +876,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PINHEIRO" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="66.42" data-sort-preco="129630.23">
           <td class="fw-bold">
             <a href="/ma/pinheiro/" class="text-decoration-none text-dark">PINHEIRO</a>
           </td>
@@ -650,7 +891,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="RAPOSA" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="39.56" data-sort-preco="122091.53">
           <td class="fw-bold">
             <a href="/ma/raposa/" class="text-decoration-none text-dark">RAPOSA</a>
           </td>
@@ -665,7 +906,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TRIZIDELA DO VALE" data-sort-total="2" data-sort-bairros="1" data-sort-desconto="40.75" data-sort-preco="107852.22">
           <td class="fw-bold">
             <a href="/ma/trizidela-do-vale/" class="text-decoration-none text-dark">TRIZIDELA DO VALE</a>
           </td>
@@ -680,7 +921,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TUTOIA" data-sort-total="2" data-sort-bairros="2" data-sort-desconto="54.21" data-sort-preco="107804.74">
           <td class="fw-bold">
             <a href="/ma/tutoia/" class="text-decoration-none text-dark">TUTOIA</a>
           </td>
@@ -695,7 +936,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ARAGUANA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="262573.49">
           <td class="fw-bold">
             <a href="/ma/araguana/" class="text-decoration-none text-dark">ARAGUANA</a>
           </td>
@@ -710,7 +951,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="BURITICUPU" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="49.61" data-sort-preco="58458.42">
           <td class="fw-bold">
             <a href="/ma/buriticupu/" class="text-decoration-none text-dark">BURITICUPU</a>
           </td>
@@ -725,7 +966,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="ITINGA DO MARANHAO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="37.87" data-sort-preco="185171.66">
           <td class="fw-bold">
             <a href="/ma/itinga-do-maranhao/" class="text-decoration-none text-dark">ITINGA DO MARANHAO</a>
           </td>
@@ -740,7 +981,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MIRINZAL" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="42.00" data-sort-preco="188522.53">
           <td class="fw-bold">
             <a href="/ma/mirinzal/" class="text-decoration-none text-dark">MIRINZAL</a>
           </td>
@@ -755,7 +996,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="MORROS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="46.16" data-sort-preco="61110.51">
           <td class="fw-bold">
             <a href="/ma/morros/" class="text-decoration-none text-dark">MORROS</a>
           </td>
@@ -770,7 +1011,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PARAIBANO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="41.46" data-sort-preco="84892.14">
           <td class="fw-bold">
             <a href="/ma/paraibano/" class="text-decoration-none text-dark">PARAIBANO</a>
           </td>
@@ -785,7 +1026,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PAULO RAMOS" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="743745.79">
           <td class="fw-bold">
             <a href="/ma/paulo-ramos/" class="text-decoration-none text-dark">PAULO RAMOS</a>
           </td>
@@ -800,7 +1041,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PINDARE-MIRIM" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="517374.22">
           <td class="fw-bold">
             <a href="/ma/pindare-mirim/" class="text-decoration-none text-dark">PINDARE-MIRIM</a>
           </td>
@@ -815,7 +1056,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="PORTO FRANCO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="181634.58">
           <td class="fw-bold">
             <a href="/ma/porto-franco/" class="text-decoration-none text-dark">PORTO FRANCO</a>
           </td>
@@ -830,7 +1071,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SANTA HELENA" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="42.23" data-sort-preco="91248.79">
           <td class="fw-bold">
             <a href="/ma/santa-helena/" class="text-decoration-none text-dark">SANTA HELENA</a>
           </td>
@@ -845,7 +1086,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="SUCUPIRA DO NORTE" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="0.00" data-sort-preco="174880.00">
           <td class="fw-bold">
             <a href="/ma/sucupira-do-norte/" class="text-decoration-none text-dark">SUCUPIRA DO NORTE</a>
           </td>
@@ -860,7 +1101,7 @@
           </td>
         </tr>
         
-        <tr>
+        <tr data-sort-nome="TASSO FRAGOSO" data-sort-total="1" data-sort-bairros="1" data-sort-desconto="36.27" data-sort-preco="2815654.58">
           <td class="fw-bold">
             <a href="/ma/tasso-fragoso/" class="text-decoration-none text-dark">TASSO FRAGOSO</a>
           </td>
@@ -909,5 +1150,50 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function() {
+      document.querySelectorAll('table[data-sortable="true"]').forEach(function(table) {
+        const tbody = table.querySelector('tbody');
+        const buttons = table.querySelectorAll('thead .btn-sort');
+        if (!tbody || !buttons.length) return;
+
+        buttons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const key = btn.dataset.sortKey;
+            const type = btn.dataset.sortType || 'text';
+            const defaultDir = btn.dataset.sortDefault || (type === 'number' ? 'desc' : 'asc');
+            const currentDir = btn.dataset.sortDir || '';
+            const nextDir = currentDir ? (currentDir === 'asc' ? 'desc' : 'asc') : defaultDir;
+
+            buttons.forEach(function(b) {
+              b.dataset.sortDir = '';
+              b.classList.remove('sort-active');
+              const icon = b.querySelector('.sort-icon');
+              if (icon) icon.textContent = '⇅';
+            });
+
+            btn.dataset.sortDir = nextDir;
+            btn.classList.add('sort-active');
+            const activeIcon = btn.querySelector('.sort-icon');
+            if (activeIcon) activeIcon.textContent = nextDir === 'asc' ? '▲' : '▼';
+
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            rows.sort(function(a, b) {
+              const va = a.getAttribute('data-sort-' + key) || '';
+              const vb = b.getAttribute('data-sort-' + key) || '';
+              let cmp = 0;
+              if (type === 'number') {
+                cmp = (parseFloat(va) || 0) - (parseFloat(vb) || 0);
+              } else {
+                cmp = va.localeCompare(vb, 'pt-BR', { sensitivity: 'base' });
+              }
+              return nextDir === 'asc' ? cmp : -cmp;
+            });
+            rows.forEach(function(r) { tbody.appendChild(r); });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
